@@ -7,7 +7,15 @@
 
 ## Nome do Grupo
 
-#### Nomes dos integrantes do grupo
+
+- <a href="https://www.linkedin.com/in/victorbarq/">Daniel Hamoui</a>
+- <a href="https://www.linkedin.com/in/eduardo-izawa-maciel-64b2a0383/">Eduardo Hirohito Izawa Maciel</a>
+- <a href="www.linkedin.com/in/joão-luvisotto-alckmin-2785a83a9/">João Luvisotto Alckmin</a> 
+- <a href="https://www.linkedin.com/in/victorbarq/">Júlia Khristina de Oliveira Silva Souza</a> 
+- <a href="www.linkedin.com/in/lucas-crespo-margoni-72358a3a9">Lucas Crespo Margoni</a>
+- <a href="https://www.linkedin.com/in/miguelvvinicius/">Miguel Vinícius da Silva</a> 
+- <a href="https://www.linkedin.com/in/victorbarq/">Nicoly Mendes Adesanmi</a>
+- <a href="www.linkedin.com/in/vitor-tadashi-m-332a373ab/">Vitor Tadashi Martins Goia</a>
 
 
 
