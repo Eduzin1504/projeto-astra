@@ -16,26 +16,26 @@
   <tr>
     <td align="center">
       <a href="https://www.linkedin.com/in/victorbarq/">
-        <img src="assets/fotos/daniel.jpg" width="100px;" alt="Daniel Hamoui" /><br>
+        <img src="assets/fotos/Daniel.png" width="100px;" alt="Daniel Hamoui" /><br>
         <sub><b>Daniel Hamoui</b></sub>
       </a>
     </td>
     <td align="center">
       <a href="https://www.linkedin.com/in/eduardo-izawa-maciel-64b2a0383/">
         <img src="assets/fotos/Eduardo.jpg" width="100px;" alt="Eduardo" /><br>
-        <sub><b>Eduardo Maciel</b></sub>
+        <sub><b>Eduardo Hirohito Izawa Maciel</b></sub>
       </a>
     </td>
     <td align="center">
       <a href="www.linkedin.com/in/joão-luvisotto-alckmin-2785a83a9/">
         <img src="assets/fotos/João.jpg" width="100px;" alt="João" /><br>
-        <sub><b>João Alckmin</b></sub>
+        <sub><b>João Luvisotto Alckmin</b></sub>
       </a>
     </td>
     <td align="center">
       <a href="https://www.linkedin.com/in/julia-khristina-13bb602a3/">
         <img src="assets/fotos/Julia.jpg" width="100px;" alt="Júlia" /><br>
-        <sub><b>Júlia Khristina</b></sub>
+        <sub><b>Júlia Khristina de Oliveira Silva Souza</b></sub>
       </a>
     </td>
   </tr>
@@ -43,7 +43,7 @@
     <td align="center">
       <a href="www.linkedin.com/in/lucas-crespo-margoni-72358a3a9">
         <img src="assets/fotos/Lucas.jpg" width="100px;" alt="Lucas"/><br>
-        <sub><b>Lucas Margoni</b></sub>
+        <sub><b>Lucas Crespo Margoni</b></sub>
       </a>
     </td>
     <td align="center">
@@ -55,13 +55,13 @@
     <td align="center">
       <a href="https://www.linkedin.com/in/victorbarq/">
         <img src="assets/fotos/nicoly.jpg" width="100px;" alt="Nicoly" /><br>
-        <sub><b>Nicoly Adesanmi</b></sub>
+        <sub><b>Nicoly Mendes Adesanmi</b></sub>
       </a>
     </td>
     <td align="center">
       <a href="www.linkedin.com/in/vitor-tadashi-m-332a373ab/">
         <img src="assets/fotos/vitor.jpg" width="100px;" alt="Vitor" /><br>
-        <sub><b>Vitor Tadashi</b></sub>
+        <sub><b>Vitor Tadashi Martins Goia</b></sub>
       </a>
     </td>
   </tr>
@@ -70,13 +70,13 @@
 
 ## 👩‍🏫 Professores:
 ### Orientador(a) 
-- <a href="https://www.linkedin.com/in/victorbarq/">Nome do orientador</a>
+- <a href="https://www.linkedin.com/in/profclaudioandre/">Claudio Fernando André</a>
 ### Instrutores
-- <a href="https://www.linkedin.com/in/victorbarq/">Nome do instrutor 1</a>
-- <a href="https://www.linkedin.com/in/victorbarq/">Nome do instrutor 2</a> 
-- <a href="https://www.linkedin.com/in/victorbarq/">Nome do instrutor 3</a> 
-- <a href="https://www.linkedin.com/in/victorbarq/">Nome do instrutor 4</a>
-- <a href="https://www.linkedin.com/in/victorbarq/">Nome do instrutor 5</a> 
+- <a href="linkedin.com/in/zotovici">Andrea Zotovici</a>
+- <a href="https://www.linkedin.com/in/bruna-mayer/">Bruna Mayer Costa</a>
+- <a href="https://www.linkedin.com/in/henrique-mohallem-paiva-6854b460/">Henrique Mohallem Paiva<a> 
+- <a href="https://www.linkedin.com/in/natalia-k-37a62052/">Natalia Kloeckner</a> 
+- <a href="https://www.linkedin.com/in/marcelo-gon%C3%A7alves-phd/">Marcelo Gonçalves</a> 
 
 ## 📜 Descrição
 
