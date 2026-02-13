@@ -78,18 +78,17 @@
 
 ## 1.2. Requisitos do Projeto (sprints 1 e 2)
 
-*Posicione aqui a lista de requisitos levantados para o projeto, sejam pedidos do parceiro ou invenções do grupo. Descreva-os de forma objetiva, de modo que seja possível entender claramente como implementá-los tecnicamente.*
-
-*ATUALIZE ESTA SEÇÃO SEMPRE QUE ALGUM REQUISITO MUDAR EM SEU PROJETO*
-
-*Exemplo de tabela de requisitos*
-\# | Requisito  
+\#| Requisito
 --- | ---
-1 | O controle do personagem será realizado usando as teclas WASD para navegação pelas fases
-2 | O personagem perde uma vida toda vez que tocar em um inimigo ou em algum projétil inimigo
-3 | O jogo deve possuir uma tela de abertura para o jogador selecionar se quer jogar sozinho ou em dupla
-4 | ...
-
+1 | O jogo deve ser configurado usando a ideia de point and click para maior adaptabilidade ao Eye Tracker
+2 | O jogo deve ter leitura guiada, em que o jogador pode ou não utilizá-la para ouvir as perguntas
+3 | O jogo deve apresentar uma arte minimalista e cores limpas para melhor identificação por parte dos usuários com deficiências visuais
+4 | O jogo deve apresentar três mecânicas principais: (1) olhar fixamente para um elemento visual e dar zoom, (2) o personagem/nave seguir o olhar do usuário e (3) desviar de meteoros, que serão utilizadas ao longo de toda a gameplay
+5 | O jogo deve apresentar diversas perguntas no meio de um desafio de esquivar de meteoritos para testar os conhecimentos do jogador
+6 | O jogo deve apresentar um desafio de chuva de meteoros, em que ao entrar em contato com um meteoro, o player terá acesso a uma pergunta para poder eliminar o objeto e continuar navegando
+7 | O jogo deve descontar uma barra de propelente para cada pergunta que o jogador errar
+8 | O jogo deve reiniciar caso o player perca 3 barras de propelente
+9 | O jogo deve apresentar um desafio após a chuva de meteoros, em que a nave será desgastada e deverá entrar no planeta Marte para exploração e reconstrução, para assim aprender sobre o planeta enquanto se diverte
 ## 1.3. Público-alvo do Projeto (sprint 2)
 
 *Posicione aqui uma descrição justificada do público-alvo do jogo, em termos demográficos e de preferências/gostos pessoais.*
