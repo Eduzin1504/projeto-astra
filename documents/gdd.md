@@ -11,12 +11,11 @@
 - <a href="https://www.linkedin.com/in/victorbarq/">Daniel Hamoui</a>
 - <a href="https://www.linkedin.com/in/eduardo-izawa-maciel-64b2a0383/">Eduardo Hirohito Izawa Maciel</a>
 - <a href="www.linkedin.com/in/joão-luvisotto-alckmin-2785a83a9/">João Luvisotto Alckmin</a> 
-- <a href="https://www.linkedin.com/in/victorbarq/">Júlia Khristina de Oliveira Silva Souza</a> 
+- <a href="https://www.linkedin.com/in/victorbarq/">Julia Khristina de Oliveira Silva Souza</a> 
 - <a href="www.linkedin.com/in/lucas-crespo-margoni-72358a3a9">Lucas Crespo Margoni</a>
 - <a href="https://www.linkedin.com/in/miguelvvinicius/">Miguel Vinícius da Silva</a> 
 - <a href="https://www.linkedin.com/in/victorbarq/">Nicoly Mendes Adesanmi</a>
 - <a href="www.linkedin.com/in/vitor-tadashi-m-332a373ab/">Vitor Tadashi Martins Goia</a>
-
 
 
 ## Sumário
@@ -80,15 +79,15 @@
 
 \#| Requisito
 --- | ---
-1 | O jogo deve ser configurado usando a ideia de point and click para maior adaptabilidade ao Eye Tracker
-2 | O jogo deve ter leitura guiada, em que o jogador pode ou não utilizá-la para ouvir as perguntas
-3 | O jogo deve apresentar uma arte minimalista e cores limpas para melhor identificação por parte dos usuários com deficiências visuais
-4 | O jogo deve apresentar três mecânicas principais: (1) olhar fixamente para um elemento visual e dar zoom, (2) o personagem/nave seguir o olhar do usuário e (3) desviar de meteoros, que serão utilizadas ao longo de toda a gameplay
-5 | O jogo deve apresentar diversas perguntas no meio de um desafio de esquivar de meteoritos para testar os conhecimentos do jogador
-6 | O jogo deve apresentar um desafio de chuva de meteoros, em que ao entrar em contato com um meteoro, o player terá acesso a uma pergunta para poder eliminar o objeto e continuar navegando
+1 | O jogo deve ser configurado usando a ideia de point and click para maior adaptabilidade ao Eye Tracker.
+2 | O jogo deve ter leitura guiada, em que o jogador pode ou não utilizá-la para ouvir as perguntas.
+3 | O jogo deve apresentar uma arte minimalista e cores limpas para melhor identificação por parte dos usuários com deficiências visuais.
+4 | O jogo deve apresentar três mecânicas principais: (1) olhar fixamente para um elemento visual e dar zoom, (2) o personagem/nave seguir o olhar do usuário e (3) desviar de meteoros, que serão utilizadas ao longo de toda a gameplay.
+5 | O jogo deve apresentar diversas perguntas no meio de um desafio de esquivar de meteoritos para testar os conhecimentos do jogador.
+6 | O jogo deve apresentar um desafio de chuva de meteoros, em que ao entrar em contato com um meteoro, o player terá acesso a uma pergunta para poder eliminar o objeto e continuar navegando.
 7 | O jogo deve descontar uma barra de propelente para cada pergunta que o jogador errar
-8 | O jogo deve reiniciar caso o player perca 3 barras de propelente
-9 | O jogo deve apresentar um desafio após a chuva de meteoros, em que a nave será desgastada e deverá entrar no planeta Marte para exploração e reconstrução, para assim aprender sobre o planeta enquanto se diverte
+8 | O jogo deve reiniciar caso o player perca 3 barras de propelente.
+9 | O jogo deve apresentar um desafio após a chuva de meteoros, em que a nave será desgastada e deverá entrar no planeta Marte para exploração e reconstrução, para assim aprender sobre o planeta enquanto se diverte.
 ## 1.3. Público-alvo do Projeto (sprint 2)
 
 *Posicione aqui uma descrição justificada do público-alvo do jogo, em termos demográficos e de preferências/gostos pessoais.*
@@ -236,7 +235,170 @@ Figura 1: detalhe da cena da partida do herói para a missão, usando sua nave
 
 ## 4.1. Desenvolvimento preliminar do jogo (sprint 1)
 
-*Descreva e ilustre aqui o desenvolvimento da sua primeira versão do jogo, explicando brevemente o que foi entregue em termos de código e jogo. Utilize prints de tela para ilustrar. Indique as eventuais dificuldades e próximos passos.*
+*A primeira Sprint teve como foco principal o desenvolvimento dos elementos essenciais para a estrutura básica do projeto, incluindo a definição do conceito inicial, a criação do primeiro cenário (Sistema Solar), a implementação do modal de boas-vindas e o desenvolvimento da primeira mecânica baseada em Eye Tracker, que atualmente está sendo simulado pelo movimento do mouse. O grupo selecionou os seguintes requisitos para implementarmos durante a Sprint 1.*
+
+### Esboço da Narrativa
+
+A equipe utilizou o brainstorming para definir a abordagem do tema “Origem do Universo”, avaliando iniciar pelo Big Bang, pela formação das galáxias ou pelo Sistema Solar. Sendo assim, foi optado pelo Sistema Solar por ser mais didático e visualmente acessível. O jogo começa com um modal de boas-vindas, que apresenta a proposta e explica a interação por meio do olhar. Em seguida, o jogador observa a Terra para avançar, e uma nova tela é exibida, introduzindo a mecânica de desviar de meteoros. Essa sequência estabelece a base para as primeiras semanas de desenvolvimento do projeto.
+
+### Personagem
+
+O jogo foi desenvolvido com foco em acessibilidade, utilizando um foguete como personagem principal. A proposta central é que o direcionamento do foguete seja realizado por meio da tecnologia de Eye Tracker, utilizando apenas o olhar. Essa mecânica torna a experiência mais imersiva e inclusiva, especialmente por estar voltada a pessoas com multideficiências ou visão reduzida.
+
+### Cenário
+
+O cenário inicia-se ao redor dos planetas, em razão da escolha do tema do jogo, “Origem do Universo”, o qual está diretamente relacionado ao espaço. Nesse ambiente, cada planeta apresenta cores distintas, evidenciando suas características específicas.
+
+Com base nas aulas ministradas e nas discussões realizadas com os professores, o jogo foi desenvolvido por meio de desenhos feitos à mão. A etapa mais desafiadora do processo consistiu na definição e aplicação das cores e dos contrastes.
+
+<p align="center">
+  <img src="../assets/tela_sistema_solar.png" width="500" alt="Sistema Solar">
+</p>
+
+<p align="center">
+    Figura 1: Tela inicial do jogo apresentando o Sistema Solar com modal de boas-vindas.
+</p>
+
+### Movimentação
+
+O jogo inicia-se com a seleção da Terra pelo jogador. Após essa etapa, uma nova tela é apresentada, marcando o início da introdução às mecânicas de deslocamento. A partir desse momento, a aeronave passa a se movimentar pelo cenário de acordo com o direcionamento vertical — para cima e para baixo — realizado pelo jogador por meio do dispositivo Eye Tracker.
+
+<p align="center">
+  <img src="../assets/tela_mini_tutorial.png" width="500" alt="Mini tutorial">
+</p>
+
+<p align="center">
+    Figura 2: Mecânica de navegação com o foguete desviando de asteroides controlado por Eye Tracker.
+</p>
+
+**Exemplo de código da implementação:**
+
+A aplicação foi desenvolvida com a biblioteca Phaser, utilizando as funções preload, create e update. Preload carrega os recursos gráficos, create inicializa a nave, o grupo de meteoros e os temporizadores de geração de meteoros e término da fase, e update atualiza continuamente a posição da nave conforme o cursor, removendo meteoros fora da tela. A função lancarMeteoro cria meteoros em posições aleatórias, com movimento e rotação simulando o dinamismo no espaço.
+
+A seguir, é apresentado o código principal: 
+
+```javascript
+    var game = new Phaser.Game(config);
+
+    function preload() {
+        this.load.image('nave', 'style/assets/nave.png');
+        this.load.image('meteoro', 'style/assets/meteoro.png');
+    }
+
+    function create() {
+        // posiciona a nave na esquerda, centralizada na vertical 
+        nave = this.physics.add.image(150, 300, 'nave');
+        nave.setScale(0.18); 
+        nave.setCollideWorldBounds(true);
+        nave.setVisible(false); // Fica invisível até o modal fechar
+
+        // grupo para os meteoros
+        meteoros = this.physics.add.group();
+
+        // função chamada pelo botão do modal no html
+        this.comecarJogo = function() {
+            if (!jogoAtivo) {
+                jogoAtivo = true;
+                
+                // define a posição inicial da nave
+                nave.setPosition(150, 300);
+                nave.setVisible(true);
+
+                // Cria meteoros a cada 1 segundo e meio
+                cronometroMeteoros = this.time.addEvent({
+                    delay: 1500,
+                    callback: lancarMeteoro,
+                    callbackScope: this,
+                    loop: true
+                });
+
+                cronometroFinal = this.time.delayedCall(20000, function() {
+                    window.location.href = "chegada_terra.html"; 
+                }, [], this);
+            }
+        };
+
+    }
+
+    function update() {
+        if (jogoAtivo) {
+            // a nave segue o mouse 
+            // 0.1 define a velocidade de acompanhamento 
+            nave.x = Phaser.Math.Linear(nave.x, this.input.x, 0.1);
+            nave.y = Phaser.Math.Linear(nave.y, this.input.y, 0.1);
+
+            // Destrói meteoros que saem da tela à esquerda
+            meteoros.getChildren().forEach(meteoro => {
+                if (meteoro.x < -100) {
+                    meteoro.destroy();
+                }
+            });
+        }
+    }
+
+    function lancarMeteoro() {
+        // nascem fora da tela à direita, em uma altura Y aleatória
+        var yAleatorio = Phaser.Math.Between(50, 550);
+        var meteoro = meteoros.create(1100, yAleatorio, 'meteoro');
+        meteoro.setScale(0.2); 
+
+        // Movimento constante da direita para a esquerda
+        // Velocidade negativa no eixo X faz ele ir para a esquerda
+        var velocidadeX = Phaser.Math.Between(-200, -400);
+        meteoro.setVelocityX(velocidadeX);
+
+        // Adiciona uma rotação aleatória para parecer uma pedra no espaço
+        meteoro.setAngularVelocity(Phaser.Math.Between(-150, 150));
+    }
+
+```
+
+### Interação com o Cenário
+
+O jogo também contará com interação dinâmica com o cenário, reforçando a proposta divertida e acessível. Ao direcionar o olhar para um planeta específico (atualmente simulado pelo movimento do mouse), o sistema reconhecerá o ponto de foco e ativará uma resposta visual imediata. O planeta observado será expandido suavemente na tela, destacando-se dos demais elementos do cenário.
+
+<p align="center">
+  <img src="../assets/tela_mercurio_destacado.png" width="500" alt="Sistema Solar">
+</p>
+
+<p align="center">
+    Figura 3: Modal de boas-vindas com instrução: "Olhe para nosso planeta Terra e aprenda todas as maravilhas do Universo."
+</p>
+
+### Design dos Minigames
+
+Dentre os minigames implementados utilizamos a mecânica da navegação, com o foguete sendo guiado pela movimentação do olho com o Eye Tracker entre os asteroides, e caso ocorra uma colisão, aparecerá um pop-up com um quiz baseado na experiência do jogador até agora.
+
+<p align="center">
+  <img src="../assets/tela_mini_tutorial.png" width="500" alt="Sistema Solar">
+</p>
+
+<p align="center">
+    Figura 4: Minigame de navegação entre asteroides.
+</p>
+
+A seguir, a Figura 5 ilustra a tela que apresentará a pergunta que deverá ser respondida com a seleção de uma das alternativas.
+
+<p align="center">
+  <img src="../assets/tela_pergunta.png" width="500" alt="Sistema Solar">
+</p>
+
+<p align="center">
+    Figura 5: Exemplo de quiz que aparece após colisão: "Você percorreu uma distância total de 19 trilhões de quilômetros desde a Terra, essa distância equivale a quantos anos-luz?" com opções de resposta.
+</p>
+
+### Dificuldades e Próximos Passos
+
+**Dificuldades encontradas:**
+- Definição adequada de cores e contrastes para acessibilidade
+- Integração da tecnologia Eye Tracker com a mecânica do jogo
+- Balanceamento da dificuldade do minigame de desvio de asteroides
+
+**Próximos passos:**
+- Refinamento da calibração do Eye Tracker
+- Expansão do conteúdo educativo com mais quizzes
+- Desenvolvimento de novos cenários além do Sistema Solar
+- Testes de usabilidade com o público-alvo
 
 ## 4.2. Desenvolvimento básico do jogo (sprint 2)
 
