@@ -1,146 +1,165 @@
+/* ================= VARIÁVEIS GLOBAIS ================= */
+/* :root serve para criar variáveis reutilizáveis no CSS */
 :root {
-    --fundo: #0A0D30;
-    --botao: #EBD973; /* Amarelo do sol/botão? Ajustei para cinza no código abaixo se for botão de play */
-    --modal: #FFFFFF;
-    --texto: #172530;
-    --fonte-texto: 'Poppins', sans-serif;
+    --fundo: #0A0D30; /* Cor de fundo principal (azul escuro espacial) */
+    --botao: #EBD973; /* Cor padrão para botões */
+    --modal: #FFFFFF; /* Cor de fundo do modal */
+    --texto: #172530;  /* Cor principal do texto */
+    --fonte-texto: 'Poppins', sans-serif; /* Fonte padrão do projeto */
 }
 
+/* ================= RESET GERAL ================= */
+/* Remove margens e espaçamentos padrões do navegador */
 * {
     margin: 0;
     padding: 0;
-    box-sizing: border-box;
-    font-family: var(--fonte-texto);
+    box-sizing: border-box; /* Faz padding e borda entrarem no cálculo do tamanho */
+    font-family: var(--fonte-texto); /* Aplica a fonte definida na variável */
 }
 
+/* ================= CONFIGURAÇÃO DO BODY ================= */
 body {
-    background-color: var(--fundo);
-    height: 100vh;
-    width: 100vw;
-    overflow: hidden; /* Importante: impede barra de rolagem */
-    position: relative; /* Para podermos usar position absolute dentro dele */
+    background-color: var(--fundo); /* Aplica cor de fundo */
+    height: 100vh; /* Altura total da tela */
+    width: 100vw;  /* Largura total da tela */
+    overflow: hidden; /* Remove barra de rolagem */
+    position: relative; /* Permite usar position absolute dentro dele */
 }
 
-/* --- ESTILO DO SOL (.img1) --- */
+/* ================= SOL ================= */
+/* Estiliza a imagem do sol */
 .img1 {
-    position: absolute;
-    height: 70vh; /* Aumentei de 20vh para 85vh para ficar grande igual a foto */
-    top: 50%; /* Tenta centralizar */
-    transform: translateY(-50%); /* Garante o centro vertical exato */
-    left: -15vh; /* Puxa para a esquerda para esconder um pedaço */
-    z-index: 1; /* Fica atrás de tudo */
+    position: absolute; /* Permite posicionamento livre */
+    height: 70vh; /* Altura proporcional à tela */
+    top: 50%; /* Move para metade da tela */
+    transform: translateY(-50%); /* Centraliza perfeitamente no eixo vertical */
+    left: -15vh; /* Empurra parte do sol para fora da tela */
+    z-index: 1; /* Fica atrás dos planetas */
 }
 
-/* --- ESTILO DOS PLANETAS --- */
+/* ================= PLANETAS ================= */
+/* Container que agrupa os planetas */
 .planets-container {
-    display: flex;
-    position: absolute;
-    left: 35vh; /* Começa depois do sol */
-    top: 50%;
+    display: flex; /* Coloca os planetas lado a lado */
+    position: absolute; /* Permite posicionamento específico */
+    left: 35vh; /* Distância do sol */
+    top: 50%; /* Centraliza verticalmente */
     transform: translateY(-50%);
-    gap: 50px; /* Espaço entre eles */
-    z-index: 2;
+    gap: 50px; /* Espaço entre os planetas */
+    z-index: 2; /* Fica acima do sol */
 }
 
-/* Bolinhas representando os planetas (Troque por <img> se tiver as imagens) */
+/* Classe base para deixar planetas redondos */
 .planet {
     border-radius: 50%;
 }
 
+/* Tamanho e posição de Mercúrio */
 .mercurio {
     width: 250px; 
     height: 220px;
     margin-left: 100px;
 }
 
+/* Tamanho e efeito escada em Vênus */
 .venus {
     width: 200px; 
     height: 225px;
-    margin-top: 100px; /* Efeito escada descendo */
+    margin-top: 100px; /* Desce um pouco */
 }
 
+/* Tamanho e efeito escada maior na Terra */
 .terra {
     width: 200px; 
     height: 220px;
-    margin-top: 200px; /* Efeito escada descendo mais */
+    margin-top: 200px; /* Desce mais ainda */
 }
 
-/* --- ESTILO DO MODAL (TEXTO) --- */
+/* ================= MODAL ================= */
+/* Caixa branca com texto */
 .modal {
-    position: absolute;
-    background-color: var(--modal);
-    color: var(--texto);
-    top: 8%;
-    right: 5%; /* Ajuste conforme necessário */
-    width: 400px;
-    padding: 20px 30px;
-    border-radius: 15px;
-    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
-    z-index: 10;
+    position: absolute; /* Permite posicionar no canto */
+    background-color: var(--modal); /* Fundo branco */
+    color: var(--texto); /* Cor do texto */
+    top: 8%; /* Distância do topo */
+    right: 5%; /* Distância da direita */
+    width: 400px; /* Largura fixa */
+    padding: 20px 30px; /* Espaçamento interno */
+    border-radius: 15px; /* Bordas arredondadas */
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2); /* Sombra */
+    z-index: 10; /* Fica acima de todos */
 }
 
+/* Título do modal */
 .modal h3 {
     font-size: 18px;
     margin-bottom: 15px;
 }
 
+/* Texto do modal */
 .modal p {
     font-size: 18px;
-    opacity: 0.8;
+    opacity: 0.8; /* Texto um pouco mais suave */
 }
 
-/* --- ESTILO DOS BOTÕES --- */
+/* ================= BOTÕES ================= */
+/* Container dos botões */
 .botoes {
     position: absolute;
-    bottom: 30px;
-    left: 30px;
-    display: flex;
-    gap: 15px;
+    bottom: 30px; /* Distância da parte inferior */
+    left: 30px; /* Distância da esquerda */
+    display: flex; /* Coloca botões lado a lado */
+    gap: 15px; /* Espaço entre eles */
     z-index: 10;
 }
 
+/* Estilo dos botões */
 .btn {
     width: 50px;
     height: 50px;
-    border-radius: 50%;
+    border-radius: 50%; /* Botão redondo */
     border: none;
-    background-color: #D9D9D9; /* Cinza claro dos botões */
+    background-color: #D9D9D9; /* Cinza claro */
     font-size: 20px;
-    cursor: pointer;
+    cursor: pointer; /* Mostra mãozinha */
     display: flex;
-    align-items: center;
-    justify-content: center;
-    transition: 0.3s;
+    align-items: center; /* Centraliza verticalmente */
+    justify-content: center; /* Centraliza horizontalmente */
+    transition: 0.3s; /* Suaviza animações */
 }
 
+/* Efeito ao passar o mouse */
 .btn:hover {
     background-color: white;
-    transform: scale(1.1);
-}
-.mercurio, .venus, .terra {
-    /* Suaviza tanto o aumento quanto a cor da borda */
-    transition: all 0.3s ease; 
-    cursor: pointer;
-    
-    /* TRUQUE: Borda invisível para reservar o espaço e não "pular" */
-    border: 4px solid transparent; 
-    border-radius: 50%; /* Garante que a borda seja redonda */
+    transform: scale(1.1); /* Aumenta levemente */
 }
 
-/* 2. Quando passa o mouse (Hover) */
+/* ================= EFEITO HOVER PLANETAS ================= */
+/* Aplica transição suave nos planetas */
+.mercurio, .venus, .terra {
+    transition: all 0.3s ease; /* Suaviza aumento e brilho */
+    cursor: pointer; /* Indica que é clicável */
+    border: 4px solid transparent; /* Reserva espaço da borda */
+    border-radius: 50%;
+}
+
+/* Quando passa o mouse */
 .mercurio:hover, 
 .venus:hover, 
 .terra:hover {
-    filter: drop-shadow(0 0 5px #FFFFFF) drop-shadow(0 0 10px #FFFFFF);
-    transform: scale(1.2); /* Aumenta 10% do tamanho atual dele */
+    filter: drop-shadow(0 0 5px #FFFFFF) 
+            drop-shadow(0 0 10px #FFFFFF); /* Cria brilho */
+    transform: scale(1.2); /* Aumenta 20% */
 }
 
-/*Tela: Terra*/
-
+/* ================= TELA DA TERRA ================= */
+/* Ajusta posição da Terra na segunda página */
 .planeta_terra img{
-    margin-top: 100px; /* Efeito escada descendo mais */
+    margin-top: 100px;
     margin-left: 500px;
 }
+
+/* Container dos botões (REPETIDO) */
 .botoes {
     position: absolute;
     bottom: 30px;
@@ -148,23 +167,4 @@ body {
     display: flex;
     gap: 15px;
     z-index: 10;
-}
-
-.btn {
-    width: 50px;
-    height: 50px;
-    border-radius: 50%;
-    border: none;
-    background-color: #D9D9D9; /* Cinza claro dos botões */
-    font-size: 20px;
-    cursor: pointer;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    transition: 0.3s;
-}
-
-.btn:hover {
-    background-color: white;
-    transform: scale(1.1);
 }
