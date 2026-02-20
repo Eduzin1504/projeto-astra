@@ -20,12 +20,10 @@ body {
 
 /*index e mini_tutorial*/
 
-.modal {
+.modal, .modal-pergunta {
     display: flex;
     flex-direction: column; 
     background-color: var(--modal);
-    width: 40%;
-    height: 60%;
     border-radius: 8%;
     position: absolute;
     top: 50%;
@@ -38,8 +36,23 @@ body {
     box-sizing: border-box;
 }
 
+.modal{
+    width: 40%;
+    height: 60%;
+}
+
+.modal-pergunta {
+    width: 55%;
+    height: 75%;
+}
+
+.pop-up{
+    
+}
+
 .titulo, .titulo-m{   
     font-family: var(--fonte-texto);
+    font-weight: bold;
 }
 
 .titulo{
@@ -69,6 +82,15 @@ body {
     font-size: 20px;
 }
 
+.botoes{
+    width: 90%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    padding: 20px;
+    justify-items: center
+}
+
 .botao{
     background-color: var(--botao); 
     color: var(--texto); 
@@ -86,13 +108,33 @@ body {
     justify-items: center;
 }
 
+
+.botao-pergunta{
+    background-color: var(--botao); 
+    color: var(--texto); 
+    text-decoration: none;
+    border: none;
+    width: 90%;
+    padding: 20px;
+    font-size: 20px;
+    font-family: var(--fonte-texto);
+    border-radius: 10px;
+    cursor: pointer;
+    align-items: center;    
+    text-align: center;     
+    justify-content: center;
+    justify-items: center;
+    font-weight: bold;
+}
+
 button{
     background-color: var(--botao); 
     color: var(--texto); 
     border: none;
     padding: 2%;
-    font-size: 15px;
+    font-size: 20px;
     font-family: var(--fonte-texto);
     border-radius: 10px;
     cursor: pointer;
+    font-weight: bold;
 }
