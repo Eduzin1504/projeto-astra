@@ -26,17 +26,12 @@ body {
 }
 
 
-/* ================= MODAL (INDEX E MINI_TUTORIAL) ================= */
-.modal {
-    display: flex; /* Ativa Flexbox */
-    flex-direction: column; /* Organiza itens em coluna */
-    
-    background-color: var(--modal); /* Fundo branco */
-    width: 40%; /* Largura relativa à tela */
-    height: 60%; /* Altura relativa à tela */
-    border-radius: 8%; /* Bordas arredondadas */
-    
-    position: absolute; /* Permite centralização manual */
+.modal, .modal-pergunta {
+    display: flex;
+    flex-direction: column; 
+    background-color: var(--modal);
+    border-radius: 8%;
+    position: absolute;
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%); /* Centraliza perfeitamente */
@@ -49,11 +44,23 @@ body {
     box-sizing: border-box; /* Inclui padding no tamanho total */
 }
 
+.modal{
+    width: 40%;
+    height: 60%;
+}
 
-/* ================= TÍTULOS ================= */
-/* Aplica a mesma fonte para ambas as classes */
+.modal-pergunta {
+    width: 55%;
+    height: 75%;
+}
+
+.pop-up{
+    
+}
+
 .titulo, .titulo-m{   
     font-family: var(--fonte-texto);
+    font-weight: bold;
 }
 
 /* Título principal */
@@ -90,8 +97,15 @@ body {
     font-size: 20px;
 }
 
+.botoes{
+    width: 90%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    padding: 20px;
+    justify-items: center
+}
 
-/* ================= BOTÃO ESTILIZADO COMO LINK ================= */
 .botao{
     background-color: var(--botao); /* Fundo amarelo */
     color: var(--texto); /* Cor do texto */
@@ -114,14 +128,32 @@ body {
 }
 
 
-/* ================= BOTÕES NORMAIS ================= */
+.botao-pergunta{
+    background-color: var(--botao); 
+    color: var(--texto); 
+    text-decoration: none;
+    border: none;
+    width: 90%;
+    padding: 20px;
+    font-size: 20px;
+    font-family: var(--fonte-texto);
+    border-radius: 10px;
+    cursor: pointer;
+    align-items: center;    
+    text-align: center;     
+    justify-content: center;
+    justify-items: center;
+    font-weight: bold;
+}
+
 button{
     background-color: var(--botao); 
     color: var(--texto); 
     border: none;
     padding: 2%;
-    font-size: 15px;
+    font-size: 20px;
     font-family: var(--fonte-texto);
     border-radius: 10px;
     cursor: pointer;
+    font-weight: bold;
 }

@@ -27,7 +27,7 @@
       </a>
     </td>
     <td align="center">
-      <a href="www.linkedin.com/in/joão-luvisotto-alckmin-2785a83a9/">
+      <a href="https://www.linkedin.com/in/joão-luvisotto-alckmin-2785a83a9/">
         <img src="assets/fotos/João.jpg" width="100px;" alt="João" /><br>
         <sub><b>João Luvisotto Alckmin</b></sub>
       </a>
@@ -41,7 +41,7 @@
   </tr>
   <tr>
     <td align="center">
-      <a href="www.linkedin.com/in/lucas-crespo-margoni-72358a3a9">
+      <a href="https://www.linkedin.com/in/lucas-crespo-margoni-72358a3a9">
         <img src="assets/fotos/Lucas.jpg" width="100px;" alt="Lucas"/><br>
         <sub><b>Lucas Crespo Margoni</b></sub>
       </a>
@@ -59,7 +59,7 @@
       </a>
     </td>
     <td align="center">
-      <a href="www.linkedin.com/in/vitor-tadashi-m-332a373ab/">
+      <a href="https://www.linkedin.com/in/vitor-tadashi-m-332a373ab/">
         <img src="assets/fotos/vitor.jpg" width="100px;" alt="Vitor" /><br>
         <sub><b>Vitor Tadashi Martins Goia</b></sub>
       </a>

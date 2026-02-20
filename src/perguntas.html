@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8"> 
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+        <title>Game ASTRA</title>
+        <link rel="stylesheet" href="style/style.css">
+        <link rel="icon" type="image/png" href="style/assets/logo.png">
+    </head>
+
+    <body>
+        <div class="modal-pergunta" id="modal-pergunta">            
+            <div class="titulo">
+                <h2>Vamos Praticar!</h2>
+            </div>
+            
+            <div class="subtitulo">
+                <a>Responda</a>
+            </div>
+            
+            <div class="subtitulo-m">
+                <a>Você percorreu uma distância total de 19 trilhões de quilômetros desde a Terra, essa distância equivale a quantos anos-luz?</a>
+            </div>
+            
+            <div class="botoes">
+                
+                <div class="botao-pergunta">
+                    <button onclick="confirmar()">1 ano-luz</button>
+                </div>
+
+                <div class="botao-pergunta">
+                    <button onclick="confirmar_certo()">2 ano-luz</button>
+                </div>
+
+                <div class="botao-pergunta">
+                    <button onclick="confirmar()">5 ano-luz</button>
+                </div>
+
+                <div class="botao-pergunta">
+                    <button onclick="confirmar()">10 ano-luz</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="pop-up" id="pop-up"> <!--Pop up de confirmação-->
+            <div class="modal" id="modal">            
+                <div class="titulo">
+                    <h2>CONFIRME SUA RESPOSTA</h2>
+                </div>
+                
+                <div class="subtitulo">
+                    <a>Tem certeza?</a>
+                </div>
+
+                <div class="botao">
+                    <button onclick="enviar_resposta()">Confirmar</button>
+                </div>
+            </div>
+        </div>
+
+    </body>    
+
+    <script>
+        document.getElementById("pop-up").style.display = "none";
+        var resposta_certa;
+
+        function confirmar(){
+            document.getElementById("pop-up").style.display = "block";
+            resposta_certa = false;
+        }
+
+        function confirmar_certo(){
+            document.getElementById("pop-up").style.display = "block";
+            resposta_certa = true;
+        }
+
+        function enviar_resposta(){
+            if(resposta_certa){
+                window.location.href = "tela_acerto.html";
+            }
+            else{
+                window.location.href = "tela_erro.html";
+            }
+        }
+    </script>
+
+
+</html>
