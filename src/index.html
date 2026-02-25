@@ -1,34 +1,25 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Game ASTRA</title>
 
-    <head>
-        <meta charset="UTF-8"> 
-        <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
-        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
-        <title>Game ASTRA</title>
-        <link rel="stylesheet" href="style/style.css">
-        <link rel="icon" type="image/png" href="style/assets/logo.png">
-    </head>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+    </style>
+</head>
 
-    <body>
-        <!-- Modal (janela central) de boas-vindas -->
-        <div class="modal" id="modal">   
+<body>
+    
+    <script src="https://cdn.jsdelivr.net/npm/phaser@3.85.0/dist/phaser.js"></script>
 
-             <!-- Área do título principal -->         
-            <div class="titulo">
-                <h2>Seja bem vindo(a)</h2>
-            </div>
-            
-             <!-- Área do subtítulo -->
-            <div class="subtitulo">
-                <a>ao nosso universo!</a>
-            </div>
+    <script type="module" src="main.js"></script>
 
-             <!-- Botão com link que leva para a página do sistema solar -->
-            <div class="botao">
-                <a href="sistema_solar.html" class="botao">Vamos começar</a>
-            </div>
-        </div>
-    </body>    
-
+</body>
 </html>
