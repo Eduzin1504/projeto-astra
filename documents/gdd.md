@@ -402,7 +402,79 @@ A seguir, a Figura 5 ilustra a tela que apresentará a pergunta que deverá ser 
 
 ## 4.2. Desenvolvimento básico do jogo (sprint 2)
 
-*Descreva e ilustre aqui o desenvolvimento da versão básica do jogo, explicando brevemente o que foi entregue em termos de código e jogo. Utilize prints de tela para ilustrar. Indique as eventuais dificuldades e próximos passos.*
+A segunda sprint teve como foco principal evoluir e aperfeiçoar os elementos desenvolvidos na etapa anterior. Entre as principais melhorias, destacam-se a criação da tela com quizes, o desenvolvimento de um novo cenário e a otimização dos cenários já existentes, além da implementação de uma nova narração e do aprimoramento das mecânicas do jogo. As atualizações realizadas estão descritas a seguir:
+
+#### Narrativa  
+
+Na primeira sprint, a narrativa principal foi definida: “O jogo se inicia com a visualização do Sistema Solar, destacando o Sol e os planetas mais próximos. O jogador assume o papel de um explorador espacial que deve viajar entre diferentes corpos celestes para expandir seus conhecimentos em astronomia. Durante as viagens, ele enfrenta desafios no espaço, como chuvas de meteoros, que testam seus conhecimentos por meio de perguntas acadêmicas. Ao chegar aos planetas, novas atividades educativas são desbloqueadas, permitindo aprofundar o aprendizado sobre cada objeto astronômico.” Com essa premissa, a mecânica do jogo foi estruturada em ciclos de exploração e desafio, nos quais cada interação contribui para a consolidação dos conteúdos estudados em sala de aula.
+
+Com a narrativa estabelecida, a equipe voltou seu foco, na segunda sprint, para a experiência inicial do jogador, desenvolvendo uma introdução interativa ao Sistema Solar. O objetivo era criar uma transição mais fluida entre a apresentação dos conteúdos e a jogabilidade, tornando a progressão mais natural e intuitiva.
+
+A cena inicial apresenta a visão do Sistema Solar, permitindo que o jogador foque em planetas como Mercúrio, Vênus e Terra para visualizar informações como distância em unidades astronômicas (UA), composição atmosférica e características principais. Ao selecionar a Terra, inicia-se um tutorial em formato de viagem espacial. Nesse momento, o jogador aprende a controlar a nave por meio do movimento dos olhos, com auxílio do eyetracker, enquanto enfrenta uma chuva de asteroides. As colisões ativam perguntas relacionadas aos conteúdos de astronomia, integrando desafio e aprendizado desde o início.
+
+Ao chegar à Terra, a transição visual se torna um elemento importante da experiência. O pouso do foguete é apresentado em terceira pessoa, permitindo que o jogador visualize o personagem saindo da nave e caminhando em direção ao astronauta, ampliando a percepção do ambiente e reforçando a sensação de conquista após a viagem espacial. No momento da interação com o astronauta, a câmera muda para a primeira pessoa, aumentando a imersão e colocando o jogador como protagonista direto do diálogo e das atividades propostas.
+
+Dentro desse ambiente inspirado em instalações espaciais, são introduzidas atividades como a construção de uma linha do tempo estelar, o uso de um simulador de telescópio e a exploração de escalas astronômicas. Concluída essa introdução, o ciclo principal do jogo é estabelecido: após cada exploração, o jogador parte em direção ao próximo corpo celeste, enfrentando novos desafios no trajeto e reforçando o conhecimento adquirido anteriormente.
+
+Esse refinamento no início do jogo tornou a experiência mais envolvente e organizada, garantindo que o jogador compreenda tanto a proposta educativa quanto a mecânica antes de avançar para desafios mais complexos.
+
+
+#### Tela Inicial
+
+Considerando que o jogo é destinado a alunos do primeiro ano do ensino médio, a interface da tela inicial foi pensada com foco em minimalismo e acessibilidade. Essa escolha não se deu apenas por questões estéticas, mas principalmente para atender pessoas com baixa visão e adolescentes com deficiências motoras, que utilizarão o eyetracker como principal forma de interação.
+
+O uso de poucos elementos na tela reduz a poluição visual e facilita a identificação das informações principais. O fundo em tom escuro cria um ambiente visualmente confortável, enquanto o alto contraste com elementos claros — como o card central e o botão em amarelo — garante melhor legibilidade. As fontes são grandes, objetivas e centralizadas, favorecendo a leitura rápida e precisa.
+
+O botão foi mantido em destaque no centro da tela, com tamanho ampliado e bordas arredondadas, facilitando sua visualização e identificação. Além disso, a organização centralizada dos elementos contribui para uma navegação mais intuitiva e confortável, especialmente para usuários que utilizam tecnologias assistivas.
+
+<div align="center">
+ <img src="../assets/tela_inicial.png" width="500" alt="Título"><br>
+ <sub>Figura 6: Tela inicial</sub><br><br>
+</div>
+
+#### Funcionamento dos botões da tela inicial 
+
+O botão foi centralizado na tela, acompanhando o layout minimalista da interface. Para reforçar sua interatividade, foi aplicado um leve efeito de aumento ao passar o cursor sobre ele, criando um pequeno “zoom” que destaca o elemento de forma sutil e intuitiva.
+
+Ao ser acionado, o botão direciona o jogador para a fase de mini tutorial do jogo, onde se inicia a primeira etapa da experiência e a ambientação inicial.
+
+#### Design e Cenário
+
+O cenário apresentado representa o Sistema Solar em um ambiente digital minimalista, desenvolvido com formas simples e cores sólidas para facilitar a visualização. Optou-se por um estilo limpo e moderno, com fundo azul-escuro simulando o espaço, criando contraste e conforto visual.
+
+Os planetas foram ilustrados com cores bem definidas e traços marcantes: o Sol, em amarelo intenso, ocupa posição de destaque à esquerda, enquanto os demais planetas estão distribuídos de forma equilibrada pelo cenário, incluindo a Terra em evidência. As texturas foram simplificadas, utilizando padrões suaves que diferenciam cada planeta sem sobrecarregar a tela.
+
+No canto superior, foi inserido um balão de orientação com instruções iniciais, guiando o estudante na interação com o conteúdo. Já no canto inferior esquerdo, foram adicionados ícones de controle de som, mantendo a organização e a clareza visual.
+
+A escolha pelo design minimalista garante melhor legibilidade, alto contraste e menor poluição visual, tornando o cenário mais acessível para pessoas com baixa visão e adequado para interação por eyetracker. O resultado é um ambiente educativo, organizado e visualmente equilibrado, alinhado à proposta pedagógica.
+
+<div align="center">
+ <img src="../assets/tela_inicial.png" width="500" alt="Título"><br>
+ <sub>Figura 7: Tela incial</sub><br><br>
+</div>
+
+<div align="center">
+ <img src="../assets/tela_mercurio_destacado.png" width="500" alt="Título"><br>
+ <sub>Figura 8: Tela do sistema solar</sub><br><br>
+</div>
+
+<div align="center">
+ <img src="../assets/tela_mini_tutorial.png" width="500" alt="Título"><br>
+ <sub>Figura 9: Tela dos Asteroides</sub><br><br>
+</div>
+
+<div align="center">
+ <img src="../assets/tela_pergunta.png" width="500" alt="Título"><br>
+ <sub>Figura 10: Tela de perguntas</sub><br><br>
+</div>
+
+#### Trilha Sonora
+
+Na sprint anterior, já havia sido cogitada a inclusão de recursos sonoros que ampliassem a imersão do jogador. Neste sprint, a ideia foi concretizada com a definição de uma ambientação sonora baseada em narração opcional e efeitos sonoros interativos, pensados para reforçar a experiência espacial do jogo.
+
+A narração foi planejada como um recurso ativável pelo jogador, com o objetivo de explicar conceitos astronômicos, orientar durante as viagens entre os corpos celestes e auxiliar na realização das atividades educativas. Dessa forma, o áudio atua como suporte pedagógico sem se tornar obrigatório, garantindo acessibilidade e personalização da experiência.
+
+Também iniciamos a produção de efeitos sonoros ambientais, como o som do foguete durante a decolagem e deslocamento, ruídos sutis do espaço, alertas durante a chuva de meteoros e sons interativos nas atividades exploratórias. Esses elementos são fundamentais para reforçar a atmosfera imersiva e tornar a progressão mais dinâmica e envolvente, contribuindo tanto para a ambientação quanto para o engajamento do jogador.
 
 ## 4.3. Desenvolvimento intermediário do jogo (sprint 3)
 
