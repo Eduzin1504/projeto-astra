@@ -33,7 +33,7 @@ export class Terra extends Planeta {
 
 
         this.planeta.on('pointerdown', () => {
-            scene.scene.start('Tutorial');
+            scene.scene.start('PrimeiroTutorial');
         });
     }
 }
