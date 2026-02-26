@@ -2,23 +2,35 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <title>Game ASTRA</title>
-
+    <title>ASTRA</title>
+    <link rel="icon" type="logo/png" href="./style/assets/logo.png">
+    
     <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap');
+
         body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif; 
+            background-color: rgb(6, 10, 86);
             display: flex;
             justify-content: center;
             align-items: center;
             height: 100vh;
-            margin: 0;
+        }
+
+        canvas {
+            image-rendering: auto;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
         }
     </style>
-</head>
 
+</head>
 <body>
-    
+
     <script src="https://cdn.jsdelivr.net/npm/phaser@3.85.0/dist/phaser.js"></script>
 
+    <!-- para importar o main -->
     <script type="module" src="main.js"></script>
 
 </body>

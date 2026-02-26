@@ -1,57 +1,47 @@
-import Nave from '../components/nave.js';
-import Meteoro from '../components/meteoro.js';
+import ChuvaMeteoros from './ChuvaMeteoros.js';
+import Modal from '../components/modal.js';
 
-export default class Tutorial extends Phaser.Scene {
+export default class Tutorial extends ChuvaMeteoros {
     constructor() {
-        super({ key: 'Tutorial' });
-        this.jogoAtivo = false;
-    }
-
-    preload() {
-        this.load.image('nave', 'style/assets/nave.png');
-        this.load.image('meteoro', 'style/assets/meteoro.png');
+        super("Tutorial");
     }
 
     create() {
+        super.create(); 
+        this.modal = new Modal(this, 800, 450);
+
+        // Garante que o container do modal esteja acima de tudo
+        if (this.modal.container) {
+            this.modal.container.setDepth(100); 
+        }
         
-        this.meteoros = this.physics.add.group();
-        this.nave = new Nave(this);
-        this.gerenciadorMeteoro = new Meteoro(this, this.meteoros);
+        this.comecarChuva(); // Isso agora garante jogoAtivo=true e nave.setDepth(10)
 
-        this.physics.add.overlap(
-            this.nave.sprite,
-            this.meteoros,
-            this.colidiuMeteoro,
-            null,
-            this
-        );
-        this.comecarJogo(); 
+        // timer de 30 segundos para mudar de tela
+        this.time.delayedCall(30000, () => {
+            this.irParaProximaTela();
+        });
     }
 
-    comecarJogo() {
-        if (!this.jogoAtivo) {
-            this.jogoAtivo = true;
-            this.nave.mostrar();
-            this.time.addEvent({
-                delay: 1500,
-                callback: () => this.gerenciadorMeteoro.lancar(),
-                loop: true
-            });
-            this.time.delayedCall(10000, () => {
-                this.scene.start('Chegada_terra');
-            });
-        }
+    irParaProximaTela() {
+        console.log("Indo para a Terra.");
+        this.scene.start("Chegada_terra"); 
     }
 
-    update() {
-        if (this.jogoAtivo) {
-            this.nave.seguirMouse(this.input.x, this.input.y);
-            this.gerenciadorMeteoro.limparForaDaTela();
-        }
-    }
-
-    colidiuMeteoro(nave_, meteoro_) {
-        meteoro_.destroy();
-        //aviso na tela
+    aoColidir(nave, meteoro) {
+        meteoro.destroy();
+        this.pararChuva(); // Para a geração de meteoros
+        
+        this.modal.setPergunta({
+            titulo: "Cuidado!",
+            descricao: "Desvie dos meteoros para chegarmos à Terra!",
+            alternativas: [], // Sem alternativas, apenas informativo
+            textoBotao: "Entendi!",
+            acao: () => {
+                this.modal.hide();
+                this.comecarChuva(); // Retoma o jogo
+            }
+        });
+        this.modal.show();
     }
 }

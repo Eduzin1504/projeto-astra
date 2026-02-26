@@ -27,7 +27,12 @@ export default class Chegada_terra extends Phaser.Scene {
             angle : 260,
             duration: 1000,
             delay: 1000,
-            ease: 'Sine.easeInOut'
+            ease: 'Sine.easeInOut',
+            //unica parte que eu alterei para conectar com a tela das perguntas
+            onComplete: () => {
+                // Chama a próxima cena após o giro
+                this.scene.start('Terra_Marte'); 
+            }
         });
     }
 }
