@@ -186,11 +186,40 @@ Na chegada à Terra, uma dinâmica começa dentro do planeta, onde o jogador pod
 
 ### 3.3.4. Concept Art (sprint 2)
 
-*Inclua imagens de Concept Art do jogo que ainda não foram demonstradas em outras seções deste documento. Para cada imagem, coloque legendas, como no exemplo abaixo.*
+### Mapa do jogo
 
-<img src="../assets/concept1.jpg">
 
-Figura 1: detalhe da cena da partida do herói para a missão, usando sua nave
+![Mapa do jogo](mapa-astra.png)
+
+Esta concepção visual representa o mapa do jogo, com o detalhe dos caminhos e os corpos celestes a serem explorados. O design reflete o objetivo principal do projeto: ser acessível para deficientes visuais, ao usufruir de poucas cores com alto contraste, baixa poluição visual e dinâmicas objetivas, interativas e educacionais.
+
+---
+
+### Tela inicial do jogo 
+
+
+![Tela Mercúrio Destacado](tela_mercurio_destacado.png)
+
+Esta primeira concepção visual da interface inicial do jogo, com o destaque do planeta Mercúrio, representa o objetivo de buscar elementos simples, como a falta de estrelas e um destaque maior dos planetas em relação aos demais elementos. Assim, demonstra-se preocupação com a legibilidade e acessibilidade ao usuário final.
+
+---
+
+### Tela Mini Tutorial
+
+
+![Tela Mini Tutorial](tela_mini_tutorial.png)
+
+Esta concepção visual apresenta o tutorial da mecânica de “Chuva de asteróides”. A arte mantém o padrão de alto contraste e minimalismo, de modo a evitar a poluição visual, para que o player foque somente nos elementos necessários e não se canse rapidamente.
+
+---
+
+### Tela de Pergunta
+
+
+![Tela de Pergunta](tela_pergunta.png)
+
+Em sua primeira versão, esta concepção visual apresenta as perguntas abordadas na dinâmica “Chuva de asteróides”. O design segue o princípio de baixo ruído visual e alta legibilidade, com pouco texto para que o usuário não se canse, garantindo que a obtenção de conhecimento seja interativa e objetiva.
+
 
 ### 3.3.5. Trilha sonora (sprint 4)
 
