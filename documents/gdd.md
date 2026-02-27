@@ -171,7 +171,12 @@ Na chegada à Terra, uma dinâmica começa dentro do planeta, onde o jogador pod
 
 ### 3.3.2. Navegação pelo mundo (sprints 2 e 3)
 
-*Descreva como os personagens se movem no mundo criado e as relações entre as locações – como as áreas/fases são acessadas ou desbloqueadas, o que é necessário para serem acessadas etc. Utilize listas ou tabelas para organizar esta seção.*
+| Cenário                                   | Descrição                                                                 | Navegação e Acesso                                                   | Interação                                                                 |
+|--------------------------------------------|---------------------------------------------------------------------------|----------------------------------------------------------------------|---------------------------------------------------------------------------|
+| Tela Sistema Solar                        | Visão em 2D do sistema solar para seleção de planetas e consulta de dados (como distância em UA). | A seleção é feita através do cursor do mouse, integrado ao sistema de Eye Tracking. | Ao focar e selecionar um planeta, a câmera realiza um zoom e destaca o corpo celeste, expondo suas informações de astronomia. |
+| Tela Tutorial                             | Sequência de voo onde a nave deve desviar de detritos no trajeto entre o Sol e a Terra. | Movimentação através do cursor do mouse, integrado ao sistema de Eye Tracking. | Esquiva de detritos espaciais. Em caso de colisão, o jogo pausa para a exibição de perguntas sobre astronomia. |
+| Centro de Comando de Astronomia Global    | Base de astronomia na Terra, focado em atividades pedagógicas e exploração guiada. | A aterrissagem da nave e a movimentação do avatar pelo centro são totalmente guiadas pelo NPC Astronauta. | O jogador segue as instruções do astronauta para interagir com a linha do tempo, o simulador de telescópio e o mapa de escalas. |
+
 
 ### 3.3.3. Condições climáticas e temporais (sprints 2 e 3)
 
