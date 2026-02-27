@@ -134,15 +134,18 @@ O jogo começa com a visão do sistema solar, especificamente o Sol, Mercúrio, 
 
 ### 3.2.1. Controláveis
 
-NAVE
+### NAVE
+
 É uma espaçonave que navegará entre planetas, estrelas, nebulosas e outros corpos celestes. A sua exploração envolve uma pausa na Terra e em Marte, na qual a nave recebe algumas melhorias e reparos para continuar as descobertas.
 
-ADOLESCENTE
+### ADOLESCENTE
+
 É uma pessoa (a ser escolhida, com as opções de dois meninos e duas meninas) jovem, em fase de aprendizagem sobre astronomia. Ele está controlando a nave e, na terra, para em uma base da NASA (a primeira vez que a personagem escolhida aparece) para obter alguns conhecimentos de Marte e outros corpos celestes a serem explorados. 
 
 ### 3.2.2. Non-Playable Characters (NPC)
 
-ASTRONAUTA
+### ASTRONAUTA
+
 Após o jovem aterrissar a espaçonave, um astronauta será o guia do personagem controlável na base da NASA. O NPC terá o papel de ensinar as dinâmicas e ajudar o player com os erros e também explicar os acertos, para assim, o usuário consolidar o conhecimento oferecido sobre astronomia.
 
 ### 3.2.3. Diversidade e Representatividade dos Personagens
