@@ -44,14 +44,21 @@
 ## 1.1. Plano Estratégico do Projeto
 
 ### 1.1.1. Contexto da indústria (sprint 2)
-
-*Posicione aqui o texto que explica o contexto da indústria/mercado do qual o parceiro de projeto faz parte. Contextualize o segmento de atuação do parceiro (pode ser indústria, comércio ou serviço). Caracterize as atividades executadas pelo negócio do parceiro e a abrangência de suas atividades (âmbito internacional, nacional ou regional).*
+A Universidade Federal de São Paulo (Unifesp) atua no setor de serviços, com foco em educação superior pública e saúde. Seu impacto é nacional e possui projeção internacional em pesquisa, a instituição executa atividades baseadas no tripé de ensino, pesquisa científica e assistência médica à sociedade. Inserida em um contexto de crescente demanda por inovação e inclusão, a Unifesp investe em pesquisa aplicada e no desenvolvimento de soluções que integrem educação, saúde e tecnologia para gerar impacto social. Para isso, a instituição se uniu com o Inteli (Instituto de tecnologia e liderança) para o desenvolvimento de jogos educacionais acessíveis para Crianças com Deficiência, Integrados com Eyetracker, que os próprios alunos do Inteli desenvolveram, criando um jogo interativo e inclusivo para crianças com baixa visão. No atual cenário competitivo por recursos e parcerias, essa iniciativa atua como um diferencial estratégico: ela posiciona a Unifesp na vanguarda da tecnologia assistiva e prova sua capacidade de transformar o conhecimento acadêmico em produtos reais e escaláveis, atraindo fundos de inovação e reforçando sua autoridade como polo de transformação tecnológica e social.
 
 #### 1.1.1.1. Modelo de 5 Forças de Porter (sprint 2)
 
-*Posicione aqui o modelo de 5 Forças de Porter para sustentar o contexto da indústria.*
+A análise das 5 Forças de Porter permite compreender o ambiente competitivo no qual a iniciativa de jogos acessíveis da Unifesp e do Inteli está inserida, identificando os desafios e as vantagens competitivas para a captação de recursos e adoção da tecnologia.
+
+<img src="../assets/5_Forças_de_Porter.png">
+
+Olhar para a Unifesp através das 5 Forças de Porter ajuda a entender exatamente onde a universidade manda bem e onde os desafios são maiores. De cara, a gente percebe que abrir uma nova universidade pública para competir com ela é quase impossível, exige aprovação do governo e rios de dinheiro em infraestrutura. Então, a concorrência direta no setor público não é a maior dor de cabeça. O problema mesmo vem do setor privado. Com cada vez mais empresas e instituições de ensino crescendo, a briga por parcerias de inovação tecnológica ficou pesada. Se a Unifesp não inovar rápido, acabará perdendo para seus concorrentes. Olhando para as compras da universidade, como equipamentos médicos, tecnologia e infraestrutura, a situação fica complexa. Por um lado, a Unifesp é um gigante, por exemplo, só o tamanho do Hospital São Paulo já garante um volume de compras absurdo. Mas, a universidade está presa nessa burocracia das licitações e depende de verbas do governo, que sempre demoram absurdamente, e isso reduz muito o poder de negociação da Unifesp com seus fornecedores.
+Se colocando no lugar de quem "usa" a universidade, os alunos e pacientes, a dinâmica é outra. Toda essa concorrência para alguém conseguir entrar pelo SiSU é massiva e a fila de espera do SUS é imensa. Na prática, essas pessoas não possuem muitas opções, o que resulta em baixo poder de barganha. Porém a pressão social que elas exercem cobrando excelência e inclusão é gigantesca.
+Outro ponto de alerta são as opções que concorrem indiretamente com a Unifesp. Hoje, um aluno brilhante ou um bom pesquisador pode preferir o dinamismo das faculdades privadas, cursos focados em tecnologia, certificações online de peso ou até mesmo ir estudar fora do país. Para não perder esses talentos, a universidade precisa provar constantemente que sua excelência acadêmica faz a diferença. E a disputa no andar de cima é acirrada. A Unifesp briga todos os dias com gigantes como USP, Unicamp e grandes hospitais privados pelos melhores pesquisadores, por dinheiro de fomento e por parcerias com empresas. Com a tecnologia mudando a medicina e a educação tão rápido, quem ficar parado vai ficar para trás. Apesar de todos esses desafios, o nome "Unifesp" ainda carrega um peso enorme. Essa autoridade científica abre portas importantes na hora de captar recursos e fechar colaborações de peso. O grande segredo para driblar a falta de dinheiro e manter essa vantagem é apostar na prática em inovação com propósito. Criar ecossistemas de pesquisa aplicada que gerem impacto social real como a união com o Inteli para desenvolver jogos educacionais com eyetracking para crianças com baixa visão é o tipo de movimento estratégico essencial. São essas parcerias no desenvolvimento de tecnologias assistivas, somadas a uma gestão digital mais ágil, que vão garantir o futuro e a relevância da instituição.
+
 
 ### 1.1.2. Análise SWOT (sprint 2)
+
 
 A análise SWOT foi aplicada ao projeto do jogo em parceria com a UNIFESP, considerando fatores internos e externos que podem impactar seu desenvolvimento. Ela permite avaliar o contexto estratégico em que o jogo está inserido.
 
@@ -65,9 +72,14 @@ Figura 1: Detalhe da cena da partida do herói para a missão, usando sua nave.
 
 O projeto do jogo possui pontos fortes, como credibilidade institucional e alinhamento com educação inclusiva. Porém, enfrenta desafio como dependência de tecnologia específica. Mesmo assim, o crescimento da tecnologia educacional cria um cenário favorável para sua continuidade e expansão.
 
+
 ### 1.1.3. Missão / Visão / Valores (sprint 2)
 
-*Posicione aqui a Missão, Visão e Valores do seu projeto.*
+**Missão:** Democratizar o ensino de física e astronomia por meio de uma experiência tecnológica inclusiva, oferecendo ferramentas lúdicas que rompam barreiras motoras e visuais, transformando o aprendizado em uma jornada de autonomia e descoberta.
+
+**Visão:** Tornar-se uma referência em tecnologia assistiva no ambiente escolar, liderando a transformação de matérias complexas em conteúdos acessíveis e envolventes, consolidando a ideia de que o estudo lúdico pertence a todos, independentemente de suas limitações físicas.
+
+**Valores:** Atuar com empatia no design, rigor científico na física, inconformismo diante da exclusão educacional e simplicidade na interface, prezando sempre pela ética na inclusão e pela transparência no processo de aprendizagem.
 
 ### 1.1.4. Proposta de Valor (sprint 4)
 
@@ -98,35 +110,41 @@ O projeto do jogo possui pontos fortes, como credibilidade institucional e alinh
 7 | O jogo deve descontar uma barra de propelente para cada pergunta que o jogador errar
 8 | O jogo deve reiniciar caso o player perca 3 barras de propelente.
 9 | O jogo deve apresentar um desafio após a chuva de meteoros, em que a nave será desgastada e deverá entrar no planeta Marte para exploração e reconstrução, para assim aprender sobre o planeta enquanto se diverte.
+
 ## 1.3. Público-alvo do Projeto (sprint 2)
 
-*Posicione aqui uma descrição justificada do público-alvo do jogo, em termos demográficos e de preferências/gostos pessoais.*
+Em parceria com o Departamento de Oftalmologia da UNIFESP, Universidade Federal de São Paulo, nosso projeto pretende integrar matérias do Ensino Médio a adolescentes com deficiência visual por meio de jogos não infantilizados. O público-alvo de nossa iniciativa são adolescentes na faixa etária de 14 a 17 anos, mas não necessariamente restritos. Temos como objetivo integrá-los a um jogo que os ensina e os ajuda a revisar conteúdos programáticos do Ensino Médio. Dentro de nossa proposta, temos como prioridade total a acessibilidade a esse conteúdo e, além disso, não infantilizar o jogo, atendendo ao desejo daqueles que o utilizarão.
+Idade: 14 a 17 anos.
+Perfil: Estudantes do Ensino Médio.
+Motivação: Integração não infantilizada de adolescentes com deficiência visual ao conteúdo do Ensino Médio.
 
 # <a name="c2"></a>2. Visão Geral do Jogo (sprint 2)
 
 ## 2.1. Objetivos do Jogo (sprint 2)
 
-*Descreva o que o jogador deve cumprir para avançar ou concluir o jogo*
+O objetivo principal do jogo é ensinar conteúdos da base curricular do Ensino Médio a adolescentes com deficiência visual. Em nosso jogo, o jogador estudará temas como a origem do universo, a cinemática e os planetas do sistema solar, inserindo-se totalmente em uma das áreas mais fascinantes do conhecimento: a física. Nesse contexto, pretendemos criar um projeto gamificado, mas não infantil, contemplando um dos desejos dos usuários, uma vez que a maioria dos jogos existentes é infantilizada, o que não desperta muito interesse nos adolescentes. A experiência do usuário é projetada para ter um nível de dificuldade moderado, oferecendo um desafio equilibrado para que possamos integrar a tecnologia de eye tracker ao nosso jogo.
 
 ## 2.2. Características do Jogo (sprint 2)
 
 ### 2.2.1. Gênero do Jogo (sprint 2)
 
-*simulação, RPG, corrida, estratégia, esportes, ação, aventura etc.*  
+Astra é um jogo sobre uma aventura espacial educativa que funde simulador de navegação, quizzes científicos e exploração planetária, projetada para converter conceitos abstratos da física em uma experiência tátil e auditiva. Cada manobra entre meteoros é construída para ensinar diferentes matérias abordadas na área da astronomia e astrofísica, desafiando a compreensão teórica dos alunos através de uma mecânica de jogo adaptada inclusiva.
+
+Sua estrutura híbrida entre Arcade e Exploração Educativa põe o estudante em uma jornada pelo Sistema Solar, onde o conhecimento é o combustível principal. Aqui, o progresso é medido pela superação de barreiras: o jogador não apenas domina fórmulas, mas desenvolve a percepção espacial e o pensamento científico, aprendendo a matéria de forma muito mais lúdica.
+
+O design é focado integralmente na acessibilidade universal. Mais do que uma escolha estética, o uso de interfaces de alto contraste, comandos simplificados para mobilidade reduzida e um design sonoro espacializado (áudio 3D) é uma escolha estratégica. Isso garante que a ciência seja democratizada, permitindo que alunos com deficiência motora ou visual naveguem pelo espaço com autonomia, transformando o aprendizado em uma experiência sensorial fluida e, acima de tudo, equitativa.
 
 ### 2.2.2. Plataforma do Jogo (sprint 2)
 
-*quanto ao dispositivo: desktop, smartphones, tablets, TV etc.*
-
-*quanto ao sistema: navegadores compatíveis*
+Planejado para a máxima inclusão no ambiente escolar, Astra é uma aplicação multiplataforma desenvolvida prioritariamente para notebooks e desktops, mas com total suporte para dispositivos móveis, como tablets e smartphones. Exigindo a necessidade de apenas o sensor ocular *eyetrack*, o jogo roda diretamente no navegador, exigindo apenas conexão à internet.
 
 ### 2.2.3. Número de jogadores (sprint 2)
 
-*1 jogador, 2 jogadores versus, 2 jogadores cooperação, multiplayer etc.*
+Astra é uma experiência estritamente single-player, na qual o estudante assume o comando absoluto da missão científica. Este design centrado no indivíduo é fundamental para garantir que o ritmo de aprendizagem e a navegação adaptada respeitem o tempo e as necessidades motoras ou visuais de cada usuário.
 
 ### 2.2.4. Títulos semelhantes e inspirações (sprint 2)
 
-*Liste e descreva títulos semelhantes e jogos que inspiram e são usados como referência do projeto*
+Inspirado pela jogabilidade de clássicos como [Dino Run](https://trex-runner.com/) e [Flappy Bird](https://flappybird.io/), o projeto adota uma mecânica de desvio de obstáculos que prioriza reflexos e precisão. No que tange à ambientação e ao sentimento de descoberta, as principais referências são [No Man's Sky](https://www.nomanssky.com/), [Galaxy Attack](https://abigames.com.vn/project/galaxy-attack-alien-shooter/) e [Starfield](https://bethesda.net/en/game/starfield), títulos que definem a estética da exploração galáctica moderna e serviram de base para a construção do universo narrativo do jogo.
 
 ### 2.2.5. Tempo estimado de jogo (sprint 5)
 
@@ -138,49 +156,110 @@ O projeto do jogo possui pontos fortes, como credibilidade institucional e alinh
 
 ## 3.1. Enredo do Jogo (sprints 2 e 3)
 
-*Descreva o enredo/história do jogo, criando contexto para os personagens (seção 3.2) e o mundo do jogo (seção 3.3). Uma boa história costuma ter um arco narrativo de contexto, conflito e resolução. Utilize etapas sequenciais para descrever esta história.* 
-
-*Caso seu jogo não possua enredo/história (ex. jogo Tetris), mencione os motivos de não existir e como o jogador pode se contextualizar com o ambiente do jogo.*
+O jogo começa com a visão do sistema solar, especificamente o Sol, Mercúrio, Vênus e a Terra, permitindo que o player possa focar nos planetas e receber diversas informações, como a distância até o Sol em unidades astronômicas (UA), materiais que compõem o planeta e a composição da atmosfera. Após o usuário selecionar a Terra, um tutorial é iniciado em um trajeto até este planeta, em que o player manipula uma nave, com uma introdução à chuva de asteróides, ou seja, um desafio, em que diversos detritos vão de encontro à nave espacial (controlada pelo movimento dos olhos do jogador, com auxílio do eyetracker), no qual a colisão entre os objetos gera perguntas acadêmicas sobre o conteúdo abordado em aulas de astronomia. Na chegada à Terra, uma dinâmica começa dentro do planeta, onde o jogador pode controlar um ser humano enquanto um astronauta começa a guiar e ensinar o jogador, dentro das instalações da NASA, diversas atividades como a construção da linha do tempo estelar, um simulador de telescópio e um mapa de escalas astronômicas, no qual diversos temas de astronomia são introduzidos e/ou reforçados. A partir deste desafio, um ciclo se inicia, isto é, após cada exploração, o usuário inicia a viagem para o próximo objeto astronômico e, no meio do caminho, enfrenta novas chuvas de meteoros para responder a perguntas e consolidar o conhecimento adquirido no corpo explorado anteriormente.
 
 ## 3.2. Personagens (sprints 2 e 3)
 
 ### 3.2.1. Controláveis
 
-*Descreva os personagens controláveis pelo jogador. Mencione nome, objetivos, características, habilidades, diferenciais etc. Utilize figuras (character art, sprite sheets etc.) para ilustrá-los. Caso utilize material de terceiros em licença Creative Commons, não deixe de citar os autores/fontes.* 
+### NAVE
 
-*Caso não existam personagens (ex. jogo Tetris), mencione os motivos de não existirem e como o jogador pode interpretar tal fato.*
+É uma espaçonave que navegará entre planetas, estrelas, nebulosas e outros corpos celestes. A sua exploração envolve uma pausa na Terra e em Marte, na qual a nave recebe algumas melhorias e reparos para continuar as descobertas.
+
+### ADOLESCENTE
+
+É uma pessoa (a ser escolhida, com as opções de dois meninos e duas meninas) jovem, em fase de aprendizagem sobre astronomia. Ele está controlando a nave e, na terra, para em uma base da NASA (a primeira vez que a personagem escolhida aparece) para obter alguns conhecimentos de Marte e outros corpos celestes a serem explorados. 
 
 ### 3.2.2. Non-Playable Characters (NPC)
 
-*\<opcional\> Se existirem coadjuvantes ou vilões, aqui é o local para descrevê-los e ilustrá-los. Utilize listas ou tabelas para organizar esta seção. Caso utilize material de terceiros em licença Creative Commons, não deixe de citar os autores/fontes. Caso não existam NPCs, remova esta seção.*
+### ASTRONAUTA
+
+Após o jovem aterrissar a espaçonave, um astronauta será o guia do personagem controlável na base da NASA. O NPC terá o papel de ensinar as dinâmicas e ajudar o player com os erros e também explicar os acertos, para assim, o usuário consolidar o conhecimento oferecido sobre astronomia.
 
 ### 3.2.3. Diversidade e Representatividade dos Personagens
 
-Considerando as personagens do game, analise se estas estão alinhadas ao público-alvo do jogo (seção 1.3), e compare-as dentro da realidade da sociedade brasileira. Por fim, discorra sobre qual é o impacto esperado da escolha dessas personagens.
+O mundo é marcado pela diversidade e, diariamente, convivemos com indivíduos que apresentam as mais variadas trajetórias em termos de raça, etnia, gênero e religião. No Brasil, essa pluralidade é um pilar central: estudos indicam que a ancestralidade da população é composta por 60% de origem europeia, 27% africana e 13% indígena. Contudo, apesar de a ancestralidade europeia ser numericamente significativa, a população que se autodeclara negra correspondia a 56,7% dos brasileiros no segundo trimestre de 2024. Mesmo diante dessa realidade, casos de racismo ainda são frequentes no país, evidenciando uma estrutura social que precisa urgentemente ser revertida.
+Essa necessidade de representatividade estende-se ao mercado de videogames. Embora existam inúmeros títulos disponíveis, poucos trazem protagonistas com deficiência física. Um exemplo recente de inclusão é o jogo Drag x Drive, que apresenta um personagem cadeirante; no entanto, sua proposta difere totalmente do nosso projeto, o Astra. Enquanto o título citado foca na prática do basquete, o Astra utiliza o ambiente lúdico para o ensino de física
+Em diversos jogos de videogame, a figura feminina é frequentemente reduzida a um papel de fragilidade e indefesa, sendo o arquétipo da "donzela em perigo" nos jogos da franquia Super Mario Bros. um dos exemplos mais emblemáticos. Quando não são retratadas dessa forma, as personagens são, muitas vezes, alvo de uma sensualização e objetificação extremas.
+Esse é um cenário que demanda mudanças profundas no universo dos games. Para isso, é fundamental expandir a criação de jogos com protagonistas femininas que fujam desses padrões. O objetivo é desenvolver personagens que não repliquem designs hipersexualizados — como ocorre com a Chun-Li em Street Fighter —, mas que sejam valorizadas por sua agência, força e complexidade narrativa..
+Diante desses fatores, decidimos que os personagens do Astra refletirão essa diversidade de gênero e raça. O elenco jogável contará com uma mulher negra, uma mulher branca, um homem pardo e um homem branco cadeirante. Além desses quatro protagonistas, o jogo inclui um NPC (personagem não jogável), um astronauta que recepciona o jogador ao chegar ao planeta Terra. Com essa abordagem, buscamos garantir que o público se sinta incluído e representado, independentemente de suas características físicas ou origens, estreitando os laços de identificação entre o jogador e a experiência proposta.
 
 ## 3.3. Mundo do jogo (sprints 2 e 3)
 
 ### 3.3.1. Locações Principais e/ou Mapas (sprints 2 e 3)
 
-*Descreva o ambiente do jogo, em que locais ele ocorre. Ilustre com imagens. Se houverem mapas, posicione-os aqui, descrevendo as áreas em acordo com o enredo. Se houverem fases, descreva-as também em acordo com o enredo (pode ser um jogo de uma fase só). Utilize listas ou tabelas para organizar esta seção. Caso utilize material de terceiros em licença Creative Commons, não deixe de citar os autores/fontes.*
+### Tela Sistema Solar:  
+
+O jogo inicia com uma visão em 2D do sistema solar, especificamente o Sol, Mercúrio, Vênus e a Terra. A interface permite que o player selecione os planetas, de modo que, ao serem escolhidos, a câmera realiza um zoom, destacando-o visualmente em relação aos outros. Neste momento, diversas informações sobre o corpo destacado são expostas, como a distância até o Sol em unidades astronômicas (UA).
+
+### Tela Tutorial:
+
+Após o usuário selecionar a Terra, na tela anterior, inicia-se um tutorial no meio do trajeto Sol e  Terra, em que o player controla uma nave, com uma introdução à mecânica de chuva de asteróides. O desafio exige que o jogador desvie de detritos e, em caso de colisão entre  os dois objetos (nave e asteroide), o sistema libera perguntas sobre astronomia, que devem ser respondidas corretamente para desviar e continuar a navegação.
+
+### Centro de Comando de Astronomia Global:
+
+Na chegada à Terra, uma dinâmica começa dentro do planeta, onde o jogador pode aterrissar a sua nave e controlar um ser humano enquanto um astronauta começa a guiar e ensinar o jogador, dentro de um Centro de Comando de Astronomia Global. Assim, diversas atividades como uma construção da linha do tempo estelar, um simulador de telescópio e um mapa de escalas astronômicas, no qual diversos temas de astronomia são introduzidos e/ou reforçados.
+
 
 ### 3.3.2. Navegação pelo mundo (sprints 2 e 3)
 
-*Descreva como os personagens se movem no mundo criado e as relações entre as locações – como as áreas/fases são acessadas ou desbloqueadas, o que é necessário para serem acessadas etc. Utilize listas ou tabelas para organizar esta seção.*
+| Cenário                                   | Descrição                                                                 | Navegação e Acesso                                                   | Interação                                                                 |
+|--------------------------------------------|---------------------------------------------------------------------------|----------------------------------------------------------------------|---------------------------------------------------------------------------|
+| Tela Sistema Solar                        | Visão em 2D do sistema solar para seleção de planetas e consulta de dados (como distância em UA). | A seleção é feita através do cursor do mouse, integrado ao sistema de Eye Tracking. | Ao focar e selecionar um planeta, a câmera realiza um zoom e destaca o corpo celeste, expondo suas informações de astronomia. |
+| Tela Tutorial                             | Sequência de voo onde a nave deve desviar de detritos no trajeto entre o Sol e a Terra. | Movimentação através do cursor do mouse, integrado ao sistema de Eye Tracking. | Esquiva de detritos espaciais. Em caso de colisão, o jogo pausa para a exibição de perguntas sobre astronomia. |
+| Centro de Comando de Astronomia Global    | Base de astronomia na Terra, focado em atividades pedagógicas e exploração guiada. | A aterrissagem da nave e a movimentação do avatar pelo centro são totalmente guiadas pelo NPC Astronauta. | O jogador segue as instruções do astronauta para interagir com a linha do tempo, o simulador de telescópio e o mapa de escalas. |
 
-### 3.3.3. Condições climáticas e temporais (sprints 2 e 3)
 
-*\<opcional\> Descreva diferentes condições de clima que podem afetar o mundo e as fases, se aplicável*
+### 3.3.3. Condições climáticas e temporais
+
+Nosso jogo é ambientado no espaço sideral, um ambiente que não apresenta condições climáticas ou variações temporais como as observadas na Terra. Dessa forma, fatores como chuva, vento, temperatura ou ciclos de dia e noite não influenciam a dinâmica do jogo, não sendo elementos relevantes para a construção da gameplay.
 
 *Caso seja relevante, descreva como o tempo passa, se ele é um fator limitante ao jogo (ex. contagem de tempo para terminar uma fase)*
 
 ### 3.3.4. Concept Art (sprint 2)
 
-*Inclua imagens de Concept Art do jogo que ainda não foram demonstradas em outras seções deste documento. Para cada imagem, coloque legendas, como no exemplo abaixo.*
+### Mapa do jogo
 
-<img src="../assets/concept1.jpg">
 
-Figura 1: detalhe da cena da partida do herói para a missão, usando sua nave
+<p align="center">
+  <img src="../assets/mapa-astra.png" width="500" alt="Mapa do jogo">
+</p>
+
+Esta concepção visual representa o mapa do jogo, com o detalhe dos caminhos e os corpos celestes a serem explorados. O design reflete o objetivo principal do projeto: ser acessível para deficientes visuais, ao usufruir de poucas cores com alto contraste, baixa poluição visual e dinâmicas objetivas, interativas e educacionais.
+
+---
+
+### Tela inicial do jogo 
+
+
+<p align="center">
+  <img src="../assets/tela_mercurio_destacado.png" width="500" alt="Tela Mercúrio Destacado">
+</p>
+
+Esta primeira concepção visual da interface inicial do jogo, com o destaque do planeta Mercúrio, representa o objetivo de buscar elementos simples, como a falta de estrelas e um destaque maior dos planetas em relação aos demais elementos. Assim, demonstra-se preocupação com a legibilidade e acessibilidade ao usuário final.
+
+---
+
+### Tela Mini Tutorial
+
+
+<p align="center">
+  <img src="../assets/tela_mini_tutorial.png" width="500" alt="Mini tutorial">
+</p>
+
+Esta concepção visual apresenta o tutorial da mecânica de “Chuva de asteróides”. A arte mantém o padrão de alto contraste e minimalismo, de modo a evitar a poluição visual, para que o player foque somente nos elementos necessários e não se canse rapidamente.
+
+---
+
+### Tela de Pergunta
+
+
+<p align="center">
+  <img src="../assets/tela_pergunta.png" width="500" alt="Tela de Pergunta">
+</p>
+
+Em sua primeira versão, esta concepção visual apresenta as perguntas abordadas na dinâmica “Chuva de asteróides”. O design segue o princípio de baixo ruído visual e alta legibilidade, com pouco texto para que o usuário não se canse, garantindo que a obtenção de conhecimento seja interativa e objetiva.
+
 
 ### 3.3.5. Trilha sonora (sprint 4)
 
@@ -219,7 +298,9 @@ Figura 1: detalhe da cena da partida do herói para a missão, usando sua nave
 
 ## 3.5. Gameflow (Diagrama de cenas) (sprint 2)
 
-*Posicione aqui seu "storyboard de programação" - o diagrama de cenas do jogo. Indique, por exemplo, como o jogo começa, quais opções o jogador tem, como ele avança nas fases, quais as condições de 'game over', como o jogo reinicia. Seu diagrama deve representar as classes, atributos e métodos usados no jogo.*
+<img src="../assets/gameflow.png">
+
+Figura 2: Gameflow
 
 ## 3.6. Regras do jogo (sprint 3)
 
@@ -502,14 +583,36 @@ Também iniciamos a produção de efeitos sonoros ambientais, como o som do fogu
 
 ## 5.1. Casos de Teste (sprints 2 a 4)
 
-*Descreva nesta seção os casos de teste comuns que podem ser executados a qualquer momento para testar o funcionamento e integração das partes do jogo. Utilize tabelas para facilitar a organização.*
+Nesta seção, são apresentados os testes realizados até o presente momento, referentes ao desenvolvimento do jogo Astra. Essas verificações foram fundamentais para validar as funcionalidades implementadas, garantindo a continuidade do projeto e reduzindo a ocorrência de retrabalhos e incertezas futuras.
+<br><br>
+A Tabela 1 apresenta a pré-condição, que define o estado inicial ou cenário necessário para a execução do teste. A descrição detalha as ações ou o passo a passo a ser realizado pelo jogador. Além da pós-condição corresponder ao resultado esperado ou à resposta do sistema após a interação.
 
-*Exemplo de tabela*
-\# | pré-condição | descrição do teste | pós-condição 
---- | --- | --- | --- 
-1 | posicionar o jogo na tela de abertura | iniciar o jogo desde seu início | o jogo deve iniciar da fase 1
-2 | posicionar o personagem em local seguro de inimigos | aguardar o tempo passar até o final da contagem | o personagem deve perder uma vida e reiniciar a fase
-3 | ...
+<div align="center">
+ Tabela 1: Caso de Teste Astra<br><br>
+</div>
+
+| Tela | Pré-condição | Descrição do Teste | Pós-condição | Data | Responsável |
+|------|--------------|-------------------|--------------|------|-------------|
+| 1 | Jogador acessou a URL inicial do jogo. | Clicar no botão **"Vamos começar"**. | O jogo redireciona o jogador para a próxima tela **"Sistema Solar"**. | 26/02 | Julia Khristina |
+| 2 | O jogador está na tela **"Sistema Solar"**. | Passar o mouse sobre cada um dos planetas. | O planeta focado aumenta de tamanho proporcionalmente. | 26/02 | Julia Khristina |
+| 2 | O jogador está na tela **"Sistema Solar"**. | Clicar no planeta **Terra**. | O sistema redireciona para a tela **"Primeiro Tutorial"**. | 26/02 | Julia Khristina |
+| 3 | O jogador está na tela **"Primeiro Tutorial"**. | Clicar no botão **"Vamos começar"**. | O jogo redireciona o jogador para a próxima tela **"Tutorial"**. | 26/02 | Julia Khristina |
+| 4 | O jogador está na tela **"Tutorial"**. | Mover o cursor do mouse para diferentes direções na tela. | A nave segue a posição do cursor, alterando seu deslocamento conforme a direção desejada. | 26/02 | Julia Khristina |
+| 4 | O jogador está na tela **"Tutorial"** com a nave em movimento. | Direcionar a nave contra um meteoro. | O jogo pausa e exibe o modal de aviso **"Cuidado!"**. | 26/02 | Julia Khristina |
+| 4 | Modal de aviso aberto. | Clicar no botão **"Entendi"**. | O modal será fechado. | 26/02 | Julia Khristina |
+| 4 | O jogador está na tela **"Tutorial"**. | Após 30 segundos de jogo. | O jogo redireciona o jogador para a próxima tela **"chegada_terra"**. | 26/02 | Julia Khristina |
+| 5 | O jogador está na tela **"chegada_terra"**. | Espera-se a nave realizar a manobra de rotação e concluir a aterrissagem. | O jogo redireciona o jogador para a próxima tela **"Terra_Marte"**. | 26/02 | Julia Khristina |
+| 6 | O jogador está na tela **"Terra_Marte"**. | Mover o cursor do mouse para diferentes direções. | A nave segue a posição do cursor conforme a direção desejada. | 26/02 | Julia Khristina |
+| 6 | O jogador está na tela **"Terra_Marte"** com a nave em movimento. | Direcionar a nave contra um meteoro. | O jogo pausa e exibe o modal de pergunta. | 26/02 | Julia Khristina |
+| 6 | Modal de pergunta aberto. | Clicar na alternativa. | Aparecerá o botão de envio. | 26/02 | Julia Khristina |
+| 6 | Modal de pergunta aberto. | Clicar no botão de envio. | Exibição de feedback visual (verde para corretas, vermelho para incorretas). | 26/02 | Julia Khristina |
+| 6 | Modal de pergunta aberto. | Feedback da alternativa visível ao jogador. | O botão **"Enviar"** foi desativado/removido da tela. | 26/02 | Julia Khristina |
+| 6 | Modal de pergunta aberto. | Feedback da alternativa visível ao jogador. | Após 2 segundos, o modal será fechado, voltando a chuva de meteoros. | 26/02 | Julia Khristina |
+| 6 | O jogador está na tela **"Terra_Marte"**. | Todas as alternativas já foram respondidas. | O jogo redireciona o jogador para a próxima tela. | 26/02 | Julia Khristina |
+
+<div align="center">
+ <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
+</div>
 
 ## 5.2. Testes de jogabilidade (playtests) (sprint 5)
 
@@ -543,6 +646,20 @@ O que poderia melhorar no jogo? | A responsividade do personagem aos controles, 
 # <a name="c7"></a>7. Referências (sprint 5)
 
 _Incluir as principais referências de seu projeto, para que seu parceiro possa consultar caso ele se interessar em aprofundar. Um exemplo de referência de livro e de site:_<br>
+
+SINESP. Brasil e regiões 2024 – População negra. Brasília: SINESP, 2024.
+Disponível em: https://sinesp.org.br/images/2024/novembro/Brasil_e_regi%C3%B5es_2024_-_Popula%C3%A7%C3%A3o_negra1.pdf.
+Acesso em: 27 fev. 2026.
+
+DEUTSCHE WELLE (DW). Brasil tem a maior diversidade genética do mundo, diz estudo.
+[S.l.]: DW Brasil, 2024. Disponível em:
+https://www.dw.com/pt-br/brasil-tem-a-maior-diversidade-gen%C3%A9tica-do-mundo-diz-estudo/a-72561021.
+Acesso em: 27 fev. 2026.
+
+NINTENDO. Drag x Drive – Nintendo Switch 2. [S.l.]: Nintendo, [2025].
+Disponível em: https://www.nintendo.com/pt-br/store/products/drag-x-drive-switch-2/.
+Acesso em: 27 fev. 2026.
+
 
 LUCK, Heloisa. Liderança em gestão escolar. 4. ed. Petrópolis: Vozes, 2010. <br>
 SOBRENOME, Nome. Título do livro: subtítulo do livro. Edição. Cidade de publicação: Nome da editora, Ano de publicação. <br>

@@ -1,4 +1,4 @@
-import instrucao_tutorial from '../mensagens/instrucao_tutorial.js';
+import instrucaoTutorial  from '../mensagens/instrucao_tutorial.js';
 import Modal from '../components/modal.js';
 
 export default class PrimeiroTutorial extends Phaser.Scene
@@ -10,7 +10,7 @@ export default class PrimeiroTutorial extends Phaser.Scene
 
     create()
     {
-        this.instrucao_tutorial = instrucao_tutorial;
+        this.instrucaoTutorial = instrucaoTutorial;
         this.indicePergunta = 0;
 
         this.modal = new Modal(this, 650, 400);
@@ -19,7 +19,7 @@ export default class PrimeiroTutorial extends Phaser.Scene
     }
 
     mostrarInstrucao() {
-        const atual = this.instrucao_tutorial[this.indicePergunta];
+        const atual = this.instrucaoTutorial[this.indicePergunta];
         
         // ação de mudar de cena 
         atual.acao = () => {

@@ -1,13 +1,21 @@
-const instrucao_tutorial = [
+const instrucaoTutorial = [
     {
-        titulo: "Até chegarmos à Terra, ainda temos um tempinho!",
-        descricao: "Com o olhar, direcione a nave de forma que ela não bata os meteóros...",
+        titulo: "ATÉ CHEGARMOS À TERRA, AINDA TEMOS UM TEMPINHO!",
+        descricao: "COM O OLHAR, DIRECIONE A NAVE DE FORMA QUE ELA NÃO BATA NOS METEÓROS...",
+        
+        // posição vertical do título em relação ao centro
         yTitulo: -110, 
+
+        // posição vertical do botão
         yBotao: 110,
+
+        // style do titulo
         estiloTitulo: {
             fontSize: '70px',
             wordWrap: { width: 1000 }
         },
+
+        // style da descrição
         estiloDescricao: {
             color: '#000000', 
             fontSize: '45px'
@@ -15,4 +23,4 @@ const instrucao_tutorial = [
     }
 ];
 
-export default instrucao_tutorial;
+export default instrucaoTutorial;
