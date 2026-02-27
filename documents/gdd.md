@@ -134,21 +134,25 @@ O objetivo principal do jogo é ensinar conteúdos da base curricular do Ensino 
 
 ## 3.1. Enredo do Jogo (sprints 2 e 3)
 
-*Descreva o enredo/história do jogo, criando contexto para os personagens (seção 3.2) e o mundo do jogo (seção 3.3). Uma boa história costuma ter um arco narrativo de contexto, conflito e resolução. Utilize etapas sequenciais para descrever esta história.* 
-
-*Caso seu jogo não possua enredo/história (ex. jogo Tetris), mencione os motivos de não existir e como o jogador pode se contextualizar com o ambiente do jogo.*
+O jogo começa com a visão do sistema solar, especificamente o Sol, Mercúrio, Vênus e a Terra, permitindo que o player possa focar nos planetas e receber diversas informações, como a distância até o Sol em unidades astronômicas (UA), materiais que compõem o planeta e a composição da atmosfera. Após o usuário selecionar a Terra, um tutorial é iniciado em um trajeto até este planeta, em que o player manipula uma nave, com uma introdução à chuva de asteróides, ou seja, um desafio, em que diversos detritos vão de encontro à nave espacial (controlada pelo movimento dos olhos do jogador, com auxílio do eyetracker), no qual a colisão entre os objetos gera perguntas acadêmicas sobre o conteúdo abordado em aulas de astronomia. Na chegada à Terra, uma dinâmica começa dentro do planeta, onde o jogador pode controlar um ser humano enquanto um astronauta começa a guiar e ensinar o jogador, dentro das instalações da NASA, diversas atividades como a construção da linha do tempo estelar, um simulador de telescópio e um mapa de escalas astronômicas, no qual diversos temas de astronomia são introduzidos e/ou reforçados. A partir deste desafio, um ciclo se inicia, isto é, após cada exploração, o usuário inicia a viagem para o próximo objeto astronômico e, no meio do caminho, enfrenta novas chuvas de meteoros para responder a perguntas e consolidar o conhecimento adquirido no corpo explorado anteriormente.
 
 ## 3.2. Personagens (sprints 2 e 3)
 
 ### 3.2.1. Controláveis
 
-*Descreva os personagens controláveis pelo jogador. Mencione nome, objetivos, características, habilidades, diferenciais etc. Utilize figuras (character art, sprite sheets etc.) para ilustrá-los. Caso utilize material de terceiros em licença Creative Commons, não deixe de citar os autores/fontes.* 
+### NAVE
 
-*Caso não existam personagens (ex. jogo Tetris), mencione os motivos de não existirem e como o jogador pode interpretar tal fato.*
+É uma espaçonave que navegará entre planetas, estrelas, nebulosas e outros corpos celestes. A sua exploração envolve uma pausa na Terra e em Marte, na qual a nave recebe algumas melhorias e reparos para continuar as descobertas.
+
+### ADOLESCENTE
+
+É uma pessoa (a ser escolhida, com as opções de dois meninos e duas meninas) jovem, em fase de aprendizagem sobre astronomia. Ele está controlando a nave e, na terra, para em uma base da NASA (a primeira vez que a personagem escolhida aparece) para obter alguns conhecimentos de Marte e outros corpos celestes a serem explorados. 
 
 ### 3.2.2. Non-Playable Characters (NPC)
 
-*\<opcional\> Se existirem coadjuvantes ou vilões, aqui é o local para descrevê-los e ilustrá-los. Utilize listas ou tabelas para organizar esta seção. Caso utilize material de terceiros em licença Creative Commons, não deixe de citar os autores/fontes. Caso não existam NPCs, remova esta seção.*
+### ASTRONAUTA
+
+Após o jovem aterrissar a espaçonave, um astronauta será o guia do personagem controlável na base da NASA. O NPC terá o papel de ensinar as dinâmicas e ajudar o player com os erros e também explicar os acertos, para assim, o usuário consolidar o conhecimento oferecido sobre astronomia.
 
 ### 3.2.3. Diversidade e Representatividade dos Personagens
 
@@ -158,11 +162,27 @@ Considerando as personagens do game, analise se estas estão alinhadas ao públi
 
 ### 3.3.1. Locações Principais e/ou Mapas (sprints 2 e 3)
 
-*Descreva o ambiente do jogo, em que locais ele ocorre. Ilustre com imagens. Se houverem mapas, posicione-os aqui, descrevendo as áreas em acordo com o enredo. Se houverem fases, descreva-as também em acordo com o enredo (pode ser um jogo de uma fase só). Utilize listas ou tabelas para organizar esta seção. Caso utilize material de terceiros em licença Creative Commons, não deixe de citar os autores/fontes.*
+### Tela Sistema Solar:  
+
+O jogo inicia com uma visão em 2D do sistema solar, especificamente o Sol, Mercúrio, Vênus e a Terra. A interface permite que o player selecione os planetas, de modo que, ao serem escolhidos, a câmera realiza um zoom, destacando-o visualmente em relação aos outros. Neste momento, diversas informações sobre o corpo destacado são expostas, como a distância até o Sol em unidades astronômicas (UA).
+
+### Tela Tutorial:
+
+Após o usuário selecionar a Terra, na tela anterior, inicia-se um tutorial no meio do trajeto Sol e  Terra, em que o player controla uma nave, com uma introdução à mecânica de chuva de asteróides. O desafio exige que o jogador desvie de detritos e, em caso de colisão entre  os dois objetos (nave e asteroide), o sistema libera perguntas sobre astronomia, que devem ser respondidas corretamente para desviar e continuar a navegação.
+
+### Centro de Comando de Astronomia Global:
+
+Na chegada à Terra, uma dinâmica começa dentro do planeta, onde o jogador pode aterrissar a sua nave e controlar um ser humano enquanto um astronauta começa a guiar e ensinar o jogador, dentro de um Centro de Comando de Astronomia Global. Assim, diversas atividades como uma construção da linha do tempo estelar, um simulador de telescópio e um mapa de escalas astronômicas, no qual diversos temas de astronomia são introduzidos e/ou reforçados.
+
 
 ### 3.3.2. Navegação pelo mundo (sprints 2 e 3)
 
-*Descreva como os personagens se movem no mundo criado e as relações entre as locações – como as áreas/fases são acessadas ou desbloqueadas, o que é necessário para serem acessadas etc. Utilize listas ou tabelas para organizar esta seção.*
+| Cenário                                   | Descrição                                                                 | Navegação e Acesso                                                   | Interação                                                                 |
+|--------------------------------------------|---------------------------------------------------------------------------|----------------------------------------------------------------------|---------------------------------------------------------------------------|
+| Tela Sistema Solar                        | Visão em 2D do sistema solar para seleção de planetas e consulta de dados (como distância em UA). | A seleção é feita através do cursor do mouse, integrado ao sistema de Eye Tracking. | Ao focar e selecionar um planeta, a câmera realiza um zoom e destaca o corpo celeste, expondo suas informações de astronomia. |
+| Tela Tutorial                             | Sequência de voo onde a nave deve desviar de detritos no trajeto entre o Sol e a Terra. | Movimentação através do cursor do mouse, integrado ao sistema de Eye Tracking. | Esquiva de detritos espaciais. Em caso de colisão, o jogo pausa para a exibição de perguntas sobre astronomia. |
+| Centro de Comando de Astronomia Global    | Base de astronomia na Terra, focado em atividades pedagógicas e exploração guiada. | A aterrissagem da nave e a movimentação do avatar pelo centro são totalmente guiadas pelo NPC Astronauta. | O jogador segue as instruções do astronauta para interagir com a linha do tempo, o simulador de telescópio e o mapa de escalas. |
+
 
 ### 3.3.3. Condições climáticas e temporais
 
@@ -172,11 +192,48 @@ Nosso jogo é ambientado no espaço sideral, um ambiente que não apresenta cond
 
 ### 3.3.4. Concept Art (sprint 2)
 
-*Inclua imagens de Concept Art do jogo que ainda não foram demonstradas em outras seções deste documento. Para cada imagem, coloque legendas, como no exemplo abaixo.*
+### Mapa do jogo
 
-<img src="../assets/concept1.jpg">
 
-Figura 2: detalhe da cena da partida do herói para a missão, usando sua nave
+<p align="center">
+  <img src="../assets/mapa-astra.png" width="500" alt="Mapa do jogo">
+</p>
+
+Esta concepção visual representa o mapa do jogo, com o detalhe dos caminhos e os corpos celestes a serem explorados. O design reflete o objetivo principal do projeto: ser acessível para deficientes visuais, ao usufruir de poucas cores com alto contraste, baixa poluição visual e dinâmicas objetivas, interativas e educacionais.
+
+---
+
+### Tela inicial do jogo 
+
+
+<p align="center">
+  <img src="../assets/tela_mercurio_destacado.png" width="500" alt="Tela Mercúrio Destacado">
+</p>
+
+Esta primeira concepção visual da interface inicial do jogo, com o destaque do planeta Mercúrio, representa o objetivo de buscar elementos simples, como a falta de estrelas e um destaque maior dos planetas em relação aos demais elementos. Assim, demonstra-se preocupação com a legibilidade e acessibilidade ao usuário final.
+
+---
+
+### Tela Mini Tutorial
+
+
+<p align="center">
+  <img src="../assets/tela_mini_tutorial.png" width="500" alt="Mini tutorial">
+</p>
+
+Esta concepção visual apresenta o tutorial da mecânica de “Chuva de asteróides”. A arte mantém o padrão de alto contraste e minimalismo, de modo a evitar a poluição visual, para que o player foque somente nos elementos necessários e não se canse rapidamente.
+
+---
+
+### Tela de Pergunta
+
+
+<p align="center">
+  <img src="../assets/tela_pergunta.png" width="500" alt="Tela de Pergunta">
+</p>
+
+Em sua primeira versão, esta concepção visual apresenta as perguntas abordadas na dinâmica “Chuva de asteróides”. O design segue o princípio de baixo ruído visual e alta legibilidade, com pouco texto para que o usuário não se canse, garantindo que a obtenção de conhecimento seja interativa e objetiva.
+
 
 ### 3.3.5. Trilha sonora (sprint 4)
 
