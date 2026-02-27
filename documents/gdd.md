@@ -189,7 +189,9 @@ Na chegada à Terra, uma dinâmica começa dentro do planeta, onde o jogador pod
 ### Mapa do jogo
 
 
-![Mapa do jogo](mapa-astra.png)
+<p align="center">
+  <img src="../assets/mapa-astra.png" width="500" alt="Mapa do jogo">
+</p>
 
 Esta concepção visual representa o mapa do jogo, com o detalhe dos caminhos e os corpos celestes a serem explorados. O design reflete o objetivo principal do projeto: ser acessível para deficientes visuais, ao usufruir de poucas cores com alto contraste, baixa poluição visual e dinâmicas objetivas, interativas e educacionais.
 
@@ -198,7 +200,9 @@ Esta concepção visual representa o mapa do jogo, com o detalhe dos caminhos e 
 ### Tela inicial do jogo 
 
 
-![Tela Mercúrio Destacado](tela_mercurio_destacado.png)
+<p align="center">
+  <img src="../assets/tela_mercurio_destacado.png" width="500" alt="Tela Mercúrio Destacado">
+</p>
 
 Esta primeira concepção visual da interface inicial do jogo, com o destaque do planeta Mercúrio, representa o objetivo de buscar elementos simples, como a falta de estrelas e um destaque maior dos planetas em relação aos demais elementos. Assim, demonstra-se preocupação com a legibilidade e acessibilidade ao usuário final.
 
@@ -207,7 +211,9 @@ Esta primeira concepção visual da interface inicial do jogo, com o destaque do
 ### Tela Mini Tutorial
 
 
-![Tela Mini Tutorial](tela_mini_tutorial.png)
+<p align="center">
+  <img src="../assets/tela_mini_tutorial.png" width="500" alt="Mini tutorial">
+</p>
 
 Esta concepção visual apresenta o tutorial da mecânica de “Chuva de asteróides”. A arte mantém o padrão de alto contraste e minimalismo, de modo a evitar a poluição visual, para que o player foque somente nos elementos necessários e não se canse rapidamente.
 
@@ -216,7 +222,9 @@ Esta concepção visual apresenta o tutorial da mecânica de “Chuva de asteró
 ### Tela de Pergunta
 
 
-![Tela de Pergunta](tela_pergunta.png)
+<p align="center">
+  <img src="../assets/tela_pergunta.png" width="500" alt="Tela de Pergunta">
+</p>
 
 Em sua primeira versão, esta concepção visual apresenta as perguntas abordadas na dinâmica “Chuva de asteróides”. O design segue o princípio de baixo ruído visual e alta legibilidade, com pouco texto para que o usuário não se canse, garantindo que a obtenção de conhecimento seja interativa e objetiva.
 
