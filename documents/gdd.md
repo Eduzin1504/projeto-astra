@@ -68,8 +68,6 @@ A análise SWOT foi aplicada ao projeto do jogo em parceria com a UNIFESP, consi
 </div>
 
 
-Figura 1: Detalhe da cena da partida do herói para a missão, usando sua nave.
-
 O projeto do jogo possui pontos fortes, como credibilidade institucional e alinhamento com educação inclusiva. Porém, enfrenta desafio como dependência de tecnologia específica. Mesmo assim, o crescimento da tecnologia educacional cria um cenário favorável para sua continuidade e expansão.
 
 
