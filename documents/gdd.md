@@ -53,11 +53,17 @@
 
 ### 1.1.2. Análise SWOT (sprint 2)
 
-<img src="../assets/Análise Swot.png">
+A análise SWOT foi aplicada ao projeto do jogo em parceria com a UNIFESP, considerando fatores internos e externos que podem impactar seu desenvolvimento. Ela permite avaliar o contexto estratégico em que o jogo está inserido.
 
-Figura 1: detalhe da cena da partida do herói para a missão, usando sua nave
+<div align="center">
+ <img src="../assets/Análise Swot.png" width="500" alt="Título"><br>
+ <sub>Figura 1: Análise Swot</sub><br><br>
+</div>
 
-*Posicione aqui a análise SWOT relacionada ao parceiro de projeto. Utilize a análise SWOT para fazer uma análise ambiental do parceiro no âmbito estratégico. Leve em consideração o contexto da indústria, concorrência e as características do ambiente interno (forças e fraquezas) e externo (oportunidades e ameaças) do parceiro.*
+
+Figura 1: Detalhe da cena da partida do herói para a missão, usando sua nave.
+
+O projeto do jogo possui pontos fortes, como credibilidade institucional e alinhamento com educação inclusiva. Porém, enfrenta desafio como dependência de tecnologia específica. Mesmo assim, o crescimento da tecnologia educacional cria um cenário favorável para sua continuidade e expansão.
 
 ### 1.1.3. Missão / Visão / Valores (sprint 2)
 
