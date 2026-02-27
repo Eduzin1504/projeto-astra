@@ -1,73 +1,70 @@
+// define o estilo e posicionamento padrão
+const stylePadrao = {
+    yTitulo: -230, // Posição vertical do título
+    yDescricao: -140, // Posição vertical da descrição
+
+    // Posição vertical onde as alternativas começam a ser renderizadas
+    yAlternativas: -10,
+
+    // Posição vertical do botão
+    yBotao: 200,
+
+    // style do titulo
+    estiloTitulo: {
+        fontSize: '80px',
+        color: '#1a1a1a'
+    },
+
+    // style da descrição
+    estiloDescricao: {
+        fontSize: '45px',
+        color: '#151515',
+        fontWeight: '700',
+        lineSpacing: 15 // espaçamento entre as linhas do parágrafo
+    }
+};
+
+// array que contém todas as perguntas
 const perguntas = [
     {
-        titulo: "Vamos Praticar!",
-        descricao: "Você percorreu uma distância total de 19 trilhões de quilômetros desde a Terra, essa distância equivale a quantos anos-luz?",
-        yTitulo: -160, // Sobe mais o título
-        yDescricao: -100, // Posiciona a descrição entre título e botões
-        yAlternativas: -30, // Início do grid de alternativas
-        yBotao: 150, // Empurra o botão Confirmar para o final
-        estiloTitulo: {
-            fontSize: '60px', // Reduzido de 80px
-            color: '#1a1a1a'
-        },
-        estiloDescricao: {
-            fontSize: '35px', // Reduzido de 70px (que causava a sobreposição)
-            color: '#444444',
-            fontWeight: '600'
-        },
+        // aplica o style padrão
+        ...stylePadrao,
+        titulo: "VAMOS PRATICAR!",
+        descricao: "VOCÊ PERCORREU UMA DISTÂNCIA TOTAL DE 19 TRILHÕES DE QUILÔMETROS DESDE A TERRA, ESSA DISTÂNCIA A QUANTAS ANOS-LUZ?",
+        // lista com as alternativas exibidas nas cards
         alternativas: [
-            "1 ano-luz",
-            "2 anos-luz",
-            "5 anos-luz",
-            "6 anos-luz"
+            "1 ANO-LUZ",
+            "2 ANOS-LUZ",
+            "5 ANOS-LUZ",
+            "6 ANOS-LUZ"
+        ],
+        correta: 1 // indice da opção correta
+    },
+    {
+        ...stylePadrao,
+        titulo: "VAMOS PRATICAR!",
+        descricao: "O JAMES WEBB SPACE TELESCOPE É UM TELESCÓPIO ESPACIAL LANÇADO EM 2021 COM O OBJETIVO DE ESTUDAR O UNIVERSO COM MAIS DETALHES.",
+        alternativas: [
+            "OBSERVAR O INTERIOR DA TERRA PARA ESTUDAR TERREMOTOS.",
+            "ESTUDAR PLANETAS, ESTRELAS E GALÁXIAS, INCLUSIVE OS MAIS ANTIGOS DO UNIVERSO.",
+            "MONITORAR O CLIMA E AS NUVENS DA ATMOSFERA TERRESTRE.",
+            "ENVIAR ASTRONAUTAS PARA EXPLORAR OUTROS PLANETAS."
         ],
         correta: 1
     },
     {
-        titulo: "Vamos Praticar!",
-        descricao: "O James Webb Space Telescope é um telescópio espacial lançado em 2021 com o objetivo de estudar o Universo com mais detalhes.",
-        yTitulo: -160, 
-        yDescricao: -100, 
-        yAlternativas: -30, 
-        yBotao: 150, 
-        estiloTitulo: {
-            fontSize: '60px', 
-            color: '#1a1a1a'
+        ...stylePadrao,
+        estiloDescricao: { 
+            fontSize: '32px',              
+            lineSpacing: 15                
         },
-        estiloDescricao: {
-            fontSize: '35px', 
-            color: '#444444',
-            fontWeight: '600'
-        },
+        titulo: "VAMOS PRATICAR!",
+        descricao: "NA CHAMADA “LINHA DO TEMPO CÓSMICA”, OS CIENTISTAS ORGANIZAM OS PRINCIPAIS ACONTECIMENTOS DO UNIVERSO DESDE O SEU INÍCIO. DE ACORDO COM A TEORIA DO BIG BANG, O QUE ACONTECEU PRIMEIRO NA HISTÓRIA DO UNIVERSO?",
         alternativas: [
-            "Observar o interior da Terra para estudar terremotos.",
-            "Estudar planetas, estrelas e galáxias, inclusive os mais antigos do Universo.",
-            "Monitorar o clima e as nuvens da atmosfera terrestre.",
-            "Enviar astronautas para explorar outros planetas."
-        ],
-        correta: 1
-    },
-    {
-        titulo: "Vamos Praticar!",
-        descricao: "Na chamada “linha do tempo cósmica”, os cientistas organizam os principais acontecimentos do Universo desde o seu início. De acordo com a teoria do Big Bang, o que aconteceu primeiro na história do Universo?",
-        yTitulo: -160, 
-        yDescricao: -100, 
-        yAlternativas: -30, 
-        yBotao: 150, 
-        estiloTitulo: {
-            fontSize: '60px', 
-            color: '#1a1a1a'
-        },
-        estiloDescricao: {
-            fontSize: '35px', 
-            color: '#444444',
-            fontWeight: '600'
-        },
-        alternativas: [
-            "A formação do planeta Terra.",
-            "O surgimento dos dinossauros.",
-            "A grande expansão inicial que deu origem ao Universo.",
-            "A formação do Sistema Solar."
+            "A FORMAÇÃO DO PLANETA TERRA.",
+            "O SURGIMENTO DOS DINOSSAUROS.",
+            "A GRANDE EXPANSÃO INICIAL QUE DEU ORIGEM AO UNIVERSO.",
+            "A FORMAÇÃO DO SISTEMA SOLAR."
         ],
         correta: 2
     }
