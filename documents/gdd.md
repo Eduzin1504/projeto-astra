@@ -156,7 +156,11 @@ Após o jovem aterrissar a espaçonave, um astronauta será o guia do personagem
 
 ### 3.2.3. Diversidade e Representatividade dos Personagens
 
-Considerando as personagens do game, analise se estas estão alinhadas ao público-alvo do jogo (seção 1.3), e compare-as dentro da realidade da sociedade brasileira. Por fim, discorra sobre qual é o impacto esperado da escolha dessas personagens.
+O mundo é marcado pela diversidade e, diariamente, convivemos com indivíduos que apresentam as mais variadas trajetórias em termos de raça, etnia, gênero e religião. No Brasil, essa pluralidade é um pilar central: estudos indicam que a ancestralidade da população é composta por 60% de origem europeia, 27% africana e 13% indígena. Contudo, apesar de a ancestralidade europeia ser numericamente significativa, a população que se autodeclara negra correspondia a 56,7% dos brasileiros no segundo trimestre de 2024. Mesmo diante dessa realidade, casos de racismo ainda são frequentes no país, evidenciando uma estrutura social que precisa urgentemente ser revertida.
+Essa necessidade de representatividade estende-se ao mercado de videogames. Embora existam inúmeros títulos disponíveis, poucos trazem protagonistas com deficiência física. Um exemplo recente de inclusão é o jogo Drag x Drive, que apresenta um personagem cadeirante; no entanto, sua proposta difere totalmente do nosso projeto, o Astra. Enquanto o título citado foca na prática do basquete, o Astra utiliza o ambiente lúdico para o ensino de física
+Em diversos jogos de videogame, a figura feminina é frequentemente reduzida a um papel de fragilidade e indefesa, sendo o arquétipo da "donzela em perigo" nos jogos da franquia Super Mario Bros. um dos exemplos mais emblemáticos. Quando não são retratadas dessa forma, as personagens são, muitas vezes, alvo de uma sensualização e objetificação extremas.
+Esse é um cenário que demanda mudanças profundas no universo dos games. Para isso, é fundamental expandir a criação de jogos com protagonistas femininas que fujam desses padrões. O objetivo é desenvolver personagens que não repliquem designs hipersexualizados — como ocorre com a Chun-Li em Street Fighter —, mas que sejam valorizadas por sua agência, força e complexidade narrativa..
+Diante desses fatores, decidimos que os personagens do Astra refletirão essa diversidade de gênero e raça. O elenco jogável contará com uma mulher negra, uma mulher branca, um homem pardo e um homem branco cadeirante. Além desses quatro protagonistas, o jogo inclui um NPC (personagem não jogável), um astronauta que recepciona o jogador ao chegar ao planeta Terra. Com essa abordagem, buscamos garantir que o público se sinta incluído e representado, independentemente de suas características físicas ou origens, estreitando os laços de identificação entre o jogador e a experiência proposta.
 
 ## 3.3. Mundo do jogo (sprints 2 e 3)
 
@@ -620,6 +624,20 @@ O que poderia melhorar no jogo? | A responsividade do personagem aos controles, 
 # <a name="c7"></a>7. Referências (sprint 5)
 
 _Incluir as principais referências de seu projeto, para que seu parceiro possa consultar caso ele se interessar em aprofundar. Um exemplo de referência de livro e de site:_<br>
+
+SINESP. Brasil e regiões 2024 – População negra. Brasília: SINESP, 2024.
+Disponível em: https://sinesp.org.br/images/2024/novembro/Brasil_e_regi%C3%B5es_2024_-_Popula%C3%A7%C3%A3o_negra1.pdf.
+Acesso em: 27 fev. 2026.
+
+DEUTSCHE WELLE (DW). Brasil tem a maior diversidade genética do mundo, diz estudo.
+[S.l.]: DW Brasil, 2024. Disponível em:
+https://www.dw.com/pt-br/brasil-tem-a-maior-diversidade-gen%C3%A9tica-do-mundo-diz-estudo/a-72561021.
+Acesso em: 27 fev. 2026.
+
+NINTENDO. Drag x Drive – Nintendo Switch 2. [S.l.]: Nintendo, [2025].
+Disponível em: https://www.nintendo.com/pt-br/store/products/drag-x-drive-switch-2/.
+Acesso em: 27 fev. 2026.
+
 
 LUCK, Heloisa. Liderança em gestão escolar. 4. ed. Petrópolis: Vozes, 2010. <br>
 SOBRENOME, Nome. Título do livro: subtítulo do livro. Edição. Cidade de publicação: Nome da editora, Ano de publicação. <br>
