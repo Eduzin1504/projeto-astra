@@ -53,7 +53,9 @@
 
 ### 1.1.2. Análise SWOT (sprint 2)
 
-*Posicione aqui a análise SWOT relacionada ao parceiro de projeto. Utilize a análise SWOT para fazer uma análise ambiental do parceiro no âmbito estratégico. Leve em consideração o contexto da indústria, concorrência e as características do ambiente interno (forças e fraquezas) e externo (oportunidades e ameaças) do parceiro.*
+<img src="../assets/Análise Swot.png">
+
+Figura 1: Análise SWOOT
 
 ### 1.1.3. Missão / Visão / Valores (sprint 2)
 
@@ -170,7 +172,7 @@ Considerando as personagens do game, analise se estas estão alinhadas ao públi
 
 <img src="../assets/concept1.jpg">
 
-Figura 1: detalhe da cena da partida do herói para a missão, usando sua nave
+Figura 2: detalhe da cena da partida do herói para a missão, usando sua nave
 
 ### 3.3.5. Trilha sonora (sprint 4)
 
@@ -209,7 +211,9 @@ Figura 1: detalhe da cena da partida do herói para a missão, usando sua nave
 
 ## 3.5. Gameflow (Diagrama de cenas) (sprint 2)
 
-*Posicione aqui seu "storyboard de programação" - o diagrama de cenas do jogo. Indique, por exemplo, como o jogo começa, quais opções o jogador tem, como ele avança nas fases, quais as condições de 'game over', como o jogo reinicia. Seu diagrama deve representar as classes, atributos e métodos usados no jogo.*
+<img src="../assets/gameflow.png">
+
+Figura 2: Gameflow
 
 ## 3.6. Regras do jogo (sprint 3)
 
