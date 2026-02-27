@@ -128,9 +128,7 @@
 
 ## 3.1. Enredo do Jogo (sprints 2 e 3)
 
-*Descreva o enredo/história do jogo, criando contexto para os personagens (seção 3.2) e o mundo do jogo (seção 3.3). Uma boa história costuma ter um arco narrativo de contexto, conflito e resolução. Utilize etapas sequenciais para descrever esta história.* 
-
-*Caso seu jogo não possua enredo/história (ex. jogo Tetris), mencione os motivos de não existir e como o jogador pode se contextualizar com o ambiente do jogo.*
+O jogo começa com a visão do sistema solar, especificamente o Sol, Mercúrio, Vênus e a Terra, permitindo que o player possa focar nos planetas e receber diversas informações, como a distância até o Sol em unidades astronômicas (UA), materiais que compõem o planeta e a composição da atmosfera. Após o usuário selecionar a Terra, um tutorial é iniciado em um trajeto até este planeta, em que o player manipula uma nave, com uma introdução à chuva de asteróides, ou seja, um desafio, em que diversos detritos vão de encontro à nave espacial (controlada pelo movimento dos olhos do jogador, com auxílio do eyetracker), no qual a colisão entre os objetos gera perguntas acadêmicas sobre o conteúdo abordado em aulas de astronomia. Na chegada à Terra, uma dinâmica começa dentro do planeta, onde o jogador pode controlar um ser humano enquanto um astronauta começa a guiar e ensinar o jogador, dentro das instalações da NASA, diversas atividades como a construção da linha do tempo estelar, um simulador de telescópio e um mapa de escalas astronômicas, no qual diversos temas de astronomia são introduzidos e/ou reforçados. A partir deste desafio, um ciclo se inicia, isto é, após cada exploração, o usuário inicia a viagem para o próximo objeto astronômico e, no meio do caminho, enfrenta novas chuvas de meteoros para responder a perguntas e consolidar o conhecimento adquirido no corpo explorado anteriormente.
 
 ## 3.2. Personagens (sprints 2 e 3)
 
