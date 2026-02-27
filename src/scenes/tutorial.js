@@ -8,14 +8,14 @@ export default class Tutorial extends ChuvaMeteoros {
 
     create() {
         super.create(); 
-        this.modal = new Modal(this, 800, 450);
+        this.modal = new Modal(this, 650, 400);
 
-        // Garante que o container do modal esteja acima de tudo
+        // modal acima de todos os elementos
         if (this.modal.container) {
             this.modal.container.setDepth(100); 
         }
         
-        this.comecarChuva(); // Isso agora garante jogoAtivo=true e nave.setDepth(10)
+        this.comecarChuva(); 
 
         // timer de 30 segundos para mudar de tela
         this.time.delayedCall(30000, () => {
@@ -30,13 +30,13 @@ export default class Tutorial extends ChuvaMeteoros {
 
     aoColidir(nave, meteoro) {
         meteoro.destroy();
-        this.pararChuva(); // Para a geração de meteoros
+        this.pararChuva(); // geração de meteoros
         
         this.modal.setPergunta({
-            titulo: "Cuidado!",
-            descricao: "Desvie dos meteoros para chegarmos à Terra!",
-            alternativas: [], // Sem alternativas, apenas informativo
-            textoBotao: "Entendi!",
+            titulo: "CUIDADO!",
+            descricao: "DESVIE DOS METEOROS PARA CHEGARMOS À TERRA!",
+            alternativas: [], // Sem alternativas, apenas instrução
+            textoBotao: "ENTENDI!",
             acao: () => {
                 this.modal.hide();
                 this.comecarChuva(); // Retoma o jogo
