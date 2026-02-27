@@ -557,14 +557,36 @@ Também iniciamos a produção de efeitos sonoros ambientais, como o som do fogu
 
 ## 5.1. Casos de Teste (sprints 2 a 4)
 
-*Descreva nesta seção os casos de teste comuns que podem ser executados a qualquer momento para testar o funcionamento e integração das partes do jogo. Utilize tabelas para facilitar a organização.*
+Nesta seção, são apresentados os testes realizados até o presente momento, referentes ao desenvolvimento do jogo Astra. Essas verificações foram fundamentais para validar as funcionalidades implementadas, garantindo a continuidade do projeto e reduzindo a ocorrência de retrabalhos e incertezas futuras.
+<br><br>
+A Tabela 1 apresenta a pré-condição, que define o estado inicial ou cenário necessário para a execução do teste. A descrição detalha as ações ou o passo a passo a ser realizado pelo jogador. Além da pós-condição corresponder ao resultado esperado ou à resposta do sistema após a interação.
 
-*Exemplo de tabela*
-\# | pré-condição | descrição do teste | pós-condição 
---- | --- | --- | --- 
-1 | posicionar o jogo na tela de abertura | iniciar o jogo desde seu início | o jogo deve iniciar da fase 1
-2 | posicionar o personagem em local seguro de inimigos | aguardar o tempo passar até o final da contagem | o personagem deve perder uma vida e reiniciar a fase
-3 | ...
+<div align="center">
+ Tabela 1: Caso de Teste Astra<br><br>
+</div>
+
+| Tela | Pré-condição | Descrição do Teste | Pós-condição | Data | Responsável |
+|------|--------------|-------------------|--------------|------|-------------|
+| 1 | Jogador acessou a URL inicial do jogo. | Clicar no botão **"Vamos começar"**. | O jogo redireciona o jogador para a próxima tela **"Sistema Solar"**. | 26/02 | Julia Khristina |
+| 2 | O jogador está na tela **"Sistema Solar"**. | Passar o mouse sobre cada um dos planetas. | O planeta focado aumenta de tamanho proporcionalmente. | 26/02 | Julia Khristina |
+| 2 | O jogador está na tela **"Sistema Solar"**. | Clicar no planeta **Terra**. | O sistema redireciona para a tela **"Primeiro Tutorial"**. | 26/02 | Julia Khristina |
+| 3 | O jogador está na tela **"Primeiro Tutorial"**. | Clicar no botão **"Vamos começar"**. | O jogo redireciona o jogador para a próxima tela **"Tutorial"**. | 26/02 | Julia Khristina |
+| 4 | O jogador está na tela **"Tutorial"**. | Mover o cursor do mouse para diferentes direções na tela. | A nave segue a posição do cursor, alterando seu deslocamento conforme a direção desejada. | 26/02 | Julia Khristina |
+| 4 | O jogador está na tela **"Tutorial"** com a nave em movimento. | Direcionar a nave contra um meteoro. | O jogo pausa e exibe o modal de aviso **"Cuidado!"**. | 26/02 | Julia Khristina |
+| 4 | Modal de aviso aberto. | Clicar no botão **"Entendi"**. | O modal será fechado. | 26/02 | Julia Khristina |
+| 4 | O jogador está na tela **"Tutorial"**. | Após 30 segundos de jogo. | O jogo redireciona o jogador para a próxima tela **"chegada_terra"**. | 26/02 | Julia Khristina |
+| 5 | O jogador está na tela **"chegada_terra"**. | Espera-se a nave realizar a manobra de rotação e concluir a aterrissagem. | O jogo redireciona o jogador para a próxima tela **"Terra_Marte"**. | 26/02 | Julia Khristina |
+| 6 | O jogador está na tela **"Terra_Marte"**. | Mover o cursor do mouse para diferentes direções. | A nave segue a posição do cursor conforme a direção desejada. | 26/02 | Julia Khristina |
+| 6 | O jogador está na tela **"Terra_Marte"** com a nave em movimento. | Direcionar a nave contra um meteoro. | O jogo pausa e exibe o modal de pergunta. | 26/02 | Julia Khristina |
+| 6 | Modal de pergunta aberto. | Clicar na alternativa. | Aparecerá o botão de envio. | 26/02 | Julia Khristina |
+| 6 | Modal de pergunta aberto. | Clicar no botão de envio. | Exibição de feedback visual (verde para corretas, vermelho para incorretas). | 26/02 | Julia Khristina |
+| 6 | Modal de pergunta aberto. | Feedback da alternativa visível ao jogador. | O botão **"Enviar"** foi desativado/removido da tela. | 26/02 | Julia Khristina |
+| 6 | Modal de pergunta aberto. | Feedback da alternativa visível ao jogador. | Após 2 segundos, o modal será fechado, voltando a chuva de meteoros. | 26/02 | Julia Khristina |
+| 6 | O jogador está na tela **"Terra_Marte"**. | Todas as alternativas já foram respondidas. | O jogo redireciona o jogador para a próxima tela. | 26/02 | Julia Khristina |
+
+<div align="center">
+ <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
+</div>
 
 ## 5.2. Testes de jogabilidade (playtests) (sprint 5)
 
