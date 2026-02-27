@@ -59,9 +59,17 @@ Outro ponto de alerta são as opções que concorrem indiretamente com a Unifesp
 
 ### 1.1.2. Análise SWOT (sprint 2)
 
-<img src="../assets/Análise Swot.png">
 
-Figura 1: Análise SWOOT
+A análise SWOT foi aplicada ao projeto do jogo em parceria com a UNIFESP, considerando fatores internos e externos que podem impactar seu desenvolvimento. Ela permite avaliar o contexto estratégico em que o jogo está inserido.
+
+<div align="center">
+ <img src="../assets/Análise Swot.png" width="500" alt="Título"><br>
+ <sub>Figura 1: Análise Swot</sub><br><br>
+</div>
+
+
+O projeto do jogo possui pontos fortes, como credibilidade institucional e alinhamento com educação inclusiva. Porém, enfrenta desafio como dependência de tecnologia específica. Mesmo assim, o crescimento da tecnologia educacional cria um cenário favorável para sua continuidade e expansão.
+
 
 ### 1.1.3. Missão / Visão / Valores (sprint 2)
 
@@ -204,8 +212,6 @@ Na chegada à Terra, uma dinâmica começa dentro do planeta, onde o jogador pod
 
 Nosso jogo é ambientado no espaço sideral, um ambiente que não apresenta condições climáticas ou variações temporais como as observadas na Terra. Dessa forma, fatores como chuva, vento, temperatura ou ciclos de dia e noite não influenciam a dinâmica do jogo, não sendo elementos relevantes para a construção da gameplay.
 
-*Caso seja relevante, descreva como o tempo passa, se ele é um fator limitante ao jogo (ex. contagem de tempo para terminar uma fase)*
-
 ### 3.3.4. Concept Art (sprint 2)
 
 ### Mapa do jogo
@@ -288,9 +294,13 @@ Em sua primeira versão, esta concepção visual apresenta as perguntas abordada
 
 ## 3.5. Gameflow (Diagrama de cenas) (sprint 2)
 
+O diagrama de Gameflow apresenta como o jogo funciona desde o começo até as fases de desafio. Ele mostra a sequência das cenas, as decisões do jogador, as condições de avanço e as situações de erro. Além disso, representa as classes, atributos e métodos utilizados, evidenciando a estrutura técnica do projeto.
+
 <img src="../assets/gameflow.png">
 
 Figura 2: Gameflow
+
+O jogo está organizado de forma progressiva: o jogador inicia no Sistema Solar, passa pelo tutorial, enfrenta a chuva de meteoros e avança para novas fases. As condições de continuidade e erro estão sendo definidas. A organização em classes facilita melhorias e expansão nas próximas sprints.
 
 ## 3.6. Regras do jogo (sprint 3)
 
