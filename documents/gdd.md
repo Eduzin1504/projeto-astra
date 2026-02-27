@@ -156,7 +156,18 @@ Considerando as personagens do game, analise se estas estão alinhadas ao públi
 
 ### 3.3.1. Locações Principais e/ou Mapas (sprints 2 e 3)
 
-*Descreva o ambiente do jogo, em que locais ele ocorre. Ilustre com imagens. Se houverem mapas, posicione-os aqui, descrevendo as áreas em acordo com o enredo. Se houverem fases, descreva-as também em acordo com o enredo (pode ser um jogo de uma fase só). Utilize listas ou tabelas para organizar esta seção. Caso utilize material de terceiros em licença Creative Commons, não deixe de citar os autores/fontes.*
+### Tela Sistema Solar:  
+
+O jogo inicia com uma visão em 2D do sistema solar, especificamente o Sol, Mercúrio, Vênus e a Terra. A interface permite que o player selecione os planetas, de modo que, ao serem escolhidos, a câmera realiza um zoom, destacando-o visualmente em relação aos outros. Neste momento, diversas informações sobre o corpo destacado são expostas, como a distância até o Sol em unidades astronômicas (UA).
+
+### Tela Tutorial:
+
+Após o usuário selecionar a Terra, na tela anterior, inicia-se um tutorial no meio do trajeto Sol e  Terra, em que o player controla uma nave, com uma introdução à mecânica de chuva de asteróides. O desafio exige que o jogador desvie de detritos e, em caso de colisão entre  os dois objetos (nave e asteroide), o sistema libera perguntas sobre astronomia, que devem ser respondidas corretamente para desviar e continuar a navegação.
+
+### Centro de Comando de Astronomia Global:
+
+Na chegada à Terra, uma dinâmica começa dentro do planeta, onde o jogador pode aterrissar a sua nave e controlar um ser humano enquanto um astronauta começa a guiar e ensinar o jogador, dentro de um Centro de Comando de Astronomia Global. Assim, diversas atividades como uma construção da linha do tempo estelar, um simulador de telescópio e um mapa de escalas astronômicas, no qual diversos temas de astronomia são introduzidos e/ou reforçados.
+
 
 ### 3.3.2. Navegação pelo mundo (sprints 2 e 3)
 
