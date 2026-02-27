@@ -212,8 +212,6 @@ Na chegada à Terra, uma dinâmica começa dentro do planeta, onde o jogador pod
 
 Nosso jogo é ambientado no espaço sideral, um ambiente que não apresenta condições climáticas ou variações temporais como as observadas na Terra. Dessa forma, fatores como chuva, vento, temperatura ou ciclos de dia e noite não influenciam a dinâmica do jogo, não sendo elementos relevantes para a construção da gameplay.
 
-*Caso seja relevante, descreva como o tempo passa, se ele é um fator limitante ao jogo (ex. contagem de tempo para terminar uma fase)*
-
 ### 3.3.4. Concept Art (sprint 2)
 
 ### Mapa do jogo
