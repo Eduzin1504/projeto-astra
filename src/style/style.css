@@ -1,120 +1,91 @@
-/* Importa a fonte Poppins do Google Fonts */
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap');
 
-
-/* ================= VARIÁVEIS GLOBAIS ================= */
-/* :root permite criar variáveis reutilizáveis */
 :root{
-    --fundo: #0A0D30; /* Cor de fundo principal (azul escuro espacial) */
-    --botao: #EBD973; /* Cor padrão dos botões (amarelo) */
-    --modal: #FFFFFF; /* Cor de fundo do modal (branco) */
-    --texto: #172530;  /* Cor do texto */
-    --fonte-texto: 'Poppins', sans-serif; /* Fonte principal */
+    --fundo: #0A0D30;
+    --botao: #EBD973;
+    --modal: #FFFFFF;
+    --texto: #172530;
+    --fonte-texto: 'Poppins', sans-serif;
 }
 
-
-/* ================= BODY ================= */
 body {
-    background-color: var(--fundo); /* Aplica cor de fundo */
-    
-    display: flex; /* Ativa Flexbox */
-    justify-content: center; /* Centraliza horizontalmente */
-    align-items: center; /* Centraliza verticalmente */
-    
-    height: 100vh; /* Altura total da tela */
-    margin: 0; /* Remove margem padrão */
+    background-color: var(--fundo);
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    height: 100vh;
+    display: flex;
 }
 
+/*index e mini_tutorial*/
 
-/* ================= MODAL (INDEX E MINI_TUTORIAL) ================= */
 .modal {
-    display: flex; /* Ativa Flexbox */
-    flex-direction: column; /* Organiza itens em coluna */
-    
-    background-color: var(--modal); /* Fundo branco */
-    width: 40%; /* Largura relativa à tela */
-    height: 60%; /* Altura relativa à tela */
-    border-radius: 8%; /* Bordas arredondadas */
-    
-    position: absolute; /* Permite centralização manual */
+    display: flex;
+    flex-direction: column; 
+    background-color: var(--modal);
+    width: 40%;
+    height: 60%;
+    border-radius: 8%;
+    position: absolute;
     top: 50%;
     left: 50%;
-    transform: translate(-50%, -50%); /* Centraliza perfeitamente */
-    
-    align-items: center; /* Centraliza horizontalmente os itens internos */
-    justify-content: flex-start; /* Começa os itens do topo */
-    
-    padding: 40px 20px; /* Espaçamento interno */
-    text-align: center; /* Centraliza textos */
-    box-sizing: border-box; /* Inclui padding no tamanho total */
+    transform: translate(-50%, -50%);
+    align-items: center;      
+    justify-content: flex-start; 
+    padding: 40px 20px;       
+    text-align: center;     
+    box-sizing: border-box;
 }
 
-
-/* ================= TÍTULOS ================= */
-/* Aplica a mesma fonte para ambas as classes */
 .titulo, .titulo-m{   
     font-family: var(--fonte-texto);
 }
 
-/* Título principal */
 .titulo{
     font-size: 28px; 
 }
 
-/* Título menor */
 .titulo-m{
     font-size: 20px; 
 }
 
-
-/* ================= SUBTÍTULOS ================= */
-/* Estilo base para subtítulos */
 .subtitulo, .subtitulo-m{
     margin-bottom: 30px;
-    margin-top: -30px; /* Ajuste visual */
+    margin-top: -30px;
     font-family: var(--fonte-texto);
     text-align: center;
     margin-left: 30px;
     margin-right: 30px;
 }
 
-/* Subtítulo maior */
 .subtitulo{
     font-size: 28px;
     margin-bottom: 40px;
 }
 
-/* Subtítulo menor */
 .subtitulo-m{
     margin-top: 8px;
     font-size: 20px;
 }
 
-
-/* ================= BOTÃO ESTILIZADO COMO LINK ================= */
 .botao{
-    background-color: var(--botao); /* Fundo amarelo */
-    color: var(--texto); /* Cor do texto */
-    text-decoration: none; /* Remove sublinhado do link */
+    background-color: var(--botao); 
+    color: var(--texto); 
+    text-decoration: none;
     border: none;
-    
-    width: 50%; /* Largura relativa ao modal */
-    padding: 2%; /* Espaçamento interno */
-    
+    width: 50%;
+    padding: 2%;
     font-size: 20px;
     font-family: var(--fonte-texto);
-    border-radius: 10px; /* Bordas arredondadas */
-    
-    cursor: pointer; /* Mostra mãozinha */
-    
+    border-radius: 10px;
+    cursor: pointer;
     align-items: center;    
     text-align: center;     
     justify-content: center;
     justify-items: center;
 }
 
-
-/* ================= BOTÕES NORMAIS ================= */
 button{
     background-color: var(--botao); 
     color: var(--texto); 
