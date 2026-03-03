@@ -25,8 +25,6 @@ export default class Terra_Marte extends ChuvaMeteoros {
             this.modal.setDepth(100);
         }
 
-        // inicia a chuva de meteoros antes das perguntas
-        this.comecarChuva();
     }
 
     aoColidir(nave, meteoro) {

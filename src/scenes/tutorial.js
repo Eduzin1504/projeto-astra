@@ -15,8 +15,6 @@ export default class Tutorial extends ChuvaMeteoros {
             this.modal.container.setDepth(100); 
         }
         
-        this.comecarChuva(); 
-
         // timer de 30 segundos para mudar de tela
         this.time.delayedCall(30000, () => {
             this.irParaProximaTela();
