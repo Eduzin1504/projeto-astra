@@ -23,7 +23,7 @@ export default class Descida_Terra extends Phaser.Scene{
         });
         
         this.time.delayedCall(2500, () => {
-            this.scene.start('Terra_Marte'); 
+            this.scene.start('Aterrissagem_terra'); 
         });
     }
 
