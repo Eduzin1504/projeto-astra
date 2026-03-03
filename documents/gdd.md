@@ -50,7 +50,11 @@ A Universidade Federal de São Paulo (Unifesp) atua no setor de serviços, com f
 
 A análise das 5 Forças de Porter permite compreender o ambiente competitivo no qual a iniciativa de jogos acessíveis da Unifesp e do Inteli está inserida, identificando os desafios e as vantagens competitivas para a captação de recursos e adoção da tecnologia.
 
-<img src="../assets/5_Forças_de_Porter.png">
+<div align="center">
+ Figura 1: 5 Forças de Porter<br><br>
+ <img src="../assets/5_Forças_de_Porter.png" width="500" alt="Título"><br>
+ <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
+</div>
 
 Olhar para a Unifesp através das 5 Forças de Porter ajuda a entender exatamente onde a universidade manda bem e onde os desafios são maiores. De cara, a gente percebe que abrir uma nova universidade pública para competir com ela é quase impossível, exige aprovação do governo e rios de dinheiro em infraestrutura. Então, a concorrência direta no setor público não é a maior dor de cabeça. O problema mesmo vem do setor privado. Com cada vez mais empresas e instituições de ensino crescendo, a briga por parcerias de inovação tecnológica ficou pesada. Se a Unifesp não inovar rápido, acabará perdendo para seus concorrentes. Olhando para as compras da universidade, como equipamentos médicos, tecnologia e infraestrutura, a situação fica complexa. Por um lado, a Unifesp é um gigante, por exemplo, só o tamanho do Hospital São Paulo já garante um volume de compras absurdo. Mas, a universidade está presa nessa burocracia das licitações e depende de verbas do governo, que sempre demoram absurdamente, e isso reduz muito o poder de negociação da Unifesp com seus fornecedores.
 Se colocando no lugar de quem "usa" a universidade, os alunos e pacientes, a dinâmica é outra. Toda essa concorrência para alguém conseguir entrar pelo SiSU é massiva e a fila de espera do SUS é imensa. Na prática, essas pessoas não possuem muitas opções, o que resulta em baixo poder de barganha. Porém a pressão social que elas exercem cobrando excelência e inclusão é gigantesca.
@@ -62,14 +66,13 @@ Outro ponto de alerta são as opções que concorrem indiretamente com a Unifesp
 
 A análise SWOT foi aplicada ao projeto do jogo em parceria com a UNIFESP, considerando fatores internos e externos que podem impactar seu desenvolvimento. Ela permite avaliar o contexto estratégico em que o jogo está inserido.
 
-<div align="center">
+=======
+ Figura 2: Análise Swot<br><br>
  <img src="../assets/Análise Swot.png" width="500" alt="Título"><br>
- <sub>Figura 1: Análise Swot</sub><br><br>
+ <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
 
-
-Figura 1: Detalhe da cena da partida do herói para a missão, usando sua nave.
-
+>>>>>>> documents/gdd.md
 O projeto do jogo possui pontos fortes, como credibilidade institucional e alinhamento com educação inclusiva. Porém, enfrenta desafio como dependência de tecnologia específica. Mesmo assim, o crescimento da tecnologia educacional cria um cenário favorável para sua continuidade e expansão.
 
 
@@ -214,16 +217,15 @@ Na chegada à Terra, uma dinâmica começa dentro do planeta, onde o jogador pod
 
 Nosso jogo é ambientado no espaço sideral, um ambiente que não apresenta condições climáticas ou variações temporais como as observadas na Terra. Dessa forma, fatores como chuva, vento, temperatura ou ciclos de dia e noite não influenciam a dinâmica do jogo, não sendo elementos relevantes para a construção da gameplay.
 
-*Caso seja relevante, descreva como o tempo passa, se ele é um fator limitante ao jogo (ex. contagem de tempo para terminar uma fase)*
-
 ### 3.3.4. Concept Art (sprint 2)
 
 ### Mapa do jogo
 
-
-<p align="center">
-  <img src="../assets/mapa-astra.png" width="500" alt="Mapa do jogo">
-</p>
+<div align="center">
+ Figura 3: Concept Art<br><br>
+ <img src="../assets/mapa-astra.png" width="500" alt="Título"><br>
+ <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
+</div>
 
 Esta concepção visual representa o mapa do jogo, com o detalhe dos caminhos e os corpos celestes a serem explorados. O design reflete o objetivo principal do projeto: ser acessível para deficientes visuais, ao usufruir de poucas cores com alto contraste, baixa poluição visual e dinâmicas objetivas, interativas e educacionais.
 
@@ -231,10 +233,11 @@ Esta concepção visual representa o mapa do jogo, com o detalhe dos caminhos e 
 
 ### Tela inicial do jogo 
 
-
-<p align="center">
-  <img src="../assets/tela_mercurio_destacado.png" width="500" alt="Tela Mercúrio Destacado">
-</p>
+<div align="center">
+ Figura 4: Concept Art - Tela Inicial<br><br>
+ <img src="../assets/tela_mercurio_destacado.png" width="500" alt="Título"><br>
+ <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
+</div>
 
 Esta primeira concepção visual da interface inicial do jogo, com o destaque do planeta Mercúrio, representa o objetivo de buscar elementos simples, como a falta de estrelas e um destaque maior dos planetas em relação aos demais elementos. Assim, demonstra-se preocupação com a legibilidade e acessibilidade ao usuário final.
 
@@ -242,10 +245,11 @@ Esta primeira concepção visual da interface inicial do jogo, com o destaque do
 
 ### Tela Mini Tutorial
 
-
-<p align="center">
-  <img src="../assets/tela_mini_tutorial.png" width="500" alt="Mini tutorial">
-</p>
+<div align="center">
+ Figura 5: Concept Art - Tela Mini Tutorial<br><br>
+ <img src="../assets/tela_mini_tutorial.png" width="500" alt="Título"><br>
+ <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
+</div>
 
 Esta concepção visual apresenta o tutorial da mecânica de “Chuva de asteróides”. A arte mantém o padrão de alto contraste e minimalismo, de modo a evitar a poluição visual, para que o player foque somente nos elementos necessários e não se canse rapidamente.
 
@@ -253,10 +257,11 @@ Esta concepção visual apresenta o tutorial da mecânica de “Chuva de asteró
 
 ### Tela de Pergunta
 
-
-<p align="center">
-  <img src="../assets/tela_pergunta.png" width="500" alt="Tela de Pergunta">
-</p>
+<div align="center">
+ Figura 6: Concept Art - Tela de Pergunta<br><br>
+ <img src="../assets/tela_pergunta.png" width="500" alt="Título"><br>
+ <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
+</div>
 
 Em sua primeira versão, esta concepção visual apresenta as perguntas abordadas na dinâmica “Chuva de asteróides”. O design segue o princípio de baixo ruído visual e alta legibilidade, com pouco texto para que o usuário não se canse, garantindo que a obtenção de conhecimento seja interativa e objetiva.
 
@@ -298,9 +303,15 @@ Em sua primeira versão, esta concepção visual apresenta as perguntas abordada
 
 ## 3.5. Gameflow (Diagrama de cenas) (sprint 2)
 
-<img src="../assets/gameflow.png">
+O diagrama de Gameflow apresenta como o jogo funciona desde o começo até as fases de desafio. Ele mostra a sequência das cenas, as decisões do jogador, as condições de avanço e as situações de erro. Além disso, representa as classes, atributos e métodos utilizados, evidenciando a estrutura técnica do projeto.
 
-Figura 2: Gameflow
+<div align="center">
+ Figura 7: Gameflow<br><br>
+ <img src="../assets/gameflow.png" width="500" alt="Título"><br>
+ <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
+</div>
+
+O jogo está organizado de forma progressiva: o jogador inicia no Sistema Solar, passa pelo tutorial, enfrenta a chuva de meteoros e avança para novas fases. As condições de continuidade e erro estão sendo definidas. A organização em classes facilita melhorias e expansão nas próximas sprints.
 
 ## 3.6. Regras do jogo (sprint 3)
 
@@ -342,25 +353,23 @@ O cenário inicia-se ao redor dos planetas, em razão da escolha do tema do jogo
 
 Com base nas aulas ministradas e nas discussões realizadas com os professores, o jogo foi desenvolvido por meio de desenhos feitos à mão. A etapa mais desafiadora do processo consistiu na definição e aplicação das cores e dos contrastes.
 
-<p align="center">
-  <img src="../assets/tela_sistema_solar.png" width="500" alt="Sistema Solar">
-</p>
+<div align="center">
+ Figura 8: Tela inicial do jogo apresentando o Sistema Solar com modal de boas-vindas<br><br>
+ <img src="../assets/tela_sistema_solar.png" width="500" alt="Título"><br>
+ <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
+</div>
 
-<p align="center">
-    Figura 1: Tela inicial do jogo apresentando o Sistema Solar com modal de boas-vindas.
-</p>
 
 ### Movimentação
 
 O jogo inicia-se com a seleção da Terra pelo jogador. Após essa etapa, uma nova tela é apresentada, marcando o início da introdução às mecânicas de deslocamento. A partir desse momento, a aeronave passa a se movimentar pelo cenário de acordo com o direcionamento vertical — para cima e para baixo — realizado pelo jogador por meio do dispositivo Eye Tracker.
 
-<p align="center">
-  <img src="../assets/tela_mini_tutorial.png" width="500" alt="Mini tutorial">
-</p>
+<div align="center">
+ Figura 9: Mecânica de navegação com o foguete desviando de asteroides controlado por Eye Tracker.<br><br>
+ <img src="../assets/tela_mini_tutorial.png" width="500" alt="Título"><br>
+ <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
+</div>
 
-<p align="center">
-    Figura 2: Mecânica de navegação com o foguete desviando de asteroides controlado por Eye Tracker.
-</p>
 
 **Exemplo de código da implementação:**
 
@@ -448,35 +457,29 @@ A seguir, é apresentado o código principal:
 
 O jogo também contará com interação dinâmica com o cenário, reforçando a proposta divertida e acessível. Ao direcionar o olhar para um planeta específico (atualmente simulado pelo movimento do mouse), o sistema reconhecerá o ponto de foco e ativará uma resposta visual imediata. O planeta observado será expandido suavemente na tela, destacando-se dos demais elementos do cenário.
 
-<p align="center">
-  <img src="../assets/tela_mercurio_destacado.png" width="500" alt="Sistema Solar">
-</p>
-
-<p align="center">
-    Figura 3: Modal de boas-vindas com instrução: "Olhe para nosso planeta Terra e aprenda todas as maravilhas do Universo."
-</p>
+<div align="center">
+ Figura 10: Modal de boas-vindas com instrução: "Olhe para nosso planeta Terra e aprenda todas as maravilhas do Universo.<br><br>
+ <img src="../assets/tela_mercurio_destacado.png" width="500" alt="Título"><br>
+ <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
+</div>
 
 ### Design dos Minigames
 
 Dentre os minigames implementados utilizamos a mecânica da navegação, com o foguete sendo guiado pela movimentação do olho com o Eye Tracker entre os asteroides, e caso ocorra uma colisão, aparecerá um pop-up com um quiz baseado na experiência do jogador até agora.
 
-<p align="center">
-  <img src="../assets/tela_mini_tutorial.png" width="500" alt="Sistema Solar">
-</p>
+<div align="center">
+ Figura 11: Minigame de navegação entre asteroides.<br><br>
+ <img src="../assets/tela_mini_tutorial.png" width="500" alt="Título"><br>
+ <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
+</div>
 
-<p align="center">
-    Figura 4: Minigame de navegação entre asteroides.
-</p>
+A seguir, a Figura 12 ilustra a tela que apresentará a pergunta que deverá ser respondida com a seleção de uma das alternativas.
 
-A seguir, a Figura 5 ilustra a tela que apresentará a pergunta que deverá ser respondida com a seleção de uma das alternativas.
-
-<p align="center">
-  <img src="../assets/tela_pergunta.png" width="500" alt="Sistema Solar">
-</p>
-
-<p align="center">
-    Figura 5: Exemplo de quiz que aparece após colisão: "Você percorreu uma distância total de 19 trilhões de quilômetros desde a Terra, essa distância equivale a quantos anos-luz?" com opções de resposta.
-</p>
+<div align="center">
+ Figura 12: Exemplo de quiz que aparecerá após colisão.<br><br>
+ <img src="../assets/tela_pergunta.png" width="500" alt="Título"><br>
+ <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
+</div>
 
 ### Dificuldades e Próximos Passos
 
@@ -519,8 +522,9 @@ O uso de poucos elementos na tela reduz a poluição visual e facilita a identif
 O botão foi mantido em destaque no centro da tela, com tamanho ampliado e bordas arredondadas, facilitando sua visualização e identificação. Além disso, a organização centralizada dos elementos contribui para uma navegação mais intuitiva e confortável, especialmente para usuários que utilizam tecnologias assistivas.
 
 <div align="center">
+ Figura 13: Tela inicial<br><br>
  <img src="../assets/tela_inicial.png" width="500" alt="Título"><br>
- <sub>Figura 6: Tela inicial</sub><br><br>
+ <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
 
 #### Funcionamento dos botões da tela inicial 
@@ -540,23 +544,27 @@ No canto superior, foi inserido um balão de orientação com instruções inici
 A escolha pelo design minimalista garante melhor legibilidade, alto contraste e menor poluição visual, tornando o cenário mais acessível para pessoas com baixa visão e adequado para interação por eyetracker. O resultado é um ambiente educativo, organizado e visualmente equilibrado, alinhado à proposta pedagógica.
 
 <div align="center">
+ Figura 14: Tela inicial<br><br>
  <img src="../assets/tela_inicial.png" width="500" alt="Título"><br>
- <sub>Figura 7: Tela incial</sub><br><br>
+ <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
 
 <div align="center">
+Figura 15: Tela do sistema solar<br><br>
  <img src="../assets/tela_mercurio_destacado.png" width="500" alt="Título"><br>
- <sub>Figura 8: Tela do sistema solar</sub><br><br>
+ <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
 
 <div align="center">
+Figura 16: Tela dos Asteroides<br><br>
  <img src="../assets/tela_mini_tutorial.png" width="500" alt="Título"><br>
- <sub>Figura 9: Tela dos Asteroides</sub><br><br>
+ <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
 
 <div align="center">
+Figura 17: Tela de perguntas<br><br>
  <img src="../assets/tela_pergunta.png" width="500" alt="Título"><br>
- <sub>Figura 10: Tela de perguntas</sub><br><br>
+ <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
 
 #### Trilha Sonora
