@@ -312,7 +312,7 @@ O diagrama de Gameflow apresenta como o jogo funciona desde o começo até as fa
 
 O jogo está organizado de forma progressiva: o jogador inicia no Sistema Solar, passa pelo tutorial, enfrenta a chuva de meteoros e avança para novas fases. As condições de continuidade e erro estão sendo definidas. A organização em classes facilita melhorias e expansão nas próximas sprints.
 
-## 3.6. Regras do jogo (sprint 3)
+## 3.6. Regras do jogo
 
 #### Objetivo geral do jogo
 O jogador passará por desafios de conhecimento e de fórmulas básicas de física com o objetivo de explorar os planetas do nosso sistema solar. Em dado momento, ao fim do jogo, o jogador deverá responder às perguntas mais difíceis para ter vitória, realizando o impossível: sair de um buraco negro e retornar para casa.
