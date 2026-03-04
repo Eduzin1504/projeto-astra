@@ -66,13 +66,13 @@ Outro ponto de alerta são as opções que concorrem indiretamente com a Unifesp
 
 A análise SWOT foi aplicada ao projeto do jogo em parceria com a UNIFESP, considerando fatores internos e externos que podem impactar seu desenvolvimento. Ela permite avaliar o contexto estratégico em que o jogo está inserido.
 
-=======
+
+<div align="center">
  Figura 2: Análise Swot<br><br>
  <img src="../assets/Análise Swot.png" width="500" alt="Título"><br>
  <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
 
->>>>>>> documents/gdd.md
 O projeto do jogo possui pontos fortes, como credibilidade institucional e alinhamento com educação inclusiva. Porém, enfrenta desafio como dependência de tecnologia específica. Mesmo assim, o crescimento da tecnologia educacional cria um cenário favorável para sua continuidade e expansão.
 
 
