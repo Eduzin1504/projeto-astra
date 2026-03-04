@@ -31,7 +31,7 @@ export default class Chegada_terra extends Phaser.Scene {
             //unica parte que eu alterei para conectar com a tela das perguntas
             onComplete: () => {
                 // Chama a próxima cena após o giro
-                this.scene.start('Terra_Marte'); 
+                this.scene.start('Descida_Terra'); 
             }
         });
     }
