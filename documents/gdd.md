@@ -313,13 +313,23 @@ O diagrama de Gameflow apresenta como o jogo funciona desde o começo até as fa
 
 O jogo está organizado de forma progressiva: o jogador inicia no Sistema Solar, passa pelo tutorial, enfrenta a chuva de meteoros e avança para novas fases. As condições de continuidade e erro estão sendo definidas. A organização em classes facilita melhorias e expansão nas próximas sprints.
 
-## 3.6. Regras do jogo (sprint 3)
+## 3.6. Regras do jogo
 
-*Descreva aqui as regras do seu jogo: objetivos/desafios, meios para se conseguir alcançar*
+#### Objetivo geral do jogo
+O jogador passará por desafios de conhecimento e de fórmulas básicas de física com o objetivo de explorar os planetas do nosso sistema solar. Em dado momento, ao fim do jogo, o jogador deverá responder às perguntas mais difíceis para ter vitória, realizando o impossível: sair de um buraco negro e retornar para casa.
 
-*Ex. O jogador deve pilotar o carro e conseguir terminar a corrida dentro de um minuto sem bater em nenhum obstáculo.*
+#### Desenvolvimento
+No início do jogo, o jogador terá a opção de selecionar o primeiro planeta a explorar. Tendo selecionado o planeta, ele enfrentará uma chuva de meteoros onde deverá evitar colisões para não quebrar seu meio de transporte: sua nave.
+Chegando ao planeta selecionado, o usuário aprenderá sobre o planeta, obtendo informações para conseguir responder a perguntas sobre esse planeta no futuro. Ao sair do planeta, o “player” terá que enfrentar outra chuva, mas dessa vez sendo orientado a bater sua nave propositalmente contra os meteoros para ir para a tela de perguntas sobre aquele planeta e sobre fórmulas básicas de física.
+Ao descobrir sobre os planetas, o jogador, por conta da lei da gravidade, irá parar em um buraco negro, onde, ao responder às perguntas mais difíceis, ele conseguirá realizar o impossível: sair de um buraco negro e retornar para casa.
 
-*Ex. O jogador deve concluir a fase dentro do tempo, para obter uma estrela. Se além disso ele coletar todas as moedas, ganha mais uma estrela. E se além disso ele coletar os três medalhões espalhados, ganha mais uma estrela, totalizando três. Ao final do jogo, obtendo três estrelas em todas as fases, desbloqueia o mundo secreto.*  
+#### Minigames
+Apesar de o foco em acessibilidade ser o principal pilar do projeto, o jogo conta com minigames, como um quiz de perguntas e respostas, sendo este o principal minigame, onde o jogador, ao aprender sobre a matéria durante suas viagens interespaciais, deverá responder a perguntas do planeta selecionado e, talvez, perguntas de cálculo.
+Além do quiz, existirão algumas cenas de chuva de meteoros onde o player deverá evitar colisão e, em outros casos, colidir sua nave contra os meteoros.
+Por fim, mas não menos importante, existirá um jogo de cartas quando o jogador visitar o planeta Terra, no qual o player deverá colocá-las na sequência correta.
+
+#### Proibições
+O jogador deverá passar por fases desafiadoras, como as de não bater sua nave nos meteoros, para conseguir obter conhecimento prévio para responder às perguntas que terá a seguir. Além disso, o jogador deverá ser cuidadoso com suas “vidas” e não perdê-las ao colidir com meteoros que não deveria. Caso o jogador zere suas “vidas”, ele terá que reiniciar o jogo.
 
 ## 3.7. Mecânicas do jogo (sprint 3)
 
