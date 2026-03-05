@@ -1,8 +1,14 @@
+import Modal from '../components/modal.js';
+
+
 export class Planeta {
     constructor(scene, x, y, key, escalaBase = 0.2) {
+
         this.planeta = scene.add.image(x, y, key)
             .setInteractive({ useHandCursor: true })
-            .setScale(escalaBase);  
+            .setScale(escalaBase)
+            .setDepth(1);
+
 
         this.planeta.on('pointerover', () => {
             scene.tweens.add({
@@ -21,7 +27,7 @@ export class Planeta {
                 scaleY: escalaBase,
                 duration: 300,
                 ease: 'Sine.easeInOut'
-            });
+            }); 
         });
     }
 }

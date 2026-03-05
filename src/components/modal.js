@@ -1,7 +1,7 @@
 // criar modal reutilizável
 export default class Modal {
     // recebe a scene do Phaser, dimensões, cor de fundo e raio dos cantos
-    constructor(scene, width, height, color = 0xffffff, radius = 32) {
+    constructor(scene, width, height, posx, posy, color = 0xffffff, radius = 32) {
         this.scene = scene;
         this.width = width;
         this.height = height;
@@ -19,9 +19,20 @@ export default class Modal {
         this.alternativaSelecionada = null;
 
         // centraliza o modal na tela
-        const x = scene.scale.width / 2;
-        const y = scene.scale.height / 2;
-
+        var x;
+        var y;
+        if(posx == 2){
+            x = scene.scale.width / 2;
+        }
+        else{
+            x = posx;
+        }
+        if(posy == 2){
+            y = scene.scale.height / 2;
+        }
+        else{
+            y = posy;
+        }
         // agrupa os elementos no modal
         this.container = scene.add.container(x, y);
 
@@ -278,6 +289,18 @@ export default class Modal {
     // exibe o modal
     show() { 
         this.container.setVisible(true); 
+    }
+    
+    // exibe com animação
+    show_slow() { 
+        this.scene.tweens.add({
+            targets: this.container,
+            alpha: { from: 0, to: 1 },
+            duration: 400,
+            ease: 'Sine.easeInOut',
+            onStart: () => this.container.setVisible(true)
+        });
+        
     }
 
     // esconde o modal

@@ -19,7 +19,7 @@ export default class Chegada_terra extends Phaser.Scene {
             x: 560,
             y: 460,
             duration: 2000,
-            ease: 'Sine.easeInOut'
+            ease: 'Sine.easeInOut',
         });
 
         this.tweens.add({
