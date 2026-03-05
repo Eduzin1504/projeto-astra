@@ -6,7 +6,7 @@ export default class Meteoro {
 
     lancar() {
         var yAleatorio = Phaser.Math.Between(50, 550);
-        var meteoro = this.grupo.create(1100, yAleatorio, 'meteoro');
+        var meteoro = this.grupo.create(outerWidth, yAleatorio, 'meteoro');
         meteoro.setScale(0.2);
 
         // Define a profundidade para ficar atrás da nave (10) e do modal (100)

@@ -26,5 +26,4 @@ export default class Descida_Terra extends Phaser.Scene{
             this.scene.start('Aterrissagem_terra'); 
         });
     }
-
 }
