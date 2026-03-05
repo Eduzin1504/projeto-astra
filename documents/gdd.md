@@ -218,6 +218,16 @@ Nosso jogo é ambientado no espaço sideral, um ambiente que não apresenta cond
 
 ### 3.3.4. Concept Art (sprint 2)
 
+### Personagens do jogo
+
+<div align="center">
+ Figura 3: Concept Art<br><br>
+ <img src="../assets/concept.png" width="500" alt="Título"><br>
+ <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
+</div>
+
+Essas imagens representam os primeiros traços na criação de personagens do nosso jogo. Na imagem da esquerda, há a representação do astronauta que pilotará a nave , sendo possível vê-lo em algumas fases do jogo e tendo sido pensado do zero por integrantes do grupo. Já na da direita, vemos a personagem Dorothy, inspirada na personagem de mesmo nome no filme "Estrelas Além do Tempo", e ela será a cientista que será encontrada na fase da Terra
+
 ### Mapa do jogo
 
 <div align="center">
