@@ -13,7 +13,7 @@ export default class PrimeiroTutorial extends Phaser.Scene
         this.instrucaoTutorial = instrucaoTutorial;
         this.indicePergunta = 0;
 
-        this.modal = new Modal(this, 650, 400);
+        this.modal = new Modal(this, 650, 400, 2, 2);
 
         this.mostrarInstrucao();
     }
