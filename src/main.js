@@ -6,6 +6,7 @@ import Chegada_terra from './scenes/chegada_terra.js';
 import Sistema_Solar from './scenes/sistema_solar.js';
 import Descida_Terra from './scenes/descida_terra.js';
 import Aterrissagem_terra from './scenes/aterrissagem_terra.js';
+import Lousa from './scenes/lousa.js';
 
 const config = {
     type: Phaser.AUTO, 
@@ -26,7 +27,7 @@ const config = {
         mode: Phaser.Scale.FIT, // ajusta o jogo para caber na tela
         autoCenter: Phaser.Scale.CENTER_BOTH // centraliza vertical e horizontalmente
     },
-    scene: [BemVindo, Chegada_terra, Descida_Terra, Sistema_Solar, PrimeiroTutorial, Tutorial, Aterrissagem_terra, Terra_Marte ]
+    scene: [BemVindo, Chegada_terra, Descida_Terra, Sistema_Solar, PrimeiroTutorial, Tutorial, Aterrissagem_terra, Lousa, Terra_Marte ]
 };
 
 new Phaser.Game(config);
