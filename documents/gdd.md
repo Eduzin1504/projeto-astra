@@ -221,7 +221,15 @@ Nosso jogo é ambientado no espaço sideral, um ambiente que não apresenta cond
 ### Personagens do jogo
 
 <div align="center">
- Figura 3: Concept Art<br><br>
+ Figura 3: Concept Art Foguete<br><br>
+ <img src="../assets/cf.jpeg" width="500" alt="Título"><br>
+ <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
+</div>
+
+Essa imagem representa uma concept art da primeira spritesheet do nosso jogo, a animação do foguete descendo. É possível notar isso pela quantidade de fogo que vai diminuindo da primeira imagem para a última
+
+<div align="center">
+ Figura 4: Concept Art Personagens<br><br>
  <img src="../assets/concept.png" width="500" alt="Título"><br>
  <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
@@ -231,7 +239,7 @@ Essas imagens representam os primeiros traços na criação de personagens do no
 ### Mapa do jogo
 
 <div align="center">
- Figura 3: Concept Art<br><br>
+ Figura 5: Concept Art<br><br>
  <img src="../assets/mapa-astra.png" width="500" alt="Título"><br>
  <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
@@ -243,7 +251,7 @@ Esta concepção visual representa o mapa do jogo, com o detalhe dos caminhos e 
 ### Tela inicial do jogo 
 
 <div align="center">
- Figura 4: Concept Art - Tela Inicial<br><br>
+ Figura 6: Concept Art - Tela Inicial<br><br>
  <img src="../assets/tela_mercurio_destacado.png" width="500" alt="Título"><br>
  <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
@@ -255,7 +263,7 @@ Esta primeira concepção visual da interface inicial do jogo, com o destaque do
 ### Tela Mini Tutorial
 
 <div align="center">
- Figura 5: Concept Art - Tela Mini Tutorial<br><br>
+ Figura 7: Concept Art - Tela Mini Tutorial<br><br>
  <img src="../assets/tela_mini_tutorial.png" width="500" alt="Título"><br>
  <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
@@ -267,7 +275,7 @@ Esta concepção visual apresenta o tutorial da mecânica de “Chuva de asteró
 ### Tela de Pergunta
 
 <div align="center">
- Figura 6: Concept Art - Tela de Pergunta<br><br>
+ Figura 8: Concept Art - Tela de Pergunta<br><br>
  <img src="../assets/tela_pergunta.png" width="500" alt="Título"><br>
  <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
