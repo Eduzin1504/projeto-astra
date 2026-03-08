@@ -333,12 +333,37 @@ O jogador deverá passar por fases desafiadoras, como as de não bater sua nave 
 
 ## 3.7. Mecânicas do jogo (sprint 3)
 
-*Descreva aqui as formas de controle e interação que o jogador tem sobre o jogo: quais os comandos disponíveis, quais combinações de comandos, e quais as ações consequentes desses comandos. Utilize listas ou tabelas para organizar esta seção.*
+## Controles e Ações
 
-*Ex. Em um jogo de plataforma 2D para desktop, o jogador pode usar as teclas WASD para mecânicas de andar, mirar para cima, agachar, e as teclas JKL para atacar, correr, arremesar etc.*
+| Comando | Ação | Descrição |
+|---|---|---|
+| Olhar para a esquerda da tela | Movimentação | Quando o jogador direciona o olhar para a esquerda, o personagem começa a se mover para esse lado. |
+| Olhar para a direita da tela | Movimentação | Ao olhar para a direita, o personagem anda para a direita. |
+| Olhar para cima | Pulo | O personagem pula quando o jogador olha para a parte superior da tela. |
+| Manter o olhar fixo em uma direção | Movimento contínuo | Enquanto o jogador mantém o olhar na mesma direção, o personagem continua se movendo. |
+| Olhar fixo em botão da tela | Seleção | Para iniciar, continuar ou reiniciar o jogo, o jogador precisa manter o olhar sobre o botão por alguns segundos. |
+| Olhar fixo em alternativa do quiz | Escolha de resposta | A alternativa é selecionada quando o jogador mantém o olhar sobre ela até a confirmação. |
 
-*Ex. Em um jogo de puzzle para celular, o jogador pode tocar e arrastar sobre uma peça para movê-la sobre o tabuleiro, ou fazer um toque simples para rotacioná-la*
+---
 
+## Combinações de Comandos
+
+| Combinação | Ação | Descrição |
+|---|---|---|
+| Olhar para a direita ou a esquerda + olhar para cima | Movimento com pulo | O jogador pode pular enquanto está se movendo, o que ajuda a passar por obstáculos ou alcançar plataformas mais altas. |
+| Trocar rapidamente o olhar de um lado para o outro | Mudança de direção | O personagem muda de direção de forma rápida para desviar de obstáculos. |
+
+---
+
+## Ações Consequentes
+
+| Ação | Resultado | Descrição |
+|---|---|---|
+| Movimentação lateral | Deslocamento pela fase | O personagem percorre o cenário e interage com os elementos do ambiente. |
+| Pulo | Superar obstáculos | Permite evitar colisões ou alcançar áreas mais altas. |
+| Escolha correta no quiz | Continuação do jogo | O jogador avança normalmente na fase. |
+| Escolha incorreta ou colisão | Perda de vida | O jogador precisa continuar com mais atenção. |
+| Perder todas as vidas | Game Over | O jogo exibe a tela final, dando a opção de reiniciar. |
 ## 3.8. Implementação Matemática de Animação/Movimento (sprint 4)
 
 *Descreva aqui a função que implementa a movimentação/animação de personagens ou elementos gráficos no seu jogo. Sua função deve se basear em alguma formulação matemática (e.g. fórmula de aceleração). A explicação do funcionamento desta função deve conter notação matemática formal de fórmulas/equações. Se necessário, crie subseções para sua descrição.*
