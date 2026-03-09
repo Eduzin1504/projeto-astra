@@ -23,7 +23,7 @@ export default class Chegada_terra extends Phaser.Scene {
         });
 
         this.tweens.add({
-            targets: this.nave,
+            targets: this.nave, 
             angle : 260,
             duration: 1000,
             delay: 1000,
