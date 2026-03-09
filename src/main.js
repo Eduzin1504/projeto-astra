@@ -10,6 +10,7 @@ import Lousa from './scenes/lousa.js';
 import Descida_Terra from './scenes/descida_terra.js'
 import Cena_zoom from './scenes/cena_telescopio.js';
 import Cena_linha_tempo from './scenes/cena_linha_tempo.js';
+import GuiaAstronauta from './scenes/GuiaAstronauta.js';
 
 const config = {
     type: Phaser.AUTO, 
