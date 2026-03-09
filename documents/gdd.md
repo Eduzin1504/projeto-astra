@@ -48,7 +48,7 @@ A Universidade Federal de São Paulo (Unifesp) atua no setor de serviços, com f
 
 #### 1.1.1.1. Cinco Forças de Porter
 
-5 Forças de Porter é o nome dado ao modelo analítico criado por Michael Porter que permite avaliar a competitividade de uma empresa no mercado ou na indústria em que está inserida. Abaixo é possível observar a análise do nosso projeto por meio desse Framework: [¹](#7-referências-sprint-5)
+5 Forças de Porter é o nome dado ao modelo analítico criado por Michael Porter que permite avaliar a competitividade de uma empresa no mercado ou na indústria em que está inserida. Abaixo é possível observar a análise do nosso projeto por meio desse Framework[¹](#7-referências-sprint-5):
 
 <div align="center">
  Figura 1: 5 Forças de Porter<br><br>
