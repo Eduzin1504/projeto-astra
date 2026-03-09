@@ -20,18 +20,19 @@ export default class Aterrissagem_terra extends Phaser.Scene {
         this.nave.angle = -38;
 
             this.tweens.add({
-            targets: this.nave,
-            y: 510,
-            duration: 2000,
+                targets: this.nave,
+                y: 510,
+                duration: 2000,
 
-            ease:'Quint.easeOut'
+                ease:'Quint.easeOut',
+                onComplete: () => {
+                    // Chama a próxima cena após o giro
+                    this.scene.start('Cena_linha_tempo'); 
+                }
+
         });
         
 }
-    update() {
-
-    }
-
 
 }
 
