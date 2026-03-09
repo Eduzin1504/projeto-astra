@@ -46,9 +46,9 @@
 ### 1.1.1. Contexto da indústria (sprint 2)
 A Universidade Federal de São Paulo (Unifesp) atua no setor de serviços, com foco em educação superior pública e saúde. Seu impacto é nacional e possui projeção internacional em pesquisa, a instituição executa atividades baseadas no tripé de ensino, pesquisa científica e assistência médica à sociedade. Inserida em um contexto de crescente demanda por inovação e inclusão, a Unifesp investe em pesquisa aplicada e no desenvolvimento de soluções que integrem educação, saúde e tecnologia para gerar impacto social. Para isso, a instituição se uniu com o Inteli (Instituto de tecnologia e liderança) para o desenvolvimento de jogos educacionais acessíveis para Crianças com Deficiência, Integrados com Eyetracker, que os próprios alunos do Inteli desenvolveram, criando um jogo interativo e inclusivo para crianças com baixa visão. No atual cenário competitivo por recursos e parcerias, essa iniciativa atua como um diferencial estratégico: ela posiciona a Unifesp na vanguarda da tecnologia assistiva e prova sua capacidade de transformar o conhecimento acadêmico em produtos reais e escaláveis, atraindo fundos de inovação e reforçando sua autoridade como polo de transformação tecnológica e social.
 
-#### 1.1.1.1. Modelo de 5 Forças de Porter (sprint 2)
+#### 1.1.1.1. Cinco Forças de Porter
 
-A análise das 5 Forças de Porter permite compreender o ambiente competitivo no qual a iniciativa de jogos acessíveis da Unifesp e do Inteli está inserida, identificando os desafios e as vantagens competitivas para a captação de recursos e adoção da tecnologia.
+5 Forças de Porter é o nome dado ao modelo analítico criado por Michael Porter que permite avaliar a competitividade de uma empresa no mercado ou na indústria em que está inserida. Abaixo é possível observar a análise do nosso projeto por meio desse Framework: [¹](#7-referências-sprint-5)
 
 <div align="center">
  Figura 1: 5 Forças de Porter<br><br>
@@ -56,9 +56,11 @@ A análise das 5 Forças de Porter permite compreender o ambiente competitivo no
  <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
 
-Olhar para a Unifesp através das 5 Forças de Porter ajuda a entender exatamente onde a universidade manda bem e onde os desafios são maiores. De cara, a gente percebe que abrir uma nova universidade pública para competir com ela é quase impossível, exige aprovação do governo e rios de dinheiro em infraestrutura. Então, a concorrência direta no setor público não é a maior dor de cabeça. O problema mesmo vem do setor privado. Com cada vez mais empresas e instituições de ensino crescendo, a briga por parcerias de inovação tecnológica ficou pesada. Se a Unifesp não inovar rápido, acabará perdendo para seus concorrentes. Olhando para as compras da universidade, como equipamentos médicos, tecnologia e infraestrutura, a situação fica complexa. Por um lado, a Unifesp é um gigante, por exemplo, só o tamanho do Hospital São Paulo já garante um volume de compras absurdo. Mas, a universidade está presa nessa burocracia das licitações e depende de verbas do governo, que sempre demoram absurdamente, e isso reduz muito o poder de negociação da Unifesp com seus fornecedores.
-Se colocando no lugar de quem "usa" a universidade, os alunos e pacientes, a dinâmica é outra. Toda essa concorrência para alguém conseguir entrar pelo SiSU é massiva e a fila de espera do SUS é imensa. Na prática, essas pessoas não possuem muitas opções, o que resulta em baixo poder de barganha. Porém a pressão social que elas exercem cobrando excelência e inclusão é gigantesca.
-Outro ponto de alerta são as opções que concorrem indiretamente com a Unifesp. Hoje, um aluno brilhante ou um bom pesquisador pode preferir o dinamismo das faculdades privadas, cursos focados em tecnologia, certificações online de peso ou até mesmo ir estudar fora do país. Para não perder esses talentos, a universidade precisa provar constantemente que sua excelência acadêmica faz a diferença. E a disputa no andar de cima é acirrada. A Unifesp briga todos os dias com gigantes como USP, Unicamp e grandes hospitais privados pelos melhores pesquisadores, por dinheiro de fomento e por parcerias com empresas. Com a tecnologia mudando a medicina e a educação tão rápido, quem ficar parado vai ficar para trás. Apesar de todos esses desafios, o nome "Unifesp" ainda carrega um peso enorme. Essa autoridade científica abre portas importantes na hora de captar recursos e fechar colaborações de peso. O grande segredo para driblar a falta de dinheiro e manter essa vantagem é apostar na prática em inovação com propósito. Criar ecossistemas de pesquisa aplicada que gerem impacto social real como a união com o Inteli para desenvolver jogos educacionais com eyetracking para crianças com baixa visão é o tipo de movimento estratégico essencial. São essas parcerias no desenvolvimento de tecnologias assistivas, somadas a uma gestão digital mais ágil, que vão garantir o futuro e a relevância da instituição.
+Assim, a análise das 5 Forças de Porter em nosso projeto evidencia nosso diferencial na criação de um jogo educacional no cenário brasileiro atual.
+
+Passando pelos pontos em sequência — Ameaça de Entrada de Novos Concorrentes, Rivalidade entre Concorrentes Existentes, Poder de Negociação dos Fornecedores e Ameaça de Produtos ou Serviços Substitutos — podemos destacar a baixa facilidade de entrada de novos agentes. Isso ocorre porque, embora possam possuir a tecnologia necessária para desenvolver um jogo, dificilmente terão a validação técnico-científica de uma instituição renomada como a Unifesp.
+
+Somado às ameaças e à rivalidade existentes, a incapacidade do mercado atual de competir diretamente com o pilar de acessibilidade da Astra demonstra grande parte da força interna do projeto. Além disso, a infeliz escassez de jogos educacionais acessíveis e não infantis voltados para jovens do Ensino Médio torna o nosso jogo um projeto não apenas ambicioso, mas também com potencial para transformar a forma como nosso público-alvo estuda e revisa Física.
 
 
 ### 1.1.2. Análise SWOT (sprint 2)
@@ -653,6 +655,8 @@ O que poderia melhorar no jogo? | A responsividade do personagem aos controles, 
 # <a name="c7"></a>7. Referências (sprint 5)
 
 _Incluir as principais referências de seu projeto, para que seu parceiro possa consultar caso ele se interessar em aprofundar. Um exemplo de referência de livro e de site:_<br>
+
+1.1.1.1: 5 Forças de Porter: https://www.santander.pt/salto/5-forcas-de-porter
 
 SINESP. Brasil e regiões 2024 – População negra. Brasília: SINESP, 2024.
 Disponível em: https://sinesp.org.br/images/2024/novembro/Brasil_e_regi%C3%B5es_2024_-_Popula%C3%A7%C3%A3o_negra1.pdf.
