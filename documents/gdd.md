@@ -52,7 +52,7 @@ A Universidade Federal de São Paulo (Unifesp) atua no setor de serviços, com f
 
 <div align="center">
 5 Forças de Porter<br><br>
- <img src="../assets/5_Forças_de_Porter.png" width="150%" alt="Título"><br>
+ <img src="../assets/5_Forças_de_Porter.png" width="175%" alt="Título"><br>
  <sub>(Material produzido pelos autores - 2026)</sub><br><br>
 </div>
 
