@@ -56,8 +56,8 @@ A Universidade Federal de São Paulo (Unifesp) atua no setor de serviços, com f
  <sub>(Material produzido pelos autores - 2026)</sub><br><br>
 </div>
 
-Passando pelos pontos em sequência — Ameaça de Entrada de Novos Concorrentes, Rivalidade entre Concorrentes Existentes, Poder de Negociação dos Fornecedores e Ameaça de Produtos ou Serviços Substitutos — podemos destacar a baixa facilidade de entrada de novos agentes. Isso ocorre porque, embora possam possuir a tecnologia necessária para desenvolver um jogo, dificilmente terão a validação técnico-científica de uma instituição renomada como a Unifesp.
 Somado às ameaças e à rivalidade existentes, a incapacidade do mercado atual de competir diretamente com o pilar de acessibilidade da Astra demonstra grande parte da força interna do projeto. Além disso, a infeliz escassez de jogos educacionais acessíveis e não infantis voltados para jovens do Ensino Médio torna o nosso jogo um projeto não apenas ambicioso, mas também com potencial para transformar a forma como nosso público-alvo estuda e revisa Física.
+Passando pelos pontos sequenciais — Ameaça de Entrada de Novos Concorrentes, Rivalidade entre Concorrentes Existentes, Poder de Negociação dos Fornecedores e Ameaça de Produtos ou Serviços Substitutos — podemos destacar a baixa facilidade de entrada de novos agentes. Isso ocorre porque, embora possam possuir a tecnologia necessária para desenvolver um jogo, dificilmente terão a validação técnico-científica de uma instituição renomada como a Unifesp.
 Assim, a análise das 5 Forças de Porter em nosso projeto evidencia nosso diferencial na criação de um jogo educacional no cenário brasileiro atual.
 
 
