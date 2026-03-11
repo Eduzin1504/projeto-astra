@@ -19,11 +19,11 @@ export default class Chegada_terra extends Phaser.Scene {
             x: 560,
             y: 460,
             duration: 2000,
-            ease: 'Sine.easeInOut'
+            ease: 'Sine.easeInOut',
         });
 
         this.tweens.add({
-            targets: this.nave,
+            targets: this.nave, 
             angle : 260,
             duration: 1000,
             delay: 1000,
@@ -31,7 +31,7 @@ export default class Chegada_terra extends Phaser.Scene {
             //unica parte que eu alterei para conectar com a tela das perguntas
             onComplete: () => {
                 // Chama a próxima cena após o giro
-                this.scene.start('Terra_Marte'); 
+                this.scene.start('Descida_Terra'); 
             }
         });
     }
