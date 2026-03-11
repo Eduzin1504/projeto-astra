@@ -52,7 +52,7 @@ O modelo das 5 Forças de Porter, desenvolvido pelo professor Michael Porter[¹]
 
 <div align="center">
 Figura 1: 5 Forças de Porter<br><br>
- <img src="../assets/5ForçasDePorter.png" width="80%" alt="Título"><br>
+ <img src="../assets/5ForçasDePorter.png" width="60%" alt="Título"><br>
  <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br></div>
 
 Dentre os pontos destacados na imagem, são revelados os pontos a seguir:
