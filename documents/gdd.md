@@ -52,7 +52,7 @@ O modelo das 5 Forças de Porter, desenvolvido pelo professor Michael Porter[¹]
 
 <div align="center">
 Figura 1: 5 Forças de Porter<br><br>
- <img src="../assets/5ForçasDePorter.png" width="175%" alt="Título"><br>
+ <img src="../assets/5ForçasDePorter.png" width="100%" alt="Título"><br>
  <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br></div>
 
 Dentre os pontos destacados na imagem, são revelados os pontos a seguir:
@@ -77,7 +77,6 @@ Dentre os pontos destacados na imagem, são revelados os pontos a seguir:
  - Hoje, graças a falta de oferta combinada com a urgência e necessidade do produto, entendemos que o nosso público alvo oferece baixo risco de causar pressão sobre o preço ou demanda dos nossos serviços, apenas devemos garantir a acessibilidade e qualidade.
 
 A aplicação das 5 Forças de Porter ao nosso projeto revela um cenário estratégico favorável, consolidado pela solidez da parceria entre a Unifesp e o Inteli. A análise demonstra que a barreira de entrada, fundamentada na validação técnico-científica e no acesso qualificado aos usuários, é um ativo estratégico que nos blinda frente a competidores que possuem apenas a capacidade tecnológica, mas carecem de autoridade clínica e pedagógica.
-
 Embora o poder de negociação dos fornecedores de hardware represente um desafio logístico e financeiro, a escassez de soluções acessíveis e focadas no Ensino Médio coloca o projeto em uma posição de destaque singular. Em última análise, ao contornar as limitações do mercado atual e oferecer uma experiência que une gamificação, acessibilidade e embasamento científico, o projeto não apenas se torna viável, mas projeta-se como uma iniciativa disruptiva com alto potencial de escala e impacto real na educação e na vida de jovens com baixa visão.
 
 
