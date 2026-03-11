@@ -48,17 +48,37 @@ A Universidade Federal de São Paulo (Unifesp) atua no setor de serviços, com f
 
 #### 1.1.1.1. Cinco Forças de Porter
 
-5 Forças de Porter é o nome dado ao modelo analítico criado por Michael Porter[¹](#7-referências-sprint-5) que permite avaliar a competitividade de uma empresa no mercado ou na indústria em que está inserida. Dentre distinções dadas por outros modelos sem ser o de Porter, as Ameaças, os Poderes e a Rivalidade analisadas por ele em seu *framework* se tornam índices essenciais para analisar a posição de uma empresa frente ao seu mercado. Abaixo é possível observar a análise do nosso projeto por meio desse modelo:
+O modelo das 5 Forças de Porter, desenvolvido pelo professor Michael Porter[¹](#7-referências-sprint-5), consolidou-se como uma ferramenta estratégica para o diagnóstico do ambiente competitivo e a formulação de estratégias para esse setor. Ao analisar as forças que moldam a estrutura de uma indústria — Rivalidade entre Concorrentes, Poder de Negociação de Fornecedores e Clientes, Ameaça de Novos Entrantes e Substitutos —, conseguimos mapear não apenas as pressões externas, mas também os diferenciais competitivos que sustentam o valor da nossa solução. A seguir, apresentamos a aplicação desse framework ao nosso projeto, evidenciando como a integração entre a gamificação e tecnologia viabiliza a inserção e sustentabilidade do nosso projeto no mercado.
 
 <div align="center">
-5 Forças de Porter<br><br>
- <img src="../assets/5_Forças_de_Porter.png" width="175%" alt="Título"><br>
- <sub>(Material produzido pelos autores - 2026)</sub><br><br>
-</div>
+Figura 1: 5 Forças de Porter<br><br>
+ <img src="../assets/5ForçasDePorter.png" width="175%" alt="Título"><br>
+ <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br></div>
 
-Somado às ameaças e à rivalidade existentes, a incapacidade do mercado atual de competir diretamente com o pilar de acessibilidade da Astra demonstra grande parte da força interna do projeto. Além disso, a infeliz escassez de jogos educacionais acessíveis e não infantis voltados para jovens do Ensino Médio torna o nosso jogo um projeto não apenas ambicioso, mas também com potencial para transformar a forma como nosso público-alvo estuda e revisa Física.
-Passando pelos pontos sequenciais — Ameaça de Entrada de Novos Concorrentes, Rivalidade entre Concorrentes Existentes, Poder de Negociação dos Fornecedores e Ameaça de Produtos ou Serviços Substitutos — podemos destacar a baixa facilidade de entrada de novos agentes. Isso ocorre porque, embora possam possuir a tecnologia necessária para desenvolver um jogo, dificilmente terão a validação técnico-científica de uma instituição renomada como a Unifesp.
-Assim, a análise das 5 Forças de Porter em nosso projeto evidencia nosso diferencial na criação de um jogo educacional no cenário brasileiro atual.
+Dentre os pontos destacados na imagem, são revelados os pontos a seguir:
+
+**Rivalidade entre os Concorrentes:**
+ - O ecossistema de inovação que une saúde e educação tem crescido consideravelmente. A Unifesp compete por destaque e fundos de inovação com outras grandes universidades públicas e privadas (como USP e Unicamp), além de EdTechs e HealthTechs focadas em acessibilidade;
+ - A parceria com o Inteli cria uma vantagem competitiva ágil, unindo a validação clínica, pedagógica e a autoridade científica da Unifesp com a capacidade de execução tecnológica rápida do Inteli.
+
+**Ameaça de Produtos ou Serviços Substitutos:**
+ - Os substitutos incluem o ensino tradicional sem acessibilidade ou ensino adaptado com falta de elementos de entretenimento, além das outras possibilidades de tecnologias que não são focadas para o ensino médio;
+ - Diferencial: O jogo integrado ao eyetracker atua de forma inovadora ao gamificar a terapia e a aprendizagem. Ele substitui métodos muitas vezes exaustivos por uma experiência interativa, reduzindo o risco de abandono por parte das crianças.
+
+**Ameaça de Novos Entrantes:**
+  - Barreira de proteção: A principal barreira que a Unifesp impõe é a validação científica e clínica. Novos entrantes podem ter facilidade em programar um jogo, mas terão grande dificuldade em obter o rigor médico, o acesso aos pacientes (crianças com baixa visão) para testes e o embasamento pedagógico que uma instituição de saúde e ensino referência já possui.
+
+**Poder de Negociação dos Fornecedores:**
+ - Neste projeto específico, os fornecedores englobam as empresas de hardware que possuem eye trackers e fornecedores de conteúdo educacional como a universidade.
+ - O maior risco é causado pela baixa oferta de eye-trackers causando um elevado preço, e a falta de opções no mercado brasileiro causando a necessidade de importação de produtos internacionais como da empresa sueca Tobii.
+
+**Poder de Negociação dos Clientes/Usuários e Financiadores:**
+ - Os "clientes" finais são as crianças com baixa visão, suas famílias, escolas e clínicas.
+ - Hoje, graças a falta de oferta combinada com a urgência e necessidade do produto, entendemos que o nosso público alvo oferece baixo risco de causar pressão sobre o preço ou demanda dos nossos serviços, apenas devemos garantir a acessibilidade e qualidade.
+
+A aplicação das 5 Forças de Porter ao nosso projeto revela um cenário estratégico favorável, consolidado pela solidez da parceria entre a Unifesp e o Inteli. A análise demonstra que a barreira de entrada, fundamentada na validação técnico-científica e no acesso qualificado aos usuários, é um ativo estratégico que nos blinda frente a competidores que possuem apenas a capacidade tecnológica, mas carecem de autoridade clínica e pedagógica.
+
+Embora o poder de negociação dos fornecedores de hardware represente um desafio logístico e financeiro, a escassez de soluções acessíveis e focadas no Ensino Médio coloca o projeto em uma posição de destaque singular. Em última análise, ao contornar as limitações do mercado atual e oferecer uma experiência que une gamificação, acessibilidade e embasamento científico, o projeto não apenas se torna viável, mas projeta-se como uma iniciativa disruptiva com alto potencial de escala e impacto real na educação e na vida de jovens com baixa visão.
 
 
 ### 1.1.2. Análise SWOT (sprint 2)
