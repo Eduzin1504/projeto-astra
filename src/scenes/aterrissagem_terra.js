@@ -16,7 +16,7 @@ export default class Aterrissagem_terra extends Phaser.Scene {
         this.add.image(900, 620, 'caminho');
         this.add.image(1300, 400, 'nasa').setScale(0.85);
         this.add.image(200, 720, 'base').setScale(0.65);
-        this.nave = this.add.image(200, 50, 'nave').setScale(0.27);
+        this.nave = this.add.image(200, 50, 'nave').setScale(0.4);
         this.nave.angle = -38;
 
             this.tweens.add({
