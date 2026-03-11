@@ -63,7 +63,7 @@ Outro ponto de alerta são as opções que concorrem indiretamente com a Unifesp
 A análise SWOT foi aplicada ao projeto do jogo em parceria com a UNIFESP, considerando fatores internos e externos que podem impactar seu desenvolvimento. Ela permite avaliar o contexto estratégico em que o jogo está inserido.
 
 <div align="center">
- <img src="../assets/Análise Swot.png" width="500" alt="Título"><br>
+ <img src="../assets/Analise-Swot.png" width="500" alt="Título"><br>
  <sub>Figura 1: Análise Swot</sub><br><br>
 </div>
 
