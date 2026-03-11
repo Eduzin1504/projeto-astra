@@ -10,7 +10,6 @@ export default class Carta_Target {
     }
 
     criar(){
-        this.sprite = this.grupo.create(this.positionx, this.positiony, this.image).setScale(0.3);
-        this.sprite.setTint(0xaaaaaa);
+        this.sprite = this.grupo.create(this.positionx, this.positiony, this.image).setScale(0.72);
     }
 }
