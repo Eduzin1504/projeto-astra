@@ -28,7 +28,7 @@ const config = {
         mode: Phaser.Scale.FIT, // ajusta o jogo para caber na tela
         autoCenter: Phaser.Scale.CENTER_BOTH // centraliza vertical e horizontalmente
     },
-    scene: [Cena_zoom, BemVindo, Chegada_terra, Descida_Terra, Sistema_Solar, Aterrissagem_terra, PrimeiroTutorial, Tutorial, Terra_Marte, Cena_linha_tempo, ]
+    scene: [BemVindo, Cena_zoom, Chegada_terra, Descida_Terra, Sistema_Solar, Aterrissagem_terra, PrimeiroTutorial, Tutorial, Terra_Marte, Cena_linha_tempo, ]
 };
 
 new Phaser.Game(config);

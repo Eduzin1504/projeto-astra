@@ -136,7 +136,7 @@ export default class Cena_linha_tempo extends Phaser.Scene{
             if(this.resposta_correta){
                 this.modal2.hide();
                 this.time.delayedCall(300, () => {
-                    this.scene.start("Terra_Marte");
+                    this.scene.start("Cena_zoom");
                 });
             }
             else{
