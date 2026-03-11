@@ -27,7 +27,7 @@ export default class Aterrissagem_terra extends Phaser.Scene {
                 ease:'Quint.easeOut',
                 onComplete: () => {
                     // Chama a próxima cena após o giro
-                    this.scene.start('Cena_linha_tempo'); 
+                    this.scene.start('GuiaAstronauta'); 
                 }
 
         });
