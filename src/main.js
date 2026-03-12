@@ -10,6 +10,7 @@ import Lousa from './scenes/lousa.js';
 import Cena_zoom from './scenes/cena_telescopio.js';
 import Cena_linha_tempo from './scenes/cena_linha_tempo.js';
 import GuiaAstronauta from './scenes/GuiaAstronauta.js';
+import Telescopio from './scenes/telescopio.js';
 
 const config = {
     type: Phaser.AUTO, 
@@ -31,8 +32,7 @@ const config = {
         default: 'arcade',
         arcade: { debug: false }
     },
-    scene: [BemVindo, Chegada_terra, Descida_Terra, Sistema_Solar, PrimeiroTutorial, Tutorial, Aterrissagem_terra, Lousa, Terra_Marte, Cena_linha_tempo, Cena_zoom, GuiaAstronauta]
-
+    scene: [BemVindo, Chegada_terra, Descida_Terra, Sistema_Solar, PrimeiroTutorial, Tutorial, Aterrissagem_terra, Lousa, Terra_Marte, Cena_linha_tempo, Cena_zoom, GuiaAstronauta, Telescopio,]
 };
 
 new Phaser.Game(config);
