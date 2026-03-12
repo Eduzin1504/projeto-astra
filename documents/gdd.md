@@ -673,6 +673,8 @@ O que poderia melhorar no jogo? | A responsividade do personagem aos controles, 
 
 _Incluir as principais referências de seu projeto, para que seu parceiro possa consultar caso ele se interessar em aprofundar. Um exemplo de referência de livro e de site:_<br>
 
+.
+
 1.1.1.1: 5 Forças de Porter: https://www.santander.pt/salto/5-forcas-de-porter
 
 SINESP. Brasil e regiões 2024 – População negra. Brasília: SINESP, 2024.
