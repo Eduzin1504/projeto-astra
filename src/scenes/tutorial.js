@@ -16,7 +16,7 @@ export default class Tutorial extends ChuvaMeteoros {
         }
         
         // timer de 30 segundos para mudar de tela
-        this.time.delayedCall(30000, () => {
+        this.time.delayedCall(3000, () => {
             this.irParaProximaTela();
         });
     }

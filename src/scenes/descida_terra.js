@@ -18,7 +18,7 @@ export default class Descida_Terra extends Phaser.Scene{
         
         this.tweens.add({
             targets: this.nave,
-            y: 275,
+            y: 350,
             duration: 1500,
         });
         
