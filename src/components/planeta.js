@@ -37,9 +37,8 @@ export class Terra extends Planeta {
     constructor(scene, x, y) {
         super(scene, x, y, 'terra');
 
-
         this.planeta.on('pointerdown', () => {
-            scene.scene.start('PrimeiroTutorial');
+            scene.scene.start('Tutorial');
         });
     }
 }

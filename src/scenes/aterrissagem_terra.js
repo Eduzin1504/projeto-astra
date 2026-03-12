@@ -35,10 +35,6 @@ export default class Aterrissagem_terra extends Phaser.Scene {
         });
         
 }
-    update() {
-
-    }
-
 
 }
 

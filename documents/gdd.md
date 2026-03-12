@@ -44,21 +44,41 @@
 ## 1.1. Plano Estratégico do Projeto
 
 ### 1.1.1. Contexto da indústria (sprint 2)
-A Universidade Federal de São Paulo (Unifesp) atua no setor de serviços, com foco em educação superior pública e saúde. Seu impacto é nacional e possui projeção internacional em pesquisa, a instituição executa atividades baseadas no tripé de ensino, pesquisa científica e assistência médica à sociedade. Inserida em um contexto de crescente demanda por inovação e inclusão, a Unifesp investe em pesquisa aplicada e no desenvolvimento de soluções que integrem educação, saúde e tecnologia para gerar impacto social. Para isso, a instituição se uniu com o Inteli (Instituto de tecnologia e liderança) para o desenvolvimento de jogos educacionais acessíveis para Crianças com Deficiência, Integrados com Eyetracker, que os próprios alunos do Inteli desenvolveram, criando um jogo interativo e inclusivo para crianças com baixa visão. No atual cenário competitivo por recursos e parcerias, essa iniciativa atua como um diferencial estratégico: ela posiciona a Unifesp na vanguarda da tecnologia assistiva e prova sua capacidade de transformar o conhecimento acadêmico em produtos reais e escaláveis, atraindo fundos de inovação e reforçando sua autoridade como polo de transformação tecnológica e social.
 
-#### 1.1.1.1. Modelo de 5 Forças de Porter (sprint 2)
+O projeto de desenvolvimento de jogos educacionais acessíveis integra-se à indústria de tecnologia assistiva, um setor em expansão que busca mitigar barreiras de aprendizagem por meio da inovação digital. Nesse cenário, a iniciativa da Universidade Federal de São Paulo (Unifesp) — instituição que atua no setor de serviços com foco em educação superior e saúde — ganha relevância estratégica. Ao unir seu sólido tripé de ensino, pesquisa e assistência médica à expertise tecnológica do Inteli, a Unifesp deixa de ser apenas uma prestadora de serviços para se posicionar como um player de inovação em um nicho competitivo que demanda soluções baseadas na inclusão. Essa colaboração foca na criação de jogos interativos integrados com aparelhos Eyetrackers , atacando uma lacuna crítica do mercado:  a falta de softwares pedagógicos que sejam compatíveis com hardware acessível para crianças com baixa visão ou deficiências motoras.
 
-A análise das 5 Forças de Porter permite compreender o ambiente competitivo no qual a iniciativa de jogos acessíveis da Unifesp e do Inteli está inserida, identificando os desafios e as vantagens competitivas para a captação de recursos e adoção da tecnologia.
+#### 1.1.1.1. Cinco Forças de Porter
+
+O modelo das 5 Forças de Porter, desenvolvido pelo professor Michael Porter[¹](#7-referências-sprint-5), consolidou-se como uma ferramenta estratégica para o diagnóstico do ambiente competitivo e a formulação de estratégias para esse setor. Ao analisar as forças que moldam a estrutura de uma indústria — Rivalidade entre Concorrentes, Poder de Negociação de Fornecedores e Clientes, Ameaça de Novos Entrantes e Substitutos —, conseguimos mapear não apenas as pressões externas, mas também os diferenciais competitivos que sustentam o valor da nossa solução. A seguir, apresentamos a aplicação desse framework ao nosso projeto, evidenciando como a integração entre a gamificação e tecnologia viabiliza a inserção e sustentabilidade do nosso projeto no mercado.
 
 <div align="center">
- Figura 1: 5 Forças de Porter<br><br>
- <img src="../assets/5_Forças_de_Porter.png" width="500" alt="Título"><br>
- <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
-</div>
+Figura 1: 5 Forças de Porter<br><br>
+ <img src="../assets/5ForçasDePorter.png" width="60%" alt="Título"><br>
+ <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br></div>
 
-Olhar para a Unifesp através das 5 Forças de Porter ajuda a entender exatamente onde a universidade manda bem e onde os desafios são maiores. De cara, a gente percebe que abrir uma nova universidade pública para competir com ela é quase impossível, exige aprovação do governo e rios de dinheiro em infraestrutura. Então, a concorrência direta no setor público não é a maior dor de cabeça. O problema mesmo vem do setor privado. Com cada vez mais empresas e instituições de ensino crescendo, a briga por parcerias de inovação tecnológica ficou pesada. Se a Unifesp não inovar rápido, acabará perdendo para seus concorrentes. Olhando para as compras da universidade, como equipamentos médicos, tecnologia e infraestrutura, a situação fica complexa. Por um lado, a Unifesp é um gigante, por exemplo, só o tamanho do Hospital São Paulo já garante um volume de compras absurdo. Mas, a universidade está presa nessa burocracia das licitações e depende de verbas do governo, que sempre demoram absurdamente, e isso reduz muito o poder de negociação da Unifesp com seus fornecedores.
-Se colocando no lugar de quem "usa" a universidade, os alunos e pacientes, a dinâmica é outra. Toda essa concorrência para alguém conseguir entrar pelo SiSU é massiva e a fila de espera do SUS é imensa. Na prática, essas pessoas não possuem muitas opções, o que resulta em baixo poder de barganha. Porém a pressão social que elas exercem cobrando excelência e inclusão é gigantesca.
-Outro ponto de alerta são as opções que concorrem indiretamente com a Unifesp. Hoje, um aluno brilhante ou um bom pesquisador pode preferir o dinamismo das faculdades privadas, cursos focados em tecnologia, certificações online de peso ou até mesmo ir estudar fora do país. Para não perder esses talentos, a universidade precisa provar constantemente que sua excelência acadêmica faz a diferença. E a disputa no andar de cima é acirrada. A Unifesp briga todos os dias com gigantes como USP, Unicamp e grandes hospitais privados pelos melhores pesquisadores, por dinheiro de fomento e por parcerias com empresas. Com a tecnologia mudando a medicina e a educação tão rápido, quem ficar parado vai ficar para trás. Apesar de todos esses desafios, o nome "Unifesp" ainda carrega um peso enorme. Essa autoridade científica abre portas importantes na hora de captar recursos e fechar colaborações de peso. O grande segredo para driblar a falta de dinheiro e manter essa vantagem é apostar na prática em inovação com propósito. Criar ecossistemas de pesquisa aplicada que gerem impacto social real como a união com o Inteli para desenvolver jogos educacionais com eyetracking para crianças com baixa visão é o tipo de movimento estratégico essencial. São essas parcerias no desenvolvimento de tecnologias assistivas, somadas a uma gestão digital mais ágil, que vão garantir o futuro e a relevância da instituição.
+Dentre os pontos destacados na imagem, são revelados os pontos a seguir:
+
+**Rivalidade entre os Concorrentes:**
+ - O ecossistema de inovação que une saúde e educação tem crescido consideravelmente. A Unifesp compete por destaque e fundos de inovação com outras grandes universidades públicas e privadas (como USP e Unicamp), além de EdTechs e HealthTechs focadas em acessibilidade;
+ - A parceria com o Inteli cria uma vantagem competitiva ágil, unindo a validação clínica, pedagógica e a autoridade científica da Unifesp com a capacidade de execução tecnológica rápida do Inteli.
+
+**Ameaça de Produtos ou Serviços Substitutos:**
+ - Os substitutos incluem o ensino tradicional sem acessibilidade ou ensino adaptado com falta de elementos de entretenimento, além das outras possibilidades de tecnologias que não são focadas para o ensino médio;
+ - Diferencial: O jogo integrado ao eyetracker atua de forma inovadora ao gamificar a terapia e a aprendizagem. Ele substitui métodos muitas vezes exaustivos por uma experiência interativa, reduzindo o risco de abandono por parte das crianças.
+
+**Ameaça de Novos Entrantes:**
+  - Barreira de proteção: A principal barreira que a Unifesp impõe é a validação científica e clínica. Novos entrantes podem ter facilidade em programar um jogo, mas terão grande dificuldade em obter o rigor médico, o acesso aos pacientes (crianças com baixa visão) para testes e o embasamento pedagógico que uma instituição de saúde e ensino referência já possui.
+
+**Poder de Negociação dos Fornecedores:**
+ - Neste projeto específico, os fornecedores englobam as empresas de hardware que possuem eye trackers e fornecedores de conteúdo educacional como a universidade;
+ - O maior risco é causado pela baixa oferta de eye-trackers causando um elevado preço, e a falta de opções no mercado brasileiro causando a necessidade de importação de produtos internacionais como da empresa sueca Tobii.
+
+**Poder de Negociação dos Clientes/Usuários e Financiadores:**
+ - Os "clientes" finais são as crianças com baixa visão, suas famílias, escolas e clínicas;
+ - Hoje, graças a falta de oferta combinada com a urgência e necessidade do produto, entendemos que o nosso público alvo oferece baixo risco de causar pressão sobre o preço ou demanda dos nossos serviços, apenas devemos garantir a acessibilidade e qualidade.
+
+A aplicação das 5 Forças de Porter ao nosso projeto revela um cenário estratégico favorável, consolidado pela solidez da parceria entre a Unifesp e o Inteli. A análise demonstra que a barreira de entrada, fundamentada na validação técnico-científica e no acesso qualificado aos usuários, é um ativo estratégico que nos blinda frente a competidores que possuem apenas a capacidade tecnológica, mas carecem de autoridade clínica e pedagógica. 
+Embora o poder de negociação dos fornecedores de hardware represente um desafio logístico e financeiro, a escassez de soluções acessíveis e focadas no Ensino Médio coloca o projeto em uma posição de destaque singular. Em última análise, ao contornar as limitações do mercado atual e oferecer uma experiência que une gamificação, acessibilidade e embasamento científico, o projeto não apenas se torna viável, mas projeta-se como uma iniciativa disruptiva com alto potencial de escala e impacto real na educação e na vida de jovens com baixa visão.
 
 
 ### 1.1.2. Análise SWOT (sprint 2)
@@ -181,11 +201,7 @@ Após o jovem aterrissar a espaçonave, um astronauta será o guia do personagem
 
 ### 3.2.3. Diversidade e Representatividade dos Personagens
 
-O mundo é marcado pela diversidade e, diariamente, convivemos com indivíduos que apresentam as mais variadas trajetórias em termos de raça, etnia, gênero e religião. No Brasil, essa pluralidade é um pilar central: estudos indicam que a ancestralidade da população é composta por 60% de origem europeia, 27% africana e 13% indígena. Contudo, apesar de a ancestralidade europeia ser numericamente significativa, a população que se autodeclara negra correspondia a 56,7% dos brasileiros no segundo trimestre de 2024. Mesmo diante dessa realidade, casos de racismo ainda são frequentes no país, evidenciando uma estrutura social que precisa urgentemente ser revertida.
-Essa necessidade de representatividade estende-se ao mercado de videogames. Embora existam inúmeros títulos disponíveis, poucos trazem protagonistas com deficiência física. Um exemplo recente de inclusão é o jogo Drag x Drive, que apresenta um personagem cadeirante; no entanto, sua proposta difere totalmente do nosso projeto, o Astra. Enquanto o título citado foca na prática do basquete, o Astra utiliza o ambiente lúdico para o ensino de física
-Em diversos jogos de videogame, a figura feminina é frequentemente reduzida a um papel de fragilidade e indefesa, sendo o arquétipo da "donzela em perigo" nos jogos da franquia Super Mario Bros. um dos exemplos mais emblemáticos. Quando não são retratadas dessa forma, as personagens são, muitas vezes, alvo de uma sensualização e objetificação extremas.
-Esse é um cenário que demanda mudanças profundas no universo dos games. Para isso, é fundamental expandir a criação de jogos com protagonistas femininas que fujam desses padrões. O objetivo é desenvolver personagens que não repliquem designs hipersexualizados — como ocorre com a Chun-Li em Street Fighter —, mas que sejam valorizadas por sua agência, força e complexidade narrativa..
-Diante desses fatores, decidimos que os personagens do Astra refletirão essa diversidade de gênero e raça. O elenco jogável contará com uma mulher negra, uma mulher branca, um homem pardo e um homem branco cadeirante. Além desses quatro protagonistas, o jogo inclui um NPC (personagem não jogável), um astronauta que recepciona o jogador ao chegar ao planeta Terra. Com essa abordagem, buscamos garantir que o público se sinta incluído e representado, independentemente de suas características físicas ou origens, estreitando os laços de identificação entre o jogador e a experiência proposta.
+O mundo é marcado pela diversidade e, diariamente, convivemos com indivíduos que apresentam as mais variadas trajetórias em termos de raça, etnia, gênero e religião. No Brasil, essa pluralidade é um pilar central: estudos indicam que a ancestralidade da população é composta por 60% de origem europeia, 27% africana e 13% indígena[¹](#7-referências-sprint-5) . Contudo, apesar de a ancestralidade europeia ser numericamente significativa, a população que se autodeclara negra correspondia a 56,7% dos brasileiros no segundo trimestre de 2024[²](#7-referências-sprint-5). Mesmo diante dessa realidade, casos de racismo ainda são frequentes no país, evidenciando uma estrutura social que precisa urgentemente ser revertida. Essa necessidade de representatividade estende-se ao mercado de videogames. Embora existam inúmeros títulos disponíveis, poucos trazem protagonistas com deficiência física. Um exemplo recente de inclusão é o jogo Drag x Drive[³](#7-referências-sprint-5), que apresenta um personagem cadeirante; no entanto, sua proposta difere totalmente do nosso projeto, o Astra. Enquanto o título citado foca na prática do basquete, o Astra utiliza o ambiente lúdico para o ensino de física. Em diversos jogos de videogame, a figura feminina é frequentemente reduzida a um papel de fragilidade e indefesa, sendo o arquétipo da "donzela em perigo" nos jogos da franquia Super Mario Bros. um dos exemplos mais emblemáticos. Quando não são retratadas dessa forma, as personagens são, muitas vezes, alvo de uma sensualização e objetificação extremas. Esse é um cenário que demanda mudanças profundas no universo dos games. Para isso, é fundamental expandir a criação de jogos com personagens femininas que fujam desses padrões. O objetivo é desenvolvê-las sem replicar designs hipersexualizados — como ocorre com a Chun-Li em Street Fighter —, mas que sejam valorizadas por sua agência, força e complexidade narrativa.. Diante desses fatores, decidimos que os personagens do Astra refletirão essa diversidade de gênero e raça. O elenco jogável contará com um astronauta que, por usar traje espacial, poderá representar todos os jogadores. Além desse protagonista, o jogo inclui um NPC (personagem não jogável), que será uma cientista inspirada na Dorothy Vaughan[⁴](#7-referências-sprint-5), que foi a primeira mulher negra a se tornar chefe de departamento da Nasa. Ela recepciona o jogador ao chegar à planeta Terra, e com essa abordagem, buscamos garantir que o público se sinta incluído e representado, independentemente de suas características físicas ou origens, estreitando os laços de identificação entre o jogador e a experiência proposta.
 
 ## 3.3. Mundo do jogo (sprints 2 e 3)
 
@@ -219,10 +235,28 @@ Nosso jogo é ambientado no espaço sideral, um ambiente que não apresenta cond
 
 ### 3.3.4. Concept Art (sprint 2)
 
+### Personagens do jogo
+
+<div align="center">
+ Figura 3: Concept Art Foguete<br><br>
+ <img src="../assets/cf.jpeg" width="500" alt="Título"><br>
+ <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
+</div>
+
+Essa imagem representa uma concept art da primeira spritesheet do nosso jogo, a animação do foguete descendo. É possível notar isso pela quantidade de fogo que vai diminuindo da primeira imagem para a última
+
+<div align="center">
+ Figura 4: Concept Art Personagens<br><br>
+ <img src="../assets/concept.png" width="500" alt="Título"><br>
+ <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
+</div>
+
+Essas imagens representam os primeiros traços na criação de personagens do nosso jogo. Na imagem da esquerda, há a representação do astronauta que pilotará a nave , sendo possível vê-lo em algumas fases do jogo e tendo sido pensado do zero por integrantes do grupo. Já na da direita, vemos a personagem Dorothy, inspirada na personagem de mesmo nome no filme "Estrelas Além do Tempo", e ela será a cientista que será encontrada na fase da Terra
+
 ### Mapa do jogo
 
 <div align="center">
- Figura 3: Concept Art<br><br>
+ Figura 5: Concept Art<br><br>
  <img src="../assets/mapa-astra.png" width="500" alt="Título"><br>
  <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
@@ -234,7 +268,7 @@ Esta concepção visual representa o mapa do jogo, com o detalhe dos caminhos e 
 ### Tela inicial do jogo 
 
 <div align="center">
- Figura 4: Concept Art - Tela Inicial<br><br>
+ Figura 6: Concept Art - Tela Inicial<br><br>
  <img src="../assets/tela_mercurio_destacado.png" width="500" alt="Título"><br>
  <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
@@ -246,7 +280,7 @@ Esta primeira concepção visual da interface inicial do jogo, com o destaque do
 ### Tela Mini Tutorial
 
 <div align="center">
- Figura 5: Concept Art - Tela Mini Tutorial<br><br>
+ Figura 7: Concept Art - Tela Mini Tutorial<br><br>
  <img src="../assets/tela_mini_tutorial.png" width="500" alt="Título"><br>
  <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
@@ -258,7 +292,7 @@ Esta concepção visual apresenta o tutorial da mecânica de “Chuva de asteró
 ### Tela de Pergunta
 
 <div align="center">
- Figura 6: Concept Art - Tela de Pergunta<br><br>
+ Figura 8: Concept Art - Tela de Pergunta<br><br>
  <img src="../assets/tela_pergunta.png" width="500" alt="Título"><br>
  <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
@@ -612,7 +646,14 @@ Também iniciamos a produção de efeitos sonoros ambientais, como o som do fogu
 
 ## 4.3. Desenvolvimento intermediário do jogo (sprint 3)
 
-*Descreva e ilustre aqui o desenvolvimento da versão intermediária do jogo, explicando brevemente o que foi entregue em termos de código e jogo. Utilize prints de tela para ilustrar. Indique as eventuais dificuldades e próximos passos.*
+#### O que foi desenvolvido (código e jogo):
+
+A terceira sprint teve como objetivo implementar algumas melhorias no jogo para deixar a experiência do jogador melhor e organizar o funcionamento das fases. Nessa etapa, o foco principal foi melhorar algumas telas do jogo, ajustar as transições entre cenas e criar novos jogadores com elementos do cenário. Também foram feitos alguns ajustes no código para melhorar o funcionamento do jogo e facilitar a criação das próximas fases.
+
+#### Interface e Navegação do Jogo:
+
+Para deixar o jogo mais fácil de entender, foram feitos ajustes em algumas telas e nas transições entre as cenas. Essas mudanças ajudam o jogador a entender melhor como o jogo avança entre as fases e deixam a navegação mais simples. Além disso, foram feitas adições de novos personagens e de forma como eles interagem com alguns elementos do cenário. Durante esse processo também foram feitos ajustes na organização do código, o que ajuda a controlar melhor as cenas e as mecânicas do jogo nas próximas etapas do desenvolvimento.
+
 
 ## 4.4. Desenvolvimento final do MVP (sprint 4)
 
@@ -689,6 +730,13 @@ O que poderia melhorar no jogo? | A responsividade do personagem aos controles, 
 # <a name="c7"></a>7. Referências (sprint 5)
 
 _Incluir as principais referências de seu projeto, para que seu parceiro possa consultar caso ele se interessar em aprofundar. Um exemplo de referência de livro e de site:_<br>
+
+1.1.1.1: 5 Forças de Porter: https://www.santander.pt/salto/5-forcas-de-porter
+
+3.2.3: (1): https://g1.globo.com/saude/noticia/2025/05/15/pesquisa-analisa-dna-do-brasileiro-e-descobre-que-pais-tem-a-maior-diversidade-genetica-do-mundo-veja-na-sua-regiao.ghtml
+(2):https://sinesp.org.br/images/2024/novembro/Brasil_e_regi%C3%B5es_2024_-_Popula%C3%A7%C3%A3o_negra1.pdf
+(3):https://www.nintendo.com/pt-br/store/products/drag-x-drive-switch-2/?srsltid=AfmBOooL8isAP-PVDFtfKkuz_HFlLPG1T3pGeatmRZTv5f0pUTODgEJ9
+(4):https://www.adorocinema.com/filmes/filme-219070/
 
 SINESP. Brasil e regiões 2024 – População negra. Brasília: SINESP, 2024.
 Disponível em: https://sinesp.org.br/images/2024/novembro/Brasil_e_regi%C3%B5es_2024_-_Popula%C3%A7%C3%A3o_negra1.pdf.

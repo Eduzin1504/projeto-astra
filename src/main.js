@@ -9,6 +9,7 @@ import Aterrissagem_terra from './scenes/aterrissagem_terra.js';
 import Lousa from './scenes/lousa.js';
 import Cena_zoom from './scenes/cena_telescopio.js';
 import Cena_linha_tempo from './scenes/cena_linha_tempo.js';
+import Aterrissagem_terra from './scenes/aterrissagem_terra.js';
 import GuiaAstronauta from './scenes/GuiaAstronauta.js';
 import Telescopio from './scenes/telescopio.js';
 
