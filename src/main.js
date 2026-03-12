@@ -1,9 +1,8 @@
 import BemVindo from './scenes/BemVindo.js';
-import Terra_Marte from './scenes/Terra_Marte.js';
+import Sistema_Solar from './scenes/sistema_solar.js';
 import PrimeiroTutorial from './scenes/PrimeiroTutorial.js';
 import Tutorial from './scenes/tutorial.js';
 import Chegada_terra from './scenes/chegada_terra.js';
-import Sistema_Solar from './scenes/sistema_solar.js';
 import Descida_Terra from './scenes/descida_terra.js';
 import Aterrissagem_terra from './scenes/aterrissagem_terra.js';
 import Lousa from './scenes/lousa.js';
@@ -12,6 +11,8 @@ import Cena_linha_tempo from './scenes/cena_linha_tempo.js';
 import GuiaAstronauta from './scenes/GuiaAstronauta.js';
 import Telescopio from './scenes/telescopio.js';
 import SistemaSolarModal from './scenes/sistema_solar_modal.js';
+import Cena_Perguntas_Ua from './scenes/cenas_perguntas_ua.js';
+import AnosLuz from './scenes/Anos-luz.js';
 
 
 const config = {
@@ -30,11 +31,11 @@ const config = {
     antialias: true,
     autoRound: true,
     backgroundColor: 'rgb(10,13,48)',
-    physics: { 
+    physics: {
         default: 'arcade',
         arcade: { debug: false }
     },
-    scene: [BemVindo, Chegada_terra, Descida_Terra, Sistema_Solar, PrimeiroTutorial, Tutorial, Aterrissagem_terra, Lousa, Terra_Marte, Cena_linha_tempo, Cena_zoom, GuiaAstronauta, Telescopio, SistemaSolarModal]
+    scene: [BemVindo,AnosLuz, Cena_Perguntas_Ua, Chegada_terra, Descida_Terra, Sistema_Solar, PrimeiroTutorial, Tutorial, Aterrissagem_terra, Lousa, Terra_Marte, Cena_linha_tempo, Cena_zoom, GuiaAstronauta, Telescopio, SistemaSolarModal]
 };
 
 new Phaser.Game(config);

@@ -1,12 +1,14 @@
-import instrucaoLousa  from '../mensagens/instrucao_lousa.js';
+import instrucaoLousa from '../mensagens/instrucao_lousa.js';
 import Modal from '../components/modal.js';
+
 export default class Lousa extends Phaser.Scene {
+
     constructor() {
         super({ key: 'Lousa' });
     }
 
     graphics;
-    texto; 
+    texto;
     titulo;
     play;
     botao;
@@ -33,7 +35,7 @@ export default class Lousa extends Phaser.Scene {
         this.graphics.fillStyle(0xffffff, 1);
         this.graphics.fillRoundedRect(40, 40, 980, 640, 32);
 
-        this.indiceAtual = 0
+        this.indiceAtual = 0;
 
         this.listaTextos = [
 'O QUE FOI:\n\nO SURGIMENTO DO PRÓPRIO ESPAÇO-TEMPO A PARTIR DE UM PONTO MENOR QUE UM ÁTOMO.\n\n\nRESULTADO:\n\nO UNIVERSO ESFRIOU, PERMITINDO QUE A "SOPA" DE PARTÍCULAS FORMASSE OS PRIMEIROS GASES (HIDROGÊNIO E HÉLIO).', 
@@ -85,11 +87,10 @@ export default class Lousa extends Phaser.Scene {
             this.escreverTextoAnimado();
         }
 
-        if (this.indiceAtual === 0) {
-            this.botao.setVisible(false);
-        }
+            if (this.indiceAtual === 0) {
+                this.botao.setVisible(false);
+            }
         });
-        
 
         this.graphics.setVisible(false);
         this.texto.setVisible(false);
