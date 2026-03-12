@@ -10,7 +10,7 @@ export default class Telescopio extends Phaser.Scene {
         this.load.image('observatorio', 'style/assets/observatorio.png');
         this.load.image('telescopio', 'style/assets/telescopio.svg');
         this.load.image('astronauta', 'style/assets/Astronauta_de_Costas.svg');
-        this.load.image('cientista', 'style/assets/cientista-costas.svg');
+        this.load.image('cientista', 'style/assets/cientista-costa.svg');
         this.load.image('direita', 'style/assets/seta_direita.png');
         this.load.image('esquerda', 'style/assets/seta_esquerda.png');
     }
@@ -72,7 +72,7 @@ export default class Telescopio extends Phaser.Scene {
         });
 
         this.telescopio.on('pointerdown', () => {
-            this.scene.start('SistemaSolarModal')
+            this.scene.start('Cena_zoom')
         });
 
         this.play.on('pointerdown', () => {

@@ -82,7 +82,7 @@ export default class Cena_zoom extends Phaser.Scene {
 
             atual.acao = () => {
                 console.log("Indo para o Tutorial...");
-                this.scene.start("Terra_Marte"); 
+                this.scene.start("AnosLuz"); 
             };
 
             this.modal_concluído.setPergunta(atual);

@@ -1,7 +1,7 @@
 import instrucaoLousa from '../mensagens/instrucao_lousa.js';
 import modal from '../components/modal.js';
 
-export default class Lousa extends Phaser.Scene {
+export default class AnosLuz extends Phaser.Scene {
     constructor() {
         super({ key: 'AnosLuz' });
     }
@@ -65,7 +65,7 @@ export default class Lousa extends Phaser.Scene {
                 this.botao.setVisible(true);
                 this.escreverTextoAnimado();
             } else {
-                this.scene.start("Cena_linha_tempo");
+                this.scene.start("SistemaSolarModal");
             }
         });
 

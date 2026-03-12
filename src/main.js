@@ -35,7 +35,7 @@ const config = {
         default: 'arcade',
         arcade: { debug: false }
     },
-    scene: [BemVindo, AnosLuz, Cena_Perguntas_Ua, Chegada_terra, Descida_Terra, Sistema_Solar, PrimeiroTutorial, Tutorial, Aterrissagem_terra, Lousa, Terra_Marte, Cena_linha_tempo, Cena_zoom, GuiaAstronauta, Telescopio, SistemaSolarModal]
+    scene: [BemVindo, Telescopio, AnosLuz, Cena_Perguntas_Ua, Chegada_terra, Descida_Terra, Sistema_Solar, PrimeiroTutorial, Tutorial, Aterrissagem_terra, Lousa, Terra_Marte, Cena_linha_tempo, Cena_zoom, GuiaAstronauta, SistemaSolarModal]
 };
 
 new Phaser.Game(config);
