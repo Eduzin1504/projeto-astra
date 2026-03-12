@@ -10,7 +10,7 @@ export default class Carta {
     }
 
     criar(){
-        this.sprite = this.grupo.create(this.positionx, this.positiony, this.image).setScale(0.3);
+        this.sprite = this.grupo.create(this.positionx, this.positiony, this.image).setScale(0.57);
         this.sprite.setInteractive();
     }
 }

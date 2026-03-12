@@ -6,9 +6,10 @@ export default class Aterrissagem_terra extends Phaser.Scene {
     preload() {
     this.load.image('nave', 'style/assets/nave.png');
     this.load.image('base', 'style/assets/base.png');
-    this.load.image('nasa', 'style/assets/nasa.svg');
+    this.load.image('nasa', 'style/assets/Nasa.svg');
     this.load.image('fundo', 'style/assets/fundo_terra.png');
     this.load.image('caminho', 'style/assets/caminho.png');
+    this.load.image('guia', 'style/assets/cientista-frente.svg');
 }
 
     create() {
@@ -17,6 +18,8 @@ export default class Aterrissagem_terra extends Phaser.Scene {
         this.add.image(1020, 250, 'nasa').setScale(0.5);
         this.add.image(170, 585, 'base').setScale(0.5);
         this.nave = this.add.image(170, 45, 'nave').setScale(0.27);
+        this.guia = this.add.image(700, 450, 'guia').setScale(0.3)
+
         this.nave.angle = -38;
 
             this.tweens.add({
@@ -24,17 +27,14 @@ export default class Aterrissagem_terra extends Phaser.Scene {
             y: 410,
             duration: 2000,
 
-            ease: 'Quint.easeOut',
+            ease:'Quint.easeOut',
+
             onComplete: () => {
-                this.scene.start('GuiaAstronauta');
+            this.scene.start('GuiaAstronauta');
             }
         });
         
 }
-    update() {
-
-    }
-
 
 }
 
