@@ -627,7 +627,14 @@ Também iniciamos a produção de efeitos sonoros ambientais, como o som do fogu
 
 ## 4.3. Desenvolvimento intermediário do jogo (sprint 3)
 
-*Descreva e ilustre aqui o desenvolvimento da versão intermediária do jogo, explicando brevemente o que foi entregue em termos de código e jogo. Utilize prints de tela para ilustrar. Indique as eventuais dificuldades e próximos passos.*
+#### O que foi desenvolvido (código e jogo):
+
+A terceira sprint teve como objetivo implementar algumas melhorias no jogo para deixar a experiência do jogador melhor e organizar o funcionamento das fases. Nessa etapa, o foco principal foi melhorar algumas telas do jogo, ajustar as transições entre cenas e criar novos jogadores com elementos do cenário. Também foram feitos alguns ajustes no código para melhorar o funcionamento do jogo e facilitar a criação das próximas fases.
+
+#### Interface e Navegação do Jogo:
+
+Para deixar o jogo mais fácil de entender, foram feitos ajustes em algumas telas e nas transições entre as cenas. Essas mudanças ajudam o jogador a entender melhor como o jogo avança entre as fases e deixam a navegação mais simples. Além disso, foram feitas adições de novos personagens e de forma como eles interagem com alguns elementos do cenário. Durante esse processo também foram feitos ajustes na organização do código, o que ajuda a controlar melhor as cenas e as mecânicas do jogo nas próximas etapas do desenvolvimento.
+
 
 ## 4.4. Desenvolvimento final do MVP (sprint 4)
 
