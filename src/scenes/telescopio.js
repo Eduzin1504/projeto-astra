@@ -17,7 +17,7 @@ export default class Telescopio extends Phaser.Scene {
 
     create() {
         this.fundo = this.add.image(640, 372, 'observatorio').setDisplaySize(1280, 695).setDepth(-1).setVisible(true);
-        this.telescopio = this.add.image(600, 360, 'telescopio').setScale(1.1).setVisible(true).setInteractive();
+        this.telescopio = this.add.image(600, 360, 'telescopio').setScale(1.1).setVisible(true);
         this.astronauta = this.add.image(200, 600, 'astronauta').setScale(0.3).setVisible(true);
         this.cientista = this.add.image(350, 620, 'cientista').setScale(0.3).setFlip(true).setInteractive().setVisible(true);
 
@@ -33,17 +33,13 @@ export default class Telescopio extends Phaser.Scene {
         this.indiceAtual = 0
         
         this.listaTextos = [
-'O QUE FOI:\n\nO SURGIMENTO DO PRÓPRIO ESPAÇO-TEMPO A PARTIR DE UM PONTO MENOR QUE UM ÁTOMO.\n\n\nRESULTADO:\n\nO UNIVERSO ESFRIOU, PERMITINDO QUE A "SOPA" DE PARTÍCULAS FORMASSE OS PRIMEIROS GASES (HIDROGÊNIO E HÉLIO).', 
+'POR QUE PRECISÁVAMOS SAIR DA TERRA?\n\n\n- A ATMOSFERA DISTORCE A LUZ DAS ESTRELAS, DIFICULTANDO AS OBSERVAÇÕES.\n\n- EM 1990, NASA E ESA LANÇARAM O HUBBLE A 600 KM DE ALTITUDE.\n\n- PESA 11 TONELADAS, TEM ESPELHO DE 2,40 M E ORBITA A TERRA A CADA 95 MINUTOS.', 
 
-'O QUE FOI:\n\nA GRAVIDADE ESPREMEU NUVENS DE GÁS DE HIDROGÊNIO ATÉ ELAS "ACENDEREM", SURGINDO AS PRIMEIRAS ESTRELAS.\n\n\nIMPORTÂNCIA:\n\nFUNCIONARAM COMO FÁBRICAS QUÍMICAS, CRIANDO ELEMENTOS COMO CARBONO E OXIGÊNIO (ESSENCIAIS PARA A VIDA).',
+'UM COMEÇO DIFÍCIL, MAS SUPERADO…\n\n\n- O ESPELHO FOI FABRICADO COM ERRO E AS IMAGENS SAÍAM BORRADAS.\n\n- EM 1993, ASTRONAUTAS FORAM AO ESPAÇO E CORRIGIRAM O PROBLEMA.\n\n- APÓS O REPARO, SUA PRECISÃO SE TORNOU HISTÓRICA: ENXERGA UMA BOLA DE FUTEBOL A 51 KM.',
 
-'O QUE FOI:\n\nAGRUPAMENTOS MASSIVOS DE ESTRELAS QUE SE ATRAÍRAM.\n\n\nFORMAÇÃO:\n\nA VIA LÁCTEA SE FORMOU HÁ 13 BILHÕES DE ANOS, CRESCENDO AO "ENGOLIR" GALÁXIAS MENORES ATÉ VIRAR UMA ESPIRAL.',
-
-'O QUE FOI:\n\nHÁ 4,6 BILHÕES DE ANOS, UMA NUVEM DE POEIRA ESTELAR COLAPSOU.\n\n\nRESULTADO:\n\nO SOL NASCEU NO CENTRO, E OS RESTOS DE POEIRA AO REDOR COLIDIRAM PARA FORMAR OS PLANETAS, INCLUINDO A TERRA (INICIALMENTE UMA BOLA DE FOGO DERRETIDA).',
-
-'O QUE FOI:\n\nA TERRA ESFRIOU, CRIANDO OCEANOS E UMA ATMOSFERA PRIMITIVA.\n\n\nO SALTO:\n\nHÁ 3,8 BILHÕES DE ANOS, MOLÉCULAS SIMPLES SE TORNARAM AUTORREPLICANTES, GERANDO AS PRIMEIRAS BACTÉRIAS.'
+'UMA REVOLUÇÃO PARA A CIÊNCIA:\n\n\n- REVELOU O NASCIMENTO E A MORTE DE ESTRELAS.\n\n- DETECTOU BURACOS NEGROS E FOTOGRAFOU MAIS DE 1.500 GALÁXIAS EM UMA ÚNICA IMAGEM.\n\n- HOJE PASSA O BASTÃO AO JAMES WEBB, MAS SEU LEGADO MUDOU PARA SEMPRE A FORMA COMO A HUMANIDADE SE ENXERGA NO UNIVERSO.',
 ]
-        this.listaTitulo = ['Big Bang', 'As Primeiras Estrelas', 'Via Láctea e galáxias', 'Surgimento do Sistema Solar', 'Origem da Vida']
+        this.listaTitulo = ['TELESCÓPIO ESPACIAL HUBBLE', 'UM COMEÇO DIFÍCIL, MAS SUPERADO…', 'UMA REVOLUÇÃO PARA A CIÊNCIA']
 
         this.texto = this.add.text(240, 180, this.listaTextos[this.indiceAtual], {
         fontSize: '38px', 
@@ -95,7 +91,7 @@ export default class Telescopio extends Phaser.Scene {
             this.botao.setVisible(false);
             this.titulo.setVisible(false);
             this.fundo.setVisible(true);
-            this.telescopio.setVisible(true);
+            this.telescopio.setVisible(true).setInteractive();
             this.astronauta.setVisible(true);
             this.cientista.setVisible(true);
         }
