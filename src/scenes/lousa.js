@@ -62,7 +62,12 @@ export default class Lousa extends Phaser.Scene {
             this.texto.setText(this.listaTextos[this.indiceAtual]);
             this.titulo.setText(this.listaTitulo[this.indiceAtual]);
             this.botao.setVisible(true);
-        }});
+        }
+        else{
+            this.scene.start('Cena_linha_tempo')
+        }
+    
+        });
 
         this.botao.on('pointerdown', () => {
         if (this.indiceAtual > 0) {

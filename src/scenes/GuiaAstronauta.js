@@ -58,7 +58,7 @@ export default class GuiaAstronauta extends Phaser.Scene{
                 onComplete: () => {
                     this.astronauta.anims.stop();
                     this.astronauta.setFrame(2);
-                    this.scene.start('lousa')
+                    this.scene.start('Lousa')
                 }
             });
         });
