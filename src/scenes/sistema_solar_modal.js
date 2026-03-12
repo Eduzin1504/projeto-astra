@@ -27,7 +27,7 @@ export default class SistemaSolarModal extends Phaser.Scene
         const atual = this.instrucaoModalSistema[this.indicePergunta];
         
         atual.acao = () => {
-            this.scene.start("Terra_Marte"); 
+            this.scene.start("Cena_Perguntas_Ua"); 
         };
 
         this.modal.setPergunta(atual);
