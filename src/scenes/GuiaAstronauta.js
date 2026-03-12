@@ -1,4 +1,3 @@
-
 // Cena do Guia: apresenta o mapa com a base, o cientista e a NASA,
 // permitindo o astronauta se mover ao clicar nos elementos necessarios.
 export default class GuiaAstronauta extends Phaser.Scene{
