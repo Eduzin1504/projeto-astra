@@ -47,19 +47,38 @@
 
 O projeto de desenvolvimento de jogos educacionais acessíveis integra-se à indústria de tecnologia assistiva, um setor em expansão que busca mitigar barreiras de aprendizagem por meio da inovação digital. Nesse cenário, a iniciativa da Universidade Federal de São Paulo (Unifesp) — instituição que atua no setor de serviços com foco em educação superior e saúde — ganha relevância estratégica. Ao unir seu sólido tripé de ensino, pesquisa e assistência médica à expertise tecnológica do Inteli, a Unifesp deixa de ser apenas uma prestadora de serviços para se posicionar como um player de inovação em um nicho competitivo que demanda soluções baseadas na inclusão. Essa colaboração foca na criação de jogos interativos integrados com aparelhos Eyetrackers , atacando uma lacuna crítica do mercado:  a falta de softwares pedagógicos que sejam compatíveis com hardware acessível para crianças com baixa visão ou deficiências motoras.
 
-#### 1.1.1.1. Modelo de 5 Forças de Porter (sprint 2)
+#### 1.1.1.1. Cinco Forças de Porter
 
-A análise das 5 Forças de Porter permite compreender o ambiente competitivo no qual a iniciativa de jogos acessíveis da Unifesp e do Inteli está inserida, identificando os desafios e as vantagens competitivas para a captação de recursos e adoção da tecnologia.
+O modelo das 5 Forças de Porter, desenvolvido pelo professor Michael Porter[¹](#7-referências-sprint-5), consolidou-se como uma ferramenta estratégica para o diagnóstico do ambiente competitivo e a formulação de estratégias para esse setor. Ao analisar as forças que moldam a estrutura de uma indústria — Rivalidade entre Concorrentes, Poder de Negociação de Fornecedores e Clientes, Ameaça de Novos Entrantes e Substitutos —, conseguimos mapear não apenas as pressões externas, mas também os diferenciais competitivos que sustentam o valor da nossa solução. A seguir, apresentamos a aplicação desse framework ao nosso projeto, evidenciando como a integração entre a gamificação e tecnologia viabiliza a inserção e sustentabilidade do nosso projeto no mercado.
 
 <div align="center">
- Figura 1: 5 Forças de Porter<br><br>
- <img src="../assets/5_Forças_de_Porter.png" width="500" alt="Título"><br>
- <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
-</div>
+Figura 1: 5 Forças de Porter<br><br>
+ <img src="../assets/5ForçasDePorter.png" width="60%" alt="Título"><br>
+ <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br></div>
 
-Olhar para a Unifesp através das 5 Forças de Porter ajuda a entender exatamente onde a universidade manda bem e onde os desafios são maiores. De cara, a gente percebe que abrir uma nova universidade pública para competir com ela é quase impossível, exige aprovação do governo e rios de dinheiro em infraestrutura. Então, a concorrência direta no setor público não é a maior dor de cabeça. O problema mesmo vem do setor privado. Com cada vez mais empresas e instituições de ensino crescendo, a briga por parcerias de inovação tecnológica ficou pesada. Se a Unifesp não inovar rápido, acabará perdendo para seus concorrentes. Olhando para as compras da universidade, como equipamentos médicos, tecnologia e infraestrutura, a situação fica complexa. Por um lado, a Unifesp é um gigante, por exemplo, só o tamanho do Hospital São Paulo já garante um volume de compras absurdo. Mas, a universidade está presa nessa burocracia das licitações e depende de verbas do governo, que sempre demoram absurdamente, e isso reduz muito o poder de negociação da Unifesp com seus fornecedores.
-Se colocando no lugar de quem "usa" a universidade, os alunos e pacientes, a dinâmica é outra. Toda essa concorrência para alguém conseguir entrar pelo SiSU é massiva e a fila de espera do SUS é imensa. Na prática, essas pessoas não possuem muitas opções, o que resulta em baixo poder de barganha. Porém a pressão social que elas exercem cobrando excelência e inclusão é gigantesca.
-Outro ponto de alerta são as opções que concorrem indiretamente com a Unifesp. Hoje, um aluno brilhante ou um bom pesquisador pode preferir o dinamismo das faculdades privadas, cursos focados em tecnologia, certificações online de peso ou até mesmo ir estudar fora do país. Para não perder esses talentos, a universidade precisa provar constantemente que sua excelência acadêmica faz a diferença. E a disputa no andar de cima é acirrada. A Unifesp briga todos os dias com gigantes como USP, Unicamp e grandes hospitais privados pelos melhores pesquisadores, por dinheiro de fomento e por parcerias com empresas. Com a tecnologia mudando a medicina e a educação tão rápido, quem ficar parado vai ficar para trás. Apesar de todos esses desafios, o nome "Unifesp" ainda carrega um peso enorme. Essa autoridade científica abre portas importantes na hora de captar recursos e fechar colaborações de peso. O grande segredo para driblar a falta de dinheiro e manter essa vantagem é apostar na prática em inovação com propósito. Criar ecossistemas de pesquisa aplicada que gerem impacto social real como a união com o Inteli para desenvolver jogos educacionais com eyetracking para crianças com baixa visão é o tipo de movimento estratégico essencial. São essas parcerias no desenvolvimento de tecnologias assistivas, somadas a uma gestão digital mais ágil, que vão garantir o futuro e a relevância da instituição.
+Dentre os pontos destacados na imagem, são revelados os pontos a seguir:
+
+**Rivalidade entre os Concorrentes:**
+ - O ecossistema de inovação que une saúde e educação tem crescido consideravelmente. A Unifesp compete por destaque e fundos de inovação com outras grandes universidades públicas e privadas (como USP e Unicamp), além de EdTechs e HealthTechs focadas em acessibilidade;
+ - A parceria com o Inteli cria uma vantagem competitiva ágil, unindo a validação clínica, pedagógica e a autoridade científica da Unifesp com a capacidade de execução tecnológica rápida do Inteli.
+
+**Ameaça de Produtos ou Serviços Substitutos:**
+ - Os substitutos incluem o ensino tradicional sem acessibilidade ou ensino adaptado com falta de elementos de entretenimento, além das outras possibilidades de tecnologias que não são focadas para o ensino médio;
+ - Diferencial: O jogo integrado ao eyetracker atua de forma inovadora ao gamificar a terapia e a aprendizagem. Ele substitui métodos muitas vezes exaustivos por uma experiência interativa, reduzindo o risco de abandono por parte das crianças.
+
+**Ameaça de Novos Entrantes:**
+  - Barreira de proteção: A principal barreira que a Unifesp impõe é a validação científica e clínica. Novos entrantes podem ter facilidade em programar um jogo, mas terão grande dificuldade em obter o rigor médico, o acesso aos pacientes (crianças com baixa visão) para testes e o embasamento pedagógico que uma instituição de saúde e ensino referência já possui.
+
+**Poder de Negociação dos Fornecedores:**
+ - Neste projeto específico, os fornecedores englobam as empresas de hardware que possuem eye trackers e fornecedores de conteúdo educacional como a universidade;
+ - O maior risco é causado pela baixa oferta de eye-trackers causando um elevado preço, e a falta de opções no mercado brasileiro causando a necessidade de importação de produtos internacionais como da empresa sueca Tobii.
+
+**Poder de Negociação dos Clientes/Usuários e Financiadores:**
+ - Os "clientes" finais são as crianças com baixa visão, suas famílias, escolas e clínicas;
+ - Hoje, graças a falta de oferta combinada com a urgência e necessidade do produto, entendemos que o nosso público alvo oferece baixo risco de causar pressão sobre o preço ou demanda dos nossos serviços, apenas devemos garantir a acessibilidade e qualidade.
+
+A aplicação das 5 Forças de Porter ao nosso projeto revela um cenário estratégico favorável, consolidado pela solidez da parceria entre a Unifesp e o Inteli. A análise demonstra que a barreira de entrada, fundamentada na validação técnico-científica e no acesso qualificado aos usuários, é um ativo estratégico que nos blinda frente a competidores que possuem apenas a capacidade tecnológica, mas carecem de autoridade clínica e pedagógica. 
+Embora o poder de negociação dos fornecedores de hardware represente um desafio logístico e financeiro, a escassez de soluções acessíveis e focadas no Ensino Médio coloca o projeto em uma posição de destaque singular. Em última análise, ao contornar as limitações do mercado atual e oferecer uma experiência que une gamificação, acessibilidade e embasamento científico, o projeto não apenas se torna viável, mas projeta-se como uma iniciativa disruptiva com alto potencial de escala e impacto real na educação e na vida de jovens com baixa visão.
 
 
 ### 1.1.2. Análise SWOT (sprint 2)
@@ -711,11 +730,17 @@ O que poderia melhorar no jogo? | A responsividade do personagem aos controles, 
 # <a name="c7"></a>7. Referências (sprint 5)
 
 _Incluir as principais referências de seu projeto, para que seu parceiro possa consultar caso ele se interessar em aprofundar. Um exemplo de referência de livro e de site:_<br>
-3.2.3:
-(1): https://g1.globo.com/saude/noticia/2025/05/15/pesquisa-analisa-dna-do-brasileiro-e-descobre-que-pais-tem-a-maior-diversidade-genetica-do-mundo-veja-na-sua-regiao.ghtml
+
+1.1.1.1: 5 Forças de Porter: https://www.santander.pt/salto/5-forcas-de-porter
+
+3.2.3: (1): https://g1.globo.com/saude/noticia/2025/05/15/pesquisa-analisa-dna-do-brasileiro-e-descobre-que-pais-tem-a-maior-diversidade-genetica-do-mundo-veja-na-sua-regiao.ghtml
 (2):https://sinesp.org.br/images/2024/novembro/Brasil_e_regi%C3%B5es_2024_-_Popula%C3%A7%C3%A3o_negra1.pdf
 (3):https://www.nintendo.com/pt-br/store/products/drag-x-drive-switch-2/?srsltid=AfmBOooL8isAP-PVDFtfKkuz_HFlLPG1T3pGeatmRZTv5f0pUTODgEJ9
 (4):https://www.adorocinema.com/filmes/filme-219070/
+
+SINESP. Brasil e regiões 2024 – População negra. Brasília: SINESP, 2024.
+Disponível em: https://sinesp.org.br/images/2024/novembro/Brasil_e_regi%C3%B5es_2024_-_Popula%C3%A7%C3%A3o_negra1.pdf.
+Acesso em: 27 fev. 2026.
 
 DEUTSCHE WELLE (DW). Brasil tem a maior diversidade genética do mundo, diz estudo.
 [S.l.]: DW Brasil, 2024. Disponível em:
