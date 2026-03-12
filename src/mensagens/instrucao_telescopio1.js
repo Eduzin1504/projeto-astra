@@ -1,4 +1,4 @@
-const instrucaoTelescopio  = [
+const instrucaoTelescopio1  = [
     {
         titulo: "CLIQUE NA CIENTISTA E, APÓS ISSO, CLIQUE NO TELESCÓPIO",
         
@@ -16,4 +16,4 @@ const instrucaoTelescopio  = [
     }
 ];
 
-export default instrucaoTelescopio;
+export default instrucaoTelescopio1;

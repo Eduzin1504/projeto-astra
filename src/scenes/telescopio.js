@@ -1,4 +1,4 @@
-import instrucaoTelescopio  from '../mensagens/instrucao_telescopio.js';
+import instrucaoTelescopio1  from '../mensagens/instrucao_telescopio1.js';
 import Modal from '../components/modal.js';
 export default class Telescopio extends Phaser.Scene {
     constructor() {
@@ -27,7 +27,7 @@ export default class Telescopio extends Phaser.Scene {
 
         this.modal = new Modal(this, 650, 400, 2, 2);        
         this.indicePergunta = 0;
-        this.instrucaoTelescopio = instrucaoTelescopio;
+        this.instrucaoTelescopio1 = instrucaoTelescopio1;
         this.mostrarInstrucao();
         
         this.indiceAtual = 0
@@ -140,7 +140,7 @@ export default class Telescopio extends Phaser.Scene {
     });
 }
         mostrarInstrucao() {
-        const atual = this.instrucaoTelescopio[this.indicePergunta];
+        const atual = this.instrucaoTelescopio1[this.indicePergunta];
         
         this.modal.setPergunta(atual);
         this.modal.show();
