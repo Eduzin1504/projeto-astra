@@ -36,7 +36,8 @@ export default class ChuvaMeteoros extends Phaser.Scene {
     comecarChuva() {
         this.jogoAtivo = true;
         this.physics.world.resume(); 
-        
+
+       
         // Certifica-se de que a nave está visível e na profundidade correta
         this.nave.sprite.setVisible(true);
         this.nave.sprite.setDepth(10); 

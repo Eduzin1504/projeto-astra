@@ -1,7 +1,7 @@
 // criar modal reutilizável
 export default class Modal {
     // recebe a scene do Phaser, dimensões, cor de fundo e raio dos cantos
-    constructor(scene, width, height, color = 0xffffff, radius = 32) {
+    constructor(scene, width, height, posx, posy, color = 0xffffff, radius = 32) {
         this.scene = scene;
         this.width = width;
         this.height = height;
@@ -19,9 +19,20 @@ export default class Modal {
         this.alternativaSelecionada = null;
 
         // centraliza o modal na tela
-        const x = scene.scale.width / 2;
-        const y = scene.scale.height / 2;
-
+        var x;
+        var y;
+        if(posx == 2){
+            x = scene.scale.width / 2;
+        }
+        else{
+            x = posx;
+        }
+        if(posy == 2){
+            y = scene.scale.height / 2;
+        }
+        else{
+            y = posy;
+        }
         // agrupa os elementos no modal
         this.container = scene.add.container(x, y);
 
@@ -223,19 +234,21 @@ export default class Modal {
 
         // --- BOTÃO DE AÇÃO GERAL ---
         const btnY = dados.yBotao !== undefined ? dados.yBotao : (this.height / 2 - 70);
-        const bgBtn = this.scene.add.graphics().fillStyle(0xEBD973, 1).fillRoundedRect(-120, -30, 240, 60, 20);
+        const btnW = dados.larguraBotao !== undefined ? dados.larguraBotao : 240;
+        const btnH = dados.alturaBotao !== undefined ? dados.alturaBotao : 60;
+        const btnFont = dados.fontSizeBotao !== undefined ? dados.fontSizeBotao : '40px';
+        const bgBtn = this.scene.add.graphics().fillStyle(0xEBD973, 1).fillRoundedRect(-(btnW / 2), -(btnH / 2), btnW, btnH, 20);
         const txtBtn = this.scene.add.text(0, 0, dados.textoBotao || "CONTINUAR", {
-            fontSize: '40px', fontFamily: 'Poppins', fontWeight: '700', color: '#000000'
+            fontSize: btnFont, fontFamily: 'Poppins', fontWeight: '700', color: '#000000'
         }).setOrigin(0.5).setScale(0.5);
-        const zonaAcao = this.scene.add.rectangle(0, 0, 240, 60, 0, 0).setInteractive({ useHandCursor: true });
-
+        const zonaAcao = this.scene.add.rectangle(0, 0, btnW, btnH, 0, 0).setInteractive({ useHandCursor: true });        
         this.botaoAcaoGeral = this.scene.add.container(0, btnY, [bgBtn, txtBtn, zonaAcao]);
         
         // se tem alternativas, o botão de ação geral fica escondido (esperando o fluxo de resposta)
         this.botaoAcaoGeral.setVisible(!possuiAlternativas);
 
         zonaAcao.on('pointerdown', () => {
-            if (dados.fecharAoClicar !== false) this.hide(); 
+            if (dados.fecharAoClicar !== false) this.hide_slow(); 
             if (dados.acao) dados.acao();
         });
 
@@ -279,10 +292,36 @@ export default class Modal {
     show() { 
         this.container.setVisible(true); 
     }
+    
+    // exibe com animação
+    show_slow() { 
+        this.container.setAlpha(0);
+        this.container.setVisible(true);
+        this.scene.tweens.add({
+            targets: this.container,
+            alpha: { from: 0, to: 1 },
+            duration: 400,
+            ease: 'Sine.easeInOut',
+        });
+        
+    }
 
     // esconde o modal
     hide() { 
         this.container.setVisible(false); 
+    }
+
+    hide_slow() { 
+        this.scene.tweens.add({
+            targets: this.container,
+            alpha: { from: 1, to: 0 },
+            duration: 400,
+            ease: 'Sine.easeInOut',
+            onComplete: () => {
+                this.container.setVisible(false)
+                this.container.setAlpha(1);
+            }
+        });
     }
 
     // remove o modal da memória

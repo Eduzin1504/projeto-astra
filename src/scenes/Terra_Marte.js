@@ -16,7 +16,7 @@ export default class Terra_Marte extends ChuvaMeteoros {
         this.indicePergunta = 0;
 
         // instancia o modal
-        this.modal = new Modal(this, 900, 600);
+        this.modal = new Modal(this, 900, 600, 2, 2);
 
         // garante que o modal esteja no topo
         if (this.modal.container) {
@@ -25,8 +25,6 @@ export default class Terra_Marte extends ChuvaMeteoros {
             this.modal.setDepth(100);
         }
 
-        // inicia a chuva de meteoros antes das perguntas
-        this.comecarChuva();
     }
 
     aoColidir(nave, meteoro) {
