@@ -13,6 +13,7 @@ import Telescopio from './scenes/telescopio.js';
 import AnosLuz from './scenes/Anos-luz.js';
 import Cena_Perguntas_Ua from './scenes/cenas_perguntas_ua.js';
 import Terra_Marte from './scenes/Terra_Marte.js';
+import SistemaSolarModal from './scenes/sistema_solar_modal.js'
 
 const config = {
     type: Phaser.AUTO, 
