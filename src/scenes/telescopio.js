@@ -76,7 +76,7 @@ export default class Telescopio extends Phaser.Scene {
         });
 
         this.telescopio.on('pointerdown', () => {
-            this.scene.start('')
+            this.scene.start('SistemaSolarModal')
         });
 
         this.play.on('pointerdown', () => {
