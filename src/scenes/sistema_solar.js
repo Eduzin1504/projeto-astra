@@ -1,6 +1,11 @@
 // importa as classes de lógica Planeta e Terra
 import { Planeta, Terra } from '../components/planeta.js';
 
+import instrucaoSistema from '../mensagens/instrucao_sistema_solar.js'
+
+import Modal from '../components/modal.js';
+
+
 export default class Sistema_Solar extends Phaser.Scene {
     // construtor da cena
     constructor() {
@@ -17,6 +22,9 @@ export default class Sistema_Solar extends Phaser.Scene {
 
     // Método onde os objetos são criados
     create() {
+
+        this.instrucaoSistema = instrucaoSistema;
+        
         // guarda a posição vertical central da câmera
         const centerY = this.cameras.main.centerY;
 
@@ -27,8 +35,28 @@ export default class Sistema_Solar extends Phaser.Scene {
         this.add.image(0, centerY, 'sol');
 
         // cria os planetas
-        const mercurio = new Planeta(this, w * 0.35, centerY - 100,'mercurio'); // posição um pouco acima do centro
-        const venus = new Planeta(this, w * 0.35 + 300,centerY,'venus'); // posição no centro vertical
-        const terra = new Terra(this, w * 0.35 + 600,centerY + 100, 'terra'); // abaixo do centro
+        const xMercurio =  w * 0.35; const yMercurio = centerY -50;
+        const mercurio = new Planeta(this,xMercurio, yMercurio,'mercurio'); // posição um pouco acima do centro
+        const xVenus =  xMercurio + 300; const yVenus = yMercurio + 100;
+        const venus = new Planeta(this, xVenus,yVenus,'venus'); // posição no centro vertical
+        const xTerra =  xVenus + 300; const yTerra = yVenus + 100;
+        const terra = new Terra(this, xTerra,yTerra, 'terra'); // abaixo do centro
+
+        this.modal = new Modal(this, 430, 230, 1000, 130, 0xffffff, 20);
+        this.mostrarInstrucao();
     }
+
+
+    mostrarInstrucao() {
+        const atual = this.instrucaoSistema [0];
+
+        this.modal.setPergunta(atual);
+        
+        if (this.modal.botaoAcaoGeral) {
+            this.modal.botaoAcaoGeral.setVisible(false);
+        }
+
+        this.modal.show_slow();
+    }
+
 }

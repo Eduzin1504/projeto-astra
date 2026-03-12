@@ -21,7 +21,7 @@ export default class BemVindo extends Phaser.Scene
         this.indicePergunta = 0;
 
         // cria o modal com largura e altura definidas
-        this.modal = new Modal(this, 600, 400);
+        this.modal = new Modal(this, 600, 400, 2, 2);
 
         // exibe a instrução inicial
         this.mostrarInstrucao();

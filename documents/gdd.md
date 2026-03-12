@@ -44,7 +44,8 @@
 ## 1.1. Plano Estratégico do Projeto
 
 ### 1.1.1. Contexto da indústria (sprint 2)
-A Universidade Federal de São Paulo (Unifesp) atua no setor de serviços, com foco em educação superior pública e saúde. Seu impacto é nacional e possui projeção internacional em pesquisa, a instituição executa atividades baseadas no tripé de ensino, pesquisa científica e assistência médica à sociedade. Inserida em um contexto de crescente demanda por inovação e inclusão, a Unifesp investe em pesquisa aplicada e no desenvolvimento de soluções que integrem educação, saúde e tecnologia para gerar impacto social. Para isso, a instituição se uniu com o Inteli (Instituto de tecnologia e liderança) para o desenvolvimento de jogos educacionais acessíveis para Crianças com Deficiência, Integrados com Eyetracker, que os próprios alunos do Inteli desenvolveram, criando um jogo interativo e inclusivo para crianças com baixa visão. No atual cenário competitivo por recursos e parcerias, essa iniciativa atua como um diferencial estratégico: ela posiciona a Unifesp na vanguarda da tecnologia assistiva e prova sua capacidade de transformar o conhecimento acadêmico em produtos reais e escaláveis, atraindo fundos de inovação e reforçando sua autoridade como polo de transformação tecnológica e social.
+
+O projeto de desenvolvimento de jogos educacionais acessíveis integra-se à indústria de tecnologia assistiva, um setor em expansão que busca mitigar barreiras de aprendizagem por meio da inovação digital. Nesse cenário, a iniciativa da Universidade Federal de São Paulo (Unifesp) — instituição que atua no setor de serviços com foco em educação superior e saúde — ganha relevância estratégica. Ao unir seu sólido tripé de ensino, pesquisa e assistência médica à expertise tecnológica do Inteli, a Unifesp deixa de ser apenas uma prestadora de serviços para se posicionar como um player de inovação em um nicho competitivo que demanda soluções baseadas na inclusão. Essa colaboração foca na criação de jogos interativos integrados com aparelhos Eyetrackers , atacando uma lacuna crítica do mercado:  a falta de softwares pedagógicos que sejam compatíveis com hardware acessível para crianças com baixa visão ou deficiências motoras.
 
 #### 1.1.1.1. Cinco Forças de Porter
 
@@ -84,6 +85,7 @@ Embora o poder de negociação dos fornecedores de hardware represente um desafi
 
 
 A análise SWOT foi aplicada ao projeto do jogo em parceria com a UNIFESP, considerando fatores internos e externos que podem impactar seu desenvolvimento. Ela permite avaliar o contexto estratégico em que o jogo está inserido.
+
 
 <div align="center">
  Figura 2: Análise Swot<br><br>
@@ -199,11 +201,7 @@ Após o jovem aterrissar a espaçonave, um astronauta será o guia do personagem
 
 ### 3.2.3. Diversidade e Representatividade dos Personagens
 
-O mundo é marcado pela diversidade e, diariamente, convivemos com indivíduos que apresentam as mais variadas trajetórias em termos de raça, etnia, gênero e religião. No Brasil, essa pluralidade é um pilar central: estudos indicam que a ancestralidade da população é composta por 60% de origem europeia, 27% africana e 13% indígena. Contudo, apesar de a ancestralidade europeia ser numericamente significativa, a população que se autodeclara negra correspondia a 56,7% dos brasileiros no segundo trimestre de 2024. Mesmo diante dessa realidade, casos de racismo ainda são frequentes no país, evidenciando uma estrutura social que precisa urgentemente ser revertida.
-Essa necessidade de representatividade estende-se ao mercado de videogames. Embora existam inúmeros títulos disponíveis, poucos trazem protagonistas com deficiência física. Um exemplo recente de inclusão é o jogo Drag x Drive, que apresenta um personagem cadeirante; no entanto, sua proposta difere totalmente do nosso projeto, o Astra. Enquanto o título citado foca na prática do basquete, o Astra utiliza o ambiente lúdico para o ensino de física
-Em diversos jogos de videogame, a figura feminina é frequentemente reduzida a um papel de fragilidade e indefesa, sendo o arquétipo da "donzela em perigo" nos jogos da franquia Super Mario Bros. um dos exemplos mais emblemáticos. Quando não são retratadas dessa forma, as personagens são, muitas vezes, alvo de uma sensualização e objetificação extremas.
-Esse é um cenário que demanda mudanças profundas no universo dos games. Para isso, é fundamental expandir a criação de jogos com protagonistas femininas que fujam desses padrões. O objetivo é desenvolver personagens que não repliquem designs hipersexualizados — como ocorre com a Chun-Li em Street Fighter —, mas que sejam valorizadas por sua agência, força e complexidade narrativa..
-Diante desses fatores, decidimos que os personagens do Astra refletirão essa diversidade de gênero e raça. O elenco jogável contará com uma mulher negra, uma mulher branca, um homem pardo e um homem branco cadeirante. Além desses quatro protagonistas, o jogo inclui um NPC (personagem não jogável), um astronauta que recepciona o jogador ao chegar ao planeta Terra. Com essa abordagem, buscamos garantir que o público se sinta incluído e representado, independentemente de suas características físicas ou origens, estreitando os laços de identificação entre o jogador e a experiência proposta.
+O mundo é marcado pela diversidade e, diariamente, convivemos com indivíduos que apresentam as mais variadas trajetórias em termos de raça, etnia, gênero e religião. No Brasil, essa pluralidade é um pilar central: estudos indicam que a ancestralidade da população é composta por 60% de origem europeia, 27% africana e 13% indígena[¹](#7-referências-sprint-5) . Contudo, apesar de a ancestralidade europeia ser numericamente significativa, a população que se autodeclara negra correspondia a 56,7% dos brasileiros no segundo trimestre de 2024[²](#7-referências-sprint-5). Mesmo diante dessa realidade, casos de racismo ainda são frequentes no país, evidenciando uma estrutura social que precisa urgentemente ser revertida. Essa necessidade de representatividade estende-se ao mercado de videogames. Embora existam inúmeros títulos disponíveis, poucos trazem protagonistas com deficiência física. Um exemplo recente de inclusão é o jogo Drag x Drive[³](#7-referências-sprint-5), que apresenta um personagem cadeirante; no entanto, sua proposta difere totalmente do nosso projeto, o Astra. Enquanto o título citado foca na prática do basquete, o Astra utiliza o ambiente lúdico para o ensino de física. Em diversos jogos de videogame, a figura feminina é frequentemente reduzida a um papel de fragilidade e indefesa, sendo o arquétipo da "donzela em perigo" nos jogos da franquia Super Mario Bros. um dos exemplos mais emblemáticos. Quando não são retratadas dessa forma, as personagens são, muitas vezes, alvo de uma sensualização e objetificação extremas. Esse é um cenário que demanda mudanças profundas no universo dos games. Para isso, é fundamental expandir a criação de jogos com personagens femininas que fujam desses padrões. O objetivo é desenvolvê-las sem replicar designs hipersexualizados — como ocorre com a Chun-Li em Street Fighter —, mas que sejam valorizadas por sua agência, força e complexidade narrativa.. Diante desses fatores, decidimos que os personagens do Astra refletirão essa diversidade de gênero e raça. O elenco jogável contará com um astronauta que, por usar traje espacial, poderá representar todos os jogadores. Além desse protagonista, o jogo inclui um NPC (personagem não jogável), que será uma cientista inspirada na Dorothy Vaughan[⁴](#7-referências-sprint-5), que foi a primeira mulher negra a se tornar chefe de departamento da Nasa. Ela recepciona o jogador ao chegar à planeta Terra, e com essa abordagem, buscamos garantir que o público se sinta incluído e representado, independentemente de suas características físicas ou origens, estreitando os laços de identificação entre o jogador e a experiência proposta.
 
 ## 3.3. Mundo do jogo (sprints 2 e 3)
 
@@ -237,10 +235,28 @@ Nosso jogo é ambientado no espaço sideral, um ambiente que não apresenta cond
 
 ### 3.3.4. Concept Art (sprint 2)
 
+### Personagens do jogo
+
+<div align="center">
+ Figura 3: Concept Art Foguete<br><br>
+ <img src="../assets/cf.jpeg" width="500" alt="Título"><br>
+ <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
+</div>
+
+Essa imagem representa uma concept art da primeira spritesheet do nosso jogo, a animação do foguete descendo. É possível notar isso pela quantidade de fogo que vai diminuindo da primeira imagem para a última
+
+<div align="center">
+ Figura 4: Concept Art Personagens<br><br>
+ <img src="../assets/concept.png" width="500" alt="Título"><br>
+ <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
+</div>
+
+Essas imagens representam os primeiros traços na criação de personagens do nosso jogo. Na imagem da esquerda, há a representação do astronauta que pilotará a nave , sendo possível vê-lo em algumas fases do jogo e tendo sido pensado do zero por integrantes do grupo. Já na da direita, vemos a personagem Dorothy, inspirada na personagem de mesmo nome no filme "Estrelas Além do Tempo", e ela será a cientista que será encontrada na fase da Terra
+
 ### Mapa do jogo
 
 <div align="center">
- Figura 3: Concept Art<br><br>
+ Figura 5: Concept Art<br><br>
  <img src="../assets/mapa-astra.png" width="500" alt="Título"><br>
  <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
@@ -252,7 +268,7 @@ Esta concepção visual representa o mapa do jogo, com o detalhe dos caminhos e 
 ### Tela inicial do jogo 
 
 <div align="center">
- Figura 4: Concept Art - Tela Inicial<br><br>
+ Figura 6: Concept Art - Tela Inicial<br><br>
  <img src="../assets/tela_mercurio_destacado.png" width="500" alt="Título"><br>
  <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
@@ -264,7 +280,7 @@ Esta primeira concepção visual da interface inicial do jogo, com o destaque do
 ### Tela Mini Tutorial
 
 <div align="center">
- Figura 5: Concept Art - Tela Mini Tutorial<br><br>
+ Figura 7: Concept Art - Tela Mini Tutorial<br><br>
  <img src="../assets/tela_mini_tutorial.png" width="500" alt="Título"><br>
  <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
@@ -276,7 +292,7 @@ Esta concepção visual apresenta o tutorial da mecânica de “Chuva de asteró
 ### Tela de Pergunta
 
 <div align="center">
- Figura 6: Concept Art - Tela de Pergunta<br><br>
+ Figura 8: Concept Art - Tela de Pergunta<br><br>
  <img src="../assets/tela_pergunta.png" width="500" alt="Título"><br>
  <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
@@ -331,22 +347,57 @@ O diagrama de Gameflow apresenta como o jogo funciona desde o começo até as fa
 
 O jogo está organizado de forma progressiva: o jogador inicia no Sistema Solar, passa pelo tutorial, enfrenta a chuva de meteoros e avança para novas fases. As condições de continuidade e erro estão sendo definidas. A organização em classes facilita melhorias e expansão nas próximas sprints.
 
-## 3.6. Regras do jogo (sprint 3)
+## 3.6. Regras do jogo
 
-*Descreva aqui as regras do seu jogo: objetivos/desafios, meios para se conseguir alcançar*
+#### Objetivo geral do jogo
+O jogador passará por desafios de conhecimento e de fórmulas básicas de física com o objetivo de explorar os planetas do nosso sistema solar. Em dado momento, ao fim do jogo, o jogador deverá responder às perguntas mais difíceis para ter vitória, realizando o impossível: sair de um buraco negro e retornar para casa.
 
-*Ex. O jogador deve pilotar o carro e conseguir terminar a corrida dentro de um minuto sem bater em nenhum obstáculo.*
+#### Desenvolvimento
+No início do jogo, o jogador terá a opção de selecionar o primeiro planeta a explorar. Tendo selecionado o planeta, ele enfrentará uma chuva de meteoros onde deverá evitar colisões para não quebrar seu meio de transporte: sua nave.
+Chegando ao planeta selecionado, o usuário aprenderá sobre o planeta, obtendo informações para conseguir responder a perguntas sobre esse planeta no futuro. Ao sair do planeta, o “player” terá que enfrentar outra chuva, mas dessa vez sendo orientado a bater sua nave propositalmente contra os meteoros para ir para a tela de perguntas sobre aquele planeta e sobre fórmulas básicas de física.
+Ao descobrir sobre os planetas, o jogador, por conta da lei da gravidade, irá parar em um buraco negro, onde, ao responder às perguntas mais difíceis, ele conseguirá realizar o impossível: sair de um buraco negro e retornar para casa.
 
-*Ex. O jogador deve concluir a fase dentro do tempo, para obter uma estrela. Se além disso ele coletar todas as moedas, ganha mais uma estrela. E se além disso ele coletar os três medalhões espalhados, ganha mais uma estrela, totalizando três. Ao final do jogo, obtendo três estrelas em todas as fases, desbloqueia o mundo secreto.*  
+#### Minigames
+Apesar de o foco em acessibilidade ser o principal pilar do projeto, o jogo conta com minigames, como um quiz de perguntas e respostas, sendo este o principal minigame, onde o jogador, ao aprender sobre a matéria durante suas viagens interespaciais, deverá responder a perguntas do planeta selecionado e, talvez, perguntas de cálculo.
+Além do quiz, existirão algumas cenas de chuva de meteoros onde o player deverá evitar colisão e, em outros casos, colidir sua nave contra os meteoros.
+Por fim, mas não menos importante, existirá um jogo de cartas quando o jogador visitar o planeta Terra, no qual o player deverá colocá-las na sequência correta.
+
+#### Proibições
+O jogador deverá passar por fases desafiadoras, como as de não bater sua nave nos meteoros, para conseguir obter conhecimento prévio para responder às perguntas que terá a seguir. Além disso, o jogador deverá ser cuidadoso com suas “vidas” e não perdê-las ao colidir com meteoros que não deveria. Caso o jogador zere suas “vidas”, ele terá que reiniciar o jogo.
 
 ## 3.7. Mecânicas do jogo (sprint 3)
 
-*Descreva aqui as formas de controle e interação que o jogador tem sobre o jogo: quais os comandos disponíveis, quais combinações de comandos, e quais as ações consequentes desses comandos. Utilize listas ou tabelas para organizar esta seção.*
+## Controles e Ações
 
-*Ex. Em um jogo de plataforma 2D para desktop, o jogador pode usar as teclas WASD para mecânicas de andar, mirar para cima, agachar, e as teclas JKL para atacar, correr, arremesar etc.*
+| Comando | Ação | Descrição |
+|---|---|---|
+| Olhar para a esquerda da tela | Movimentação | Quando o jogador direciona o olhar para a esquerda, o personagem começa a se mover para esse lado. |
+| Olhar para a direita da tela | Movimentação | Ao olhar para a direita, o personagem anda para a direita. |
+| Olhar para cima | Pulo | O personagem pula quando o jogador olha para a parte superior da tela. |
+| Manter o olhar fixo em uma direção | Movimento contínuo | Enquanto o jogador mantém o olhar na mesma direção, o personagem continua se movendo. |
+| Olhar fixo em botão da tela | Seleção | Para iniciar, continuar ou reiniciar o jogo, o jogador precisa manter o olhar sobre o botão por alguns segundos. |
+| Olhar fixo em alternativa do quiz | Escolha de resposta | A alternativa é selecionada quando o jogador mantém o olhar sobre ela até a confirmação. |
 
-*Ex. Em um jogo de puzzle para celular, o jogador pode tocar e arrastar sobre uma peça para movê-la sobre o tabuleiro, ou fazer um toque simples para rotacioná-la*
+---
 
+## Combinações de Comandos
+
+| Combinação | Ação | Descrição |
+|---|---|---|
+| Olhar para a direita ou a esquerda + olhar para cima | Movimento com pulo | O jogador pode pular enquanto está se movendo, o que ajuda a passar por obstáculos ou alcançar plataformas mais altas. |
+| Trocar rapidamente o olhar de um lado para o outro | Mudança de direção | O personagem muda de direção de forma rápida para desviar de obstáculos. |
+
+---
+
+## Ações Consequentes
+
+| Ação | Resultado | Descrição |
+|---|---|---|
+| Movimentação lateral | Deslocamento pela fase | O personagem percorre o cenário e interage com os elementos do ambiente. |
+| Pulo | Superar obstáculos | Permite evitar colisões ou alcançar áreas mais altas. |
+| Escolha correta no quiz | Continuação do jogo | O jogador avança normalmente na fase. |
+| Escolha incorreta ou colisão | Perda de vida | O jogador precisa continuar com mais atenção. |
+| Perder todas as vidas | Game Over | O jogo exibe a tela final, dando a opção de reiniciar. |
 ## 3.8. Implementação Matemática de Animação/Movimento (sprint 4)
 
 *Descreva aqui a função que implementa a movimentação/animação de personagens ou elementos gráficos no seu jogo. Sua função deve se basear em alguma formulação matemática (e.g. fórmula de aceleração). A explicação do funcionamento desta função deve conter notação matemática formal de fórmulas/equações. Se necessário, crie subseções para sua descrição.*
@@ -595,7 +646,14 @@ Também iniciamos a produção de efeitos sonoros ambientais, como o som do fogu
 
 ## 4.3. Desenvolvimento intermediário do jogo (sprint 3)
 
-*Descreva e ilustre aqui o desenvolvimento da versão intermediária do jogo, explicando brevemente o que foi entregue em termos de código e jogo. Utilize prints de tela para ilustrar. Indique as eventuais dificuldades e próximos passos.*
+#### O que foi desenvolvido (código e jogo):
+
+A terceira sprint teve como objetivo implementar algumas melhorias no jogo para deixar a experiência do jogador melhor e organizar o funcionamento das fases. Nessa etapa, o foco principal foi melhorar algumas telas do jogo, ajustar as transições entre cenas e criar novos jogadores com elementos do cenário. Também foram feitos alguns ajustes no código para melhorar o funcionamento do jogo e facilitar a criação das próximas fases.
+
+#### Interface e Navegação do Jogo:
+
+Para deixar o jogo mais fácil de entender, foram feitos ajustes em algumas telas e nas transições entre as cenas. Essas mudanças ajudam o jogador a entender melhor como o jogo avança entre as fases e deixam a navegação mais simples. Além disso, foram feitas adições de novos personagens e de forma como eles interagem com alguns elementos do cenário. Durante esse processo também foram feitos ajustes na organização do código, o que ajuda a controlar melhor as cenas e as mecânicas do jogo nas próximas etapas do desenvolvimento.
+
 
 ## 4.4. Desenvolvimento final do MVP (sprint 4)
 
@@ -673,9 +731,12 @@ O que poderia melhorar no jogo? | A responsividade do personagem aos controles, 
 
 _Incluir as principais referências de seu projeto, para que seu parceiro possa consultar caso ele se interessar em aprofundar. Um exemplo de referência de livro e de site:_<br>
 
-.
-
 1.1.1.1: 5 Forças de Porter: https://www.santander.pt/salto/5-forcas-de-porter
+
+3.2.3: (1): https://g1.globo.com/saude/noticia/2025/05/15/pesquisa-analisa-dna-do-brasileiro-e-descobre-que-pais-tem-a-maior-diversidade-genetica-do-mundo-veja-na-sua-regiao.ghtml
+(2):https://sinesp.org.br/images/2024/novembro/Brasil_e_regi%C3%B5es_2024_-_Popula%C3%A7%C3%A3o_negra1.pdf
+(3):https://www.nintendo.com/pt-br/store/products/drag-x-drive-switch-2/?srsltid=AfmBOooL8isAP-PVDFtfKkuz_HFlLPG1T3pGeatmRZTv5f0pUTODgEJ9
+(4):https://www.adorocinema.com/filmes/filme-219070/
 
 SINESP. Brasil e regiões 2024 – População negra. Brasília: SINESP, 2024.
 Disponível em: https://sinesp.org.br/images/2024/novembro/Brasil_e_regi%C3%B5es_2024_-_Popula%C3%A7%C3%A3o_negra1.pdf.
