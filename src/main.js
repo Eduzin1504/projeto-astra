@@ -11,6 +11,7 @@ import Cena_zoom from './scenes/cena_telescopio.js';
 import Cena_linha_tempo from './scenes/cena_linha_tempo.js';
 import Aterrissagem_terra from './scenes/aterrissagem_terra.js';
 import GuiaAstronauta from './scenes/GuiaAstronauta.js';
+import Telescopio from './scenes/telescopio.js';
 
 const config = {
     type: Phaser.AUTO, 
@@ -32,13 +33,7 @@ const config = {
         default: 'arcade',
         arcade: { debug: false }
     },
-    // escala para responsividade
-    scale: {
-        mode: Phaser.Scale.FIT, // ajusta o jogo para caber na tela
-        autoCenter: Phaser.Scale.CENTER_BOTH // centraliza vertical e horizontalmente
-    },
-    
-    scene: [BemVindo, Cena_zoom, Chegada_terra, Descida_Terra, Sistema_Solar, Aterrissagem_terra, PrimeiroTutorial, Tutorial, Lousa, Terra_Marte, Cena_linha_tempo, GuiaAstronauta]
+    scene: [BemVindo, Chegada_terra, Descida_Terra, Sistema_Solar, PrimeiroTutorial, Tutorial, Aterrissagem_terra, Lousa, Terra_Marte, Cena_linha_tempo, Cena_zoom, GuiaAstronauta, Telescopio,]
 };
 
 new Phaser.Game(config);
