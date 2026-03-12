@@ -1,5 +1,4 @@
 import BemVindo from './scenes/BemVindo.js';
-import Terra_Marte from './scenes/Terra_Marte.js';
 import PrimeiroTutorial from './scenes/PrimeiroTutorial.js';
 import Tutorial from './scenes/tutorial.js';
 import Chegada_terra from './scenes/chegada_terra.js';
