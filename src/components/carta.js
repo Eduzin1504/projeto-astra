@@ -1,4 +1,4 @@
-export default class Carta {
+export default class Carta { //Slot visual arrastável, expõe o sprite interativo para a cena gerenciar o arraste.
     constructor(scene, grupo, image, positionx, positiony, index) {
         this.scene = scene;
         this.grupo = grupo;

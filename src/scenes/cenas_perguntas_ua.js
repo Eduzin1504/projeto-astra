@@ -2,47 +2,55 @@ import perguntas2 from '../mensagens/perguntaspt2.js';
 import Modal from '../components/modal.js';
 
 export default class Cena_Perguntas_Ua extends Phaser.Scene {
+
     constructor() {
         super("Cena_Perguntas_Ua");
     }
 
     create() {
-        this.perguntas = perguntas2;
+        this.listaPeguntas  = perguntas2;
         this.indicePergunta = 0;
-        this.modal = new Modal(this, 900, 600, 2, 2);
+
+        // modal reutilizado para exibir todas as perguntas em sequência
+        this.modalPergunta = new Modal(this, 900, 600, 2, 2);
 
         this.mostrarPergunta();
     }
 
     mostrarPergunta() {
-        if (this.indicePergunta >= this.perguntas.length) {
+        // encerra o ciclo ao esgotar todas as perguntas
+        if (this.indicePergunta >= this.listaPeguntas.length) {
             this.irParaFinal();
             return;
         }
 
-        const atual = this.perguntas[this.indicePergunta];
+        const perguntaAtual = this.listaPeguntas[this.indicePergunta];
 
-        this.modal.setPergunta({
-            ...atual,
+        this.modalPergunta.setPergunta({
+            ...perguntaAtual,
+
+            // valida a alternativa selecionada e exibe o feedback antes de avançar
             acaoCheck: () => {
-                if (this.modal.alternativaSelecionada === null) return;
+                if (this.modalPergunta.alternativaSelecionada === null) return;
 
-                this.modal.apresentarFeedback(atual.correta);
+                this.modalPergunta.apresentarFeedback(perguntaAtual.correta);
 
                 this.time.delayedCall(2000, () => {
-                    this.modal.hide();
+                    this.modalPergunta.hide();
                     this.indicePergunta++;
                     this.mostrarPergunta();
                 });
             },
+
+            // avança direto para a próxima pergunta sem feedback
             acao: () => {
-                this.modal.hide();
+                this.modalPergunta.hide();
                 this.indicePergunta++;
                 this.mostrarPergunta();
             }
         });
 
-        this.modal.show();
+        this.modalPergunta.show();
     }
 
     irParaFinal() {
