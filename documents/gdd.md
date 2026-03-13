@@ -678,24 +678,59 @@ A Tabela 1 apresenta a pré-condição, que define o estado inicial ou cenário 
  Tabela 1: Caso de Teste Astra<br><br>
 </div>
 
-| Tela | Pré-condição | Descrição do Teste | Pós-condição | Data | Responsável |
-|------|--------------|-------------------|--------------|------|-------------|
-| 1 | Jogador acessou a URL inicial do jogo. | Clicar no botão **"Vamos começar"**. | O jogo redireciona o jogador para a próxima tela **"Sistema Solar"**. | 26/02 | Julia Khristina |
-| 2 | O jogador está na tela **"Sistema Solar"**. | Passar o mouse sobre cada um dos planetas. | O planeta focado aumenta de tamanho proporcionalmente. | 26/02 | Julia Khristina |
-| 2 | O jogador está na tela **"Sistema Solar"**. | Clicar no planeta **Terra**. | O sistema redireciona para a tela **"Primeiro Tutorial"**. | 26/02 | Julia Khristina |
-| 3 | O jogador está na tela **"Primeiro Tutorial"**. | Clicar no botão **"Vamos começar"**. | O jogo redireciona o jogador para a próxima tela **"Tutorial"**. | 26/02 | Julia Khristina |
-| 4 | O jogador está na tela **"Tutorial"**. | Mover o cursor do mouse para diferentes direções na tela. | A nave segue a posição do cursor, alterando seu deslocamento conforme a direção desejada. | 26/02 | Julia Khristina |
-| 4 | O jogador está na tela **"Tutorial"** com a nave em movimento. | Direcionar a nave contra um meteoro. | O jogo pausa e exibe o modal de aviso **"Cuidado!"**. | 26/02 | Julia Khristina |
-| 4 | Modal de aviso aberto. | Clicar no botão **"Entendi"**. | O modal será fechado. | 26/02 | Julia Khristina |
-| 4 | O jogador está na tela **"Tutorial"**. | Após 30 segundos de jogo. | O jogo redireciona o jogador para a próxima tela **"chegada_terra"**. | 26/02 | Julia Khristina |
-| 5 | O jogador está na tela **"chegada_terra"**. | Espera-se a nave realizar a manobra de rotação e concluir a aterrissagem. | O jogo redireciona o jogador para a próxima tela **"Terra_Marte"**. | 26/02 | Julia Khristina |
-| 6 | O jogador está na tela **"Terra_Marte"**. | Mover o cursor do mouse para diferentes direções. | A nave segue a posição do cursor conforme a direção desejada. | 26/02 | Julia Khristina |
-| 6 | O jogador está na tela **"Terra_Marte"** com a nave em movimento. | Direcionar a nave contra um meteoro. | O jogo pausa e exibe o modal de pergunta. | 26/02 | Julia Khristina |
-| 6 | Modal de pergunta aberto. | Clicar na alternativa. | Aparecerá o botão de envio. | 26/02 | Julia Khristina |
-| 6 | Modal de pergunta aberto. | Clicar no botão de envio. | Exibição de feedback visual (verde para corretas, vermelho para incorretas). | 26/02 | Julia Khristina |
-| 6 | Modal de pergunta aberto. | Feedback da alternativa visível ao jogador. | O botão **"Enviar"** foi desativado/removido da tela. | 26/02 | Julia Khristina |
-| 6 | Modal de pergunta aberto. | Feedback da alternativa visível ao jogador. | Após 2 segundos, o modal será fechado, voltando a chuva de meteoros. | 26/02 | Julia Khristina |
-| 6 | O jogador está na tela **"Terra_Marte"**. | Todas as alternativas já foram respondidas. | O jogo redireciona o jogador para a próxima tela. | 26/02 | Julia Khristina |
+| Telas | Pré-condição | Descrição do teste | Pós-condição | Data | Responsável |
+|-------|-------------|-------------------|--------------|------|-------------|
+| 1 | Jogador acessou a URL inicial do jogo. | Clicar no botão "Vamos começar". | O jogo redireciona o jogador para à próxima tela "Sistema Solar". | 26/02 | Julia Khristina |
+| 2 | O jogador está na tela "Sistema Solar". | Passar o mouse sobre cada um dos planetas. | O planeta focado aumenta de tamanho proporcionalmente. | 26/02 | Julia Khristina |
+| 2 | O jogador está na tela "Sistema Solar". | Clicar no planeta Terra. | O sistema redireciona para a tela "PrimeiroTutorial". | 26/02 | Julia Khristina |
+| 3 | O jogador está na tela "PrimeiroTutorial". | Clicar no botão "Vamos começar". | O jogo redireciona o jogador para à próxima tela "Tutorial". | 26/02 | Julia Khristina |
+| 4 | O jogador está na tela "Tutorial". | Mover o cursor do mouse para diferentes direções na tela. | A nave segue a posição do cursor, alterando seu deslocamento conforme a direção desejada pelo jogador. | 26/02 | Julia Khristina |
+| 4 | O jogador está na tela "Tutorial" com a nave em movimento. | Direcionar a nave contra um meteoro. | O jogo pausa e exibe o modal de aviso "Cuidado!". | 26/02 | Julia Khristina |
+| 4 | Modal de aviso aberto | Clicar no botão "Entendi". | O modal será fechado. | 26/02 | Julia Khristina |
+| 4 | O jogador está na tela "Tutorial". | Após 30 segundos o jogo direcionará o jogador a tela "chegada_terra". | O jogo redireciona o jogador para à próxima tela "chegada_terra". | 26/02 | Julia Khristina |
+| 5 | O jogador está na tela "chegada_terra". | Espera-se a nave realizar a manobra de rotação e concluir a aterrissagem no planeta Terra. | O jogo redireciona o jogador para à próxima tela "Terra_Marte". | 26/02 | Julia Khristina |
+| 6 | O jogador está na tela "Descida_Terra". | Espera-se que a nave realize um movimento de "aterrissagem" vertical ao planeta Terra. | O jogo redireciona o jogador para à próxima tela "Aterrissagem_Terra". | 12/03 | Julia Khristina |
+| 7 | O jogador está na tela "Aterrissagem_Terra". | Espera-se que a nave aterrisse em território do planeta Terra. | O jogo redireciona o jogador para à próxima tela "GuiaAstronauta". | 12/03 | Julia Khristina |
+| 8 | O jogador está na tela "GuiaAstronauta". | Clicar na figura da astrofísica. | O astronauta será levado para perto da guia. | 12/03 | Julia Khristina |
+| 8 | O jogador está na tela "GuiaAstronauta". | Espera-se que quando o jogador clicar na figura da Astrofísica, o astronauta andará até perto dela. | O modal de boas vindas é aberto com o texto sendo colocado a tela através do aparecimento parcial das letras. | 12/03 | Julia Khristina |
+| 8 | Modal de boas vindas aberto. | Clicar no botão "X". | O modal será fechado. | 12/03 | Julia Khristina |
+| 8 | Astronauta ao lado da astrofísica. | Clicar na figura da base da Nasa. | O astronauta será levado para perto da base da Nasa. O jogo redirecionará o jogador para à próxima tela "Lousa". | 12/03 | Julia Khristina |
+| 9 | O jogador está na tela "Lousa". | Clicar no botão "Começar". | As informações do modal serão alteradas para o conteúdo referente a linha cosmológica. | 12/03 | Julia Khristina |
+| 9 | "Lousa" com o conteúdo relacionado ao Big Bang. | Clicar na seta a direita. | As informações do modal serão alteradas para o próximo conteúdo referente a linha cosmológica. | 12/03 | Julia Khristina |
+| 9 | "Lousa" com o conteúdo relacionado as primeiras estrelas. | Clicar na seta a direita. | As informações do modal serão alteradas para o próximo conteúdo referente a linha cosmológica. | 12/03 | Julia Khristina |
+| 9 | "Lousa" com o conteúdo relacionado as primeiras estrelas. | Clicar na seta a esquerda. | As informações do modal serão alteradas para o conteúdo anterior referente a linha cosmológica. | 12/03 | Julia Khristina |
+| 9 | "Lousa" com o conteúdo relacionado a "Origem da Vida". | Clicar na seta a direita. | O jogador será direcionado à próxima tela "cena_linha_tempo". | 12/03 | Julia Khristina |
+| 10 | O jogador está na tela "cena_linha_tempo". | Clicar na carta escolhida, em seguida, selecionar o espaço demarcado para a linha do tempo. | A carta ficará fixa a posição em que o jogador colocar a carta. | 12/03 | Julia Khristina |
+| 10 | Todas as cartas já distribuídas nas regiões de demarcação. | Clicar no botão "Continuar". | Aparecerá um modal de feedback com a mensagem de acerto ou erro. | 12/03 | Julia Khristina |
+| 10 | Modal de feedback com mensagem de acerto ativo. | Clicar no botão "Continuar" | O jogador será direcionado à próxima tela "Telescópio". | 12/03 | Julia Khristina |
+| 10 | Modal de feedback com mensagem de erro ativo. | Clicar no botão "Tente novamente" | As cartas serão recolocadas na posição inicial da fase, permitindo que o jogador refaça a sequência novamente. | 12/03 | Julia Khristina |
+| 11 | O jogador está na tela "Telescopio". | Clicar no botão "Continuar". | Fechará o modal de orientação. | 12/03 | Julia Khristina |
+| 11 | O jogador está na tela "Telescopio". | Clicar na figura da astrofísica. | Aparecerá um modal de explicação, em formato de "slides" para a explicação do tema "Telescópio Hubble". | 12/03 | Julia Khristina |
+| 11 | Modal com o conteúdo relacionado ao Telescópio Hubble ativo. | Clicar na seta a direita. | As informações do modal serão alteradas para o próximo conteúdo referente ao tema. | 12/03 | Julia Khristina |
+| 11 | Modal com o conteúdo relacionado ao Telescópio Hubble ativo. | Clicar na seta a esquerda. | As informações do modal serão alteradas para o conteúdo anterior ao dado apresentado. | 12/03 | Julia Khristina |
+| 11 | Modal com o título "Uma revolução para a ciência" ativo. | Clicar na seta a direita. | Fechará o modal de instrução sobre o telescópio Hubble. | 12/03 | Julia Khristina |
+| 11 | O jogador está na tela "Telescopio". | Clicar na figura do telescópio. | O jogador será redirecionado para à próxima tela "cena_telescopio" | 12/03 | Julia Khristina |
+| 12 | O jogador está na tela "cena_telescopio". | Clicar na figura de um dos corpos celestes, seja ele o Buraco Negro, Nebulosa de Órion e Galáxia de Andrômeda. | A figura estará ampliada com a presença de um modal explicativo sobre o corpo celeste. | 12/03 | Julia Khristina |
+| 12 | Modal explicativo ativo. | Clicar no botão "Explorar". | Fechará o modal, retornando a tela principal da fase com a adição do objeto colecionável relacionado a exploração à "prateleira". | 12/03 | Julia Khristina |
+| 12 | Jogador encontrou todos os elementos coletáveis. | Clicar no botão "Continuar" do modal de comemoração. | O jogador será redirecionado para à próxima tela "cena_telescopio". | 12/03 | Julia Khristina |
+| 13 | O jogador está na tela "Anos-luz". | Clicar no botão "Continuar". | As informações do modal serão alteradas para o conteúdo referente a Unidade Astronômica e Anos-Luz. | 12/03 | Julia Khristina |
+| 14 | "Lousa" com o conteúdo relacionado a Unidade Astronômica e Anos-Luz. | Clicar na seta a direita. | As informações do modal serão alteradas para o próximo conteúdo referente a UA e Anos-Luz. | 12/03 | Julia Khristina |
+| 14 | Após a "Lousa" sobre a definição de Unidade Astronômica. | Clicar na seta a direita. | As informações do modal serão alteradas para o próximo conteúdo. | 12/03 | Julia Khristina |
+| 14 | Após a "Lousa" sobre a definição de Unidade Astronômica. | Clicar na seta a esquerda. | As informações do modal serão alteradas para o conteúdo anterior. | 12/03 | Julia Khristina |
+| 14 | "Lousa" com o conteúdo relacionado a "Aplicação de Ano-Luz". | Clicar na seta a direita. | O jogador será direcionado à próxima tela "SistemaSolarModal". | 12/03 | Julia Khristina |
+| 15 | O jogador está na tela "SistemaSolarModal". | Clicar no botão "Continuar". | O conteúdo do modal de instrução será alterado para a apresentação da primeira pergunta de validação do conhecimento. | 12/03 | Julia Khristina |
+| 15 | Modal de pergunta aberto. | Clicar na alternativa. | Aparecerá o botão de envio. | 12/03 | Julia Khristina |
+| 15 | Modal de pergunta aberto. | Clicar no botão de envio. | Exibição de feedback visual (verde para corretas, vermelho para incorretas). | 12/03 | Julia Khristina |
+| 15 | Modal de pergunta aberto. | Feedback da alternativa visível ao jogador. | O botão "Enviar" foi desativado, não havendo o elemento na tela. | 13/03 | Julia Khristina |
+| 15 | Modal de pergunta aberto. | Feedback da alternativa visível ao jogador. | Após 2 segundos, o modal será fechado, direcionando uma nova pergunta. | 13/03 | Julia Khristina |
+| 15 | Modal com a última pergunta aberto. | Feedback da alternativa visível ao jogador. | Após 2 segundos, o modal será fechado, direcionando o jogador para à próxima tela "Terra_Marte". | 13/03 | Julia Khristina |
+| 16 | O jogador está na tela "Terra_Marte". | Mover o cursor do mouse para diferentes direções. | A nave segue a posição do cursor conforme a direção desejada. | 13/03 | Julia Khristina |
+| 16 | O jogador está na tela "Terra_Marte" com a nave em movimento. | Direcionar a nave contra um meteoro. | O jogo pausa e exibe o modal de pergunta. | 13/03 | Julia Khristina |
+| 16 | Modal de pergunta aberto. | Clicar na alternativa. | Aparecerá o botão de envio. | 13/03 | Julia Khristina |
+| 16 | Modal de pergunta aberto. | Clicar no botão de envio. | Exibição de feedback visual (verde para corretas, vermelho para incorretas). | 13/03 | Julia Khristina |
+| 16 | Modal de pergunta aberto. | Feedback da alternativa visível ao jogador. | O botão "Enviar" foi desativado/removido da tela. | 13/03 | Julia Khristina |
+| 16 | Modal de pergunta aberto. | Feedback da alternativa visível ao jogador. | Após 2 segundos, o modal será fechado, voltando a chuva de meteoros. | 13/03 | Julia Khristina |
+| 16 | O jogador está na tela "Terra_Marte". | Todas as alternativas já foram respondidas. | O jogo redireciona o jogador para à próxima tela. | 13/03 | Julia Khristina |
 
 <div align="center">
  <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
