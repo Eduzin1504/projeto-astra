@@ -1,4 +1,4 @@
-export default class Carta_Target {
+export default class Carta_Target { //Slot visual sem lógica própria, expõe apenas o sprite para a cena manipular.
     constructor(scene, grupo, image, positionx, positiony, index) {
         this.scene = scene;
         this.grupo = grupo;

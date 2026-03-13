@@ -179,13 +179,7 @@ Inspirado pela jogabilidade de clássicos como [Dino Run](https://trex-runner.co
 
 ## 3.1. Enredo do Jogo (sprints 2 e 3)
 
-O jogo começa com a visão do Sistema Solar, especificamente do Sol, Mercúrio, Vênus e da Terra. Nesse momento, o jogador pode olhar para os planetas e, ao focar o olhar em um deles, o planeta se move levemente para frente, destacando-se dos demais. No entanto, há uma orientação na tela explicando que o usuário deve selecionar a Terra para continuar o jogo.
-
-Após o usuário selecionar a Terra, inicia-se um tutorial durante o trajeto até o planeta. Nesse momento, o jogador aprende a manipular uma nave espacial enquanto enfrenta uma chuva de asteroides, caracterizando um desafio em que diversos detritos vão em direção à nave. A nave é controlada pelo movimento dos olhos do jogador, com o auxílio do eyetracker. Caso ocorra colisão com algum objeto, um pop-up aparece orientando o jogador a desviar dos asteroides.
-
-Ao chegar à Terra, inicia-se uma dinâmica dentro do planeta. O jogador passa a controlar um astronauta enquanto uma astrofísica o guia e ensina, dentro das instalações da NASA, por meio de diversas atividades, como a construção de uma linha do tempo estelar e um simulador de telescópio, no qual diferentes temas de astronomia são introduzidos e/ou reforçados.
-
-A partir desse desafio, inicia-se um ciclo: após cada exploração, o jogador parte em viagem para o próximo objeto astronômico e, durante o trajeto, enfrenta novas chuvas de meteoros. Nessas situações, ele responde perguntas relacionadas ao planeta visitado anteriormente, consolidando o conhecimento adquirido durante a exploração.
+O jogo começa com a visão do sistema solar, especificamente o Sol, Mercúrio, Vênus e a Terra, permitindo que o player possa focar nos planetas e receber diversas informações, como a distância até o Sol em unidades astronômicas (UA), materiais que compõem o planeta e a composição da atmosfera. Após o usuário selecionar a Terra, um tutorial é iniciado em um trajeto até este planeta, em que o player manipula uma nave, com uma introdução à chuva de asteróides, ou seja, um desafio, em que diversos detritos vão de encontro à nave espacial (controlada pelo movimento dos olhos do jogador, com auxílio do eyetracker), no qual a colisão entre os objetos gera perguntas acadêmicas sobre o conteúdo abordado em aulas de astronomia. Na chegada à Terra, uma dinâmica começa dentro do planeta, onde o jogador pode controlar um ser humano enquanto um astronauta começa a guiar e ensinar o jogador, dentro das instalações da NASA, diversas atividades como a construção da linha do tempo estelar, um simulador de telescópio e um mapa de escalas astronômicas, no qual diversos temas de astronomia são introduzidos e/ou reforçados. A partir deste desafio, um ciclo se inicia, isto é, após cada exploração, o usuário inicia a viagem para o próximo objeto astronômico e, no meio do caminho, enfrenta novas chuvas de meteoros para responder a perguntas e consolidar o conhecimento adquirido no corpo explorado anteriormente.
 
 ## 3.2. Personagens (sprints 2 e 3)
 
@@ -193,54 +187,21 @@ A partir desse desafio, inicia-se um ciclo: após cada exploração, o jogador p
 
 ### NAVE
 
-<div align="center">
- Figura 3: Nave<br><br>
- <img src="../assets/Nave.png" width="200" alt="Título"><br>
- <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
-</div>
-
-
 É uma espaçonave que navegará entre planetas, estrelas, nebulosas e outros corpos celestes. A sua exploração envolve uma pausa na Terra e em Marte, na qual a nave recebe algumas melhorias e reparos para continuar as descobertas.
 
-### ASTRONAUTA
+### ADOLESCENTE
 
-<div align="center">
- Figura 4: Astronauta<br><br>
- <img src="../assets/Astronauta.png" width="500" alt="Título"><br>
- <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
-</div>
-
-
-O astronauta é o personagem principal do jogo e representa o avatar controlado pelo usuário durante toda a experiência. Não há opção de escolha de personagem, sendo esse o único astronauta utilizado pelo jogador.
-
-Seu design foi desenvolvido com foco em acessibilidade para pessoas com baixa visão, utilizando uma paleta de cores simples, principalmente preto e branco, para garantir alto contraste. Além disso, o personagem possui contornos bem definidos, facilitando sua visualização durante a jogabilidade.
+É uma pessoa (a ser escolhida, com as opções de dois meninos e duas meninas) jovem, em fase de aprendizagem sobre astronomia. Ele está controlando a nave e, na terra, para em uma base da NASA (a primeira vez que a personagem escolhida aparece) para obter alguns conhecimentos de Marte e outros corpos celestes a serem explorados. 
 
 ### 3.2.2. Non-Playable Characters (NPC)
 
-### Astrofísica
+### ASTRONAUTA
 
-<div align="center">
- Figura 5: Astrofísica<br><br>
- <img src="../assets/Astrofísica.png" width="700" alt="Título">
- <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
-</div>
-
-Após o astronauta aterrissar na Terra, uma astrofísica será a guia do personagem dentro da base da NASA. Essa NPC terá o papel de orientar o jogador durante as atividades, explicando as dinâmicas e o que deve ser feito em cada etapa. Dessa forma, o usuário consegue compreender melhor os conteúdos apresentados e consolidar o conhecimento sobre astronomia ao longo do jogo.
+Após o jovem aterrissar a espaçonave, um astronauta será o guia do personagem controlável na base da NASA. O NPC terá o papel de ensinar as dinâmicas e ajudar o player com os erros e também explicar os acertos, para assim, o usuário consolidar o conhecimento oferecido sobre astronomia.
 
 ### 3.2.3. Diversidade e Representatividade dos Personagens
 
-O mundo é marcado pela diversidade e, diariamente, convivemos com indivíduos que apresentam diferentes trajetórias em termos de raça, etnia, gênero e religião. No Brasil, essa pluralidade é um pilar central: estudos indicam que a ancestralidade da população é composta por 60% de origem europeia, 27% africana e 13% indígena[¹](#7-referências-sprint-5). Contudo, apesar de a ancestralidade europeia ser numericamente significativa, a população que se autodeclara negra correspondeu a 56,7% dos brasileiros no segundo trimestre de 2024[²](#7-referências-sprint-5). Mesmo diante dessa realidade, casos de racismo ainda são frequentes no país, evidenciando uma estrutura social que precisa ser transformada.
-
-Essa necessidade de representatividade também se estende ao mercado de videogames. Embora existam muitos títulos disponíveis, poucos trazem protagonistas com deficiência física ou propostas pensadas para maior acessibilidade. Um exemplo recente de inclusão é o jogo Drag x Drive[³](#7-referências-sprint-5), que apresenta um personagem com deficiência; no entanto, sua proposta é diferente da do nosso projeto, Astra. Enquanto esse jogo se concentra na prática do basquete, Astra utiliza o ambiente lúdico para promover o ensino de física e astronomia.
-
-Além disso, em diversos videogames a figura feminina ainda é frequentemente retratada de forma estereotipada. Em muitos casos, aparece como frágil ou indefesa, seguindo o arquétipo da “donzela em perigo”, como ocorre em jogos da franquia Super Mario Bros.. Em outras situações, personagens femininas são marcadas por forte sensualização e objetificação. Esse é um cenário que demanda mudanças dentro da indústria de games.
-
-Pensando nisso, buscamos desenvolver personagens que valorizem a representatividade e fujam desses padrões. O elenco jogável contará com um astronauta que representa o usuário durante toda a experiência do jogo. Seu design foi pensado para ser simples e de alto contraste, facilitando a visualização e tornando o personagem mais acessível para jogadores com baixa visão.
-
-Além do protagonista, o jogo inclui um NPC (personagem não jogável), uma astrofísica inspirada em Dorothy Vaughan[⁴](#7-referências-sprint-5), matemática e cientista que teve um papel fundamental na história da NASA. No jogo, essa personagem recepciona o astronauta ao chegar à Terra e atua como guia dentro da base da NASA, orientando o jogador durante as atividades e explicando as dinâmicas propostas.
-
-Com essa abordagem, buscamos garantir que diferentes públicos possam se sentir incluídos e representados na experiência do jogo, fortalecendo a identificação do jogador com a narrativa e com o processo de aprendizado proposto pelo Astra.
-
+O mundo é marcado pela diversidade e, diariamente, convivemos com indivíduos que apresentam as mais variadas trajetórias em termos de raça, etnia, gênero e religião. No Brasil, essa pluralidade é um pilar central: estudos indicam que a ancestralidade da população é composta por 60% de origem europeia, 27% africana e 13% indígena[¹](#7-referências-sprint-5) . Contudo, apesar de a ancestralidade europeia ser numericamente significativa, a população que se autodeclara negra correspondia a 56,7% dos brasileiros no segundo trimestre de 2024[²](#7-referências-sprint-5). Mesmo diante dessa realidade, casos de racismo ainda são frequentes no país, evidenciando uma estrutura social que precisa urgentemente ser revertida. Essa necessidade de representatividade estende-se ao mercado de videogames. Embora existam inúmeros títulos disponíveis, poucos trazem protagonistas com deficiência física. Um exemplo recente de inclusão é o jogo Drag x Drive[³](#7-referências-sprint-5), que apresenta um personagem cadeirante; no entanto, sua proposta difere totalmente do nosso projeto, o Astra. Enquanto o título citado foca na prática do basquete, o Astra utiliza o ambiente lúdico para o ensino de física. Em diversos jogos de videogame, a figura feminina é frequentemente reduzida a um papel de fragilidade e indefesa, sendo o arquétipo da "donzela em perigo" nos jogos da franquia Super Mario Bros. um dos exemplos mais emblemáticos. Quando não são retratadas dessa forma, as personagens são, muitas vezes, alvo de uma sensualização e objetificação extremas. Esse é um cenário que demanda mudanças profundas no universo dos games. Para isso, é fundamental expandir a criação de jogos com personagens femininas que fujam desses padrões. O objetivo é desenvolvê-las sem replicar designs hipersexualizados — como ocorre com a Chun-Li em Street Fighter —, mas que sejam valorizadas por sua agência, força e complexidade narrativa.. Diante desses fatores, decidimos que os personagens do Astra refletirão essa diversidade de gênero e raça. O elenco jogável contará com um astronauta que, por usar traje espacial, poderá representar todos os jogadores. Além desse protagonista, o jogo inclui um NPC (personagem não jogável), que será uma cientista inspirada na Dorothy Vaughan[⁴](#7-referências-sprint-5), que foi a primeira mulher negra a se tornar chefe de departamento da Nasa. Ela recepciona o jogador ao chegar à planeta Terra, e com essa abordagem, buscamos garantir que o público se sinta incluído e representado, independentemente de suas características físicas ou origens, estreitando os laços de identificação entre o jogador e a experiência proposta.
 
 ## 3.3. Mundo do jogo (sprints 2 e 3)
 
@@ -248,37 +209,31 @@ Com essa abordagem, buscamos garantir que diferentes públicos possam se sentir 
 
 ### Tela Sistema Solar:  
 
-O jogo inicia com uma visão em 2D do sistema solar, especificamente o Sol, Mercúrio, Vênus e a Terra. A interface permite que o player selecione os planetas, de modo que, ao serem escolhidos, a câmera realiza um zoom, destacando-o visualmente em relação aos outros.
+O jogo inicia com uma visão em 2D do sistema solar, especificamente o Sol, Mercúrio, Vênus e a Terra. A interface permite que o player selecione os planetas, de modo que, ao serem escolhidos, a câmera realiza um zoom, destacando-o visualmente em relação aos outros. Neste momento, diversas informações sobre o corpo destacado são expostas, como a distância até o Sol em unidades astronômicas (UA).
 
 <div align="center">
- Figura 6: Sistema solar<br><br>
+ Figura 3: Concept Art<br><br>
  <img src="../assets/tela_sistema_solar.png" width="500" alt="Título"><br>
  <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
 
-
 ### Tela Tutorial:
 
-Após o usuário selecionar a Terra na tela anterior, inicia-se um tutorial durante o trajeto entre o Sol e a Terra. Nesse momento, o jogador passa a controlar uma nave espacial enquanto é introduzido à mecânica de chuva de asteroides.
-
-O desafio consiste em desviar dos detritos que surgem no caminho. Caso ocorra colisão entre a nave e um asteroide, um pop-up aparece na tela alertando o jogador para tomar cuidado e orientando-o a desviar dos asteroides, ajudando-o a compreender a dinâmica do jogo e continuar a navegação.
+Após o usuário selecionar a Terra, na tela anterior, inicia-se um tutorial no meio do trajeto Sol e  Terra, em que o player controla uma nave, com uma introdução à mecânica de chuva de asteróides. O desafio exige que o jogador desvie de detritos e, em caso de colisão entre  os dois objetos (nave e asteroide), o sistema libera perguntas sobre astronomia, que devem ser respondidas corretamente para desviar e continuar a navegação.
 
 <div align="center">
- Figura 7: Tela inicial<br><br>
- <img src="../assets/tela_inicial.png" width="500" alt="Título">
+ Figura 3: Concept Art<br><br>
+ <img src="../assets/tela_inicial.png" width="500" alt="Título"><br>
  <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
-
 </div>
 
 ### Centro de Comando de Astronomia Global:
 
-Na chegada à Terra, inicia-se uma dinâmica dentro do planeta, na qual o jogador pode aterrissar sua nave e passar a controlar um astronauta. Nesse momento, uma astrofísica começa a guiar o jogador dentro do centro de comando da NASA.
-
-Nesse espaço, são apresentadas diversas atividades, como a construção de uma linha do tempo estelar, um simulador de telescópio, nas quais diferentes temas de astronomia são introduzidos e reforçados ao longo da experiência.
+Na chegada à Terra, uma dinâmica começa dentro do planeta, onde o jogador pode aterrissar a sua nave e controlar um astronauta enquanto uma astrofísica começa a guiar e ensinar o jogador, dentro de um Centro de Comando de Astronomia Global. Assim, diversas atividades como uma construção da linha do tempo estelar, um simulador de telescópio e um mapa de escalas astronômicas, no qual diversos temas de astronomia são introduzidos e/ou reforçados.
 
 <div align="center">
- Figura 8: Chegada a terra<br><br>
- <img src="../assets/Chegada_terra.png" width="500" alt="Título">
+ Figura 3: Concept Art<br><br>
+ <img src="../assets/Chegada_terra.png" width="500" alt="Título"><br>
  <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
 
@@ -300,7 +255,7 @@ Nosso jogo é ambientado no espaço sideral, um ambiente que não apresenta cond
 ### Personagens do jogo
 
 <div align="center">
- Figura 9: Concept Art Foguete<br><br>
+ Figura 3: Concept Art Foguete<br><br>
  <img src="../assets/cf.jpeg" width="500" alt="Título"><br>
  <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
@@ -308,7 +263,7 @@ Nosso jogo é ambientado no espaço sideral, um ambiente que não apresenta cond
 Essa imagem representa uma concept art da primeira spritesheet do nosso jogo, a animação do foguete descendo. É possível notar isso pela quantidade de fogo que vai diminuindo da primeira imagem para a última
 
 <div align="center">
- Figura 10: Concept Art Personagens<br><br>
+ Figura 4: Concept Art Personagens<br><br>
  <img src="../assets/concept.png" width="500" alt="Título"><br>
  <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
@@ -318,7 +273,7 @@ Essas imagens representam os primeiros traços na criação de personagens do no
 ### Mapa do jogo
 
 <div align="center">
- Figura 11: Concept Art<br><br>
+ Figura 5: Concept Art<br><br>
  <img src="../assets/mapa-astra.png" width="500" alt="Título"><br>
  <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
@@ -330,7 +285,7 @@ Esta concepção visual representa o mapa do jogo, com o detalhe dos caminhos e 
 ### Tela inicial do jogo 
 
 <div align="center">
- Figura 12: Concept Art - Tela Inicial<br><br>
+ Figura 6: Concept Art - Tela Inicial<br><br>
  <img src="../assets/tela_mercurio_destacado.png" width="500" alt="Título"><br>
  <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
@@ -342,7 +297,7 @@ Esta primeira concepção visual da interface inicial do jogo, com o destaque do
 ### Tela Mini Tutorial
 
 <div align="center">
- Figura 13: Concept Art - Tela Mini Tutorial<br><br>
+ Figura 7: Concept Art - Tela Mini Tutorial<br><br>
  <img src="../assets/tela_mini_tutorial.png" width="500" alt="Título"><br>
  <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
@@ -354,7 +309,7 @@ Esta concepção visual apresenta o tutorial da mecânica de “Chuva de asteró
 ### Tela de Pergunta
 
 <div align="center">
- Figura 14: Concept Art - Tela de Pergunta<br><br>
+ Figura 8: Concept Art - Tela de Pergunta<br><br>
  <img src="../assets/tela_pergunta.png" width="500" alt="Título"><br>
  <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
@@ -377,37 +332,23 @@ Em sua primeira versão, esta concepção visual apresenta as perguntas abordada
 
 ### 3.4.1. Inventário
 
-*\<opcional\> Caso seu jogo utilize itens ou poderes para os personagens obterem, descreva-os aqui, indicando títulos, imagens, meios de obtenção e funções no jogo. Utilize listas ou tabelas para organizar esta seção. Caso utilize material de terceiros em licença Creative Commons, não deixe de citar os autores/fontes.* 
-
-*Exemplo de tabela*
-\# | item |  | como obter | função | efeito sonoro
---- | --- | --- | --- | --- | ---
-1 | moeda | <img src="../assets/coin.png"> | há muitas espalhadas em todas as fases | acumula dinheiro para comprar outros itens | som de moeda
-2 | madeira | <img src="../assets/wood.png"> | há muitas espalhadas em todas as fases | acumula madeira para construir casas | som de madeiras
-3 | ... 
+No ASTRA não possuímos itens de inventário, nossa gameplay foca em quizes e minigames, sem a utilização de nenhum tipo de item que será reultilizado ou que possua alguma função na progressão do jogo.
 
 ### 3.4.2. Bestiário
 
-*\<opcional\> Caso seu jogo tenha inimigos, descreva-os aqui, indicando nomes, imagens, momentos de aparição, funções e impactos no jogo. Utilize listas ou tabelas para organizar esta seção. Caso utilize material de terceiros em licença Creative Commons, não deixe de citar os autores/fontes.* 
+#### Meteoro
 
-*Exemplo de tabela*
-\# | inimigo |  | ocorrências | função | impacto | efeito sonoro
---- | --- | --- | --- | --- | --- | ---
-1 | robô terrestre | <img src="../assets/inimigo2.PNG"> |  a partir da fase 1 | ataca o personagem vindo pelo chão em sua direção, com velocidade constante, atirando parafusos | se encostar no inimigo ou no parafuso arremessado, o personagem perde 1 ponto de vida | sons de tiros e engrenagens girando
-2 | robô voador | <img src="../assets/inimigo1.PNG"> | a partir da fase 2 | ataca o personagem vindo pelo ar, fazendo movimento em 'V' quando se aproxima | se encostar, o personagem perde 3 pontos de vida | som de hélice
-3 | ... 
+Diversos meteoros aparecerão durante a gameplay em cenas de chuva de meteoros, como o tutorial, a cena entre a Terra e Marte e a cena final até o buraco negro. Inicialmente, na cena do tutorial, haverá apenas um aviso quando um meteoro colidir com a nave do personagem. Mas, nas próximas cenas, os asteroides carregarão consigo perguntas acerca da matéria, possibilitando uma validação do aprendizado e maior dificuldade, pois a colisão pode significar perder a fase.
 
 ## 3.5. Gameflow (Diagrama de cenas) (sprint 2)
 
 O diagrama de Gameflow apresenta como o jogo funciona desde o começo até as fases de desafio. Ele mostra a sequência das cenas, as decisões do jogador, as condições de avanço e as situações de erro. Além disso, representa as classes, atributos e métodos utilizados, evidenciando a estrutura técnica do projeto.
 
-<div align="center">
- Figura 15: Gameflow<br><br>
- <img src="../assets/gameflow.png" width="500" alt="Título"><br>
- <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
-</div>
+![descrição](../documents/other/ASTRA%20-%20Diagrama%20de%20Cenas.svg)
 
-O jogo está organizado de forma progressiva: o jogador inicia no Sistema Solar, passa pelo tutorial, enfrenta a chuva de meteoros e avança para novas fases. As condições de continuidade e erro estão sendo definidas. A organização em classes facilita melhorias e expansão nas próximas sprints.
+Para conseguir visualizar a imagem completa, de forma detalhada, vá em: Documentos -> other -> ASTRA - Diagrama de Cenas.svg
+
+Ou acesse o link: https://www.canva.com/design/DAHDwacQP20/1oafapPskrevAhTyo5Q0kQ/view?utm_content=DAHDwacQP20&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h173afe22a6
 
 ## 3.6. Regras do jogo
 
@@ -485,7 +426,7 @@ O cenário inicia-se ao redor dos planetas, em razão da escolha do tema do jogo
 Com base nas aulas ministradas e nas discussões realizadas com os professores, o jogo foi desenvolvido por meio de desenhos feitos à mão. A etapa mais desafiadora do processo consistiu na definição e aplicação das cores e dos contrastes.
 
 <div align="center">
- Figura 16: Tela inicial do jogo apresentando o Sistema Solar com modal de boas-vindas<br><br>
+ Figura 8: Tela inicial do jogo apresentando o Sistema Solar com modal de boas-vindas<br><br>
  <img src="../assets/tela_sistema_solar.png" width="500" alt="Título"><br>
  <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
@@ -496,7 +437,7 @@ Com base nas aulas ministradas e nas discussões realizadas com os professores, 
 O jogo inicia-se com a seleção da Terra pelo jogador. Após essa etapa, uma nova tela é apresentada, marcando o início da introdução às mecânicas de deslocamento. A partir desse momento, a aeronave passa a se movimentar pelo cenário de acordo com o direcionamento vertical — para cima e para baixo — realizado pelo jogador por meio do dispositivo Eye Tracker.
 
 <div align="center">
- Figura 17: Mecânica de navegação com o foguete desviando de asteroides controlado por Eye Tracker.<br><br>
+ Figura 9: Mecânica de navegação com o foguete desviando de asteroides controlado por Eye Tracker.<br><br>
  <img src="../assets/tela_mini_tutorial.png" width="500" alt="Título"><br>
  <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
@@ -589,7 +530,7 @@ A seguir, é apresentado o código principal:
 O jogo também contará com interação dinâmica com o cenário, reforçando a proposta divertida e acessível. Ao direcionar o olhar para um planeta específico (atualmente simulado pelo movimento do mouse), o sistema reconhecerá o ponto de foco e ativará uma resposta visual imediata. O planeta observado será expandido suavemente na tela, destacando-se dos demais elementos do cenário.
 
 <div align="center">
- Figura 18: Modal de boas-vindas com instrução: "Olhe para nosso planeta Terra e aprenda todas as maravilhas do Universo.<br><br>
+ Figura 10: Modal de boas-vindas com instrução: "Olhe para nosso planeta Terra e aprenda todas as maravilhas do Universo.<br><br>
  <img src="../assets/tela_mercurio_destacado.png" width="500" alt="Título"><br>
  <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
@@ -599,7 +540,7 @@ O jogo também contará com interação dinâmica com o cenário, reforçando a 
 Dentre os minigames implementados utilizamos a mecânica da navegação, com o foguete sendo guiado pela movimentação do olho com o Eye Tracker entre os asteroides, e caso ocorra uma colisão, aparecerá um pop-up com um quiz baseado na experiência do jogador até agora.
 
 <div align="center">
- Figura 19: Minigame de navegação entre asteroides.<br><br>
+ Figura 11: Minigame de navegação entre asteroides.<br><br>
  <img src="../assets/tela_mini_tutorial.png" width="500" alt="Título"><br>
  <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
@@ -607,7 +548,7 @@ Dentre os minigames implementados utilizamos a mecânica da navegação, com o f
 A seguir, a Figura 12 ilustra a tela que apresentará a pergunta que deverá ser respondida com a seleção de uma das alternativas.
 
 <div align="center">
- Figura 20: Exemplo de quiz que aparecerá após colisão.<br><br>
+ Figura 12: Exemplo de quiz que aparecerá após colisão.<br><br>
  <img src="../assets/tela_pergunta.png" width="500" alt="Título"><br>
  <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
@@ -653,7 +594,7 @@ O uso de poucos elementos na tela reduz a poluição visual e facilita a identif
 O botão foi mantido em destaque no centro da tela, com tamanho ampliado e bordas arredondadas, facilitando sua visualização e identificação. Além disso, a organização centralizada dos elementos contribui para uma navegação mais intuitiva e confortável, especialmente para usuários que utilizam tecnologias assistivas.
 
 <div align="center">
- Figura 21: Tela inicial<br><br>
+ Figura 13: Tela inicial<br><br>
  <img src="../assets/tela_inicial.png" width="500" alt="Título"><br>
  <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
@@ -675,36 +616,36 @@ No canto superior, foi inserido um balão de orientação com instruções inici
 A escolha pelo design minimalista garante melhor legibilidade, alto contraste e menor poluição visual, tornando o cenário mais acessível para pessoas com baixa visão e adequado para interação por eyetracker. O resultado é um ambiente educativo, organizado e visualmente equilibrado, alinhado à proposta pedagógica.
 
 <div align="center">
- Figura 22: Tela inicial<br><br>
+ Figura 14: Tela inicial<br><br>
  <img src="../assets/tela_inicial.png" width="500" alt="Título"><br>
  <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
 
 <div align="center">
-Figura 23: Tela do sistema solar<br><br>
+Figura 15: Tela do sistema solar<br><br>
  <img src="../assets/tela_mercurio_destacado.png" width="500" alt="Título"><br>
  <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
 
 <div align="center">
-Figura 24: Tela dos Asteroides<br><br>
+Figura 16: Tela dos Asteroides<br><br>
  <img src="../assets/tela_mini_tutorial.png" width="500" alt="Título"><br>
  <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
 
 <div align="center">
-Figura 25: Tela de perguntas<br><br>
+Figura 17: Tela de perguntas<br><br>
  <img src="../assets/tela_pergunta.png" width="500" alt="Título"><br>
  <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
 
 #### Trilha Sonora
 
-Na sprint anterior, foi cogitada a inclusão de recursos sonoros para ampliar a imersão do jogador. No entanto, nesta versão do jogo, esses elementos ainda não foram implementados.
+Na sprint anterior, já havia sido cogitada a inclusão de recursos sonoros que ampliassem a imersão do jogador. Neste sprint, a ideia foi concretizada com a definição de uma ambientação sonora baseada em narração opcional e efeitos sonoros interativos, pensados para reforçar a experiência espacial do jogo.
 
-A proposta inicial previa o uso de narração opcional para explicar conceitos astronômicos e orientar o jogador durante as viagens e atividades educativas, além da utilização de efeitos sonoros para reforçar a ambientação espacial, como alertas durante a chuva de meteoros e sons relacionados à navegação da nave.
+A narração foi planejada como um recurso ativável pelo jogador, com o objetivo de explicar conceitos astronômicos, orientar durante as viagens entre os corpos celestes e auxiliar na realização das atividades educativas. Dessa forma, o áudio atua como suporte pedagógico sem se tornar obrigatório, garantindo acessibilidade e personalização da experiência.
 
-Apesar dessas ideias terem sido discutidas no planejamento do projeto, nenhum recurso de áudio — como narração, trilha sonora ou efeitos sonoros — foi implementado até o momento. Esses elementos permanecem como possibilidades para desenvolvimentos futuros do jogo.
+Também iniciamos a produção de efeitos sonoros ambientais, como o som do foguete durante a decolagem e deslocamento, ruídos sutis do espaço, alertas durante a chuva de meteoros e sons interativos nas atividades exploratórias. Esses elementos são fundamentais para reforçar a atmosfera imersiva e tornar a progressão mais dinâmica e envolvente, contribuindo tanto para a ambientação quanto para o engajamento do jogador.
 
 ## 4.3. Desenvolvimento intermediário do jogo (sprint 3)
 
@@ -714,85 +655,7 @@ A terceira sprint teve como objetivo implementar algumas melhorias no jogo para 
 
 #### Interface e Navegação do Jogo:
 
-Foram adicionadas novas cenas, enriquecendo a experiência do jogador e tornando a progressão entre as fases mais clara e intuitiva.
-
-Além disso, novos personagens foram incorporados, assim como suas interações com elementos do cenário. Ajustes na organização do código também foram realizados, facilitando o gerenciamento das cenas e das mecânicas do jogo nas próximas etapas do desenvolvimento.
-
-#### Ilustrações (prints de tela):
-<div align="center">
-Figura 26: Tela dos Meteoros<br><br>
- <img src="../assets/tela_mini_tutorial.png" width="500" alt="Título"><br>
- <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
-</div>
-
-Fizemos pequenos ajustes na fase dos asteroides (src/cenas/ChuvaMeteoros.js), pois o código apresentou um pequeno conflito que fazia aparecer dois asteroides e duas perguntas ao mesmo tempo, o que acabava gerando certo desconforto para o usuário durante a jogabilidade. Assim, realizamos correções para garantir que os elementos apareçam de forma organizada, melhorando a experiência do jogador.
-
-<div align="center">
-Figura 27: Tela dos Meteoros<br><br>
- <img src="../assets/Personagens.png" width="500" alt="Título"><br>
- <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
-</div>
-
-Pensando na jogabilidade, descartamos a ideia inicial de ter quatro personagens jogáveis e optamos por manter apenas um personagem: o astronauta, que vai representar todos os jogadores durante a experiência.
-
-Já o personagem guia, na esquerda da imagem, foi desenvolvido com inspiração na representatividade. A referência veio da história retratada no filme Estrelas Além do Tempo, que mostra a trajetória de superação de cientistas negras na NASA. Em especial, nos inspiramos em Dorothy Vaughan (1910–2008), matemática e “computador humano” essencial para a NASA, cuja história de inteligência, persistência e contribuição científica motivou a criação desse personagem orientador no jogo.
-
-<div align="center">
-Figura 28: Chegada a terra<br><br>
- <img src="../assets/Chegada_terra.png" width="380" alt="Título"><br>
- <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
-</div>
-
-Foi adicionada uma nova cena mostrando a chegada à Terra, na qual o jogador visualiza a nave e a astrofísica que atuará como guia. Essa inclusão enriquece a experiência do jogador e facilita a compreensão da progressão entre as fases.
-
-<div align="center">
-Figura 29: Construção da linha do tempo<br><br>
- <img src="../assets/Construção_da_linha_do_tempo.png" width="500" alt="Título"><br>
- <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
-</div>
-
-Uma nova cena foi adicionada, relacionada à dinâmica da linha do tempo estelar. Nessa cena, o jogador organiza cartas com palavras como “Big Bang”, “Origem da Vida” e outros eventos, posicionando-as corretamente ao longo da linha do tempo. Essa atividade ajuda a compreender a sequência histórica do universo e reforça o aprendizado de forma interativa.
-
-<div align="center">
-Figura 30: Simulador do telescópio<br><br>
- <img src="../assets/Simulador_de_telescópio.png" width="500" alt="Título"><br>
- <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
-</div>
-
-Foi adicionada uma nova cena com o telescópio, onde o jogador tem a sensação de observar o universo de forma imersiva. Na cena, são apresentados três elementos celestes: uma nebulosa, uma galáxia e um buraco negro.
-
-Quando o jogador foca o olhar em um desses elementos, ele se expande, permitindo que seja visualizado com mais detalhes. Ao mesmo tempo, ao lado do elemento, aparecem informações relacionadas, como características da nebulosa, da galáxia ou do buraco negro. Dessa forma, o jogador consegue explorar e aprender sobre cada corpo celeste de maneira interativa e intuitiva, reforçando o conteúdo educativo do jogo.
-
-#### Dificuldades encontradas:
-
-Phaser: Uma das principais dificuldades foi estudar o framework Phaser e compreender suas mecânicas para conseguir implementar corretamente o código no jogo. Como a equipe ainda estava se familiarizando com a ferramenta, foi necessário dedicar tempo para entender sua estrutura, funcionamento das cenas, organização dos elementos e formas de interação dentro do jogo.
-
-
-Mecânica de click and drag: Também tivemos dificuldades ao implementar a mecânica de click and drag. Precisamos modificar códigos já existentes do Phaser e adaptá-los pensando em acessibilidade, já que o jogo é voltado para pessoas com baixa visão. Por isso, foi necessário desenvolver uma mecânica própria que funcionasse de forma mais clara e intuitiva para o jogador.
-
-
-Modal: A implementação do modal também apresentou desafios, principalmente para inserir elementos que fossem totalmente adaptáveis. Foi necessário estruturar corretamente títulos, descrições, alternativas e outros conteúdos dentro do modal, garantindo organização visual e boa legibilidade.
-
-
-Animações: No início do desenvolvimento, a criação e implementação de animações também foi um ponto de dificuldade. Tivemos que estudar como funcionam as animações dentro do Phaser para conseguir aplicá-las corretamente nos elementos do jogo, contribuindo para uma experiência mais dinâmica e interativa.
-
-#### Próximos passos:
-
-Implementação da narração em todo o jogo: Inserir a narração ao longo de todas as fases para guiar o jogador e explicar os conceitos apresentados durante a experiência.
-
-
-Desenvolvimento das cenas de Marte: Implementar as cenas planejadas, como a análise das regiões do planeta, o giro da nave, a aterrissagem e a exploração do ambiente marciano.
-
-
-Sistema de interação com os elementos: Programar a interação com os objetos do cenário, permitindo que o jogador clique nos elementos para abrir modais com informações e coletar itens.
-
-
-Ajustes e melhorias no código existente: Revisar e ajustar o código que já foi desenvolvido no jogo para garantir que as novas funcionalidades funcionem corretamente dentro da estrutura atual.
-
-
-Implementação das perguntas finais: Desenvolver a etapa final do jogo com perguntas relacionadas ao conteúdo aprendido, oferecendo feedback para as respostas do jogador.
-
-Melhorias na experiência do jogo: Adicionar ajustes visuais, animações e melhorias na navegação para tornar o jogo mais claro e imersivo para o jogador. 
+Para deixar o jogo mais fácil de entender, foram feitos ajustes em algumas telas e nas transições entre as cenas. Essas mudanças ajudam o jogador a entender melhor como o jogo avança entre as fases e deixam a navegação mais simples. Além disso, foram feitas adições de novos personagens e de forma como eles interagem com alguns elementos do cenário. Durante esse processo também foram feitos ajustes na organização do código, o que ajuda a controlar melhor as cenas e as mecânicas do jogo nas próximas etapas do desenvolvimento.
 
 
 ## 4.4. Desenvolvimento final do MVP (sprint 4)
@@ -815,24 +678,59 @@ A Tabela 1 apresenta a pré-condição, que define o estado inicial ou cenário 
  Tabela 1: Caso de Teste Astra<br><br>
 </div>
 
-| Tela | Pré-condição | Descrição do Teste | Pós-condição | Data | Responsável |
-|------|--------------|-------------------|--------------|------|-------------|
-| 1 | Jogador acessou a URL inicial do jogo. | Clicar no botão **"Vamos começar"**. | O jogo redireciona o jogador para a próxima tela **"Sistema Solar"**. | 26/02 | Julia Khristina |
-| 2 | O jogador está na tela **"Sistema Solar"**. | Passar o mouse sobre cada um dos planetas. | O planeta focado aumenta de tamanho proporcionalmente. | 26/02 | Julia Khristina |
-| 2 | O jogador está na tela **"Sistema Solar"**. | Clicar no planeta **Terra**. | O sistema redireciona para a tela **"Primeiro Tutorial"**. | 26/02 | Julia Khristina |
-| 3 | O jogador está na tela **"Primeiro Tutorial"**. | Clicar no botão **"Vamos começar"**. | O jogo redireciona o jogador para a próxima tela **"Tutorial"**. | 26/02 | Julia Khristina |
-| 4 | O jogador está na tela **"Tutorial"**. | Mover o cursor do mouse para diferentes direções na tela. | A nave segue a posição do cursor, alterando seu deslocamento conforme a direção desejada. | 26/02 | Julia Khristina |
-| 4 | O jogador está na tela **"Tutorial"** com a nave em movimento. | Direcionar a nave contra um meteoro. | O jogo pausa e exibe o modal de aviso **"Cuidado!"**. | 26/02 | Julia Khristina |
-| 4 | Modal de aviso aberto. | Clicar no botão **"Entendi"**. | O modal será fechado. | 26/02 | Julia Khristina |
-| 4 | O jogador está na tela **"Tutorial"**. | Após 30 segundos de jogo. | O jogo redireciona o jogador para a próxima tela **"chegada_terra"**. | 26/02 | Julia Khristina |
-| 5 | O jogador está na tela **"chegada_terra"**. | Espera-se a nave realizar a manobra de rotação e concluir a aterrissagem. | O jogo redireciona o jogador para a próxima tela **"Terra_Marte"**. | 26/02 | Julia Khristina |
-| 6 | O jogador está na tela **"Terra_Marte"**. | Mover o cursor do mouse para diferentes direções. | A nave segue a posição do cursor conforme a direção desejada. | 26/02 | Julia Khristina |
-| 6 | O jogador está na tela **"Terra_Marte"** com a nave em movimento. | Direcionar a nave contra um meteoro. | O jogo pausa e exibe o modal de pergunta. | 26/02 | Julia Khristina |
-| 6 | Modal de pergunta aberto. | Clicar na alternativa. | Aparecerá o botão de envio. | 26/02 | Julia Khristina |
-| 6 | Modal de pergunta aberto. | Clicar no botão de envio. | Exibição de feedback visual (verde para corretas, vermelho para incorretas). | 26/02 | Julia Khristina |
-| 6 | Modal de pergunta aberto. | Feedback da alternativa visível ao jogador. | O botão **"Enviar"** foi desativado/removido da tela. | 26/02 | Julia Khristina |
-| 6 | Modal de pergunta aberto. | Feedback da alternativa visível ao jogador. | Após 2 segundos, o modal será fechado, voltando a chuva de meteoros. | 26/02 | Julia Khristina |
-| 6 | O jogador está na tela **"Terra_Marte"**. | Todas as alternativas já foram respondidas. | O jogo redireciona o jogador para a próxima tela. | 26/02 | Julia Khristina |
+| Telas | Pré-condição | Descrição do teste | Pós-condição | Data | Responsável |
+|-------|-------------|-------------------|--------------|------|-------------|
+| 1 | Jogador acessou a URL inicial do jogo. | Clicar no botão "Vamos começar". | O jogo redireciona o jogador para à próxima tela "Sistema Solar". | 26/02 | Julia Khristina |
+| 2 | O jogador está na tela "Sistema Solar". | Passar o mouse sobre cada um dos planetas. | O planeta focado aumenta de tamanho proporcionalmente. | 26/02 | Julia Khristina |
+| 2 | O jogador está na tela "Sistema Solar". | Clicar no planeta Terra. | O sistema redireciona para a tela "PrimeiroTutorial". | 26/02 | Julia Khristina |
+| 3 | O jogador está na tela "PrimeiroTutorial". | Clicar no botão "Vamos começar". | O jogo redireciona o jogador para à próxima tela "Tutorial". | 26/02 | Julia Khristina |
+| 4 | O jogador está na tela "Tutorial". | Mover o cursor do mouse para diferentes direções na tela. | A nave segue a posição do cursor, alterando seu deslocamento conforme a direção desejada pelo jogador. | 26/02 | Julia Khristina |
+| 4 | O jogador está na tela "Tutorial" com a nave em movimento. | Direcionar a nave contra um meteoro. | O jogo pausa e exibe o modal de aviso "Cuidado!". | 26/02 | Julia Khristina |
+| 4 | Modal de aviso aberto | Clicar no botão "Entendi". | O modal será fechado. | 26/02 | Julia Khristina |
+| 4 | O jogador está na tela "Tutorial". | Após 30 segundos o jogo direcionará o jogador a tela "chegada_terra". | O jogo redireciona o jogador para à próxima tela "chegada_terra". | 26/02 | Julia Khristina |
+| 5 | O jogador está na tela "chegada_terra". | Espera-se a nave realizar a manobra de rotação e concluir a aterrissagem no planeta Terra. | O jogo redireciona o jogador para à próxima tela "Terra_Marte". | 26/02 | Julia Khristina |
+| 6 | O jogador está na tela "Descida_Terra". | Espera-se que a nave realize um movimento de "aterrissagem" vertical ao planeta Terra. | O jogo redireciona o jogador para à próxima tela "Aterrissagem_Terra". | 12/03 | Julia Khristina |
+| 7 | O jogador está na tela "Aterrissagem_Terra". | Espera-se que a nave aterrisse em território do planeta Terra. | O jogo redireciona o jogador para à próxima tela "GuiaAstronauta". | 12/03 | Julia Khristina |
+| 8 | O jogador está na tela "GuiaAstronauta". | Clicar na figura da astrofísica. | O astronauta será levado para perto da guia. | 12/03 | Julia Khristina |
+| 8 | O jogador está na tela "GuiaAstronauta". | Espera-se que quando o jogador clicar na figura da Astrofísica, o astronauta andará até perto dela. | O modal de boas vindas é aberto com o texto sendo colocado a tela através do aparecimento parcial das letras. | 12/03 | Julia Khristina |
+| 8 | Modal de boas vindas aberto. | Clicar no botão "X". | O modal será fechado. | 12/03 | Julia Khristina |
+| 8 | Astronauta ao lado da astrofísica. | Clicar na figura da base da Nasa. | O astronauta será levado para perto da base da Nasa. O jogo redirecionará o jogador para à próxima tela "Lousa". | 12/03 | Julia Khristina |
+| 9 | O jogador está na tela "Lousa". | Clicar no botão "Começar". | As informações do modal serão alteradas para o conteúdo referente a linha cosmológica. | 12/03 | Julia Khristina |
+| 9 | "Lousa" com o conteúdo relacionado ao Big Bang. | Clicar na seta a direita. | As informações do modal serão alteradas para o próximo conteúdo referente a linha cosmológica. | 12/03 | Julia Khristina |
+| 9 | "Lousa" com o conteúdo relacionado as primeiras estrelas. | Clicar na seta a direita. | As informações do modal serão alteradas para o próximo conteúdo referente a linha cosmológica. | 12/03 | Julia Khristina |
+| 9 | "Lousa" com o conteúdo relacionado as primeiras estrelas. | Clicar na seta a esquerda. | As informações do modal serão alteradas para o conteúdo anterior referente a linha cosmológica. | 12/03 | Julia Khristina |
+| 9 | "Lousa" com o conteúdo relacionado a "Origem da Vida". | Clicar na seta a direita. | O jogador será direcionado à próxima tela "cena_linha_tempo". | 12/03 | Julia Khristina |
+| 10 | O jogador está na tela "cena_linha_tempo". | Clicar na carta escolhida, em seguida, selecionar o espaço demarcado para a linha do tempo. | A carta ficará fixa a posição em que o jogador colocar a carta. | 12/03 | Julia Khristina |
+| 10 | Todas as cartas já distribuídas nas regiões de demarcação. | Clicar no botão "Continuar". | Aparecerá um modal de feedback com a mensagem de acerto ou erro. | 12/03 | Julia Khristina |
+| 10 | Modal de feedback com mensagem de acerto ativo. | Clicar no botão "Continuar" | O jogador será direcionado à próxima tela "Telescópio". | 12/03 | Julia Khristina |
+| 10 | Modal de feedback com mensagem de erro ativo. | Clicar no botão "Tente novamente" | As cartas serão recolocadas na posição inicial da fase, permitindo que o jogador refaça a sequência novamente. | 12/03 | Julia Khristina |
+| 11 | O jogador está na tela "Telescopio". | Clicar no botão "Continuar". | Fechará o modal de orientação. | 12/03 | Julia Khristina |
+| 11 | O jogador está na tela "Telescopio". | Clicar na figura da astrofísica. | Aparecerá um modal de explicação, em formato de "slides" para a explicação do tema "Telescópio Hubble". | 12/03 | Julia Khristina |
+| 11 | Modal com o conteúdo relacionado ao Telescópio Hubble ativo. | Clicar na seta a direita. | As informações do modal serão alteradas para o próximo conteúdo referente ao tema. | 12/03 | Julia Khristina |
+| 11 | Modal com o conteúdo relacionado ao Telescópio Hubble ativo. | Clicar na seta a esquerda. | As informações do modal serão alteradas para o conteúdo anterior ao dado apresentado. | 12/03 | Julia Khristina |
+| 11 | Modal com o título "Uma revolução para a ciência" ativo. | Clicar na seta a direita. | Fechará o modal de instrução sobre o telescópio Hubble. | 12/03 | Julia Khristina |
+| 11 | O jogador está na tela "Telescopio". | Clicar na figura do telescópio. | O jogador será redirecionado para à próxima tela "cena_telescopio" | 12/03 | Julia Khristina |
+| 12 | O jogador está na tela "cena_telescopio". | Clicar na figura de um dos corpos celestes, seja ele o Buraco Negro, Nebulosa de Órion e Galáxia de Andrômeda. | A figura estará ampliada com a presença de um modal explicativo sobre o corpo celeste. | 12/03 | Julia Khristina |
+| 12 | Modal explicativo ativo. | Clicar no botão "Explorar". | Fechará o modal, retornando a tela principal da fase com a adição do objeto colecionável relacionado a exploração à "prateleira". | 12/03 | Julia Khristina |
+| 12 | Jogador encontrou todos os elementos coletáveis. | Clicar no botão "Continuar" do modal de comemoração. | O jogador será redirecionado para à próxima tela "cena_telescopio". | 12/03 | Julia Khristina |
+| 13 | O jogador está na tela "Anos-luz". | Clicar no botão "Continuar". | As informações do modal serão alteradas para o conteúdo referente a Unidade Astronômica e Anos-Luz. | 12/03 | Julia Khristina |
+| 14 | "Lousa" com o conteúdo relacionado a Unidade Astronômica e Anos-Luz. | Clicar na seta a direita. | As informações do modal serão alteradas para o próximo conteúdo referente a UA e Anos-Luz. | 12/03 | Julia Khristina |
+| 14 | Após a "Lousa" sobre a definição de Unidade Astronômica. | Clicar na seta a direita. | As informações do modal serão alteradas para o próximo conteúdo. | 12/03 | Julia Khristina |
+| 14 | Após a "Lousa" sobre a definição de Unidade Astronômica. | Clicar na seta a esquerda. | As informações do modal serão alteradas para o conteúdo anterior. | 12/03 | Julia Khristina |
+| 14 | "Lousa" com o conteúdo relacionado a "Aplicação de Ano-Luz". | Clicar na seta a direita. | O jogador será direcionado à próxima tela "SistemaSolarModal". | 12/03 | Julia Khristina |
+| 15 | O jogador está na tela "SistemaSolarModal". | Clicar no botão "Continuar". | O conteúdo do modal de instrução será alterado para a apresentação da primeira pergunta de validação do conhecimento. | 12/03 | Julia Khristina |
+| 15 | Modal de pergunta aberto. | Clicar na alternativa. | Aparecerá o botão de envio. | 12/03 | Julia Khristina |
+| 15 | Modal de pergunta aberto. | Clicar no botão de envio. | Exibição de feedback visual (verde para corretas, vermelho para incorretas). | 12/03 | Julia Khristina |
+| 15 | Modal de pergunta aberto. | Feedback da alternativa visível ao jogador. | O botão "Enviar" foi desativado, não havendo o elemento na tela. | 13/03 | Julia Khristina |
+| 15 | Modal de pergunta aberto. | Feedback da alternativa visível ao jogador. | Após 2 segundos, o modal será fechado, direcionando uma nova pergunta. | 13/03 | Julia Khristina |
+| 15 | Modal com a última pergunta aberto. | Feedback da alternativa visível ao jogador. | Após 2 segundos, o modal será fechado, direcionando o jogador para à próxima tela "Terra_Marte". | 13/03 | Julia Khristina |
+| 16 | O jogador está na tela "Terra_Marte". | Mover o cursor do mouse para diferentes direções. | A nave segue a posição do cursor conforme a direção desejada. | 13/03 | Julia Khristina |
+| 16 | O jogador está na tela "Terra_Marte" com a nave em movimento. | Direcionar a nave contra um meteoro. | O jogo pausa e exibe o modal de pergunta. | 13/03 | Julia Khristina |
+| 16 | Modal de pergunta aberto. | Clicar na alternativa. | Aparecerá o botão de envio. | 13/03 | Julia Khristina |
+| 16 | Modal de pergunta aberto. | Clicar no botão de envio. | Exibição de feedback visual (verde para corretas, vermelho para incorretas). | 13/03 | Julia Khristina |
+| 16 | Modal de pergunta aberto. | Feedback da alternativa visível ao jogador. | O botão "Enviar" foi desativado/removido da tela. | 13/03 | Julia Khristina |
+| 16 | Modal de pergunta aberto. | Feedback da alternativa visível ao jogador. | Após 2 segundos, o modal será fechado, voltando a chuva de meteoros. | 13/03 | Julia Khristina |
+| 16 | O jogador está na tela "Terra_Marte". | Todas as alternativas já foram respondidas. | O jogo redireciona o jogador para à próxima tela. | 13/03 | Julia Khristina |
 
 <div align="center">
  <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>

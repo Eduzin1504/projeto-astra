@@ -2,46 +2,49 @@ import Modal from '../components/modal.js';
 import instrucaoTelescopio from '../mensagens/instrucao_telescopio.js';
 
 export default class Astro {
-    constructor(scene, x, y, image, scale, index) {
-        
-        this.index = index;
-        this.scene = scene;
-        this.star = scene.physics.add.staticImage(x, y, image).setScale(scale);
-        this.star.setInteractive();
-        this.modal = new Modal(scene, 230, 150, x+200, y, 0xffffff, 20);
+
+    constructor(scene, x, y, imagem, escala, index) {
+
+        this.index  = index;
+        this.cena   = scene;
+
+        // sprite estático interativo que representa o astro na cena
+        this.spriteAstro = scene.physics.add.staticImage(x, y, imagem).setScale(escala);
+        this.spriteAstro.setInteractive();
+
+        // modal de informações exibido ao clicar no astro
+        this.modalAstro = new Modal(scene, 230, 150, x + 200, y, 0xffffff, 20);
         this.instrucaoTelescopio = instrucaoTelescopio;
 
-        
-        this.star.on('pointerdown', () => {
-            scene.fechar_modais();
+        this.spriteAstro.on('pointerdown', () => {
 
-            // Fechar o resto dos tween p/ n dar bug
+            // fecha painéis abertos e interrompe animações de câmera em andamento
+            scene.fecharModais();
             scene.cameras.main.stopFollow();
             scene.cameras.main.panEffect.reset();
             scene.cameras.main.zoomEffect.reset();
 
-            scene.cameras.main.pan(this.star.x+75, this.star.y, 600, 'Power2');
+            // aproxima a câmera suavemente no astro clicado
+            scene.cameras.main.pan(this.spriteAstro.x + 75, this.spriteAstro.y, 600, 'Power2');
             scene.cameras.main.zoomTo(2.4, 600, 'Power2');
 
+            const instrucaoAtual = this.instrucaoTelescopio[this.index];
 
-            const atual = this.instrucaoTelescopio[this.index];
+            // ao confirmar: ativa o badge, registra acerto e verifica conclusão
+            instrucaoAtual.acao = () => {
+                this.cena.listaBadges[this.index].ativar();
+                this.cena.listaAcertos[this.index] = true;
+                this.cena.conquistouBadges();
+                this.modalAstro.hide_slow();
+                this.cena.voltar();
+            };
 
-            atual.acao = () => {
-                this.scene.badges[this.index].ativar();
-                this.scene.badges_conquistados[this.index] = true;
-                this.scene.conquistou_badges();
-                this.modal.hide_slow();
-                this.scene.voltar();
-            }
-
-
-            this.modal.setPergunta(atual);
-
-            this.modal.show_slow();
-
+            this.modalAstro.setPergunta(instrucaoAtual);
+            this.modalAstro.show_slow();
         });
     }
-    hide(){ 
-        this.modal.hide();
+
+    hide() {
+        this.modalAstro.hide();
     }
 }
