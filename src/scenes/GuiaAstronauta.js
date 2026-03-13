@@ -24,7 +24,7 @@ export default class GuiaAstronauta extends Phaser.Scene{
         this.add.image(560, 500, 'caminho');
         this.nasa = this.add.image(1020, 250, 'nasa').setScale(0.5);
         this.add.image(170, 585, 'base').setScale(0.5);
-        this.cientista = this.add.image(700, 450, 'cientista').setScale(0.28).setInteractive();
+        this.cientista = this.add.image(700, 450, 'cientista').setScale(0.3).setInteractive();
         this.nave = this.add.image(170, 395, 'nves').setScale(0.20);
         this.nave.angle = 0;
         this.astronauta = this.add.sprite(400, 600, 'astronauta').setScale(0.6);

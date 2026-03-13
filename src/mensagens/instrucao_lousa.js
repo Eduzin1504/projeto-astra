@@ -1,6 +1,6 @@
 const instrucaoLousa  = [
     {
-        titulo: "VAMOS COMEÇAR O NOSSA EXPLICAÇÃO?",
+        titulo: "VAMOS COMEÇAR A NOSSA EXPLICAÇÃO?",
         
         // posição vertical do título em relação ao centro do modal
         yTitulo: -110, 
