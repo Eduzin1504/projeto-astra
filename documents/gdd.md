@@ -344,13 +344,11 @@ Diversos meteoros aparecerão durante a gameplay em cenas de chuva de meteoros, 
 
 O diagrama de Gameflow apresenta como o jogo funciona desde o começo até as fases de desafio. Ele mostra a sequência das cenas, as decisões do jogador, as condições de avanço e as situações de erro. Além disso, representa as classes, atributos e métodos utilizados, evidenciando a estrutura técnica do projeto.
 
-<div align="center">
- Figura 7: Gameflow<br><br>
- <img src="../assets/gameflow.png" width="500" alt="Título"><br>
- <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
-</div>
+![descrição](../documents/other/ASTRA%20-%20Diagrama%20de%20Cenas.svg)
 
-O jogo está organizado de forma progressiva: o jogador inicia no Sistema Solar, passa pelo tutorial, enfrenta a chuva de meteoros e avança para novas fases. As condições de continuidade e erro estão sendo definidas. A organização em classes facilita melhorias e expansão nas próximas sprints.
+Para conseguir visualizar a imagem completa, de forma detalhada, vá em: Documentos -> other -> ASTRA - Diagrama de Cenas.svg
+
+Ou acesse o link: https://www.canva.com/design/DAHDwacQP20/1oafapPskrevAhTyo5Q0kQ/view?utm_content=DAHDwacQP20&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h173afe22a6
 
 ## 3.6. Regras do jogo
 
