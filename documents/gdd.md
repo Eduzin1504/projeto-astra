@@ -386,21 +386,12 @@ No ASTRA não possuímos itens de inventário, nossa gameplay foca em quizes e m
 
 Diversos meteoros aparecerão durante a gameplay em cenas de chuva de meteoros, como o tutorial, a cena entre a Terra e Marte e a cena final até o buraco negro. Inicialmente, na cena do tutorial, haverá apenas um aviso quando um meteoro colidir com a nave do personagem. Mas, nas próximas cenas, os asteroides carregarão consigo perguntas acerca da matéria, possibilitando uma validação do aprendizado e maior dificuldade, pois a colisão pode significar perder a fase.
 
-## 3.5. Gameflow (Diagrama de cenas) (sprint 2)
-
-O diagrama de Gameflow apresenta como o jogo funciona desde o começo até as fases de desafio. Ele mostra a sequência das cenas, as decisões do jogador, as condições de avanço e as situações de erro. Além disso, representa as classes, atributos e métodos utilizados, evidenciando a estrutura técnica do projeto.
-
-![descrição](../documents/other/ASTRA%20-%20Diagrama%20de%20Cenas.svg)
-
-Para conseguir visualizar a imagem completa, de forma detalhada, vá em: Documentos -> other -> ASTRA - Diagrama de Cenas.svg
-
-
 
 ## 3.5. Gameflow (Diagrama de cenas) (sprint 2)
 
 O diagrama de Gameflow apresenta como o jogo funciona desde o começo até as fases de desafio. Ele mostra a sequência das cenas, as decisões do jogador, as condições de avanço e as situações de erro. Além disso, representa as classes, atributos e métodos utilizados, evidenciando a estrutura técnica do projeto.
 
-![descrição](../documents/other/ASTRA%20-%20Diagrama%20de%20Cenas.svg)
+![descrição](./other/ASTRA%20-%20Diagrama%20de%20Cenas.svg)
 
 Para conseguir visualizar a imagem completa, de forma detalhada, vá em: Documentos -> other -> ASTRA - Diagrama de Cenas.svg
 
