@@ -89,7 +89,7 @@ A análise SWOT foi aplicada ao projeto do jogo em parceria com a UNIFESP, consi
 
 <div align="center">
  Figura 2: Análise Swot<br><br>
- <img src="../assets/Análise Swot.png" width="500" alt="Título"><br>
+ <img src="../assets/AnaliseSwot.png" width="500" alt="Título"><br>
  <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
 
