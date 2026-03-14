@@ -163,6 +163,12 @@ export default class Telescopio extends Phaser.Scene {
 
     //animação de texto:
     escreverTextoAnimado() {
+
+        if (this.eventoTexto) {
+                this.eventoTexto.remove(false);
+        }
+
+
         //variavel textoCompleto será o array de texto com o indice.
         let textoCompleto = this.listaTextos[this.indiceAtual];
         let i = 0;
@@ -171,7 +177,7 @@ export default class Telescopio extends Phaser.Scene {
         this.texto.setText('');
 
         //é adicionado letra por letra no novo array de forma a criar uma animação de revelação.
-        this.time.addEvent({
+        this.eventoTexto = this.time.addEvent({
         //tempo de execução
             delay: 25,
             //repretição desta lógica
