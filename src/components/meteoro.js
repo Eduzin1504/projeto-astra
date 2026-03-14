@@ -1,26 +1,27 @@
 export default class Meteoro {
-    constructor(scene, grupo) {
-        this.scene = scene;
-        this.grupo = grupo;
+
+    constructor(cena, grupo) {
+        this.cena   = cena;
+        this.grupo  = grupo;
     }
 
     lancar() {
-        var yAleatorio = Phaser.Math.Between(50, 550);
-        var meteoro = this.grupo.create(outerWidth, yAleatorio, 'meteoro');
-        meteoro.setScale(0.2);
+        const posicaoYAleatoria = Phaser.Math.Between(50, 550);
+        const spritemeteoro     = this.grupo.create(outerWidth, posicaoYAleatoria, 'meteoro');
 
-        // Define a profundidade para ficar atrás da nave (10) e do modal (100)
-        meteoro.setDepth(5);
+        spritemeteoro.setScale(0.2);
+        spritemeteoro.setDepth(5); // atrás da nave (10) e do modal (100)
 
-        var velocidadeX = Phaser.Math.Between(-200, -400);
-        meteoro.setVelocityX(velocidadeX);
-        meteoro.setAngularVelocity(Phaser.Math.Between(-150, 150));
+        const velocidadeX = Phaser.Math.Between(-200, -400);
+        spritemeteoro.setVelocityX(velocidadeX);
+        spritemeteoro.setAngularVelocity(Phaser.Math.Between(-150, 150));
     }
 
     limparForaDaTela() {
-        this.grupo.getChildren().forEach(meteoro => {
-            if (meteoro.x < -100) {
-                meteoro.destroy();
+        // destrói meteoros que saíram pelo lado esquerdo da tela
+        this.grupo.getChildren().forEach(spritemeteoro => {
+            if (spritemeteoro.x < -100) {
+                spritemeteoro.destroy();
             }
         });
     }

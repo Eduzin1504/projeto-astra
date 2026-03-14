@@ -1,12 +1,16 @@
-import instrucaoLousa  from '../mensagens/instrucao_lousa.js';
+//importação da classe de instrução lousa no mensagens e da classe modal.
+import instrucaoLousa from '../mensagens/instrucao_lousa.js';
 import Modal from '../components/modal.js';
+
 export default class Lousa extends Phaser.Scene {
+
     constructor() {
         super({ key: 'Lousa' });
     }
 
+    //declaração de variáveis.
     graphics;
-    texto; 
+    texto;
     titulo;
     play;
     botao;
@@ -14,96 +18,167 @@ export default class Lousa extends Phaser.Scene {
     resultado;
 
     preload() {
+        //carregamento dos elementos e personagem.
         this.load.image('direita', 'style/assets/seta_direita.png');
         this.load.image('esquerda', 'style/assets/seta_esquerda.png');
+        this.load.image('cientista', 'style/assets/cientista-frente.svg');
     }
 
     create() {
-
+        //adição das imagens, nas posições específicas, escala e ordem de aparecer na tela.
+        this.add.image(1200, 700, 'cientista').setScale(1.1).setDepth(11);
+        //variavel é igual a mensagem importada
         this.instrucaoLousa = instrucaoLousa;
+        //indice para o moval
         this.indicePergunta = 0;
 
-        this.modal = new Modal(this, 1300, 700);
-
+        //adição do modal.
+        this.modal = new Modal(this, 640, 360, 2, 2);
+        //função para mostrar o modal.
         this.mostrarInstrucao();
 
+        //adição dos graficos para criar um retângulo.
         this.graphics = this.add.graphics();
+        //cor e opacidade do retangulo.
         this.graphics.fillStyle(0xffffff, 1);
-        this.graphics.fillRoundedRect(300, 80, 1100, 700, 32);
+        //adição de posição x, posição y, tamanho x, tamanho y e curva nas bordas.
+        this.graphics.fillRoundedRect(40, 40, 980, 640, 32);
 
-        this.indiceAtual = 0
+        //indíce que será usado para localizar qual texto será mostrado na lousa.
+        this.indiceAtual = 0;
 
-        this.listaTextos = ['O que foi:\n\nO surgimento do próprio espaço-tempo a partir\nde um ponto menor que um átomo.\n\n\nResultado:\n\nO universo esfriou, permitindo que a "sopa"\nde partículas formasse os primeiros gases\n(Hidrogênio e Hélio).', 
-            'O que foi:\n\nA gravidade espremeu nuvens de gás de\nhidrogênio até elas "acenderem", surgindo as\nprimeiras estrelas.\n\n\nImportância:\n\nFuncionaram como fábricas químicas, criando\nelementos como Carbono e Oxigênio (essenciais\npara a vida). ',
-            'O que foi:\n\nAgrupamentos massivos de estrelas que se\natraíram.\n\n\nFormação:\n\nA Via Láctea se formou há 13 bilhões de anos,\ncrescendo ao "engolir" galáxias menores até\nvirar uma espiral.',
-            'O que foi:\n\nHá 4,6 bilhões de anos, uma nuvem de poeira\nestelar colapsou.\n\n\nResultado:\n\nO Sol nasceu no centro, e os restos de poeira\nao redor colidiram para formar os planetas,\nincluindo a Terra (inicialmente uma bola de\nfogo derretida).',
-            'O que foi:\n\nA Terra esfriou, criando oceanos e uma\natmosfera primitiva.\n\n\nO salto:\n\nHá 3,8 bilhões de anos, moléculas simples\nse tornaram autorreplicantes, gerando as\nprimeiras bactérias.']
+        //Array de textos para ser implementado na lousa.
+        this.listaTextos = [
+'O QUE FOI:\n\nO SURGIMENTO DO PRÓPRIO ESPAÇO-TEMPO A PARTIR DE UM PONTO MENOR QUE UM ÁTOMO.\n\n\nRESULTADO:\n\nO UNIVERSO ESFRIOU, PERMITINDO QUE A "SOPA" DE PARTÍCULAS FORMASSE OS PRIMEIROS GASES (HIDROGÊNIO E HÉLIO).', 
+
+'O QUE FOI:\n\nA GRAVIDADE ESPREMEU NUVENS DE GÁS DE HIDROGÊNIO ATÉ ELAS "ACENDEREM", SURGINDO AS PRIMEIRAS ESTRELAS.\n\n\nIMPORTÂNCIA:\n\nFUNCIONARAM COMO FÁBRICAS QUÍMICAS, CRIANDO ELEMENTOS COMO CARBONO E OXIGÊNIO (ESSENCIAIS PARA A VIDA).',
+
+'O QUE FOI:\n\nAGRUPAMENTOS MASSIVOS DE ESTRELAS QUE SE ATRAÍRAM.\n\n\nFORMAÇÃO:\n\nA VIA LÁCTEA SE FORMOU HÁ 13 BILHÕES DE ANOS, CRESCENDO AO "ENGOLIR" GALÁXIAS MENORES ATÉ VIRAR UMA ESPIRAL.',
+
+'O QUE FOI:\n\nHÁ 4,6 BILHÕES DE ANOS, UMA NUVEM DE POEIRA ESTELAR COLAPSOU.\n\n\nRESULTADO:\n\nO SOL NASCEU NO CENTRO, E OS RESTOS DE POEIRA AO REDOR COLIDIRAM PARA FORMAR OS PLANETAS, INCLUINDO A TERRA (INICIALMENTE UMA BOLA DE FOGO DERRETIDA).',
+
+'O QUE FOI:\n\nA TERRA ESFRIOU, CRIANDO OCEANOS E UMA ATMOSFERA PRIMITIVA.\n\n\nO SALTO:\n\nHÁ 3,8 BILHÕES DE ANOS, MOLÉCULAS SIMPLES SE TORNARAM AUTORREPLICANTES, GERANDO AS PRIMEIRAS BACTÉRIAS.'
+]
+
+        //Array de títulos para ser implementado na lousa.
         this.listaTitulo = ['Big Bang', 'As Primeiras Estrelas', 'Via Láctea e galáxias', 'Surgimento do Sistema Solar', 'Origem da Vida']
 
-        this.texto = this.add.text(850, 450, this.listaTextos[this.indiceAtual], {
-        fontSize: '38px', 
-        fill: '#000000'
+        //Configuração da lousa, com a posição e os arrays conectados para seguir a lógica de textos.
+        this.texto = this.add.text(140, 180, this.listaTextos[this.indiceAtual], {
+            //tamanho do texto.
+            fontSize: '38px', 
+            //cor do texto.
+            fill: '#000000',
+            //alinhamento do texto.
+            align: 'left',
+            //linha invisível para não ser ultrapassada pelo texto.
+            wordWrap: { width: 800 },
         });
 
-        this.titulo = this.add.text(850, 190, this.listaTitulo[this.indiceAtual], {
+        //Configuração da lousa, com a posição e os arrays conectados para seguir a lógica de títulos.
+        this.titulo = this.add.text(530, 110, this.listaTitulo[this.indiceAtual], {
+        //tamanho do título
         fontSize: '60px', 
+        //cor do título
         fill: '#000000'
-        });
+        }).setOrigin(0.5);
 
-        this.texto.setOrigin(0.5);
-        this.titulo.setOrigin(0.5);
+        //criação dos botões para seguir e voltar. Sendo eles com posição, escala e interatividade.
+        this.play = this.add.image(960, 620, 'direita').setScale(0.12).setInteractive();
+        this.botao = this.add.image(90, 620, 'esquerda').setScale(0.12).setInteractive();
 
-        this.play = this.add.image(1300, 720, 'direita').setScale(0.15).setInteractive();
-        this.botao = this.add.image(400, 720, 'esquerda').setScale(0.15).setInteractive();
-
+        //configuração do botão de avançar para ele ser clicado.
         this.play.on('pointerdown', () => {
+            //Se clicado, não sendo o último indice do Array de textos, o botão aumenta o indice atual e, assim, passa de 0 para 1, de 1 para
+            //2 e assim respectivamente. Dessa forma, o Array de texto começa a mostrar o próximo item/texto, o que se aplica também para o título.
         if (this.indiceAtual < this.listaTextos.length -1) {
             this.indiceAtual++;
+            //dizendo que o texto e título são Text
             this.texto.setText(this.listaTextos[this.indiceAtual]);
             this.titulo.setText(this.listaTitulo[this.indiceAtual]);
+            //mostrar o botão para voltar.
             this.botao.setVisible(true);
+            //animação de revelação do texto.
+            this.escreverTextoAnimado();
         }
-        else{
-            this.scene.start('Cena_linha_tempo')
+        // se ele for o ultimo indice ele vai para a próxima cena.
+        else {
+            this.scene.start("Cena_linha_tempo");
         }
-    
-        });
+    });
 
+        //configuração do botão de voltar para ele ser clicado.
         this.botao.on('pointerdown', () => {
+            //Se clicado, não sendo o último indice do Array de textos, o botão diminui o indice atual e, assim, passa de 2 para 1, de 1 para
+            //0 e assim respectivamente. Dessa forma, o Array de texto começa a mostrar o item/texto anterior, o que se aplica também para o título.
         if (this.indiceAtual > 0) {
+            //diminui o indice.
             this.indiceAtual--;
+            //dizendo que o texto e título são Text.
             this.texto.setText(this.listaTextos[this.indiceAtual]);
             this.titulo.setText(this.listaTitulo[this.indiceAtual]);
+            //animação de revelação do texto.
+            this.escreverTextoAnimado();
         }
-
-        if (this.indiceAtual === 0) {
-            this.botao.setVisible(false);
-        }
+            //configuração de que o botão para voltar não seja mostrado no primeiro slide.
+            if (this.indiceAtual === 0) {
+                this.botao.setVisible(false);
+            }
         });
-        
 
+        //todos os elementos invisíveis no começo.
         this.graphics.setVisible(false);
         this.texto.setVisible(false);
         this.play.setVisible(false);
         this.botao.setVisible(false);
         this.botao.setVisible(false);
-        this.titulo.setVisible(false)
+        this.titulo.setVisible(false);
     }
-
+        //fuunção de mostrar a instrução.
         mostrarInstrucao() {
-        const atual = this.instrucaoLousa[this.indicePergunta];
-        
-        // ação de mudar de cena 
-        atual.acao = () => {
-            console.log("Indo para o Tutorial...");
-            this.modal.destroy()
-            this.graphics.setVisible(true);
-            this.texto.setVisible(true);
-            this.play.setVisible(true);
-            this.titulo.setVisible(true);
-        };
+            //declaração dos mensagens importados.
+    const atual = this.instrucaoLousa[this.indicePergunta];
+    // quando o botão de continuar ser acionado ele vai:
+    atual.acao = () => {
+        //destrutir o modal.
+        this.modal.destroy()
+        //configurar o retangulo, texto, título, e botão apenas para avançar.
+        this.graphics.setVisible(true);
+        this.texto.setVisible(true);
+        this.play.setVisible(true);
+        this.titulo.setVisible(true);
+        this.escreverTextoAnimado();
+    };
 
-        this.modal.setPergunta(atual);
-        this.modal.show();
+    //configuração do botão e para mostrar o modal.
+    this.modal.setPergunta(atual);
+    this.modal.show();
+}
+
+//animação de texto:
+escreverTextoAnimado() {
+    //variavel textoCompleto será o array de texto com o indice.
+    let textoCompleto = this.listaTextos[this.indiceAtual];
+    let i = 0;
+    
+    if (this.eventoTexto) {
+            this.eventoTexto.remove(false);
+        }
+
+
+    //o texto começa vazio
+    this.texto.setText('');
+
+    //é adicionado letra por letra no novo array de forma a criar uma animação de revelação.
+    this.eventoTexto = this.time.addEvent({
+        //tempo de execução
+        delay: 25,
+        //repretição desta lógica
+        repeat: textoCompleto.length - 1,
+        callback: () => {
+            this.texto.text += textoCompleto[i];
+            i++;
+        }
+    });
 }
 }
