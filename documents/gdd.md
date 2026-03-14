@@ -401,20 +401,34 @@ Ou acesse o link: https://www.canva.com/design/DAHDwacQP20/1oafapPskrevAhTyo5Q0k
 ## 3.6. Regras do jogo
 
 #### Objetivo geral do jogo
-O jogador passará por desafios de conhecimento e de fórmulas básicas de física com o objetivo de explorar os planetas do nosso sistema solar. Em dado momento, ao fim do jogo, o jogador deverá responder às perguntas mais difíceis para ter vitória, realizando o impossível: sair de um buraco negro e retornar para casa.
+O jogador passará por slides e desafios de conhecimentos e de fórmulas básicas de física, com o objetivo de explorar e entender os planetas do nosso sistema solar, tecnologias implementadas pelo homem e conceitos básicos de astronomia. Em determinado momento, ao fim do jogo, o jogador deverá responder a perguntas mais difíceis para alcançar a vitória, realizando o impossível: sair de um buraco negro e retornar para casa.
 
 #### Desenvolvimento
-No início do jogo, o jogador terá a opção de selecionar o primeiro planeta a explorar. Tendo selecionado o planeta, ele enfrentará uma chuva de meteoros onde deverá evitar colisões para não quebrar seu meio de transporte: sua nave.
-Chegando ao planeta selecionado, o usuário aprenderá sobre o planeta, obtendo informações para conseguir responder a perguntas sobre esse planeta no futuro. Ao sair do planeta, o “player” terá que enfrentar outra chuva, mas dessa vez sendo orientado a bater sua nave propositalmente contra os meteoros para ir para a tela de perguntas sobre aquele planeta e sobre fórmulas básicas de física.
-Ao descobrir sobre os planetas, o jogador, por conta da lei da gravidade, irá parar em um buraco negro, onde, ao responder às perguntas mais difíceis, ele conseguirá realizar o impossível: sair de um buraco negro e retornar para casa.
+No início do jogo, o jogador será guiado a selecionar o planeta Terra. Após isso, enfrentará uma chuva de meteoros, na qual deverá evitar colisões. Essa cena servirá como suporte para que o jogador conheça a dinâmica que estará presente durante todo o jogo.
+
+Ao chegar ao planeta, o jogador estará imerso na aprendizagem de temas relevantes da Física, como o funcionamento do telescópio Hubble, Unidades Astronômicas e anos-luz, por exemplo.
+
+Essa aprendizagem será de extrema importância para que o jogador possa validar seu aprendizado por meio da resolução de questões.
+
+Ao sair da Terra, o jogador terá que enfrentar novamente uma chuva de meteoros. No entanto, nesse momento, quando houver colisões, o aluno deverá responder a questões relacionadas aos conhecimentos que adquiriu no planeta anterior.
+
+Ao final das questões, a nave será enviada para o planeta Marte. Nessa fase, o jogador terá uma experiência imersiva no território marciano, compreendendo como cada elemento poderá auxiliar futuramente a vida humana no planeta.
+
+Após essa experiência, a nave será enviada a um buraco negro, onde, ao responder às perguntas mais difíceis, o jogador conseguirá realizar o impossível: sair de um buraco negro e retornar para casa.
 
 #### Minigames
-Apesar de o foco em acessibilidade ser o principal pilar do projeto, o jogo conta com minigames, como um quiz de perguntas e respostas, sendo este o principal minigame, onde o jogador, ao aprender sobre a matéria durante suas viagens interespaciais, deverá responder a perguntas do planeta selecionado e, talvez, perguntas de cálculo.
-Além do quiz, existirão algumas cenas de chuva de meteoros onde o player deverá evitar colisão e, em outros casos, colidir sua nave contra os meteoros.
-Por fim, mas não menos importante, existirá um jogo de cartas quando o jogador visitar o planeta Terra, no qual o player deverá colocá-las na sequência correta.
+Ao longo das fases, o jogador enfrentará três principais mini games. A ideia desses desafios é validar os conteúdos que são mostrados de maneira expositiva.
+
+O primeiro mini game é a chuva de meteoros, na qual o jogador deve controlar a nave pelo olhar e evitar a colisão com os asteroides, que surgem com velocidades e posições variadas.
+
+No primeiro tutorial, com a função de apenas introduzir a mecânica, os meteoros não carregarão perguntas, apenas um aviso de "desvie dos meteoros". Porém, nas próximas fases, buscando se adequar à curva de aprendizagem e dificultar, engajando os alunos, perguntas aparecerão a cada colisão. A cada colisão, ele perderá uma vida. Se o jogador errar as perguntas e acabar com suas vidas, a cena reiniciará.
+
+A próxima mecânica de mini game funciona ordenando cartões de acontecimentos em ordem cronológica desde o Big Bang. Assim, testamos se o conhecimento apresentado nos slides foi fixado pelo aluno de maneira dinâmica e divertida.
+
+Por fim, o último mini game desenvolvido é baseado na mecânica de zoom. Simulando o telescópio, o jogador poderá selecionar, com sua visão, um dos astros, que mostrará informações, e um zoom será aplicado para detalhar melhor. Desse modo, a visualização e o aprendizado serão mais acessíveis, já que a imagem estará maior e com os detalhes mais expandidos e claros.
 
 #### Proibições
-O jogador deverá passar por fases desafiadoras, como as de não bater sua nave nos meteoros, para conseguir obter conhecimento prévio para responder às perguntas que terá a seguir. Além disso, o jogador deverá ser cuidadoso com suas “vidas” e não perdê-las ao colidir com meteoros que não deveria. Caso o jogador zere suas “vidas”, ele terá que reiniciar o jogo.
+O jogador deverá ser cuidadoso com suas “vidas” e não perdê-las ao colidir com meteoros e responder as perguntas incorretamente. Caso o jogador zere suas “vidas”, ele terá que reiniciar a fase de Chuva de Asteroides.
 
 ## 3.7. Mecânicas do jogo (sprint 3)
 
@@ -422,12 +436,13 @@ O jogador deverá passar por fases desafiadoras, como as de não bater sua nave 
 
 | Comando | Ação | Descrição |
 |---|---|---|
-| Olhar para a esquerda da tela | Movimentação | Quando o jogador direciona o olhar para a esquerda, o personagem começa a se mover para esse lado. |
-| Olhar para a direita da tela | Movimentação | Ao olhar para a direita, o personagem anda para a direita. |
-| Olhar para cima | Pulo | O personagem pula quando o jogador olha para a parte superior da tela. |
-| Manter o olhar fixo em uma direção | Movimento contínuo | Enquanto o jogador mantém o olhar na mesma direção, o personagem continua se movendo. |
-| Olhar fixo em botão da tela | Seleção | Para iniciar, continuar ou reiniciar o jogo, o jogador precisa manter o olhar sobre o botão por alguns segundos. |
+| Olhar para a esquerda da tela | Movimentação | Quando o jogador direciona o olhar para a esquerda, a nave começa a se deslocar para esse lado. |
+| Olhar para a direita da tela | Movimentação | Quando o jogador direciona o olhar para a direita, a nave começa a se deslocar para esse lado. |
+| Olhar para cima da tela | Movimentação | Quando o jogador direciona o olhar para cima, a nave começa a se deslocar para a parte superior da tela. |
+| Olhar para baixo da tela | Movimentação | Quando o jogador direciona o olhar para baixo, a nave começa a se deslocar para a parte inferior da tela. |
+| Olhar fixo no botão da tela | Seleção | Para iniciar, continuar ou reiniciar o jogo, o jogador precisa manter o olhar sobre o botão por alguns segundos. |
 | Olhar fixo em alternativa do quiz | Escolha de resposta | A alternativa é selecionada quando o jogador mantém o olhar sobre ela até a confirmação. |
+| Selecionar a cientista | Movimentação | Quando o jogador direciona o olhar para a cientista e clica na personagem, o astronauta começa a se deslocar em direção a NPC. |
 
 ---
 
@@ -435,8 +450,8 @@ O jogador deverá passar por fases desafiadoras, como as de não bater sua nave 
 
 | Combinação | Ação | Descrição |
 |---|---|---|
-| Olhar para a direita ou a esquerda + olhar para cima | Movimento com pulo | O jogador pode pular enquanto está se movendo, o que ajuda a passar por obstáculos ou alcançar plataformas mais altas. |
-| Trocar rapidamente o olhar de um lado para o outro | Mudança de direção | O personagem muda de direção de forma rápida para desviar de obstáculos. |
+| Olhar para a direita ou a esquerda + olhar para cima | Movimentação | O jogador pode navegar em direções diagonais, combinando o olhar para cima e para as direções horizontais. |
+
 
 ---
 
@@ -444,10 +459,9 @@ O jogador deverá passar por fases desafiadoras, como as de não bater sua nave 
 
 | Ação | Resultado | Descrição |
 |---|---|---|
-| Movimentação lateral | Deslocamento pela fase | O personagem percorre o cenário e interage com os elementos do ambiente. |
-| Pulo | Superar obstáculos | Permite evitar colisões ou alcançar áreas mais altas. |
-| Escolha correta no quiz | Continuação do jogo | O jogador avança normalmente na fase. |
-| Escolha incorreta ou colisão | Perda de vida | O jogador precisa continuar com mais atenção. |
+| Movimentação lateral | Deslocamento pela fase | A nave percorre o cenário e interage com os meteoros. |
+| Escolha correta após a colisão | Continuação do jogo | O jogador avança normalmente na fase. |
+| Escolha incorreta após a colisão | Perda de vida | O jogador precisa continuar com mais atenção. |
 | Perder todas as vidas | Game Over | O jogo exibe a tela final, dando a opção de reiniciar. |
 ## 3.8. Implementação Matemática de Animação/Movimento (sprint 4)
 
