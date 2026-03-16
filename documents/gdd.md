@@ -110,7 +110,7 @@ O projeto do jogo possui pontos fortes, como credibilidade institucional e alinh
 
 ### 1.1.5. Descrição da Solução Desenvolvida (sprint 4)
 
-*Descreva brevemente a solução desenvolvida para o parceiro de negócios. Descreva os aspectos essenciais para a criação de valor da ideia do produto com o objetivo de ajudar a entender melhor a realidade do cliente e entregar uma solução que está alinhado com o que ele espera. Observe a seção 2 e verifique que ali é possível trazer mais detalhes, portanto seja objetivo aqui. Atualize esta descrição até a entrega final, conforme desenvolvimento.*
+O Astra é um jogo educativo inclusivo projetado para transformar o ensino de Astronomia e Astrofísica em uma experiência acessível e lúdica. A solução converte conceitos complexos e abstratos  (que exigem alto esforço de visualização) em mecânicas interativas e animações simplificadas. Assim, garantimos que crianças, com ou sem deficiência, compreendam e dominem esses conteúdos de forma equitativa, autônoma e envolvente.
 
 ### 1.1.6. Matriz de Riscos (sprint 4)
 
