@@ -74,7 +74,7 @@ export default class GuiaAstronauta extends Phaser.Scene{
                     this.textoDialogo = this.add.text(100, 180, '', {
                         fontSize: '30px',
                         color: '#000000',
-                        fontFamily: 'League Spartan',
+                        fontFamily: 'APHONT',
                         fontStyle: 'bold',
                         wordWrap: { width: 1100 }
                     }).setDepth(12);
