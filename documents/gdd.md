@@ -110,7 +110,7 @@ O projeto do jogo possui pontos fortes, como credibilidade institucional e alinh
 
 ### 1.1.5. Descrição da Solução Desenvolvida (sprint 4)
 
-O Astra é um jogo educativo inclusivo projetado para transformar o ensino de Astronomia e Astrofísica em uma experiência acessível e lúdica. A solução converte conceitos complexos e abstratos  (que exigem alto esforço de visualização) em mecânicas interativas e animações simplificadas. Assim, garantimos que crianças, com ou sem deficiência, compreendam e dominem esses conteúdos de forma equitativa, autônoma e envolvente.
+O Astra é um jogo educativo inclusivo projetado para transformar o ensino de Astronomia e Astrofísica em uma experiência acessível e lúdica. A solução converte conceitos complexos e abstratos[¹](#7-referências-sprint-5)  (que exigem alto esforço de visualização) em mecânicas interativas e animações simplificadas. Assim, garantimos que crianças, com ou sem deficiência, compreendam e dominem esses conteúdos de forma equitativa, autônoma e envolvente.
 
 ### 1.1.6. Matriz de Riscos (sprint 4)
 
@@ -875,6 +875,8 @@ O que poderia melhorar no jogo? | A responsividade do personagem aos controles, 
 _Incluir as principais referências de seu projeto, para que seu parceiro possa consultar caso ele se interessar em aprofundar. Um exemplo de referência de livro e de site:_<br>
 
 1.1.1.1: 5 Forças de Porter: https://www.santander.pt/salto/5-forcas-de-porter
+
+1.1.5:https://revistas.uneb.br/cintergeo/article/view/6885
 
 3.2.3: (1): https://g1.globo.com/saude/noticia/2025/05/15/pesquisa-analisa-dna-do-brasileiro-e-descobre-que-pais-tem-a-maior-diversidade-genetica-do-mundo-veja-na-sua-regiao.ghtml
 (2):https://sinesp.org.br/images/2024/novembro/Brasil_e_regi%C3%B5es_2024_-_Popula%C3%A7%C3%A3o_negra1.pdf
