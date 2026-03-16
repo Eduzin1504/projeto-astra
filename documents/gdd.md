@@ -110,7 +110,12 @@ O projeto do jogo possui pontos fortes, como credibilidade institucional e alinh
 
 ### 1.1.5. Descrição da Solução Desenvolvida (sprint 4)
 
-O Astra é um jogo educativo inclusivo projetado para transformar o ensino de Astronomia e Astrofísica em uma experiência acessível e lúdica. A solução converte conceitos complexos e abstratos[¹](#7-referências-sprint-5)  (que exigem alto esforço de visualização) em mecânicas interativas e animações simplificadas. Assim, garantimos que crianças, com ou sem deficiência, compreendam e dominem esses conteúdos de forma equitativa, autônoma e envolvente.
+Observa-se um avanço progressivo no desenvolvimento de tecnologias assistivas voltadas à autonomia em atividades da vida diária, exemplificado pela implementação de [cadeiras de rodas motorizadas](https://reatechbrasil.com.br/16/equipamentos-avancados-oferecem-seguranca-e-conforto-para-pessoas-com-deficiencia/). Contudo, essa evolução tecnológica não se manifesta de forma equânime em todos os setores; o campo da educação, por exemplo, [ainda carece de metodologias e recursos pedagógicos com o grau de especialização necessário para assegurar a estudantes com deficiência um processo de aprendizagem equivalente ao oferecido aos demais alunos](https://g1.globo.com/educacao/blog/andrea-ramal/post/nao-e-o-aluno-e-sim-escola-que-e-deficiente.html).
+
+Visando mitigar as lacunas na educação inclusiva, o Astra foi desenvolvido como uma solução tecnológica voltada ao ensino de Astronomia e Astrofísica. A escolha desta área fundamenta-se em evidências de que estudantes enfrentam obstáculos significativos na compreensão de conceitos abstratos, os quais demandam elevado esforço cognitivo e capacidade de visualização espacial.Isso pode ser comprovado por uma pesquisa realizada pela [Organização para a Cooperação e Desenvolvimento Econômico (OCDE)](https://www.oecd.org/en/publications/pisa-2022-results-volume-i-and-ii-country-notes_ed6fbcc5-en/brazil_61690648-en.html), que revela que o Brasil estagnou em Ciências (Física, Química e Biologia) há uma década e que a maioria dos jovens de 15 anos não possui o nível básico de letramento científico.
+
+Nosso projeto é um jogo criado para democratizar o acesso ao conhecimento, permitindo que o usuário controle um avatar em diferentes astros, interagindo com personagens não jogáveis (NPCs) e superando desafios em mini jogos pedagógicos. Sob a ótica da tecnologia assistiva, o software foi projetado para operar exclusivamente via cursor (mouse). Essa arquitetura de controle permite a integração direta com dispositivos de [Eye Tracking](https://www.edgeeye.com.br/) , viabilizando a jogabilidade e o aprendizado autônomo para estudantes com severas limitações motoras.
+
 
 ### 1.1.6. Matriz de Riscos (sprint 4)
 
@@ -876,7 +881,7 @@ _Incluir as principais referências de seu projeto, para que seu parceiro possa 
 
 1.1.1.1: 5 Forças de Porter: https://www.santander.pt/salto/5-forcas-de-porter
 
-1.1.5:https://revistas.uneb.br/cintergeo/article/view/6885
+1.1.5: (1) https://reatechbrasil.com.br/16/equipamentos-avancados-oferecem-seguranca-e-conforto-para-pessoas-com-deficiencia/ ; (2) https://g1.globo.com/educacao/blog/andrea-ramal/post/nao-e-o-aluno-e-sim-escola-que-e-deficiente.html ; (3) https://www.oecd.org/en/publications/pisa-2022-results-volume-i-and-ii-country-notes_ed6fbcc5-en/brazil_61690648-en.html ; (4) https://www.edgeeye.com.br/ 
 
 3.2.3: (1): https://g1.globo.com/saude/noticia/2025/05/15/pesquisa-analisa-dna-do-brasileiro-e-descobre-que-pais-tem-a-maior-diversidade-genetica-do-mundo-veja-na-sua-regiao.ghtml
 (2):https://sinesp.org.br/images/2024/novembro/Brasil_e_regi%C3%B5es_2024_-_Popula%C3%A7%C3%A3o_negra1.pdf
