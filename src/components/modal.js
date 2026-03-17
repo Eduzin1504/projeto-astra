@@ -69,7 +69,7 @@ export default class Modal {
         // --- TÍTULO ---
         const estiloPadraoTitulo = {
             fontSize: '80px',
-            fontFamily: 'Poppins',
+            fontFamily: 'APHONT',
             color: '#000000',
             fontWeight: '700',
             align: 'center',
@@ -87,7 +87,7 @@ export default class Modal {
         // --- DESCRIÇÃO ---
         const estiloPadraoDesc = {
             fontSize: '45px',
-            fontFamily: 'Poppins',
+            fontFamily: 'APHONT',
             fontWeight: '500',
             lineSpacing: 15,
             color: '#000000',
@@ -132,7 +132,7 @@ export default class Modal {
                 // criar o texto 
                 const txtAlt = this.scene.add.text(posX, posY, textoAlt.toUpperCase(), {
                     fontSize: tamanhoFonte,
-                    fontFamily: 'Poppins', 
+                    fontFamily: 'APHONT',
                     fontWeight: '900',         
                     color: '#000000', 
                     align: 'center', 
@@ -171,7 +171,7 @@ export default class Modal {
 
                     const txtEnviar = this.scene.add.text(0, 0, "ENVIAR", {
                         fontSize: '22px',
-                        fontFamily: 'Poppins',
+                        fontFamily: 'APHONT',
                         fontWeight: '900',
                         color: '#ffffff' 
                     }).setOrigin(0.5);
@@ -239,7 +239,7 @@ export default class Modal {
         const btnFont = dados.fontSizeBotao !== undefined ? dados.fontSizeBotao : '40px';
         const bgBtn = this.scene.add.graphics().fillStyle(0xEBD973, 1).fillRoundedRect(-(btnW / 2), -(btnH / 2), btnW, btnH, 20);
         const txtBtn = this.scene.add.text(0, 0, dados.textoBotao || "CONTINUAR", {
-            fontSize: btnFont, fontFamily: 'Poppins', fontWeight: '700', color: '#000000'
+            fontSize: btnFont, fontFamily: 'APHONT',fontWeight: '700', color: '#000000'
         }).setOrigin(0.5).setScale(0.5);
         const zonaAcao = this.scene.add.rectangle(0, 0, btnW, btnH, 0, 0).setInteractive({ useHandCursor: true });        
         this.botaoAcaoGeral = this.scene.add.container(0, btnY, [bgBtn, txtBtn, zonaAcao]);

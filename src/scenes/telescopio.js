@@ -58,21 +58,23 @@ export default class Telescopio extends Phaser.Scene {
         //Configuração da lousa, com a posição e os arrays conectados para seguir a lógica de textos.
         this.texto = this.add.text(240, 180, this.listaTextos[this.indiceAtual], {
         //tamanho do texto.
-        fontSize: '38px', 
+        fontSize: '38px',
         //tamanho do texto.
         fill: '#000000',
         //alinhamento do texto.
         align: 'left',
         //linha invisível para não ser ultrapassada pelo texto.
         wordWrap: { width: 800 },
+        fontFamily: 'APHONT',
         });
 
         //Configuração da lousa, com a posição e os arrays conectados para seguir a lógica de títulos.
         this.titulo = this.add.text(650, 110, this.listaTitulo[this.indiceAtual], {
         //tamanho do título
-        fontSize: '60px', 
+        fontSize: '60px',
         //cor do título
-        fill: '#000000'
+        fill: '#000000',
+        fontFamily: 'APHONT',
         }).setOrigin(0.5);
 
         //criação dos botões para seguir e voltar. Sendo eles com posição, escala e interatividade.

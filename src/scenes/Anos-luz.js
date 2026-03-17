@@ -68,12 +68,14 @@ export default class AnosLuz extends Phaser.Scene {
             fill: '#000000',
             align: 'left',
             wordWrap: { width: 800 },
+            fontFamily: 'APHONT',
         });
 
         // Cria o objeto de texto para o título do slide (centralizado)
         this.titulo = this.add.text(530, 110, this.listaTitulo[this.indiceAtual], {
             fontSize: '45px',
-            fill: '#000000'
+            fill: '#000000',
+            fontFamily: 'APHONT',
         }).setOrigin(0.5);
 
         // Botão de avançar (seta direita) — posicionado no canto inferior direito
