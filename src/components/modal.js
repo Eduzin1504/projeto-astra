@@ -237,7 +237,16 @@ export default class Modal {
         const btnW = dados.larguraBotao !== undefined ? dados.larguraBotao : 240;
         const btnH = dados.alturaBotao !== undefined ? dados.alturaBotao : 60;
         const btnFont = dados.fontSizeBotao !== undefined ? dados.fontSizeBotao : '40px';
-        const bgBtn = this.scene.add.graphics().fillStyle(0xEBD973, 1).fillRoundedRect(-(btnW / 2), -(btnH / 2), btnW, btnH, 20);
+        
+        const bgBtn = this.scene.add.graphics()
+            // cor do fundo
+            bgBtn.fillStyle(0xEBD973, 1);
+            // espessura da borda (6px) na cor preta 
+            bgBtn.lineStyle(6, 0x00000, 1); 
+            // arredondar e depois o preenchimento
+            bgBtn.strokeRoundedRect(-(btnW / 2), -(btnH / 2), btnW, btnH, 20);
+            bgBtn.fillRoundedRect(-(btnW / 2), -(btnH / 2), btnW, btnH, 20);
+        
         const txtBtn = this.scene.add.text(0, 0, dados.textoBotao || "CONTINUAR", {
             fontSize: btnFont, fontFamily: 'Poppins', fontWeight: '700', color: '#000000'
         }).setOrigin(0.5).setScale(0.5);
@@ -253,6 +262,9 @@ export default class Modal {
         });
 
         this.container.add(this.botaoAcaoGeral);
+
+        const escalaDesejada = dados.escalaBotao !== undefined ? dados.escalaBotao : 1;
+        this.botaoAcaoGeral.setScale(escalaDesejada);
     }
 
     // mostra o feedback visual (certo / errado)
