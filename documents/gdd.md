@@ -728,10 +728,12 @@ Figura 26: Tela dos Meteoros<br><br>
  <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
 
-Fizemos pequenos ajustes na fase dos asteroides (src/cenas/ChuvaMeteoros.js), pois o código apresentou um pequeno conflito que fazia aparecer dois asteroides e duas perguntas ao mesmo tempo, o que acabava gerando certo desconforto para o usuário durante a jogabilidade. Assim, realizamos correções para garantir que os elementos apareçam de forma organizada, melhorando a experiência do jogador.
+Fizemos pequenos ajustes na fase dos asteroides (src/cenas/ChuvaMeteoros.js), pois o código apresentou um pequeno conflito que fazia aparecer dois asteroides e duas perguntas ao mesmo tempo, o que acabava gerando certo desconforto para o usuário durante a jogabilidade. Assim, realizamos correções para garantir que os elementos apareçam um por vez, deixando a experiência do jogador melhor e mais organizada.
+
+
 
 <div align="center">
-Figura 27: Tela dos Meteoros<br><br>
+Figura 27: Personagens do jogo<br><br>
  <img src="../assets/Personagens.png" width="500" alt="Título"><br>
  <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
@@ -754,11 +756,11 @@ Figura 29: Construção da linha do tempo<br><br>
  <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
 
-Uma nova cena foi adicionada, relacionada à dinâmica da linha do tempo estelar. Nessa cena, o jogador organiza cartas com palavras como “Big Bang”, “Origem da Vida” e outros eventos, posicionando-as corretamente ao longo da linha do tempo. Essa atividade ajuda a compreender a sequência histórica do universo e reforça o aprendizado de forma interativa.
+Uma nova cena foi adicionada, relacionada à dinâmica da linha do tempo estelar. Nessa cena, o jogador organiza cartas com termos como “Big Bang”, “Origem da Vida” e outros eventos, posicionando-as corretamente ao longo da linha do tempo. Essa atividade ajuda a compreender a sequência histórica do universo e reforça o aprendizado de forma interativa.
 
 <div align="center">
 Figura 30: Simulador do telescópio<br><br>
- <img src="../assets/Simulador_de_telescópio.png" width="500" alt="Título"><br>
+ <img src="../assets/telescópio.png" width="500" alt="Título"><br>
  <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
 
