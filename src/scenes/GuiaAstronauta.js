@@ -1,3 +1,4 @@
+import modal from '../components/modal.js';
 // Cena do Guia: apresenta o mapa com a base, o cientista e a NASA,
 // permitindo o astronauta se mover ao clicar nos elementos necessarios.
 export default class GuiaAstronauta extends Phaser.Scene{
@@ -35,6 +36,11 @@ export default class GuiaAstronauta extends Phaser.Scene{
         this.nave.angle = 0;
         // Sprite do astronauta posicionado próximo à nave
         this.astronauta = this.add.sprite(400, 600, 'astronauta').setScale(0.6);
+        // Carrega os modais no jogo
+        this.modal = new modal(this, 1000, 480, 2, 2);
+        this.modal.container.setDepth(20);
+        this.modal.enableOverlay();
+
         // Animação de caminhada usando frames 0 a 7 do sprisheet, em loop infinito
         this.anims.create({
             key: 'andar',
@@ -65,43 +71,23 @@ export default class GuiaAstronauta extends Phaser.Scene{
                     this.astronauta.setFlipX(true);
                     this.astronauta.anims.stop();
                     this.astronauta.setFrame(2);
-                    // Imagem ampliada da cientista exibida dentro do painel de diálogo
+                    // Imagem ampliada da cientista exibida ao lado do modal
                     this.cientista2 = this.add.image(1100, 700, 'cientista').setScale(1.1).setDepth(11);
-                    // Caixa de diálogo branca com borda preta sobre todos os outros elementos
-                    this.quadrado = this.add.rectangle(640, 400, 1200, 550, 0xffffff).setDepth(10).setStrokeStyle(4, 0x000000);
-                    const textoCompleto = 'SEJA BEM VINDO À TERRA! SOU A ASTROFISICA JAMES, E IREI GUIÁ-LÓ EM SUA PROXIMA MISSÃO.\n\n\n\nPARA SEGUIR ADIANTE ENTRE NA BASE DA NASA!!!!\nESTOU LOGO ATRAS DE VOCÊ';
-                    // Texto do diálogo começa vazio; será preenchido letra a letra pelo efeito máquina de escrever
-                    this.textoDialogo = this.add.text(100, 180, '', {
-                        fontSize: '30px',
-                        color: '#000000',
-                        fontFamily: 'APHONT',
-                        fontStyle: 'bold',
-                        wordWrap: { width: 1100 }
-                    }).setDepth(12);
-
-                    // Efeito máquina de escrever: adiciona um caractere a cada 40ms
-                    let i = 0;
-                    this.eventoTexto = this.time.addEvent({
-                        delay: 40,
-                        repeat: textoCompleto.length - 1,
-                        callback: () => {
-                            this.textoDialogo.text += textoCompleto[i];
-                            i++;
+                    // Configura e exibe o modal com o diálogo da cientista
+                    this.modal.setPergunta({
+                        titulo: 'BEM VINDO À TERRA!',
+                        yTitulo: -160,
+                        descricao: 'SOU A ASTROFISICA JAMES, E IREI GUIÁ-LÓ EM SUA PROXIMA MISSÃO.\n\nPARA SEGUIR ADIANTE ENTRE NA BASE DA NASA!\nESTOU LOGO ATRAS DE VOCÊ',
+                        yDescricao: 20,
+                        yBotao: 170,
+                        textoBotao: 'CONTINUAR',
+                        acao: () => {
+                            this.modal.destroy();
+                            this.cientista2.destroy();
+                            this.nasa.setInteractive();
                         }
                     });
-                    // Botão "X" vermelho no canto superior direito para fechar o diálogo
-                    this.btnFechar = this.add.rectangle(1215, 135, 44, 44, 0xff4444).setDepth(11).setInteractive();
-                    this.btnFecharTexto = this.add.text(1215, 135, 'X', { fontSize: '22px', color: '#ffffff', fontStyle: 'bold' }).setOrigin(0.5).setDepth(12);
-                    // Ao fechar: remove o evento de texto, destrói todos os elementos do diálogo e libera a NASA
-                    this.btnFechar.on('pointerdown', () => {
-                        this.eventoTexto.remove();
-                        this.quadrado.destroy();
-                        this.btnFechar.destroy();
-                        this.btnFecharTexto.destroy();
-                        this.cientista2.destroy();
-                        this.textoDialogo.destroy();
-                        this.nasa.setInteractive();
-                    });
+                    this.modal.show();
                 }
             });
         });

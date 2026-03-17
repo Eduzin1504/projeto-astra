@@ -300,9 +300,19 @@ export default class Modal {
         });
     }
 
+    // ativa o overlay escuro — chamar só nas cenas que precisam
+    enableOverlay() {
+        this.overlay = this.scene.add.rectangle(
+            this.scene.scale.width / 2, this.scene.scale.height / 2,
+            this.scene.scale.width, this.scene.scale.height,
+            0x0a0d30
+        ).setDepth(this.container.depth - 1).setVisible(false);
+    }
+
     // exibe o modal
-    show() { 
-        this.container.setVisible(true); 
+    show() {
+        if (this.overlay) this.overlay.setVisible(true);
+        this.container.setVisible(true);
     }
     
     // exibe com animação
@@ -319,25 +329,28 @@ export default class Modal {
     }
 
     // esconde o modal
-    hide() { 
-        this.container.setVisible(false); 
+    hide() {
+        if (this.overlay) this.overlay.setVisible(false);
+        this.container.setVisible(false);
     }
 
-    hide_slow() { 
+    hide_slow() {
         this.scene.tweens.add({
             targets: this.container,
             alpha: { from: 1, to: 0 },
             duration: 400,
             ease: 'Sine.easeInOut',
             onComplete: () => {
-                this.container.setVisible(false)
+                if (this.overlay) this.overlay.setVisible(false);
+                this.container.setVisible(false);
                 this.container.setAlpha(1);
             }
         });
     }
 
     // remove o modal da memória
-    destroy() { 
-        this.container.destroy(); 
+    destroy() {
+        if (this.overlay) this.overlay.destroy();
+        this.container.destroy();
     }
 }
