@@ -223,7 +223,6 @@ Veja abaixo a Matriz de Riscos do nosso projeto:
 - **Descrição:** A popularização do nosso projeto atrairia olhares para a dor do Departamento de Oftalmologia da Unifesp, a falta de acessibilidade no meio educacional na faixa etária dos adolescentes. Tal fato poderia acarretar em mais projetos voltados a essa problemática.  
 - **Plano de Ação:** Aperfeiçoar nosso projeto para que este venha a ser um exemplo de criação nesse meio.  
 
----
 
 Embora apresente vulnerabilidades técnicas críticas em relação à acessibilidade e à dependência de hardware, nossa Matriz de Riscos revela um projeto de alto impacto social com oportunidades sólidas de expansão institucional por meio da nossa parceira, a Unifesp.
 
