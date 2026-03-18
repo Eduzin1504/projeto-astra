@@ -223,6 +223,14 @@ Veja abaixo a Matriz de Riscos do nosso projeto:
 - **Descrição:** A popularização do nosso projeto atrairia olhares para a dor do Departamento de Oftalmologia da Unifesp, a falta de acessibilidade no meio educacional na faixa etária dos adolescentes. Tal fato poderia acarretar em mais projetos voltados a essa problemática.  
 - **Plano de Ação:** Aperfeiçoar nosso projeto para que este venha a ser um exemplo de criação nesse meio.  
 
+---
+
+Embora apresente vulnerabilidades técnicas críticas em relação à acessibilidade e à dependência de hardware, nossa Matriz de Riscos revela um projeto de alto impacto social com oportunidades sólidas de expansão institucional por meio da nossa parceira, a Unifesp.
+
+Para mitigar essas ameaças, priorizaremos processos de revisão cruzados e o uso Inteligente de Inteligência Artificial, assegurando a integridade do código e a qualidade da documentação.
+
+Por fim, nossa gestão estratégica focará em converter o potencial educativo do jogo em um MVP funcional que equilibre inovação tecnológica com a viabilidade prática para o público-alvo.
+
 ### 1.1.7. Objetivos, Metas e Indicadores (sprint 4)
 
 *Definição de metas SMART (específicas, mensuráveis, alcançáveis, relevantes e temporais) para seu projeto, com indicadores claros para mensuração*
@@ -982,6 +990,8 @@ O que poderia melhorar no jogo? | A responsividade do personagem aos controles, 
 _Incluir as principais referências de seu projeto, para que seu parceiro possa consultar caso ele se interessar em aprofundar. Um exemplo de referência de livro e de site:_<br>
 
 1.1.1.1: 5 Forças de Porter: https://www.santander.pt/salto/5-forcas-de-porter
+
+1.1.6: https://www.pmi.org/learning/library/risk-management-9096
 
 3.2.3: (1): https://g1.globo.com/saude/noticia/2025/05/15/pesquisa-analisa-dna-do-brasileiro-e-descobre-que-pais-tem-a-maior-diversidade-genetica-do-mundo-veja-na-sua-regiao.ghtml
 (2):https://sinesp.org.br/images/2024/novembro/Brasil_e_regi%C3%B5es_2024_-_Popula%C3%A7%C3%A3o_negra1.pdf
