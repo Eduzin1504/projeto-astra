@@ -183,7 +183,7 @@ Veja abaixo a Matriz de Riscos do nosso projeto:
 - **Classificação:** Externo
 - **Probabilidade:** 70%  
 - **Descrição:** A dependência de dispositivos “Eye Tracker” faz com que nosso projeto esteja vulnerável a ser dispensado. Apesar de essa tecnologia existir, ela ainda é muito recente e, por isso, possui um valor de mercado considerado elevado.  
-- **Plano de Ação:** Projetar nosso jogo com o maior nível de acessibilidade possível para que ele seja jogável em quaisquer níveis de tecnologias de rastreamento ocular.  
+- **Plano de Ação:** Projetar nosso jogo com o maior nível de acessibilidade possível para que ele seja jogável em quaisquer níveis de tecnologias de rastreamento ocular.
 
 
 ### Oportunidades
