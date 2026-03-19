@@ -1,5 +1,5 @@
-import modal from '../components/modal.js';
 // Cena do Guia: apresenta o mapa com a base, o cientista e a NASA,
+import Slide from '../components/slide.js';
 // permitindo o astronauta se mover ao clicar nos elementos necessarios.
 export default class GuiaAstronauta extends Phaser.Scene{
     constructor() {
@@ -8,6 +8,8 @@ export default class GuiaAstronauta extends Phaser.Scene{
     //carrega as imagens estáticas e o sprisheet do astronauta
     preload() {
     this.load.image('nves', 'style/assets/nves.png');
+    this.load.image('direita', 'style/assets/seta_direita.png');
+    this.load.image('esquerda', 'style/assets/seta_esquerda.png');
     this.load.image('base', 'style/assets/base.png');
     this.load.image('nasa', 'style/assets/nasa.svg');
     this.load.image('fundo', 'style/assets/fundo_terra.png');
@@ -21,14 +23,20 @@ export default class GuiaAstronauta extends Phaser.Scene{
 
 // Monta o cenário: fundo, caminho, base, NASA, nave, cientista e astronauta.
     create() {
+        this.slide = new Slide(this, 40, 40, 980, 640, 32, 
+            ['\nSOU A ASTROFISICA JAMES, E IREI GUIÁ-LÓ EM SUA PROXIMA MISSÃO.\n\n\nPARA SEGUIR ADIANTE CLIQUE NA BASE DA NASA!\n\nESTOU LOGO ATRAS DE VOCÊ.'],
+            ['SEJA BEM VINDO À TERRA!'],
+            140, 180, 800, 530, 110, 960, 620, 90, () => {this.slide.visivel(false); this.mostrarCenario(true); this.cientista2.setVisible(false)});
+        
+
         // Fundo do cenário: imagem da Terra cobrindo toda a tela
-        this.add.image(1280/2, 720/2, 'fundo').setDisplaySize(1280, 720).setDepth(-1);
+        this.fundo = this.add.image(1280/2, 720/2, 'fundo').setDisplaySize(1280, 720).setDepth(-1);
         // Caminho entre a nave/base e a NASA
-        this.add.image(560, 500, 'caminho');
+        this.caminho = this.add.image(560, 500, 'caminho');
         // NASA: começa sem interatividade; é liberada após o diálogo com a cientista
         this.nasa = this.add.image(1020, 250, 'nasa').setScale(0.5);
         // Base de pouso do astronauta
-        this.add.image(170, 585, 'base').setScale(0.5);
+        this.base = this.add.image(170, 585, 'base').setScale(0.5);
         // Cientista: interativa desde o início para iniciar o diálogo
         this.cientista = this.add.image(700, 450, 'cientista').setScale(0.3).setInteractive();
         // Nave pousada ao lado da base, com ângulo inicial zerado (sem inclinação)
@@ -36,11 +44,6 @@ export default class GuiaAstronauta extends Phaser.Scene{
         this.nave.angle = 0;
         // Sprite do astronauta posicionado próximo à nave
         this.astronauta = this.add.sprite(400, 600, 'astronauta').setScale(0.6);
-        // Carrega os modais no jogo
-        this.modal = new modal(this, 1000, 480, 2, 2);
-        this.modal.container.setDepth(20);
-        this.modal.enableOverlay();
-
         // Animação de caminhada usando frames 0 a 7 do sprisheet, em loop infinito
         this.anims.create({
             key: 'andar',
@@ -51,6 +54,8 @@ export default class GuiaAstronauta extends Phaser.Scene{
         //frame inicial do astronauta (parado)
         this.astronauta.setFrame(2);
         // Clique na cientista: astronauta caminha até ela, recebe intruções e libera a NASA.
+        this.cena = this.add.container(0, 0, [this.fundo, this.caminho, this.cientista, this.base, this.nasa, this.nave, this.astronauta,]);
+
         this.cientista.on('pointerdown', () => {
             const destinoX = this.cientista.x + 80;
             const destinoY = this.cientista.y;
@@ -71,23 +76,11 @@ export default class GuiaAstronauta extends Phaser.Scene{
                     this.astronauta.setFlipX(true);
                     this.astronauta.anims.stop();
                     this.astronauta.setFrame(2);
-                    // Imagem ampliada da cientista exibida ao lado do modal
-                    this.cientista2 = this.add.image(1100, 700, 'cientista').setScale(1.1).setDepth(11);
-                    // Configura e exibe o modal com o diálogo da cientista
-                    this.modal.setPergunta({
-                        titulo: 'BEM VINDO À TERRA!',
-                        yTitulo: -160,
-                        descricao: 'SOU A ASTROFISICA JAMES, E IREI GUIÁ-LÓ EM SUA PROXIMA MISSÃO.\n\nPARA SEGUIR ADIANTE ENTRE NA BASE DA NASA!\nESTOU LOGO ATRAS DE VOCÊ',
-                        yDescricao: 20,
-                        yBotao: 170,
-                        textoBotao: 'CONTINUAR',
-                        acao: () => {
-                            this.modal.destroy();
-                            this.cientista2.destroy();
-                            this.nasa.setInteractive();
-                        }
-                    });
-                    this.modal.show();
+                    // Imagem ampliada da cientista exibida dentro do painel de diálogo
+                    this.cientista2 = this.add.image(1200, 700, 'cientista').setScale(1.1).setDepth(11);
+                    this.slide.visivel(true); 
+                    this.mostrarCenario(false);
+                    this.nasa.setInteractive();
                 }
             });
         });
@@ -116,4 +109,8 @@ export default class GuiaAstronauta extends Phaser.Scene{
             });
         });
     }
+
+        mostrarCenario(mostrar) {
+            this.cena.setVisible(mostrar);
+        }
 }
