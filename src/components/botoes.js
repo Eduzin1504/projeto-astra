@@ -1,3 +1,4 @@
+import config from '../global/config.js'
 export default class Botao {
     constructor(cena, x, y, texto) {
 
@@ -22,7 +23,7 @@ export default class Botao {
 
         const botao = cena.add.text(x, y, texto, {
             fontFamily: 'APHONT',
-            fontSize: '32px',
+            fontSize: `${Math.round(32 * config.fonteEscolhida)}px`,
             color: '#000000',
         }).setPadding(32).setOrigin(0.5);
         
