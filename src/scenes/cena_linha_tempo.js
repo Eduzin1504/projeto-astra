@@ -75,7 +75,8 @@ export default class Cena_linha_tempo extends Phaser.Scene {
 
         // modal de instrução exibido no início da cena
         this.modalInstrucao = new Modal(this, 1000, 140, 2, 100);
-
+        this.mostrarModalInstrucao();
+        
         // modal de feedback exibido após a tentativa
         this.modalFeedback = new Modal(this, 800, 400, 2, 275);
     }
