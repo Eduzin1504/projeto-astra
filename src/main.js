@@ -14,6 +14,7 @@ import AnosLuz from './scenes/Anos-luz.js';
 import Cena_Perguntas_Ua from './scenes/cenas_perguntas_ua.js';
 import Terra_Marte from './scenes/Terra_Marte.js';
 import SistemaSolarModal from './scenes/sistema_solar_modal.js'
+import Pause from './scenes/cena_pause.js';
 import fimMarte from './scenes/fimMarte.js';
 import InicioExploracaoRecursos from './scenes/InicioExploracaoRecursos.js';
 
@@ -38,6 +39,7 @@ const config = {
         arcade: { debug: false }
     },
     scene: [BemVindo, Telescopio, AnosLuz, Cena_Perguntas_Ua, Chegada_terra, Descida_Terra, Sistema_Solar, PrimeiroTutorial, Tutorial, Aterrissagem_terra, Lousa, Terra_Marte, Cena_linha_tempo, Cena_zoom, GuiaAstronauta, SistemaSolarModal, fimMarte, InicioExploracaoRecursos]
+    scene: [BemVindo, Telescopio, AnosLuz, Cena_Perguntas_Ua, Chegada_terra, Descida_Terra, Sistema_Solar, PrimeiroTutorial, Tutorial, Aterrissagem_terra, Lousa, Terra_Marte, Cena_linha_tempo, Cena_zoom, GuiaAstronauta, SistemaSolarModal, InicioExploracaoRecursos, fimMarte, Pause]
 };
 
 document.fonts.ready.then(() => {
