@@ -26,14 +26,16 @@ export default class Lousa extends Phaser.Scene {
 
     create() {
         //adição das imagens, nas posições específicas, escala e ordem de aparecer na tela.
-        this.add.image(1200, 700, 'cientista').setScale(1.1).setDepth(11);
+       this.cientista = this.add.image(970, 610, 'cientista').setScale(0.85).setDepth(11);
+       this.cientista.setCrop(0, 0, this.cientista.width, this.cientista.height * 0.58);
+       this.cientista.scaleX *= 1.05;       
         //variavel é igual a mensagem importada
         this.instrucaoLousa = instrucaoLousa;
         //indice para o moval
         this.indicePergunta = 0;
 
         //adição do modal.
-        this.modal = new Modal(this, 640, 360, 2, 2);
+        this.modal = new Modal(this, 900, 620, 2, 2);
         //função para mostrar o modal.
         this.mostrarInstrucao();
 
@@ -42,8 +44,7 @@ export default class Lousa extends Phaser.Scene {
         //cor e opacidade do retangulo.
         this.graphics.fillStyle(0xffffff, 1);
         //adição de posição x, posição y, tamanho x, tamanho y e curva nas bordas.
-        this.graphics.fillRoundedRect(40, 40, 980, 640, 32);
-
+        this.graphics.fillRoundedRect(40, 40, 980, 460, 32);
         //indíce que será usado para localizar qual texto será mostrado na lousa.
         this.indiceAtual = 0;
 

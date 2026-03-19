@@ -5,12 +5,10 @@ const instrucaoTelescopio = [
         descricao: 'BURACOS NEGROS SÃO REGIÕES DO ESPAÇO COM GRAVIDADE TÃO INTENSA QUE NADA CONSEGUE ESCAPAR, NEM MESMO A LUZ.',
         yTitulo: -50,
         yBotao: 52,
-        larguraBotao: 100,
-        alturaBotao: 30,
-        fontSizeBotao: 27,
+        escalaBotao: 0.5,
         textoBotao: 'EXPLORAR',
-        estiloTitulo:    { fontSize: '34px', wordWrap: { width: 2000 } },
-        estiloDescricao: { fontSize: '21px', wordWrap: { width: 430  } }
+        estiloTitulo:    { fontSize: '30px', wordWrap: { width: 2000 } },
+        estiloDescricao: { fontSize: '18px', wordWrap: { width: 430  } }
     },
     {
         // painel de informações do segundo astro
@@ -18,9 +16,7 @@ const instrucaoTelescopio = [
         descricao: 'A GALÁXIA DE ANDRÔMEDA É A GALÁXIA ESPIRAL MAIS PRÓXIMA DA VIA LÁCTEA.',
         yTitulo: -40,
         yBotao: 52,
-        larguraBotao: 100,
-        alturaBotao: 30,
-        fontSizeBotao: 27,
+        escalaBotao: 0.5,
         textoBotao: 'EXPLORAR',
         estiloTitulo:    { fontSize: '34px', wordWrap: { width: 2000 } },
         estiloDescricao: { fontSize: '21px', wordWrap: { width: 430  } }
@@ -31,9 +27,7 @@ const instrucaoTelescopio = [
         descricao: 'A NEBULOSA DE ÓRION É UMA ENORME NUVEM DE GÁS E POEIRA LOCALIZADA NA CONSTELAÇÃO DE ÓRION.',
         yTitulo: -50,
         yBotao: 52,
-        larguraBotao: 100,
-        alturaBotao: 30,
-        fontSizeBotao: 27,
+        escalaBotao: 0.5,
         textoBotao: 'EXPLORAR',
         estiloTitulo:    { fontSize: '34px', wordWrap: { width: 2000 } },
         estiloDescricao: { fontSize: '21px', wordWrap: { width: 430  } }

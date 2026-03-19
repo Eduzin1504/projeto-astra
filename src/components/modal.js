@@ -254,6 +254,9 @@ export default class Modal {
         });
 
         this.container.add(this.botaoAcaoGeral);
+
+        const escalaDesejada = dados.escalaBotao !== undefined ? dados.escalaBotao : 1;
+        this.botaoAcaoGeral.setScale(escalaDesejada);
     }
 
     // mostra o feedback visual (certo / errado)

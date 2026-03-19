@@ -110,7 +110,12 @@ O projeto do jogo possui pontos fortes, como credibilidade institucional e alinh
 
 ### 1.1.5. Descrição da Solução Desenvolvida (sprint 4)
 
-*Descreva brevemente a solução desenvolvida para o parceiro de negócios. Descreva os aspectos essenciais para a criação de valor da ideia do produto com o objetivo de ajudar a entender melhor a realidade do cliente e entregar uma solução que está alinhado com o que ele espera. Observe a seção 2 e verifique que ali é possível trazer mais detalhes, portanto seja objetivo aqui. Atualize esta descrição até a entrega final, conforme desenvolvimento.*
+Observa-se um avanço progressivo no desenvolvimento de tecnologias assistivas voltadas à autonomia em atividades da vida diária, exemplificado pela implementação de [cadeiras de rodas motorizadas](https://reatechbrasil.com.br/16/equipamentos-avancados-oferecem-seguranca-e-conforto-para-pessoas-com-deficiencia/). Contudo, essa evolução tecnológica não se manifesta de forma igual em todos os setores; o campo da educação, por exemplo, [ainda carece de metodologias e recursos pedagógicos com o grau de especialização necessário para assegurar a estudantes com deficiência um processo de aprendizagem equivalente ao oferecido aos demais alunos](https://g1.globo.com/educacao/blog/andrea-ramal/post/nao-e-o-aluno-e-sim-escola-que-e-deficiente.html).
+
+Visando mitigar as lacunas na educação inclusiva, o Astra foi desenvolvido como uma solução tecnológica voltada ao ensino de Astronomia e Astrofísica. A escolha desta área fundamenta-se em evidências de que estudantes enfrentam obstáculos significativos na compreensão de conceitos abstratos, os quais demandam elevado esforço cognitivo.Isso pode ser comprovado por uma pesquisa realizada pela [Organização para a Cooperação e Desenvolvimento Econômico (OCDE)](https://www.oecd.org/en/publications/pisa-2022-results-volume-i-and-ii-country-notes_ed6fbcc5-en/brazil_61690648-en.html)
+
+Nosso projeto é um jogo criado para democratizar o acesso ao conhecimento, permitindo que o usuário controle um avatar em diferentes astros, interagindo com personagens não jogáveis (NPCs) e superando desafios em mini jogos pedagógicos. Sob a ótica da tecnologia assistiva, o software foi projetado para operar exclusivamente via cursor (mouse). Essa arquitetura de controle permite a integração direta com dispositivos de [Eye Tracking](https://www.edgeeye.com.br/) , viabilizando a jogabilidade e o aprendizado autônomo para estudantes com severas limitações motoras.
+
 
 ### 1.1.6. Matriz de Riscos (sprint 4)
 
@@ -728,10 +733,12 @@ Figura 26: Tela dos Meteoros<br><br>
  <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
 
-Fizemos pequenos ajustes na fase dos asteroides (src/cenas/ChuvaMeteoros.js), pois o código apresentou um pequeno conflito que fazia aparecer dois asteroides e duas perguntas ao mesmo tempo, o que acabava gerando certo desconforto para o usuário durante a jogabilidade. Assim, realizamos correções para garantir que os elementos apareçam de forma organizada, melhorando a experiência do jogador.
+Fizemos pequenos ajustes na fase dos asteroides (src/cenas/ChuvaMeteoros.js), pois o código apresentou um pequeno conflito que fazia aparecer dois asteroides e duas perguntas ao mesmo tempo, o que acabava gerando certo desconforto para o usuário durante a jogabilidade. Assim, realizamos correções para garantir que os elementos apareçam um por vez, deixando a experiência do jogador melhor e mais organizada.
+
+
 
 <div align="center">
-Figura 27: Tela dos Meteoros<br><br>
+Figura 27: Personagens do jogo<br><br>
  <img src="../assets/Personagens.png" width="500" alt="Título"><br>
  <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
@@ -754,11 +761,11 @@ Figura 29: Construção da linha do tempo<br><br>
  <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
 
-Uma nova cena foi adicionada, relacionada à dinâmica da linha do tempo estelar. Nessa cena, o jogador organiza cartas com palavras como “Big Bang”, “Origem da Vida” e outros eventos, posicionando-as corretamente ao longo da linha do tempo. Essa atividade ajuda a compreender a sequência histórica do universo e reforça o aprendizado de forma interativa.
+Uma nova cena foi adicionada, relacionada à dinâmica da linha do tempo estelar. Nessa cena, o jogador organiza cartas com termos como “Big Bang”, “Origem da Vida” e outros eventos, posicionando-as corretamente ao longo da linha do tempo. Essa atividade ajuda a compreender a sequência histórica do universo e reforça o aprendizado de forma interativa.
 
 <div align="center">
 Figura 30: Simulador do telescópio<br><br>
- <img src="../assets/Simulador_de_telescópio.png" width="500" alt="Título"><br>
+ <img src="../assets/telescópio.png" width="500" alt="Título"><br>
  <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
 
@@ -875,6 +882,8 @@ O que poderia melhorar no jogo? | A responsividade do personagem aos controles, 
 _Incluir as principais referências de seu projeto, para que seu parceiro possa consultar caso ele se interessar em aprofundar. Um exemplo de referência de livro e de site:_<br>
 
 1.1.1.1: 5 Forças de Porter: https://www.santander.pt/salto/5-forcas-de-porter
+
+1.1.5: Descrição da Solução Desenvolvida: (1) https://reatechbrasil.com.br/16/equipamentos-avancados-oferecem-seguranca-e-conforto-para-pessoas-com-deficiencia/ ; (2) https://g1.globo.com/educacao/blog/andrea-ramal/post/nao-e-o-aluno-e-sim-escola-que-e-deficiente.html ; (3) https://www.oecd.org/en/publications/pisa-2022-results-volume-i-and-ii-country-notes_ed6fbcc5-en/brazil_61690648-en.html ; (4) https://www.edgeeye.com.br/ 
 
 3.2.3: (1): https://g1.globo.com/saude/noticia/2025/05/15/pesquisa-analisa-dna-do-brasileiro-e-descobre-que-pais-tem-a-maior-diversidade-genetica-do-mundo-veja-na-sua-regiao.ghtml
 (2):https://sinesp.org.br/images/2024/novembro/Brasil_e_regi%C3%B5es_2024_-_Popula%C3%A7%C3%A3o_negra1.pdf
