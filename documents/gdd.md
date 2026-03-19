@@ -188,35 +188,35 @@ Veja abaixo a Matriz de Riscos do nosso projeto:
 
 ### Oportunidades
 
-#### 1. Os adolescentes aprenderem com o jogo (Risco Pedagógico)
+#### 1. Os adolescentes aprenderem com o jogo (Oportunidade Pedagógica)
 - **Impacto:** Altíssimo  
 - **Classificação:** Interno e Externo
 - **Probabilidade:** 70%  
 - **Descrição:** Se os usuários aprenderem com o jogo, atingiremos nosso objetivo completo de ser um jogo educacional acessível, ajudando a incluir nosso público-alvo na sociedade.  
 - **Plano de Ação:** Verificar, por meio de pesquisas pedagógicas e com os parceiros do projeto, se estamos no caminho certo e, caso não estejamos, buscar formas de levar educação a esses adolescentes.  
 
-#### 2. Unifesp difundir o jogo para escolas (Risco de Stakeholder, Pedagógico e de Engajamento)
+#### 2. Unifesp difundir o jogo para escolas (Oportunidade de Stakeholder, Pedagógico e de Engajamento)
 - **Impacto:** Altíssimo 
 - **Classificação:** Externo 
 - **Probabilidade:** 90%  
 - **Descrição:** Conforme discutido entre nosso PO (“Product Owner”) e os parceiros do projeto, o Departamento de Oftalmologia da Unifesp deseja validar os jogos do nosso Ateliê e integrá-los a algumas escolas para difundir a inclusão do nosso público-alvo no meio educacional.  
 - **Plano de Ação:** Entregar um projeto bem feito e coerente com a dor inicial dos parceiros.  
 
-#### 3. Aprimorar as skills dos integrantes (Risco do trabalho em grupo)
+#### 3. Aprimorar as skills dos integrantes (Oportunidade de trabalho em grupo)
 - **Impacto:** Alto  
 - **Classificação:** Interno
 - **Probabilidade:** 70%  
 - **Descrição:** O aprimoramento das “soft” e “hard” skills dos integrantes do grupo contribuiria para o desenvolvimento individual no mercado de trabalho.  
 - **Plano de Ação:** Instruir o grupo de forma a uni-los para que repassem “feedbacks” uns aos outros.  
 
-#### 4. Sensibilização da sociedade pelo tópico (Risco de Engajamento)
+#### 4. Sensibilização da sociedade pelo tópico (Oportunidade de Engajamento)
 - **Impacto:** Altíssimo  
 - **Classificação:** Externo
 - **Probabilidade:** 50%  
 - **Descrição:** Se nosso jogo se tornar relevante em um cenário regional ou até mesmo nacional, isso fará com que a sociedade olhe com outros olhos para um tema tão sensível quanto a acessibilidade na adolescência.  
 - **Plano de Ação:** Aperfeiçoar nosso projeto para que os parceiros possam divulgá-lo para mais instituições de ensino.  
 
-#### 5. Nosso projeto se tornar um jogo famoso (Risco de Engajamento)
+#### 5. Nosso projeto se tornar um jogo famoso (Oportunidade de Engajamento)
 - **Impacto:** Altíssimo  
 - **Classificação:** Externo
 - **Probabilidade:** 10%  
