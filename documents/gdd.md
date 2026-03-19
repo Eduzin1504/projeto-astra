@@ -112,9 +112,123 @@ O projeto do jogo possui pontos fortes, como credibilidade institucional e alinh
 
 *Descreva brevemente a solução desenvolvida para o parceiro de negócios. Descreva os aspectos essenciais para a criação de valor da ideia do produto com o objetivo de ajudar a entender melhor a realidade do cliente e entregar uma solução que está alinhado com o que ele espera. Observe a seção 2 e verifique que ali é possível trazer mais detalhes, portanto seja objetivo aqui. Atualize esta descrição até a entrega final, conforme desenvolvimento.*
 
-### 1.1.6. Matriz de Riscos (sprint 4)
+### 1.1.6. Matriz de Riscos
 
-*Registre na matriz os riscos identificados no projeto, visando avaliar situações que possam representar ameaças e oportunidades, bem como os impactos relevantes sobre o projeto. Apresente os riscos, ressaltando, para cada um, impactos e probabilidades com plano de ação e respostas.*
+A **Matriz de Riscos** é um *framework* de gestão estratégica utilizado para identificar, analisar e priorizar as incertezas de um projeto. Segundo os padrões do **PMI (Project Management Institute)**[¹](#7-referências-sprint-5), a ferramenta cruza a probabilidade de ocorrência de um evento com o seu impacto. Essa análise resulta em um escore de criticidade que permite classificar as ameaças em níveis de severidade.
+
+A leitura da matriz fundamenta a tomada de decisão: eventos de alta probabilidade e alto impacto são classificados como **críticos**, exigindo respostas imediatas. Inversamente, eventos com baixos índices em ambos os fatores são considerados de **baixo risco**. Já as combinações intermediárias, como alto impacto com baixa probabilidade, definem o **risco médio**.
+
+Veja abaixo a Matriz de Riscos do nosso projeto:
+
+
+<div align="center">
+ Figura 3: Matriz de Riscos<br><br>
+ <img src="../assets/MatrizDeRiscos.png" width="100%" alt="Título"><br>
+ <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
+</div>
+
+
+### Ameaças
+
+#### 1. Documentação gramaticalmente incorreta (Risco do trabalho em grupo)
+- **Impacto:** Moderado  
+- **Classificação:** Interno
+- **Probabilidade:** 30%  
+- **Descrição:** Erros gramaticais na documentação demonstrarão um trabalho mal feito por parte dos nossos membros, impactando a credibilidade de nosso projeto.  
+- **Responsável:** Membros do grupo  
+- **Plano de Ação:** Utilizar ferramentas de Inteligência Artificial para corrigir a gramática e, além disso, adicionar tarefas de revisão para outros integrantes do grupo revisarem a gramática uns dos outros.  
+
+#### 2. Documentação incoerente com o projeto (Risco do trabalho em grupo)
+- **Impacto:** Alto  
+- **Classificação:** Interno
+- **Probabilidade:** 30%  
+- **Descrição:** O fato de a documentação não apresentar coerência com nossa proposta demonstraria descuido dos indivíduos do grupo, podendo acarretar em uma avaliação negativa, demandando tempo para retrabalhar essas seções e, principalmente, descredibilizando nosso projeto.  
+- **Responsável:** Membros do grupo  
+- **Plano de Ação:** Organizar o Kanban de forma a assegurar que nenhuma parte seja finalizada sem revisão de coerência feita por outro integrante.  
+
+#### 3. Erros de código (Risco do trabalho em grupo)
+- **Impacto:** Altíssimo
+- **Classificação:** Interno
+- **Probabilidade:** 50%  
+- **Descrição:** Erros no código do jogo quebrarão toda a proposta de, ao fim das 10 semanas, entregar um jogo inicial funcional, um MVP (Produto Mínimo Viável).  
+- **Responsável:** Membros do grupo  
+- **Plano de Ação:** Revisão dos códigos em busca de erros. Nesse processo, o revisor pode ter o auxílio de uma Inteligência Artificial que o ajude a encontrar esses “bugs”.  
+
+#### 4. Sobrecarga de trabalho (Risco do trabalho em grupo)
+- **Impacto:** Alto
+- **Classificação:** Interno
+- **Probabilidade:** 50%  
+- **Descrição:** A desigualdade na divisão das tarefas do nosso grupo acarretará na exaustão de alguns integrantes, enquanto outros poderiam realizar essas tarefas, podendo gerar uma bola de neve de tarefas atrasadas.  
+- **Responsável:** Scrum Master da semana  
+- **Plano de Ação:** Designar as tarefas para os membros do grupo com base nas horas de trabalho individuais.  
+
+#### 5. Integrante faltar/não conseguir apresentar (Risco do trabalho em grupo)
+- **Impacto:** Moderado
+- **Classificação:** Interno
+- **Probabilidade:** 10%  
+- **Descrição:** Nos casos de algum integrante não comparecer em uma das apresentações, enfrentaremos dificuldades ao inserir um membro que não esperava realizar essa função.  
+- **Responsável:** Membro da apresentação da “Sprint”  
+- **Plano de Ação:** Preparar de dois a três membros como “backup” para apresentar caso algum dos responsáveis não possa apresentar.  
+
+#### 6. Falta de acessibilidade (Risco de Stakeholder e Usabilidade/Acessibilidade)
+- **Impacto:** Altíssimo
+- **Classificação:** Interno
+- **Probabilidade:** 30%  
+- **Descrição:** A falta de acessibilidade desrespeitaria um dos pilares do projeto, que é ser acessível a adolescentes com baixa visão que estão no Ensino Médio.  
+- **Responsável:** Membros do grupo  
+- **Plano de Ação:** Realizar pesquisas sobre acessibilidade e, nas “Sprints Review”, aproveitar o conhecimento dos profissionais do Departamento de Oftalmologia da Unifesp (Universidade Federal de São Paulo) para aprimorar a acessibilidade do nosso projeto.  
+
+#### 7. Dependência do uso da tecnologia de rastreamento ocular (Risco Tecnológico)
+- **Impacto:** Alto  
+- **Classificação:** Externo
+- **Probabilidade:** 70%  
+- **Descrição:** A dependência de dispositivos “Eye Tracker” faz com que nosso projeto esteja vulnerável a ser dispensado. Apesar de essa tecnologia existir, ela ainda é muito recente e, por isso, possui um valor de mercado considerado elevado.  
+- **Plano de Ação:** Projetar nosso jogo com o maior nível de acessibilidade possível para que ele seja jogável em quaisquer níveis de tecnologias de rastreamento ocular.
+
+
+### Oportunidades
+
+#### 1. Os adolescentes aprenderem com o jogo (Oportunidade Pedagógica)
+- **Impacto:** Altíssimo  
+- **Classificação:** Interno e Externo
+- **Probabilidade:** 70%  
+- **Descrição:** Se os usuários aprenderem com o jogo, atingiremos nosso objetivo completo de ser um jogo educacional acessível, ajudando a incluir nosso público-alvo na sociedade.  
+- **Plano de Ação:** Verificar, por meio de pesquisas pedagógicas e com os parceiros do projeto, se estamos no caminho certo e, caso não estejamos, buscar formas de levar educação a esses adolescentes.  
+
+#### 2. Unifesp difundir o jogo para escolas (Oportunidade de Stakeholder, Pedagógico e de Engajamento)
+- **Impacto:** Altíssimo 
+- **Classificação:** Externo 
+- **Probabilidade:** 90%  
+- **Descrição:** Conforme discutido entre nosso PO (“Product Owner”) e os parceiros do projeto, o Departamento de Oftalmologia da Unifesp deseja validar os jogos do nosso Ateliê e integrá-los a algumas escolas para difundir a inclusão do nosso público-alvo no meio educacional.  
+- **Plano de Ação:** Entregar um projeto bem feito e coerente com a dor inicial dos parceiros.  
+
+#### 3. Aprimorar as skills dos integrantes (Oportunidade de trabalho em grupo)
+- **Impacto:** Alto  
+- **Classificação:** Interno
+- **Probabilidade:** 70%  
+- **Descrição:** O aprimoramento das “soft” e “hard” skills dos integrantes do grupo contribuiria para o desenvolvimento individual no mercado de trabalho.  
+- **Plano de Ação:** Instruir o grupo de forma a uni-los para que repassem “feedbacks” uns aos outros.  
+
+#### 4. Sensibilização da sociedade pelo tópico (Oportunidade de Engajamento)
+- **Impacto:** Altíssimo  
+- **Classificação:** Externo
+- **Probabilidade:** 50%  
+- **Descrição:** Se nosso jogo se tornar relevante em um cenário regional ou até mesmo nacional, isso fará com que a sociedade olhe com outros olhos para um tema tão sensível quanto a acessibilidade na adolescência.  
+- **Plano de Ação:** Aperfeiçoar nosso projeto para que os parceiros possam divulgá-lo para mais instituições de ensino.  
+
+#### 5. Nosso projeto se tornar um jogo famoso (Oportunidade de Engajamento)
+- **Impacto:** Altíssimo  
+- **Classificação:** Externo
+- **Probabilidade:** 10%  
+- **Descrição:** A popularização do nosso projeto atrairia olhares para a dor do Departamento de Oftalmologia da Unifesp, a falta de acessibilidade no meio educacional na faixa etária dos adolescentes. Tal fato poderia acarretar em mais projetos voltados a essa problemática.  
+- **Plano de Ação:** Aperfeiçoar nosso projeto para que este venha a ser um exemplo de criação nesse meio.  
+
+
+Embora apresente vulnerabilidades técnicas críticas em relação à acessibilidade e à dependência de hardware, nossa Matriz de Riscos revela um projeto de alto impacto social com oportunidades sólidas de expansão institucional por meio da nossa parceira, a Unifesp.
+
+Para mitigar essas ameaças, priorizaremos processos de revisão cruzados e o uso Inteligente de Inteligência Artificial, assegurando a integridade do código e a qualidade da documentação.
+
+Por fim, nossa gestão estratégica focará em converter o potencial educativo do jogo em um MVP funcional que equilibre inovação tecnológica com a viabilidade prática para o público-alvo.
 
 ### 1.1.7. Objetivos, Metas e Indicadores (sprint 4)
 
@@ -875,6 +989,8 @@ O que poderia melhorar no jogo? | A responsividade do personagem aos controles, 
 _Incluir as principais referências de seu projeto, para que seu parceiro possa consultar caso ele se interessar em aprofundar. Um exemplo de referência de livro e de site:_<br>
 
 1.1.1.1: 5 Forças de Porter: https://www.santander.pt/salto/5-forcas-de-porter
+
+1.1.6: Matriz de Riscos: https://www.pmi.org/learning/library/risk-management-9096
 
 3.2.3: (1): https://g1.globo.com/saude/noticia/2025/05/15/pesquisa-analisa-dna-do-brasileiro-e-descobre-que-pais-tem-a-maior-diversidade-genetica-do-mundo-veja-na-sua-regiao.ghtml
 (2):https://sinesp.org.br/images/2024/novembro/Brasil_e_regi%C3%B5es_2024_-_Popula%C3%A7%C3%A3o_negra1.pdf
