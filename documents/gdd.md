@@ -990,7 +990,7 @@ _Incluir as principais referências de seu projeto, para que seu parceiro possa 
 
 1.1.1.1: 5 Forças de Porter: https://www.santander.pt/salto/5-forcas-de-porter
 
-1.1.6: https://www.pmi.org/learning/library/risk-management-9096
+1.1.6: Matriz de Riscos: https://www.pmi.org/learning/library/risk-management-9096
 
 3.2.3: (1): https://g1.globo.com/saude/noticia/2025/05/15/pesquisa-analisa-dna-do-brasileiro-e-descobre-que-pais-tem-a-maior-diversidade-genetica-do-mundo-veja-na-sua-regiao.ghtml
 (2):https://sinesp.org.br/images/2024/novembro/Brasil_e_regi%C3%B5es_2024_-_Popula%C3%A7%C3%A3o_negra1.pdf
