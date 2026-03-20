@@ -1,4 +1,5 @@
 // criar modal reutilizável
+import config from '../global/config.js';
 export default class Modal {
     // recebe a scene do Phaser, dimensões, cor de fundo e raio dos cantos
     constructor(scene, width, height, posx, posy, color = 0xffffff, radius = 32) {
@@ -64,11 +65,11 @@ export default class Modal {
 
         // Verifica se existem alternativas
         const possuiAlternativas = !!(dados.alternativas && Array.isArray(dados.alternativas) && dados.alternativas.length > 0);
-        const tamanhoFonte = dados.fontSizeAlternativas || '18px';
+        const tamanhoFonte = dados.fontSizeAlternativas || `${Math.round(18 * config.fonteEscolhida)}px`;
 
         // --- TÍTULO ---
         const estiloPadraoTitulo = {
-            fontSize: '80px',
+            fontSize: `${Math.round(80 * config.fonteEscolhida)}px`,
             fontFamily: 'APHONT',
             color: '#000000',
             fontWeight: '700',
@@ -86,7 +87,7 @@ export default class Modal {
 
         // --- DESCRIÇÃO ---
         const estiloPadraoDesc = {
-            fontSize: '45px',
+            fontSize: `${Math.round(45 * config.fonteEscolhida)}px`,
             fontFamily: 'APHONT',
             fontWeight: '500',
             lineSpacing: 15,
@@ -170,7 +171,7 @@ export default class Modal {
                     bgEnviar.fillRoundedRect(-larguraBtn / 2, -alturaBtn / 2, larguraBtn, alturaBtn, 12);
 
                     const txtEnviar = this.scene.add.text(0, 0, "ENVIAR", {
-                        fontSize: '22px',
+                        fontSize: `${Math.round(22 * config.fonteEscolhida)}px`,
                         fontFamily: 'APHONT',
                         fontWeight: '900',
                         color: '#ffffff' 
@@ -206,7 +207,7 @@ export default class Modal {
                     // atualiza o visual de todos os cards
                     this.objetosAlternativas.forEach((obj, i) => {
                         obj.graphics.clear();
-                        const tamanhoFonte = dados.fontSizeAlternativas || '18px'; // usa o que vem da lista ou 18px por padrão
+                        const tamanhoFonte = dados.fontSizeAlternativas || `${Math.round(18 * config.fonteEscolhida)}px`; // usa o que vem da lista ou 18px por padrão
                         
                         if (i === index) {
                             // opção selecionada: borda preta e fundo branco
@@ -236,17 +237,8 @@ export default class Modal {
         const btnY = dados.yBotao !== undefined ? dados.yBotao : (this.height / 2 - 70);
         const btnW = dados.larguraBotao !== undefined ? dados.larguraBotao : 240;
         const btnH = dados.alturaBotao !== undefined ? dados.alturaBotao : 60;
-        const btnFont = dados.fontSizeBotao !== undefined ? dados.fontSizeBotao : '40px';
-        
-        const bgBtn = this.scene.add.graphics()
-            // cor do fundo
-            bgBtn.fillStyle(0xEBD973, 1);
-            // espessura da borda (6px) na cor preta 
-            bgBtn.lineStyle(6, 0x00000, 1); 
-            // arredondar e depois o preenchimento
-            bgBtn.strokeRoundedRect(-(btnW / 2), -(btnH / 2), btnW, btnH, 20);
-            bgBtn.fillRoundedRect(-(btnW / 2), -(btnH / 2), btnW, btnH, 20);
-        
+        const btnFont = dados.fontSizeBotao !== undefined ? dados.fontSizeBotao : `${Math.round(40 * config.fonteEscolhida)}px`;
+        const bgBtn = this.scene.add.graphics().fillStyle(0xEBD973, 1).fillRoundedRect(-(btnW / 2), -(btnH / 2), btnW, btnH, 20);
         const txtBtn = this.scene.add.text(0, 0, dados.textoBotao || "CONTINUAR", {
             fontSize: btnFont, fontFamily: 'APHONT',fontWeight: '700', color: '#000000'
         }).setOrigin(0.5).setScale(0.5);
