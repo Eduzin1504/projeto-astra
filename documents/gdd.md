@@ -238,7 +238,11 @@ Por fim, nossa gestão estratégica focará em converter o potencial educativo d
  <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
 
-*Definição de metas SMART (específicas, mensuráveis, alcançáveis, relevantes e temporais) para seu projeto, com indicadores claros para mensuração*
+Para garantir a efetividade do projeto, objetivamos nossas Metas com o *Framework* **SMART**, assegurando que sejam específicos, mensuráveis, alcançáveis, relevantes e temporais, como manda o uso dessa ferramenta. Para finalizar, utilizamos como indicadores de desempenho:
+ - Número de cenas, fases e minijogos desenvolvidos;
+ - Percentual de aprovação nos testes com usuários;
+ - Cumprimento dos prazos estabelecidos no cronograma;
+ - Nível de acessibilidade e usabilidade percebido pelos usuários.
 
 ## 1.2. Requisitos do Projeto (sprints 1 e 2)
 
