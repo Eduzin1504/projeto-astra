@@ -232,6 +232,12 @@ Por fim, nossa gestão estratégica focará em converter o potencial educativo d
 
 ### 1.1.7. Objetivos, Metas e Indicadores (sprint 4)
 
+<div align="center">
+ Figura 4: Metas SMART<br><br>
+ <img src="../assets/SMART.png" width="85%" alt="Título"><br>
+ <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
+</div>
+
 *Definição de metas SMART (específicas, mensuráveis, alcançáveis, relevantes e temporais) para seu projeto, com indicadores claros para mensuração*
 
 ## 1.2. Requisitos do Projeto (sprints 1 e 2)
