@@ -7,6 +7,7 @@ export default class GuiaAstronauta extends Phaser.Scene{
     //carrega as imagens estáticas e o sprisheet do astronauta
     preload() {
     this.load.image('nves', 'style/assets/nves.png');
+    this.load.image('pause', 'style/assets/botao_pause.svg');
     this.load.image('base', 'style/assets/base.png');
     this.load.image('nasa', 'style/assets/nasa.svg');
     this.load.image('fundo', 'style/assets/fundo_terra.png');
@@ -20,6 +21,7 @@ export default class GuiaAstronauta extends Phaser.Scene{
 
 // Monta o cenário: fundo, caminho, base, NASA, nave, cientista e astronauta.
     create() {
+        this.pause = this.add.image(1220, 650, 'pause').setScale(0.1).setInteractive();
         // Fundo do cenário: imagem da Terra cobrindo toda a tela
         this.add.image(1280/2, 720/2, 'fundo').setDisplaySize(1280, 720).setDepth(-1);
         // Caminho entre a nave/base e a NASA
@@ -41,7 +43,16 @@ export default class GuiaAstronauta extends Phaser.Scene{
             frames: this.anims.generateFrameNumbers ('astronauta', {start: 0, end: 5}),
             frameRate: 7,
             repeat: -1   // -1= loop infinito
-        })
+        });
+
+        //se o botão de pause for clicado
+        this.pause.on('pointerdown', () => {
+            //ele começa a tela de configuração e guarda o valor da cena anterior
+            this.scene.launch('Pause', { cenaAnterior: 'GuiaAstronauta' });
+            //a tela anterior é "guardada"
+            this.scene.sleep();
+        });
+        
         //frame inicial do astronauta (parado)
         this.astronauta.setFrame(2);
         // Clique na cientista: astronauta caminha até ela, recebe intruções e libera a NASA.

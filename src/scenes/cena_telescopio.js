@@ -19,9 +19,20 @@ export default class Cena_zoom extends Phaser.Scene {
         this.load.image('Badge1',     './style/assets/Medalha_Buraco_Negro.svg');
         this.load.image('Badge2',     './style/assets/Medalha_Galaxia_Andromeda.svg');
         this.load.image('Badge3',     './style/assets/Medalha_Nubulosa.svg');
+        this.load.image('pause', 'style/assets/botao_pause.svg');
     }
 
     create() {
+        this.pause = this.add.image(1220, 650, 'pause').setScale(0.1).setInteractive();
+
+        //se o botão de pause for clicado
+        this.pause.on('pointerdown', () => {
+            //ele começa a tela de configuração e guarda o valor da cena anterior
+            this.scene.launch('Pause', { cenaAnterior: 'Cena_zoom' });
+            //a tela anterior é "guardada"
+            this.scene.sleep();
+        });
+
         // posição inicial da câmera para restaurar ao voltar o zoom
         this.posicaoInicialX = this.cameras.main.centerX;
         this.posicaoInicialY = this.cameras.main.centerY;
