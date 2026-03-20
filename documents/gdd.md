@@ -230,7 +230,7 @@ Para mitigar essas ameaças, priorizaremos processos de revisão cruzados e o us
 
 Por fim, nossa gestão estratégica focará em converter o potencial educativo do jogo em um MVP funcional que equilibre inovação tecnológica com a viabilidade prática para o público-alvo.
 
-### 1.1.7. Objetivos, Metas e Indicadores (sprint 4)
+### 1.1.7. Objetivos, Metas e Indicadores
 
 <div align="center">
  Figura 4: Metas SMART<br><br>
