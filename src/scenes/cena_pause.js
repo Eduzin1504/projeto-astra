@@ -1,4 +1,5 @@
 import Botao from '../components/botoes.js';
+import config from '../global/config.js';
 
 export default class Pause extends Phaser.Scene {
     constructor() {
@@ -32,7 +33,7 @@ export default class Pause extends Phaser.Scene {
         this.grande = new Botao(this, 900, 380, 'GRANDE');
 
         this.texto1 = this.add.text(640, 170, 'CONFIGURAÇÕES', {
-            fontSize: '38px', 
+            fontSize: `${Math.round(38 * config.fonteEscolhida)}px`, 
             //tamanho do texto.
             fill: '#000000',
             //alinhamento do texto.
@@ -43,7 +44,7 @@ export default class Pause extends Phaser.Scene {
         }).setOrigin(0.5);
 
         this.texto2 = this.add.text(640, 100, 'SOM', {
-            fontSize: '38px', 
+            fontSize: `${Math.round(38 * config.fonteEscolhida)}px`, 
             //tamanho do texto.
             fill: '#000000',
             //alinhamento do texto.
@@ -54,7 +55,7 @@ export default class Pause extends Phaser.Scene {
         }).setOrigin(0.5);
 
         this.texto3 = this.add.text(640, 100, 'FONTE', {
-            fontSize: '38px', 
+            fontSize: `${Math.round(38 * config.fonteEscolhida)}px`, 
             //tamanho do texto.
             fill: '#000000',
             //alinhamento do texto.
@@ -65,7 +66,7 @@ export default class Pause extends Phaser.Scene {
         }).setOrigin(0.5);
 
         this.texto4 = this.add.text(460, 250, 'TAMANHO DA FONTE:', {
-            fontSize: '38px', 
+            fontSize: `${Math.round(38 * config.fonteEscolhida)}px`, 
             //tamanho do texto.
             fill: '#000000',
             //alinhamento do texto.
@@ -97,6 +98,21 @@ export default class Pause extends Phaser.Scene {
             this.mostrarTela3(false);
         })
 
+        this.pequeno.caixa.on('pointerdown', () =>{
+            config.fonteEscolhida = 0.75;
+            this.scene.restart();
+        })
+
+        this.medio.caixa.on('pointerdown', () =>{
+            config.fonteEscolhida = 1;
+            this.scene.restart();
+        })
+
+        this.grande.caixa.on('pointerdown', () =>{
+            config.fonteEscolhida = 1.25;
+            this.scene.restart();
+        })
+        
 
 
         this.tela1 = this.add.container(0, 0, [this.som.caixa, this.som.botao, this.fonte.caixa, this.fonte.botao, this.voltar.caixa, this.voltar.botao, this.texto1]);
