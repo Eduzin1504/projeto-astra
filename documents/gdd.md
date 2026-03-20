@@ -480,7 +480,7 @@ Já o Eixo X implementa principalmente um MUV para acelerar a nave, chegar em um
 Para que a nave se desloque corretamente em direção ao alvo (a posição do cursor do eytracker), o código utiliza o conceito de vetores unitários, para normalizar a direção do movimento.
 
 *   **Vetor Deslocamento ($\vec{d}$):** Definido pela diferença entre a posição final e a inicial, é a base da movimentação em direção ao cursor ($\Delta x = x_f - x_i$ e $\Delta y = y_f - y_i$).
-*   **Vetor Unitário (Direção):** Para isolar apenas a direção do movimento sem interferência da magnitude da distância, o código calcula as variáveis  direcaoX($\hat{u}_x$) e direcaoY($\hat{u}_y$) (linhas 39 e 62):
+*   **Vetor Unitário (Direção):** Para isolar apenas a direção do movimento sem interferência da magnitude da distância, o código calcula as variáveis  direcaoX($\hat{u}_x$) e direcaoY($\hat{u}_y$) (linhas 38 e 55):
 $$\hat{u}_x = \frac{\Delta x}{|\Delta x|} \quad \text{e} \quad \hat{u}_y = \frac{\Delta y}{|\Delta y|}$$
 Esses valores resultam em 1 (para a direita/baixo) ou -1 (para a esquerda/cima), para ser implementado no cálculo da aceleração e velocidade, ao garantir que ambas sejam aplicadas no sentido correto do alvo, independentemente do módulo do valor da distância absoluta.
 
@@ -506,13 +506,13 @@ Os cálculos dos movimentos cinemáticos não são feito na forma explícita com
     De um modo como se o $y_{atual}$ fosse o número equivalente ao $y_{novo}$ anterior, ocorrendo de maneira iterativa.
 
 *   **b. Implementação no código:**
-    O cálculo está localizado na linha 68, em que $y_{novo}$ é o equivalente ao y do sprite, e a variável $v_y$ é a velocidade com sua direção:
+    O cálculo está localizado na linha 40, em que $y_{novo}$ é o equivalente ao y do sprite, e a variável $v_y$ é a velocidade com sua direção:
 ```javascript
     this.sprite.y += direcaoY * velocidadeY
 ```
 *   **c. Cálculo do valor da velocidade**
     A velocidade é uniforme ao longo do trajeto da nave, mas também possue um efeito de chegada suave, em que é diminuida ao chegar próxima ao destino de Posição Final. Esse efeito ocorre ao encontrar o valor mínimo entre a velocidade e a Distância pelo coeficiente que vai desacelerar o objeto.
-    Implementado da seguinte maneira na linha 63:
+    Implementado da seguinte maneira na linha 39:
 ```javascript
     const velocidadeY = Math.min(velocidadeMaxY, distanciaY * 0.15);
 ```
@@ -530,25 +530,25 @@ Os cálculos dos movimentos cinemáticos não são feito na forma explícita com
     3. **Desaceleração na chegada:** conforme a distância ao destino diminui, o teto de velocidade também diminui proporcionalmente, forçando a nave a desacelerar suavemente.
 
 *   **b. Implementação no código:**
-    A aceleração é constante e modificada apenas pelo órbita (linha 40):
+    A aceleração é constante e modificada apenas pelo órbita (linha 56):
 ```javascript
-const aceleracaoComVento = aceleracao * (direcaoX < 0 ? 1 + órbita : 1 - órbita);
+const aceleracaoComOrbita = aceleracao * (direcaoX < 0 ? 1 + órbita : 1 - órbita);
 ```
-&emsp;&emsp; A velocidade é acumulada iterativamente e limitada por um teto dinâmico baseado na distância ao destino (linhas 41 a 43):
+&emsp;&emsp; A velocidade é acumulada iterativamente e limitada por um teto dinâmico baseado na distância ao destino (linhas 57 a 59):
 ```javascript
 const velocidadeLimitada = Math.min(velocidadeMax, distanciaX * 0.15);
-this.vx += direcaoX * aceleracaoComVento;
+this.vx += direcaoX * aceleracaoComOrbita;
 this.vx = Math.max(-velocidadeLimitada, Math.min(velocidadeLimitada, this.vx));
 ```
-&emsp;&emsp;Enquanto a `distanciaX` for grande, `distanciaX * 0.15` ultrapassa `velocidadeMax`, não interferindo na aceleração. Quando a nave se aproxima do destino, `distanciaX * 0.15` cai abaixo de `velocidadeMax` e passa a reduzir o teto progressivamente. Por fim, a posição é atualizada somando a velocidade atual (linha 44):
+&emsp;&emsp;Enquanto a `distanciaX` for grande, `distanciaX * 0.15` ultrapassa `velocidadeMax`, não interferindo na aceleração. Quando a nave se aproxima do destino, `distanciaX * 0.15` cai abaixo de `velocidadeMax` e passa a reduzir o teto progressivamente. Por fim, a posição é atualizada somando a velocidade atual (linha 60):
 ```javascript
 this.sprite.x += this.vx;
 ```
 
 *   **c. Efeito da "órbita" no cálculo da aceleração:**
-    O `órbita` (0.35) atua como um offset (um deslocamento) na aceleração dependendo da direção do movimento (linha 40):
+    O `órbita` (0.35) atua como um offset (um deslocamento) na aceleração dependendo da direção do movimento (linha 56):
 ```javascript
-const aceleracaoComVento = aceleracao * (direcaoX < 0 ? 1 + órbita : 1 - órbita);
+const aceleracaoComOrbita = aceleracao * (direcaoX < 0 ? 1 + órbita : 1 - órbita);
 ```
 &emsp;&emsp;Esse efeito é criado com a intenção de simular a mesma força de órbita que move todos os asteroides, gerando uma maior aceleração se for no mesmo sentido, e um atrito conflitante caso ele vá contra o fluxo de meteoros.
 

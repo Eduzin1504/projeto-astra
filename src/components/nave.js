@@ -31,6 +31,23 @@ export default class Nave {
         const velocidadeMaxY = 30;
         const órbita = 0.35;
 
+        if (distanciaY < limiteParada) {
+            this.sprite.y = posicaoFinalY;
+            this.vy = 0;
+        } else {
+            const direcaoY = dy / distanciaY;
+            const velocidadeY = Math.min(velocidadeMaxY, distanciaY * 0.15);
+            this.sprite.y += direcaoY * velocidadeY;
+
+            console.log(
+                `[MU  - Eixo Y]`,
+                `| posicao inicial: (${posicaoInicialY.toFixed(2)})`,
+                `| posicao final: (${posicaoFinalY.toFixed(2)})`,
+                `| velocidade: ${(Math.min(velocidadeMaxY, distanciaY * 0.15) * (dy / distanciaY)).toFixed(4)}`,
+                `| posicao resultante: ${this.sprite.y.toFixed(2)}`
+            );
+        }
+
         if (distanciaX < limiteParada) {
             this.sprite.x = posicaoFinalX;
             this.vx = 0;
@@ -41,33 +58,14 @@ export default class Nave {
             this.vx += direcaoX * aceleracaoComOrbita;
             this.vx = Math.max(-velocidadeLimitada, Math.min(velocidadeLimitada, this.vx));
             this.sprite.x += this.vx;
-        }
 
-        // MU (eixo X)
-        console.log(
-            `[MUV - Eixo X]`,
-            `| posicao inicial: (${posicaoInicialX.toFixed(2)})`,
-            `| posicao final: (${posicaoFinalX.toFixed(2)})`,
-            `| aceleracao: ${(aceleracao).toFixed(4)}`,
-            `| velocidade: ${this.vx.toFixed(4)}`,
-            `| posicao resultante: ${this.sprite.x.toFixed(2)}`
-        );
-
-        if (distanciaY < limiteParada) {
-            this.sprite.y = posicaoFinalY;
-            this.vy = 0;
-        } else {
-            const direcaoY = dy / distanciaY;
-            const velocidadeY = Math.min(velocidadeMaxY, distanciaY * 0.15);
-            this.sprite.y += direcaoY * velocidadeY;
-
-            // MU (eixo Y)
             console.log(
-                `[MU  - Eixo Y]`,
-                `| posicao inicial: (${posicaoInicialY.toFixed(2)})`,
-                `| posicao final: (${posicaoFinalY.toFixed(2)})`,
-                `| velocidade: ${(Math.min(velocidadeMaxY, distanciaY * 0.15) * (dy / distanciaY)).toFixed(4)}`,
-                `| posicao resultante: ${this.sprite.y.toFixed(2)}`
+                `[MUV - Eixo X]`,
+                `| posicao inicial: (${posicaoInicialX.toFixed(2)})`,
+                `| posicao final: (${posicaoFinalX.toFixed(2)})`,
+                `| aceleracao: ${(aceleracaoComOrbita).toFixed(4)}`,
+                `| velocidade: ${this.vx.toFixed(4)}`,
+                `| posicao resultante: ${this.sprite.x.toFixed(2)}`
             );
         }
     }
