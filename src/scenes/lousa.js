@@ -17,7 +17,7 @@ export default class Lousa extends Phaser.Scene {
     }
 
     create() {
-        this.pause = this.add.image(1220, 70, 'pause').setScale(0.1).setInteractive();
+        this.pause = this.add.image(1150, 120, 'pause').setScale(0.1).setInteractive().setDepth(20);
 
         //se o botão de pause for clicado
         this.pause.on('pointerdown', () => {
@@ -28,10 +28,10 @@ export default class Lousa extends Phaser.Scene {
         });
 
         //adição das imagens, nas posições específicas, escala e ordem de aparecer na tela.
-        this.add.image(1200, 700, 'cientista').setScale(1.1).setDepth(11);
+        this.add.image(1175, 700, 'cientista').setScale(1.1).setDepth(11);
 
         this.slide = new Slide(
-            this, 40, 40, 980, 640, 32,
+            this, 40, 60, 1180, 600, 32,
             ['O QUE FOI:\n\nO SURGIMENTO DO PRÓPRIO ESPAÇO-TEMPO A PARTIR DE UM PONTO MENOR QUE UM ÁTOMO.\n\n\nRESULTADO:\n\nO UNIVERSO ESFRIOU, PERMITINDO QUE A "SOPA" DE PARTÍCULAS FORMASSE OS PRIMEIROS GASES (HIDROGÊNIO E HÉLIO).', 
 
             'O QUE FOI:\n\nA GRAVIDADE ESPREMEU NUVENS DE GÁS DE HIDROGÊNIO ATÉ ELAS "ACENDEREM", SURGINDO AS PRIMEIRAS ESTRELAS.\n\n\nIMPORTÂNCIA:\n\nFUNCIONARAM COMO FÁBRICAS QUÍMICAS, CRIANDO ELEMENTOS COMO CARBONO E OXIGÊNIO (ESSENCIAIS PARA A VIDA).',
@@ -42,7 +42,7 @@ export default class Lousa extends Phaser.Scene {
 
             'O QUE FOI:\n\nA TERRA ESFRIOU, CRIANDO OCEANOS E UMA ATMOSFERA PRIMITIVA.\n\n\nO SALTO:\n\nHÁ 3,8 BILHÕES DE ANOS, MOLÉCULAS SIMPLES SE TORNARAM AUTORREPLICANTES, GERANDO AS PRIMEIRAS BACTÉRIAS.'],
             ['Big Bang', 'As Primeiras Estrelas', 'Via Láctea e galáxias', 'Surgimento do Sistema Solar', 'Origem da Vida'],
-            140, 180, 800, 530, 110, 960, 620, 90, "Cena_linha_tempo");
+            140, 180, 800, 630, 180, 960, 620, 90, "Cena_linha_tempo");
 
         //adição do modal.
         this.modal = new Modal(this, 640, 360, 2, 2);
