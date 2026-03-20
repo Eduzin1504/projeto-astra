@@ -234,7 +234,7 @@ Por fim, nossa gestão estratégica focará em converter o potencial educativo d
 
 <div align="center">
  Figura 4: Metas SMART<br><br>
- <img src="../assets/SMART.png" width="85%" alt="Título"><br>
+ <img src="../assets/SMART.png" width="50%" alt="Título"><br>
  <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
 
