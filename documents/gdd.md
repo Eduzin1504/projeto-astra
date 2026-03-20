@@ -293,7 +293,7 @@ Nesse espaço, são apresentadas diversas atividades, como a construção de uma
 
 ### 3.3.3. Condições climáticas e temporais
 
-Nosso jogo é ambientado no espaço sideral, um ambiente que não apresenta condições climáticas ou variações temporais como as observadas na Terra. Dessa forma, fatores como chuva, vento, temperatura ou ciclos de dia e noite não influenciam a dinâmica do jogo, não sendo elementos relevantes para a construção da gameplay.
+Nosso jogo é ambientado no espaço sideral, um ambiente que não apresenta condições climáticas ou variações temporais como as observadas na Terra. Dessa forma, fatores como chuva, órbita, temperatura ou ciclos de dia e noite não influenciam a dinâmica do jogo, não sendo elementos relevantes para a construção da gameplay.
 
 ### 3.3.4. Concept Art (sprint 2)
 
@@ -463,9 +463,95 @@ O jogador deverá ser cuidadoso com suas “vidas” e não perdê-las ao colidi
 | Escolha correta após a colisão | Continuação do jogo | O jogador avança normalmente na fase. |
 | Escolha incorreta após a colisão | Perda de vida | O jogador precisa continuar com mais atenção. |
 | Perder todas as vidas | Game Over | O jogo exibe a tela final, dando a opção de reiniciar. |
-## 3.8. Implementação Matemática de Animação/Movimento (sprint 4)
 
-*Descreva aqui a função que implementa a movimentação/animação de personagens ou elementos gráficos no seu jogo. Sua função deve se basear em alguma formulação matemática (e.g. fórmula de aceleração). A explicação do funcionamento desta função deve conter notação matemática formal de fórmulas/equações. Se necessário, crie subseções para sua descrição.*
+## 3.8 Modelagem Matemática e Conexão com a Implementação
+
+O Movimento Uniforme (MU) ocorre quando a velocidade de uma partícula é constante ao longo do tempo, resultando em deslocamentos iguais em intervalos de tempo iguais. Já o Movimento Uniformemente Variado (MUV) ocorre quando a aceleração é constante, fazendo com que a velocidade varie de forma linear com o tempo, conforme a função horária $v(t) = v_0 + a \cdot t$.
+
+A implementação dos conceitos matemáticos de Movimento Uniforme (MU) e Movimento Uniformemente Variado (MUV) ocorreram diretamente aos eixos Y e X, respectivamente; São encontrados no arquivo nave.js e usados na movimentação da nave no minigame de Chuva de asteroides, em que o foguete segue o mouse/cursor do eyetracker. Esses cálculos causarão uma mecânica de deslocamento suave que seja ao mesmo tempo simples, acessível e divertida para o usuário.
+
+O Eixo Y adota um modelo de MU, mas que possue também uma breve desaceleração MUV para adicionar fluidez na frenagem da nave.
+
+Já o Eixo X implementa principalmente um MUV para acelerar a nave, chegar em uma velocidade máxima em que se movimentará como MU nessa rapidez determinada, e ao chegar próximo com a posição final, sofrer outro MUV para chegar em uma velocidade 0. No eixo Y também foi implementado um offset na aceleração chamado de órbita, para simular a nave sofrendo a mesma força que atrai os meteoros na direção para a esquerda da cena.
+
+
+### 3.8.1. Decomposição Vetorial e Direcionamento
+
+Para que a nave se desloque corretamente em direção ao alvo (a posição do cursor do eytracker), o código utiliza o conceito de vetores unitários, para normalizar a direção do movimento.
+
+*   **Vetor Deslocamento ($\vec{d}$):** Definido pela diferença entre a posição final e a inicial, é a base da movimentação em direção ao cursor ($\Delta x = x_f - x_i$ e $\Delta y = y_f - y_i$).
+*   **Vetor Unitário (Direção):** Para isolar apenas a direção do movimento sem interferência da magnitude da distância, o código calcula as variáveis  direcaoX($\hat{u}_x$) e direcaoY($\hat{u}_y$) (linhas 39 e 62):
+$$\hat{u}_x = \frac{\Delta x}{|\Delta x|} \quad \text{e} \quad \hat{u}_y = \frac{\Delta y}{|\Delta y|}$$
+Esses valores resultam em 1 (para a direita/baixo) ou -1 (para a esquerda/cima), para ser implementado no cálculo da aceleração e velocidade, ao garantir que ambas sejam aplicadas no sentido correto do alvo, independentemente do módulo do valor da distância absoluta.
+
+### 3.8.2. Parâmetros do Modelo e Variáveis no Código
+
+Os parâmetros físicos são representados no código nave.js da seguinte forma:
+
+| Parâmetro | Variável no Código | Descrição |
+| :--- | :--- | :--- |
+| Posição Inicial ($x_i, y_i$) | `posicaoInicialX`, `posicaoInicialY` | Coordenadas de partida da nave, obtidas de `this.sprite.x` e `this.sprite.y`. |
+| Posição Final ($x_f, y_f$) | `posicaoFinalX`, `posicaoFinalY` | Coordenadas de destino da nave, recebidas como argumentos da função `seguirMouse`, baseadas na posição do cursor do eyetracker. |
+| Tempo ($t$) | Ciclo de Atualização | O tempo é implícito e medido em *frames*. Cada execução da função representa um passo que quando "reunidos" formam o tempo possível de ser colocado em uma única função. |
+
+### 3.8.3. Execução Iterativa e Discreta
+
+Os cálculos dos movimentos cinemáticos não são feito na forma explícita como na fórmula em função de tempo. A lógica ocorre objetivamente em função do tempo, mas está estruturada de maneira iterativa, ou seja, atualizada a cada frame de maneira repetitiva a adicionar/retirar velocidade e posição baseado na situação anterior, não em uma fórmula única em função de s ou ms.
+
+### 3.8.4. Movimento Uniforme (MU) - Eixo Y
+
+*   **a. Modelo Teórico ($y(t)$):**
+    A movimentação do Eixo Y corresponde à função horária do MRU:
+    $$y_{novo} = y_{atual} + v_y \cdot \Delta t$$
+    De um modo como se o $y_{atual}$ fosse o número equivalente ao $y_{novo}$ anterior, ocorrendo de maneira iterativa.
+
+*   **b. Implementação no código:**
+    O cálculo está localizado na linha 68, em que $y_{novo}$ é o equivalente ao y do sprite, e a variável $v_y$ é a velocidade com sua direção:
+```javascript
+    this.sprite.y += direcaoY * velocidadeY
+```
+*   **c. Cálculo do valor da velocidade**
+    A velocidade é uniforme ao longo do trajeto da nave, mas também possue um efeito de chegada suave, em que é diminuida ao chegar próxima ao destino de Posição Final. Esse efeito ocorre ao encontrar o valor mínimo entre a velocidade e a Distância pelo coeficiente que vai desacelerar o objeto.
+    Implementado da seguinte maneira na linha 63:
+```javascript
+    const velocidadeY = Math.min(velocidadeMaxY, distanciaY * 0.15);
+```
+
+### 3.8.5. Movimento Uniformemente Variado (MUV) - Eixo X
+
+&emsp;&emsp;O movimento no eixo X é composto por três fases: aceleração, velocidade máxima e desaceleração na chegada.
+
+*   **a. Modelo Teórico:**
+    O movimento segue três fases distintas:
+
+    1. **Aceleração (MRUV):** ao sair, uma aceleração constante aumenta a velocidade a cada frame, seguindo a função horária da velocidade do MUV:
+    $$v(t) = v_0 + a \cdot t$$
+    2. **Velocidade máxima (MRU):** quando a velocidade atinge o teto permitido, a nave passa a se mover com velocidade constante.
+    3. **Desaceleração na chegada:** conforme a distância ao destino diminui, o teto de velocidade também diminui proporcionalmente, forçando a nave a desacelerar suavemente.
+
+*   **b. Implementação no código:**
+    A aceleração é constante e modificada apenas pelo órbita (linha 40):
+```javascript
+const aceleracaoComVento = aceleracao * (direcaoX < 0 ? 1 + órbita : 1 - órbita);
+```
+&emsp;&emsp; A velocidade é acumulada iterativamente e limitada por um teto dinâmico baseado na distância ao destino (linhas 41 a 43):
+```javascript
+const velocidadeLimitada = Math.min(velocidadeMax, distanciaX * 0.15);
+this.vx += direcaoX * aceleracaoComVento;
+this.vx = Math.max(-velocidadeLimitada, Math.min(velocidadeLimitada, this.vx));
+```
+&emsp;&emsp;Enquanto a `distanciaX` for grande, `distanciaX * 0.15` ultrapassa `velocidadeMax`, não interferindo na aceleração. Quando a nave se aproxima do destino, `distanciaX * 0.15` cai abaixo de `velocidadeMax` e passa a reduzir o teto progressivamente. Por fim, a posição é atualizada somando a velocidade atual (linha 44):
+```javascript
+this.sprite.x += this.vx;
+```
+
+*   **c. Efeito da "órbita" no cálculo da aceleração:**
+    O `órbita` (0.35) atua como um offset (um deslocamento) na aceleração dependendo da direção do movimento (linha 40):
+```javascript
+const aceleracaoComVento = aceleracao * (direcaoX < 0 ? 1 + órbita : 1 - órbita);
+```
+&emsp;&emsp;Esse efeito é criado com a intenção de simular a mesma força de órbita que move todos os asteroides, gerando uma maior aceleração se for no mesmo sentido, e um atrito conflitante caso ele vá contra o fluxo de meteoros.
+
 
 # <a name="c4"></a>4. Desenvolvimento do Jogo
 
@@ -900,6 +986,9 @@ SOBRENOME, Nome. Título do livro: subtítulo do livro. Edição. Cidade de publ
 
 INTELI. Adalove. Disponível em: https://adalove.inteli.edu.br/feed. Acesso em: 1 out. 2023 <br>
 SOBRENOME, Nome. Título do site. Disponível em: link do site. Acesso em: Dia Mês Ano
+
+HALLIDAY, David; RESNICK, Robert; WALKER, Jearl. Fundamentos de Física - Mecânica - Volume 1. 12. ed. Rio de Janeiro: LTC, 2023. E-book. p.13. ISBN 9788521638551. Disponível em: https://integrada.minhabiblioteca.com.br/reader/books/9788521638551/. Acesso em: 19 mar. 2026.
+
 
 # <a name="c8"></a>Anexos
 
