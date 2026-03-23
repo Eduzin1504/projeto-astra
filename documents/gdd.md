@@ -241,7 +241,7 @@ Por fim, nossa gestão estratégica focará em converter o potencial educativo d
     </td>
     <td align="center">
       Figura 5: "Meta: Entregar a documentação do projeto"<br><br>
-      <img src="../assets/fig5.png" width="65%"><br>
+      <img src="../assets/fig5.png" width="67%"><br>
       <sub>Fonte: Material produzido pelos autores (2026)</sub>
     </td>
   </tr>
