@@ -17,9 +17,20 @@ export default class Cena_linha_tempo extends Phaser.Scene {
         this.load.image('Origem_da_vida',               './style/assets/Origem_da_vida.svg');
         this.load.image('Primeiras_estrelas',           './style/assets/Primeiras_estrelas.svg');
         this.load.image('Cartao',                       './style/assets/Modal_respostas.svg');
+        this.load.image('pause', 'style/assets/botao_pause.svg');
     }
 
     create() {
+        this.pause = this.add.image(1220, 650, 'pause').setScale(0.1).setInteractive();
+
+        //se o botão de pause for clicado
+        this.pause.on('pointerdown', () => {
+            //ele começa a tela de configuração e guarda o valor da cena anterior
+            this.scene.launch('Pause', { cenaAnterior: 'Cena_linha_tempo' });
+            //a tela anterior é "guardada"
+            this.scene.sleep();
+        });
+
         // imagens associadas a cada carta, na ordem cronológica correta
         const listaImagens = [
             'Primeiras_estrelas',

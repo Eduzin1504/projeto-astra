@@ -8,6 +8,7 @@ export default class GuiaAstronauta extends Phaser.Scene{
     //carrega as imagens estáticas e o sprisheet do astronauta
     preload() {
     this.load.image('nves', 'style/assets/nves.png');
+    this.load.image('pause', 'style/assets/botao_pause.svg');
     this.load.image('direita', 'style/assets/seta_direita.png');
     this.load.image('esquerda', 'style/assets/seta_esquerda.png');
     this.load.image('base', 'style/assets/base.png');
@@ -23,12 +24,12 @@ export default class GuiaAstronauta extends Phaser.Scene{
 
 // Monta o cenário: fundo, caminho, base, NASA, nave, cientista e astronauta.
     create() {
+        this.pause = this.add.image(1220, 650, 'pause').setScale(0.1).setInteractive();
         this.slide = new Slide(this, 40, 40, 980, 640, 32, 
             ['\nSOU A ASTROFISICA JAMES, E IREI GUIÁ-LÓ EM SUA PROXIMA MISSÃO.\n\n\nPARA SEGUIR ADIANTE CLIQUE NA BASE DA NASA!\n\nESTOU LOGO ATRAS DE VOCÊ.'],
             ['SEJA BEM VINDO À TERRA!'],
             140, 180, 800, 530, 110, 960, 620, 90, () => {this.slide.visivel(false); this.mostrarCenario(true); this.cientista2.setVisible(false)});
-        
-
+            
         // Fundo do cenário: imagem da Terra cobrindo toda a tela
         this.fundo = this.add.image(1280/2, 720/2, 'fundo').setDisplaySize(1280, 720).setDepth(-1);
         // Caminho entre a nave/base e a NASA
@@ -50,7 +51,16 @@ export default class GuiaAstronauta extends Phaser.Scene{
             frames: this.anims.generateFrameNumbers ('astronauta', {start: 0, end: 5}),
             frameRate: 7,
             repeat: -1   // -1= loop infinito
-        })
+        });
+
+        //se o botão de pause for clicado
+        this.pause.on('pointerdown', () => {
+            //ele começa a tela de configuração e guarda o valor da cena anterior
+            this.scene.launch('Pause', { cenaAnterior: 'GuiaAstronauta' });
+            //a tela anterior é "guardada"
+            this.scene.sleep();
+        });
+        
         //frame inicial do astronauta (parado)
         this.astronauta.setFrame(2);
         // Clique na cientista: astronauta caminha até ela, recebe intruções e libera a NASA.

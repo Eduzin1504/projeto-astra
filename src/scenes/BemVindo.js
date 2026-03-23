@@ -12,9 +12,13 @@ export default class BemVindo extends Phaser.Scene
         super("BemVindo"); // define o nome da cena
     }
 
+    preload() {
+        this.load.image('pause', 'style/assets/botao_pause.svg');
+    }
     // método executado quando a cena é criada
     create()
     {
+        this.pause = this.add.image(1220, 650, 'pause').setScale(0.1).setInteractive();
         // armazena o array da mensagem de boas-vindas
         this.instrucaoBemVindo  = instrucaoBemVindo ;
         // indice da instrução
@@ -25,6 +29,14 @@ export default class BemVindo extends Phaser.Scene
 
         // exibe a instrução inicial
         this.mostrarInstrucao();
+
+        //se o botão de pause for clicado
+        this.pause.on('pointerdown', () => {
+            //ele começa a tela de configuração e guarda o valor da cena anterior
+            this.scene.launch('Pause', { cenaAnterior: 'BemVindo' });
+            //a tela anterior é "guardada"
+            this.scene.sleep();
+        });
     }
 
     // método de exibição da mensagem no modal
@@ -34,7 +46,7 @@ export default class BemVindo extends Phaser.Scene
         // ação de mudar de cena para "Sistema_Solar"
         atual.acao = () => {
             console.log("Indo para o Tutorial...");
-            this.scene.start("ImersaoMarte"); 
+            this.scene.start("Sistema_Solar"); 
         };
 
         this.modal.setPergunta(atual);

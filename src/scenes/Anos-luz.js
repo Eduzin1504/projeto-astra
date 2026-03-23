@@ -26,10 +26,21 @@ export default class AnosLuz extends Phaser.Scene {
         this.load.image('direita',   'style/assets/seta_direita.png');
         this.load.image('esquerda',  'style/assets/seta_esquerda.png');
         this.load.image('cientista', 'style/assets/cientista-frente.svg');
+        this.load.image('pause', 'style/assets/botao_pause.svg');
     }
 
     create() {
         // Adiciona o personagem cientista no canto inferior direito
+        this.pause = this.add.image(1220, 70, 'pause').setScale(0.1).setInteractive();
+
+        //se o botão de pause for clicado
+        this.pause.on('pointerdown', () => {
+            //ele começa a tela de configuração e guarda o valor da cena anterior
+            this.scene.launch('Pause', { cenaAnterior: 'AnosLuz' });
+            //a tela anterior é "guardada"
+            this.scene.sleep();
+        });
+
         this.cientista = this.add.image(1200, 700, 'cientista').setScale(1.1).setDepth(11);
 
         // Inicializa o modal de instrução e exibe antes dos slides

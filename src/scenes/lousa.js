@@ -14,9 +14,20 @@ export default class Lousa extends Phaser.Scene {
         this.load.image('direita', 'style/assets/seta_direita.png');
         this.load.image('esquerda', 'style/assets/seta_esquerda.png');
         this.load.image('cientista', 'style/assets/cientista-frente.svg');
+        this.load.image('pause', 'style/assets/botao_pause.svg');
     }
 
     create() {
+        this.pause = this.add.image(1220, 70, 'pause').setScale(0.1).setInteractive();
+
+        //se o botão de pause for clicado
+        this.pause.on('pointerdown', () => {
+            //ele começa a tela de configuração e guarda o valor da cena anterior
+            this.scene.launch('Pause', { cenaAnterior: 'Lousa' });
+            //a tela anterior é "guardada"
+            this.scene.sleep();
+        });
+
         //adição das imagens, nas posições específicas, escala e ordem de aparecer na tela.
         this.add.image(1200, 700, 'cientista').setScale(1.1).setDepth(11);
 
