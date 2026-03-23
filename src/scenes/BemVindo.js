@@ -1,44 +1,57 @@
 // importa os dados da mensagem de boas-vindas
 import instrucaoBemVindo from '../mensagens/instrucao_bem_vindo.js';
-// importa a classe modal 
+// importa a classe modal
 import Modal from '../components/modal.js';
-
-// cena de boas-vindas 
-export default class BemVindo extends Phaser.Scene
-{
+ 
+// cena de boas-vindas
+export default class BemVindo extends Phaser.Scene {
     // construtor da cena
-    constructor()
-    {
+    constructor() {
         super("BemVindo"); // define o nome da cena
     }
-
+ 
+    preload() {
+        this.load.image('pause', 'style/assets/botao_pause.svg');
+    }
+ 
     // método executado quando a cena é criada
-    create()
-    {
+    create() {
+        const { width, height } = this.scale;
+ 
+        this.pause = this.add.image(width * 0.95, height * 0.10, 'pause').setScale(0.1).setInteractive();
+ 
         // armazena o array da mensagem de boas-vindas
-        this.instrucaoBemVindo  = instrucaoBemVindo ;
+        this.instrucaoBemVindo  = instrucaoBemVindo;
         // indice da instrução
         this.indicePergunta = 0;
-
+ 
         // cria o modal com largura e altura definidas
-        this.modal = new Modal(this, 600, 400, 2, 2);
-
+        this.modal = new Modal(this, width / 2, height / 2, 2, 2);
+ 
         // exibe a instrução inicial
         this.mostrarInstrucao();
+ 
+        //se o botão de pause for clicado
+        this.pause.on('pointerdown', () => {
+            //ele começa a tela de configuração e guarda o valor da cena anterior
+            this.scene.launch('Pause', { cenaAnterior: 'BemVindo' });
+            //a tela anterior é "guardada"
+            this.scene.sleep();
+        });
     }
-
+ 
     // método de exibição da mensagem no modal
     mostrarInstrucao() {
-        const atual = this.instrucaoBemVindo [this.indicePergunta];
-        
+        const atual = this.instrucaoBemVindo[this.indicePergunta];
+ 
         // ação de mudar de cena para "Sistema_Solar"
         atual.acao = () => {
             console.log("Indo para o Tutorial...");
-            this.scene.start("ImersaoMarte"); 
+            this.scene.start("Sistema_Solar");
         };
-
+ 
         this.modal.setPergunta(atual);
-
+ 
         // modal visível na tela
         this.modal.show();
     }

@@ -1,5 +1,6 @@
 export default class Slide {
-    constructor(cena, x, y, largura, altura, curva, textos, titulos, xTexto, yTexto, yLimite, xTitulo, yTitulo, xPlay, yPlay, xBotao, novaCena) {
+    // Adicionamos yBotao no final dos parâmetros para controle individual
+    constructor(cena, x, y, largura, altura, curva, textos, titulos, xTexto, yTexto, yLimite, xTitulo, yTitulo, xPlay, yPlay, xBotao, yBotao, novaCena) {
         this.cena = cena;
         this.graphics = cena.add.graphics();
         this.graphics.fillStyle(0xffffff, 1);
@@ -7,43 +8,42 @@ export default class Slide {
 
         this.listaTextos = textos;
         this.listaTitulo = titulos;
-        this.indiceAtual = 0
+        this.indiceAtual = 0;
 
         this.texto = cena.add.text(xTexto, yTexto, this.listaTextos[this.indiceAtual], {
-        //tamanho do texto.
-        fontSize: '38px', 
-        //tamanho do texto.
-        fill: '#000000',
-        //alinhamento do texto.
-        align: 'left',
-        //linha invisível para não ser ultrapassada pelo texto.
-        fontFamily: 'APHONT',
-        fontStyle: 'bold',
-        lineSpacing: 10,
-        wordWrap: { width: yLimite },
+            //tamanho do texto.
+            fontSize: '38px', 
+            //tamanho do texto.
+            fill: '#000000',
+            //alinhamento do texto.
+            align: 'left',
+            //linha invisível para não ser ultrapassada pelo texto.
+            fontFamily: 'APHONT',
+            fontStyle: 'bold',
+            lineSpacing: 10,
+            wordWrap: { width: yLimite },
         });
-        
 
         this.titulo = cena.add.text(xTitulo, yTitulo, this.listaTitulo[this.indiceAtual], {
-        //tamanho do título
-        fontSize: '60px', 
-        //cor do título
-        fill: '#000000',
-        fontFamily: 'APHONT',
-        fontStyle: 'bold',
-        align: 'center',
-        wordWrap: { width: yLimite },
+            //tamanho do título
+            fontSize: '60px', 
+            //cor do título
+            fill: '#000000',
+            fontFamily: 'APHONT',
+            fontStyle: 'bold',
+            align: 'center',
+            wordWrap: { width: yLimite },
         }).setOrigin(0.5);
 
         //criação dos botões para seguir e voltar. Sendo eles com posição, escala e interatividade.
-        this.play = cena.add.image(xPlay, yPlay, 'direita').setScale(0.12).setInteractive();
-        this.botao = cena.add.image(xBotao, yPlay, 'esquerda').setScale(0.12).setInteractive();
+        this.play = cena.add.image(xPlay, yPlay, 'direita').setScale(0.12).setInteractive().setOrigin(0.5);
+        this.botao = cena.add.image(xBotao, yBotao, 'esquerda').setScale(0.12).setInteractive().setOrigin(0.5);
         this.botao.setVisible(false);
 
         this.play.on('pointerdown', () => {
             //Se clicado, não sendo o último indice do Array de textos, o botão aumenta o indice atual e, assim, passa de 0 para 1, de 1 para
             //2 e assim respectivamente. Dessa forma, o Array de texto começa a mostrar o próximo item/texto, o que se aplica também para o título.
-            if (this.indiceAtual < this.listaTextos.length -1) {
+            if (this.indiceAtual < this.listaTextos.length - 1) {
                 this.indiceAtual++;
                 //dizendo que o texto e título são Text
                 this.texto.setText(this.listaTextos[this.indiceAtual]);
@@ -52,14 +52,13 @@ export default class Slide {
                 this.botao.setVisible(true);
                 //animação de revelação do texto.
                 this.escreverTextoAnimado();
-            }
+            } 
             // se ele for o ultimo indice ele vai para a próxima cena.
             else {
                 if (typeof novaCena === 'function') {
                     // executa a função
                     novaCena(); 
-                } 
-                else {
+                } else {
                     // vai para outra cena
                     cena.scene.start(novaCena); 
                 }
@@ -89,17 +88,14 @@ export default class Slide {
     }
 
     escreverTextoAnimado() {
-    //variavel textoCompleto será o array de texto com o indice.
+        //variavel textoCompleto será o array de texto com o indice.
         let textoCompleto = this.listaTextos[this.indiceAtual];
         let i = 0;
-    
         if (this.eventoTexto) {
             this.eventoTexto.remove(false);
         }
-
         //o texto começa vazio
         this.texto.setText('');
-
         //é adicionado letra por letra no novo array de forma a criar uma animação de revelação.
         this.eventoTexto = this.cena.time.addEvent({
             //tempo de execução
@@ -113,10 +109,10 @@ export default class Slide {
         });
     }  
 
-        visivel(mostrar) {
-            this.lousa.setVisible(mostrar);
-            if (mostrar) {
-                this.escreverTextoAnimado();
-            }
+    visivel(mostrar) {
+        this.lousa.setVisible(mostrar);
+        if (mostrar) {
+            this.escreverTextoAnimado();
         }
+    }
 }

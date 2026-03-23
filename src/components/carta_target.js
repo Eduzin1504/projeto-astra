@@ -11,5 +11,6 @@ export default class Carta_Target { //Slot visual sem lógica própria, expõe a
 
     criar(){
         this.sprite = this.grupo.create(this.positionx, this.positiony, this.image).setScale(0.72);
+        this.sprite.setDepth(14); // Logo abaixo da Carta arrastável (15) para permitir a sobreposição
     }
 }

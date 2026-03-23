@@ -1,133 +1,130 @@
-// Cena do Guia: apresenta o mapa com a base, o cientista e a NASA,
-// permitindo o astronauta se mover ao clicar nos elementos necessarios.
-export default class GuiaAstronauta extends Phaser.Scene{
+import Slide from '../components/slide.js';
+
+export default class GuiaAstronauta extends Phaser.Scene {
     constructor() {
         super({ key: 'GuiaAstronauta' });
     }
-    //carrega as imagens estáticas e o sprisheet do astronauta
+
     preload() {
-    this.load.image('nves', 'style/assets/nves.png');
-    this.load.image('base', 'style/assets/base.png');
-    this.load.image('nasa', 'style/assets/nasa.svg');
-    this.load.image('fundo', 'style/assets/fundo_terra.png');
-    this.load.image('caminho', 'style/assets/caminho.png');
-    this.load.image('cientista', 'style/assets/cientista-frente.svg');
-    this.load.spritesheet('astronauta', 'style/assets/spritesheet_astronauta.png', {
-        frameWidth: 200,
-        frameHeight: 390,
+        this.load.image('pause', 'style/assets/botao_pause.svg');
+        this.load.image('nves',       'style/assets/nves.png');
+        this.load.image('direita',    'style/assets/seta_direita.png');
+        this.load.image('esquerda',   'style/assets/seta_esquerda.png');
+        this.load.image('base',       'style/assets/base.png');
+        this.load.image('nasa',       'style/assets/nasa.svg');
+        this.load.image('fundo',      'style/assets/fundo_terra.png');
+        this.load.image('caminho',    'style/assets/caminho.png');
+        this.load.image('cientista',  'style/assets/cientista-frente.svg');
+        this.load.spritesheet('astronauta', 'style/assets/spritesheet_astronauta.png', {
+            frameWidth:  200,
+            frameHeight: 390,
         });
     }
 
-// Monta o cenário: fundo, caminho, base, NASA, nave, cientista e astronauta.
     create() {
-        // Fundo do cenário: imagem da Terra cobrindo toda a tela
-        this.add.image(1280/2, 720/2, 'fundo').setDisplaySize(1280, 720).setDepth(-1);
-        // Caminho entre a nave/base e a NASA
-        this.add.image(560, 500, 'caminho');
-        // NASA: começa sem interatividade; é liberada após o diálogo com a cientista
-        this.nasa = this.add.image(1020, 250, 'nasa').setScale(0.5);
-        // Base de pouso do astronauta
-        this.add.image(170, 585, 'base').setScale(0.5);
-        // Cientista: interativa desde o início para iniciar o diálogo
-        this.cientista = this.add.image(700, 450, 'cientista').setScale(0.3).setInteractive();
-        // Nave pousada ao lado da base, com ângulo inicial zerado (sem inclinação)
-        this.nave = this.add.image(170, 395, 'nves').setScale(0.20);
-        this.nave.angle = 0;
-        // Sprite do astronauta posicionado próximo à nave
-        this.astronauta = this.add.sprite(400, 600, 'astronauta').setScale(0.6);
-        // Animação de caminhada usando frames 0 a 7 do sprisheet, em loop infinito
-        this.anims.create({
-            key: 'andar',
-            frames: this.anims.generateFrameNumbers ('astronauta', {start: 0, end: 5}),
-            frameRate: 7,
-            repeat: -1   // -1= loop infinito
-        })
-        //frame inicial do astronauta (parado)
+        const { width, height } = this.scale;
+
+        // --- BOTÃO PAUSE ---
+        this.pause = this.add.image(width * 0.953, height * 0.903, 'pause').setScale(0.1).setInteractive().setDepth(100);
+        this.pause.on('pointerdown', () => {
+            this.scene.launch('Pause', { cenaAnterior: 'GuiaAstronauta' });
+            this.scene.sleep();
+        });
+
+        // --- CORREÇÃO APENAS NA POSIÇÃO E TAMANHO DO TEXTO/SLIDE ---
+        this.slide = new Slide(
+            this,
+            width * 0.031,      // x
+            height * 0.083,     // y
+            width * 0.922,      // largura
+            height * 0.833,     // altura
+            32,                 // curva
+            [
+                '\nSOU A ASTROFÍSICA JAMES, E IREI GUIÁ-LO EM SUA PRÓXIMA MISSÃO.\n\n\nPARA SEGUIR ADIANTE CLIQUE NA BASE DA NASA!\n\nESTOU LOGO ATRÁS DE VOCÊ.'
+            ],
+            [
+                'SEJA BEM-VINDO À TERRA!'
+            ],
+            width * 0.10,       // xTexto
+            height * 0.25,      // yTexto
+            width * 0.75,       // yLimite (Wrap do texto)
+            width * 0.5,        // xTitulo
+            height * 0.18,      // yTitulo
+            width * 0.75,       // xPlay (Direita)
+            height * 0.81,      // yPlay (Y Direita)
+            width * 0.18,       // xBotao (Esquerda)
+            height * 0.795,      // yBotao (Y Esquerda - Alinhado)
+            () => { 
+                this.slide.visivel(false); 
+                this.mostrarCenario(true); 
+                if(this.cientista2) this.cientista2.setVisible(false); 
+            } // Callback de encerramento
+        );
+
+        // --- CENÁRIO (MANTIDO CONFORME ORIGINAL) ---
+        this.fundo = this.add.image(width / 2, height / 2, 'fundo').setDisplaySize(width, height).setDepth(-1);
+        this.caminho = this.add.image(width * 0.44, height * 0.69, 'caminho');
+        this.nasa = this.add.image(width * 0.80, height * 0.35, 'nasa').setScale(0.5);
+        this.base = this.add.image(width * 0.13, height * 0.81, 'base').setScale(0.5);
+        this.cientista = this.add.image(width * 0.55, height * 0.63, 'cientista').setScale(0.3).setInteractive();
+        this.nave = this.add.image(width * 0.13, height * 0.55, 'nves').setScale(0.20);
+        this.astronauta = this.add.sprite(width * 0.31, height * 0.83, 'astronauta').setScale(0.6);
+
+        this.cena = this.add.container(0, 0, [this.fundo, this.caminho, this.cientista, this.base, this.nasa, this.nave, this.astronauta]);
+
+        // --- LÓGICA DE MOVIMENTO E ANIMAÇÃO ---
+        if (!this.anims.exists('andar')) {
+            this.anims.create({
+                key: 'andar',
+                frames: this.anims.generateFrameNumbers('astronauta', { start: 0, end: 5 }),
+                frameRate: 7,
+                repeat: -1
+            });
+        }
         this.astronauta.setFrame(2);
-        // Clique na cientista: astronauta caminha até ela, recebe intruções e libera a NASA.
+
         this.cientista.on('pointerdown', () => {
             const destinoX = this.cientista.x + 80;
             const destinoY = this.cientista.y;
 
-            if (destinoX < this.astronauta.x) {
-                this.astronauta.setFlipX(true);
-            } else {
-                this.astronauta.setFlipX(false);
-            }
+            if (destinoX < this.astronauta.x) this.astronauta.setFlipX(true);
+            else this.astronauta.setFlipX(false);
+            
             this.astronauta.play('andar');
             this.tweens.add({
-                targets: this.astronauta,
+                targets:  this.astronauta,
                 x: destinoX,
                 y: destinoY,
                 duration: 2000,
-        // Executado ao término do movimento: para a animação e exibe o diálogo com a cientista
                 onComplete: () => {
-                    this.astronauta.setFlipX(true);
-                    this.astronauta.anims.stop();
+                    this.astronauta.stop();
                     this.astronauta.setFrame(2);
-                    // Imagem ampliada da cientista exibida dentro do painel de diálogo
-                    this.cientista2 = this.add.image(1100, 700, 'cientista').setScale(1.1).setDepth(11);
-                    // Caixa de diálogo branca com borda preta sobre todos os outros elementos
-                    this.quadrado = this.add.rectangle(640, 400, 1200, 550, 0xffffff).setDepth(10).setStrokeStyle(4, 0x000000);
-                    const textoCompleto = 'SEJA BEM VINDO À TERRA! SOU A ASTROFISICA JAMES, E IREI GUIÁ-LÓ EM SUA PROXIMA MISSÃO.\n\n\n\nPARA SEGUIR ADIANTE ENTRE NA BASE DA NASA!!!!\nESTOU LOGO ATRAS DE VOCÊ';
-                    // Texto do diálogo começa vazio; será preenchido letra a letra pelo efeito máquina de escrever
-                    this.textoDialogo = this.add.text(100, 180, '', {
-                        fontSize: '30px',
-                        color: '#000000',
-                        fontFamily: 'APHONT',
-                        fontStyle: 'bold',
-                        wordWrap: { width: 1100 }
-                    }).setDepth(12);
-
-                    // Efeito máquina de escrever: adiciona um caractere a cada 40ms
-                    let i = 0;
-                    this.eventoTexto = this.time.addEvent({
-                        delay: 40,
-                        repeat: textoCompleto.length - 1,
-                        callback: () => {
-                            this.textoDialogo.text += textoCompleto[i];
-                            i++;
-                        }
-                    });
-                    // Botão "X" vermelho no canto superior direito para fechar o diálogo
-                    this.btnFechar = this.add.rectangle(1215, 135, 44, 44, 0xff4444).setDepth(11).setInteractive();
-                    this.btnFecharTexto = this.add.text(1215, 135, 'X', { fontSize: '22px', color: '#ffffff', fontStyle: 'bold' }).setOrigin(0.5).setDepth(12);
-                    // Ao fechar: remove o evento de texto, destrói todos os elementos do diálogo e libera a NASA
-                    this.btnFechar.on('pointerdown', () => {
-                        this.eventoTexto.remove();
-                        this.quadrado.destroy();
-                        this.btnFechar.destroy();
-                        this.btnFecharTexto.destroy();
-                        this.cientista2.destroy();
-                        this.textoDialogo.destroy();
-                        this.nasa.setInteractive();
-                    });
+                    this.astronauta.setFlipX(true);
+                    
+                    // Ajuste da posição da James no diálogo
+                    this.cientista2 = this.add.image(width * 0.90, height * 0.85, 'cientista').setScale(1.0).setDepth(11);
+                    this.slide.visivel(true);
+                    this.mostrarCenario(false);
+                    this.nasa.setInteractive();
                 }
             });
         });
-        // Clique na NASA: astronauta caminha até ela
+
         this.nasa.on('pointerdown', () => {
-            const destinoX = this.nasa.x - 50;
-            const destinoY = this.nasa.y + 150;
-        //Vira o astronauta na direção do destino
-            if (destinoX < this.astronauta.x) {
-                this.astronauta.setFlipX(true);
-            } else {
-                this.astronauta.setFlipX(false);
-            }
             this.astronauta.play('andar');
             this.tweens.add({
                 targets: this.astronauta,
-                x: destinoX,
-                y: destinoY,
+                x: this.nasa.x - 50,
+                y: this.nasa.y + 150,
                 duration: 2000,
-        // Demonstra o que acontecerá pós a conclusão do clique na Nasa
                 onComplete: () => {
-                    this.astronauta.anims.stop();
-                    this.astronauta.setFrame(2);
                     this.scene.start('Lousa');
                 }
             });
         });
+    }
+
+    mostrarCenario(mostrar) {
+        this.cena.setVisible(mostrar);
     }
 }

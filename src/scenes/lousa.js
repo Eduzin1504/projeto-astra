@@ -9,56 +9,75 @@ export default class Lousa extends Phaser.Scene {
     }
 
     preload() {
-        //carregamento dos elementos e personagem.
-        this.load.image('direita', 'style/assets/seta_direita.png');
-        this.load.image('esquerda', 'style/assets/seta_esquerda.png');
+        this.load.image('pause', 'style/assets/botao_pause.svg');
+        this.load.image('direita',   'style/assets/seta_direita.png');
+        this.load.image('esquerda',  'style/assets/seta_esquerda.png');
         this.load.image('cientista', 'style/assets/cientista-frente.svg');
     }
 
     create() {
-        //adição das imagens, nas posições específicas, escala e ordem de aparecer na tela.
-        this.add.image(1200, 700, 'cientista').setScale(1.1).setDepth(11);
+        const { width, height } = this.scale;
+
+        this.pause = this.add.image(width * 0.95, height * 0.10, 'pause').setScale(0.1).setInteractive();
+
+        this.pause.on('pointerdown', () => {
+            this.scene.launch('Pause', { cenaAnterior: 'Lousa' });
+            this.scene.sleep();
+        });
+
+        // Personagem posicionado à direita
+        this.add.image(width * 0.94, height * 0.97, 'cientista').setScale(height / 650).setDepth(11);
 
         this.slide = new Slide(
-            this, 40, 40, 980, 640, 32,
-            ['O QUE FOI:\n\nO SURGIMENTO DO PRÓPRIO ESPAÇO-TEMPO A PARTIR DE UM PONTO MENOR QUE UM ÁTOMO.\n\n\nRESULTADO:\n\nO UNIVERSO ESFRIOU, PERMITINDO QUE A "SOPA" DE PARTÍCULAS FORMASSE OS PRIMEIROS GASES (HIDROGÊNIO E HÉLIO).', 
+            this,
+            width * 0.031,      // x
+            height * 0.083,     // y
+            width * 0.922,      // largura
+            height * 0.833,     // altura
+            32,                 // curva
+            [
+                'O QUE FOI:\n\nO SURGIMENTO DO PRÓPRIO ESPAÇO-TEMPO A PARTIR DE UM PONTO MENOR QUE UM ÁTOMO.',
+                'RESULTADO:\n\nO UNIVERSO ESFRIOU, PERMITINDO QUE A "SOPA" DE PARTÍCULAS FORMASSE OS PRIMEIROS GASES (HIDROGÊNIO E HÉLIO).', 
 
-            'O QUE FOI:\n\nA GRAVIDADE ESPREMEU NUVENS DE GÁS DE HIDROGÊNIO ATÉ ELAS "ACENDEREM", SURGINDO AS PRIMEIRAS ESTRELAS.\n\n\nIMPORTÂNCIA:\n\nFUNCIONARAM COMO FÁBRICAS QUÍMICAS, CRIANDO ELEMENTOS COMO CARBONO E OXIGÊNIO (ESSENCIAIS PARA A VIDA).',
+                'O QUE FOI:\n\nA GRAVIDADE ESPREMEU NUVENS DE GÁS DE HIDROGÊNIO ATÉ ELAS "ACENDEREM", SURGINDO AS PRIMEIRAS ESTRELAS.',
+                'IMPORTÂNCIA:\n\nFUNCIONARAM COMO FÁBRICAS QUÍMICAS, CRIANDO ELEMENTOS COMO CARBONO E OXIGÊNIO (ESSENCIAIS PARA A VIDA).',
 
-            'O QUE FOI:\n\nAGRUPAMENTOS MASSIVOS DE ESTRELAS QUE SE ATRAÍRAM.\n\n\nFORMAÇÃO:\n\nA VIA LÁCTEA SE FORMOU HÁ 13 BILHÕES DE ANOS, CRESCENDO AO "ENGOLIR" GALÁXIAS MENORES ATÉ VIRAR UMA ESPIRAL.',
+                'O QUE FOI:\n\nAGRUPAMENTOS MASSIVOS DE ESTRELAS QUE SE ATRAÍRAM.',
+                'FORMAÇÃO:\n\nA VIA LÁCTEA SE FORMOU HÁ 13 BILHÕES DE ANOS, CRESCENDO AO "ENGOLIR" GALÁXIAS MENORES ATÉ VIRAR UMA ESPIRAL.',
 
-            'O QUE FOI:\n\nHÁ 4,6 BILHÕES DE ANOS, UMA NUVEM DE POEIRA ESTELAR COLAPSOU.\n\n\nRESULTADO:\n\nO SOL NASCEU NO CENTRO, E OS RESTOS DE POEIRA AO REDOR COLIDIRAM PARA FORMAR OS PLANETAS, INCLUINDO A TERRA (INICIALMENTE UMA BOLA DE FOGO DERRETIDA).',
+                'O QUE FOI:\n\nHÁ 4,6 BILHÕES DE ANOS, UMA NUVEM DE POEIRA ESTELAR COLAPSOU.',
+                'RESULTADO:\n\nO SOL NASCEU NO CENTRO, E OS RESTOS DE POEIRA AO REDOR COLIDIRAM PARA FORMAR OS PLANETAS, INCLUINDO A TERRA (INICIALMENTE UMA BOLA DE FOGO DERRETIDA).',
 
-            'O QUE FOI:\n\nA TERRA ESFRIOU, CRIANDO OCEANOS E UMA ATMOSFERA PRIMITIVA.\n\n\nO SALTO:\n\nHÁ 3,8 BILHÕES DE ANOS, MOLÉCULAS SIMPLES SE TORNARAM AUTORREPLICANTES, GERANDO AS PRIMEIRAS BACTÉRIAS.'],
-            ['Big Bang', 'As Primeiras Estrelas', 'Via Láctea e galáxias', 'Surgimento do Sistema Solar', 'Origem da Vida'],
-            140, 180, 800, 530, 110, 960, 620, 90, "Cena_linha_tempo");
+                'O QUE FOI:\n\nA TERRA ESFRIOU, CRIANDO OCEANOS E UMA ATMOSFERA PRIMITIVA.',
+                'O SALTO:\n\nHÁ 3,8 BILHÕES DE ANOS, MOLÉCULAS SIMPLES SE TORNARAM AUTORREPLICANTES, GERANDO AS PRIMEIRAS BACTÉRIAS.'
+            ],
+            ['Big Bang', 'Big Bang', 'As Primeiras Estrelas', 'As Primeiras Estrelas', 'Via Láctea e galáxias', 'Via Láctea e galáxias', 'Surgimento do Sistema Solar', 'Surgimento do Sistema Solar', 'Origem da Vida', 'Origem da Vida'],
+            width * 0.10,       // xTexto
+            height * 0.25,      // yTexto
+            width * 0.75,       // yLimite (Wrap do texto)
+            width * 0.5,        // xTitulo
+            height * 0.18,      // yTitulo
+            width * 0.75,       // xPlay (Direita)
+            height * 0.81,      // yPlay (Y Direita)
+            width * 0.18,       // xBotao (Esquerda)
+            height * 0.795,      // yBotao (Y Esquerda - Alinhado)
+            "Cena_linha_tempo"  // novaCena
+        );
 
-        //adição do modal.
-        this.modal = new Modal(this, 640, 360, 2, 2);
-
-        //variavel é igual a mensagem importada
+        this.modal = new Modal(this, width / 2, height / 2, 2, 2);
         this.instrucaoLousa = instrucaoLousa;
-        
-        //indice para o moval
         this.indicePergunta = 0;
-
-        //função para mostrar o modal.
         this.mostrarInstrucao();
     }
-        //fuunção de mostrar a instrução.
-        mostrarInstrucao() {
-            //declaração dos mensagens importados.
-    const atual = this.instrucaoLousa[this.indicePergunta];
-    // quando o botão de continuar ser acionado ele vai:
-    atual.acao = () => {
-        //destrutir o modal.
-        this.modal.destroy()
-        //configurar o retangulo, texto, título, e botão apenas para avançar.
-        this.slide.visivel(true);
-    };
 
-    //configuração do botão e para mostrar o modal.
-    this.modal.setPergunta(atual);
-    this.modal.show();
-}
+    mostrarInstrucao() {
+        const atual = this.instrucaoLousa[this.indicePergunta];
+        atual.acao = () => {
+            this.modal.container.destroy(); // Ajustado para destruir o container do modal
+            this.slide.visivel(true);
+        };
+
+        this.modal.setPergunta(atual);
+        this.modal.show_slow ? this.modal.show_slow() : this.modal.show();
+    }
 }
