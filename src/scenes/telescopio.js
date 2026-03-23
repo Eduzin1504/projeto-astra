@@ -30,8 +30,8 @@ export default class Telescopio extends Phaser.Scene {
         this.cenaTelescopio = this.add.container(0, 0, [this.fundo, this.telescopio, this.astronauta, this.cientista]);
 
         //adição do modal.
-        this.modal = new Modal(this, 650, 400, 2, 2);     
-        //indice para o moval   
+        this.modal = new Modal(this, 650, 400, 2, 2);
+        //indice para o moval
         this.indicePergunta = 0;
         //variavel é igual a mensagem importada
         this.instrucaoTelescopio1 = instrucaoTelescopio1;
