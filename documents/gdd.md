@@ -232,7 +232,7 @@ Por fim, nossa gestão estratégica focará em converter o potencial educativo d
 
 ### 1.1.7. Objetivos, Metas e Indicadores
 
-O *framework* **SMART***[¹](#7-referências-sprint-5) é uma metodologia para definir metas de forma clara e estruturada. Ele se baseia em cinco critérios base: específica, mensurável, alcançável, relevante e temporal, os quais auxiliam a tornar os objetivos mais bem definidos e realistas, além de permitirem acompanhar o progresso de forma eficiente. Assim, se utilizado corretamente, seu uso aumenta as chances de sucesso no planejamento e execução de projetos.
+O *framework* **SMART**[¹](#7-referências-sprint-5) é uma metodologia para definir metas de forma clara e estruturada. Ele se baseia em cinco critérios base: específica, mensurável, alcançável, relevante e temporal, os quais auxiliam a tornar os objetivos mais bem definidos e realistas, além de permitirem acompanhar o progresso de forma eficiente. Assim, se utilizado corretamente, seu uso aumenta as chances de sucesso no planejamento e execução de projetos.
 
 Veja abaixo duas Metas do nosso projeto:
 
@@ -252,12 +252,12 @@ Veja abaixo duas Metas do nosso projeto:
 </table>
 
 Para garantir a efetividade do projeto, objetivamos nossas Metas com o *Framework* **SMART**, assegurando que sejam específicos, mensuráveis, alcançáveis, relevantes e temporais, como manda o uso dessa ferramenta. Para finalizar, utilizamos como indicadores de desempenho:
- • Número de cenas, fases e minijogos desenvolvidos;
- • Percentual de aprovação nos testes com usuários;
- • Cumprimento dos prazos estabelecidos no cronograma;
- • Nível de acessibilidade e usabilidade percebido pelos usuários;
- • Tempo médio de uso por sessão;
- • Taxa de conclusão das atividades no jogo.
+ - Número de cenas, fases e minijogos desenvolvidos;
+ - Percentual de aprovação nos testes com usuários;
+ - Cumprimento dos prazos estabelecidos no cronograma;
+ - Nível de acessibilidade e usabilidade percebido pelos usuários;
+ - Tempo médio de uso por sessão;
+ - Taxa de conclusão das atividades no jogo.
 
 ## 1.2. Requisitos do Projeto (sprints 1 e 2)
 
