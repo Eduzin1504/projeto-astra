@@ -1,4 +1,5 @@
 import modal from '../components/modal.js';
+import instrucaoGuiaAstronauta from '../mensagens/instrucao_guia_astronauta.js';
 // Cena do Guia: apresenta o mapa com a base, o cientista e a NASA,
 // permitindo o astronauta se mover ao clicar nos elementos necessarios.
 export default class GuiaAstronauta extends Phaser.Scene{
@@ -75,12 +76,7 @@ export default class GuiaAstronauta extends Phaser.Scene{
                     this.cientista2 = this.add.image(1100, 700, 'cientista').setScale(1.1).setDepth(11);
                     // Configura e exibe o modal com o diálogo da cientista
                     this.modal.setPergunta({
-                        titulo: 'BEM VINDO À TERRA!',
-                        yTitulo: -160,
-                        descricao: 'SOU A ASTROFISICA JAMES, E IREI GUIÁ-LÓ EM SUA PROXIMA MISSÃO.\n\nPARA SEGUIR ADIANTE ENTRE NA BASE DA NASA!\nESTOU LOGO ATRAS DE VOCÊ',
-                        yDescricao: 20,
-                        yBotao: 170,
-                        textoBotao: 'CONTINUAR',
+                        ...instrucaoGuiaAstronauta[0],
                         acao: () => {
                             this.modal.destroy();
                             this.cientista2.destroy();

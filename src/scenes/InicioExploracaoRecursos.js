@@ -20,10 +20,6 @@ export default class InicioExploracaoRecursos extends Phaser.Scene {
     }
 
     create() {
-        // Debug: exibe as coordenadas do clique no console
-        this.input.on('pointerdown', (pointer) => {
-            console.log('x:', pointer.x, 'y:', pointer.y);
-        });
 
         // Monta o cenário: fundo, nave parada, nave com propulsor (oculta), bases, do foguete e humana.
         this.add.image(640, 360, 'fundoMarte').setScale(720 / 1080).setDisplaySize(1380, 780);

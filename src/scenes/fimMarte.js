@@ -1,4 +1,5 @@
 import modal from '../components/modal.js';
+import instrucaoFimMarte from '../mensagens/instrucao_fim_marte.js';
 
 // Cena de encerramento da exploração em Marte.
 // Exibe o cenário final com a nave e as bases, apresenta um modal de despedida
@@ -18,14 +19,10 @@ export default class fimMarte extends Phaser.Scene {
     }
 
     create() {
-        // Debug: exibe as coordenadas do clique no console
-        this.input.on('pointerdown', (pointer) => {
-            console.log('x:', pointer.x, 'y:', pointer.y);
-        });
 
         // Monta o cenário: fundo, nave parada, nave com propulsor (oculta), bases, do foguete e humana.
         this.add.image(640, 360, 'fundoMarte').setScale(720 / 1080).setDisplaySize(1380, 780);
-        this.nave = this.add.image(330, 290, 'nves').setScale(0.35);
+        this.nave = this.add.image(330, 290, 'nves').setScale(0.46);
         this.naveFogo = this.add.image(330, 310, 'naveFogo').setScale(0.46).setAngle(-38).setVisible(false);
         //this.add.image(330, 500, 'base').setScale(0.3);
         this.add.image(935, 285, 'baseHumana').setScale(0.5);
@@ -34,13 +31,7 @@ export default class fimMarte extends Phaser.Scene {
         this.modal = new modal(this, 600, 200, 900, 565);
         this.modal.container.setDepth(10);
         this.modal.setPergunta({
-            titulo: '',
-            descricao: 'A EXPLORAÇÃO DE MARTE ACABA AQUI...\nAGORA TEMOS UM DESAFIO FINAL PARA VOCÊ!',
-            yDescricao: -30,
-            yBotao: 62,
-            textoBotao: 'ESTOU PRONTO (A)!',
-            larguraBotao: 340,
-            alturaBotao: 55,
+            ...instrucaoFimMarte[0],
             acao: () => {
                 // Ao confirmar: oculta modal, troca nave parada pela nave com fogo
                 // e anima a decolagem para cima antes de iniciar o quiz final
