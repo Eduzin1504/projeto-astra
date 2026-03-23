@@ -238,7 +238,17 @@ export default class Modal {
         const btnW = dados.larguraBotao !== undefined ? dados.larguraBotao : 240;
         const btnH = dados.alturaBotao !== undefined ? dados.alturaBotao : 60;
         const btnFont = dados.fontSizeBotao !== undefined ? dados.fontSizeBotao : `${Math.round(40 * config.fonteEscolhida)}px`;
-        const bgBtn = this.scene.add.graphics().fillStyle(0xEBD973, 1).fillRoundedRect(-(btnW / 2), -(btnH / 2), btnW, btnH, 20);
+        const bgBtn = this.scene.add.graphics();
+
+        bgBtn.lineStyle(4, 0x00000, 1); // espessura 4, cor preta
+        bgBtn.fillStyle(0xEBD973, 1);
+
+        // desenha o fundo
+        bgBtn.fillRoundedRect(-(btnW / 2), -(btnH / 2), btnW, btnH, 20);
+
+        // desenha a borda
+        bgBtn.strokeRoundedRect(-(btnW / 2), -(btnH / 2), btnW, btnH, 20);
+        
         const txtBtn = this.scene.add.text(0, 0, dados.textoBotao || "CONTINUAR", {
             fontSize: btnFont, fontFamily: 'APHONT',fontWeight: '700', color: '#000000'
         }).setOrigin(0.5).setScale(0.5);

@@ -14,7 +14,7 @@ export default class Cena_zoom extends Phaser.Scene {
         this.load.image('astro1',     './style/assets/Buraco_Negro.svg');
         this.load.image('astro2',     './style/assets/Galaxia_Andromeda.svg');
         this.load.image('astro3',     './style/assets/Nebulosa.svg');
-        this.load.image('Lente',      './style/assets/Circulo_de_destaque.svg');
+        this.load.svg('Lente',      './style/assets/Telescopio_terra.svg', { width: 10000 });
         this.load.image('Container',  './style/assets/Coletor_Objetos_Coletaveis.svg');
         this.load.image('Badge1',     './style/assets/Medalha_Buraco_Negro.svg');
         this.load.image('Badge2',     './style/assets/Medalha_Galaxia_Andromeda.svg');
@@ -43,23 +43,23 @@ export default class Cena_zoom extends Phaser.Scene {
         // cria os três astros posicionados na cena com escala e índice próprios
         this.listaAstros = [
             new Astro(this, 775,  120, 'astro1', 0.40, 0),
-            new Astro(this, 350,  550, 'astro2', 0.20, 1),
+            new Astro(this, 450,  550, 'astro2', 0.20, 1),
             new Astro(this, 1000, 500, 'astro3', 0.30, 2),
         ];
 
         // lente de destaque posicionada atrás dos astros
         this.imagemLente = this.add.image(650, 350, 'Lente').setDepth(-1);
-        this.imagemLente.setScale(2.5);
+        this.imagemLente.setScale(0.6);
 
         // container lateral que exibe os badges coletados
-        this.imagemContainer = this.add.image(0, 350, 'Container');
+        this.imagemContainer = this.add.image(-50, 350, 'Container');
         this.imagemContainer.setScale(1.2);
 
         // badges distribuídos verticalmente dentro do container
         this.listaBadges = [
-            new Badge(this, 0, 190, 'Badge1'),
-            new Badge(this, 0, 350, 'Badge2'),
-            new Badge(this, 0, 510, 'Badge3'),
+            new Badge(this, -50, 190, 'Badge1'),
+            new Badge(this, -50, 350, 'Badge2'),
+            new Badge(this, -50, 510, 'Badge3'),
         ];
 
         this.cameras.main.zoom = 0.8;

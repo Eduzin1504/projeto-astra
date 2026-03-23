@@ -19,14 +19,12 @@ export default class AnosLuz extends Phaser.Scene {
         this.load.image('direita',   'style/assets/seta_direita.png');
         this.load.image('esquerda',  'style/assets/seta_esquerda.png');
         this.load.image('cientista', 'style/assets/cientista-frente.svg');
+        this.load.image('pause', 'style/assets/botao_pause.svg');
     }
  
     create() {
         // Adiciona o personagem cientista no canto inferior direito
-        this.add.image(1175, 700, 'cientista').setScale(1.1).setDepth(11);
-
-        // Adiciona o personagem cientista no canto inferior direito
-        this.pause = this.add.image(1150, 120, 'pause').setScale(0.1).setInteractive().setDepth(20);
+        this.pause = this.add.image(1220, 70, 'pause').setScale(0.1).setInteractive();
 
         //se o botão de pause for clicado
         this.pause.on('pointerdown', () => {
@@ -35,7 +33,9 @@ export default class AnosLuz extends Phaser.Scene {
             //a tela anterior é "guardada"
             this.scene.sleep();
         });
- 
+
+        this.cientista = this.add.image(1175, 700, 'cientista').setScale(1.1).setDepth(11);
+
         // Cria o slide com os textos e títulos de cada etapa
         this.slide = new Slide(
             this, 40, 60, 1180, 600, 32,
