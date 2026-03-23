@@ -18,10 +18,20 @@ export default class Sistema_Solar extends Phaser.Scene {
         this.load.image('venus', 'style/assets/venus.png');
         this.load.image('mercurio', 'style/assets/mercurio.png');
         this.load.image('sol', 'style/assets/sol.png');
+        this.load.image('pause', 'style/assets/botao_pause.svg');
     }
 
     // Método onde os objetos são criados
     create() {
+        this.pause = this.add.image(1220, 650, 'pause').setScale(0.1).setInteractive();
+
+        //se o botão de pause for clicado
+        this.pause.on('pointerdown', () => {
+            //ele começa a tela de configuração e guarda o valor da cena anterior
+            this.scene.launch('Pause', { cenaAnterior: 'Sistema_Solar' });
+            //a tela anterior é "guardada"
+            this.scene.sleep();
+        });
 
         this.instrucaoSistema = instrucaoSistema;
         

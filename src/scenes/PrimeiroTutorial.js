@@ -6,8 +6,11 @@ export default class PrimeiroTutorial extends Phaser.Scene {
     constructor() {
         super("PrimeiroTutorial");
     }
-
+    preload() {
+        this.load.image('pause', 'style/assets/botao_pause.svg');
+    }
     create() {
+        this.pause = this.add.image(1220, 650, 'pause').setScale(0.1).setInteractive();
         this.instrucaoTutorial  = instrucaoTutorial;
         this.indicePergunta     = 0;
 
