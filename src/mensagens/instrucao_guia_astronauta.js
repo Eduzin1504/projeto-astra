@@ -1,8 +1,8 @@
 const instrucaoGuiaAstronauta = [
     {
-        titulo: 'BEM VINDO À TERRA!',
-        yTitulo: -160,
-        descricao: 'SOU A ASTROFISICA JAMES, E IREI GUIÁ-LÓ EM SUA PROXIMA MISSÃO.\n\nPARA SEGUIR ADIANTE ENTRE NA BASE DA NASA!\nESTOU LOGO ATRAS DE VOCÊ',
+        titulo: 'CLIQUE NA CIENTISTA PARA OBTER AS INSTRUÇÕES DAS PROXIMAS FASES',
+        yTitulo: -10,
+        descricao: '',
         yDescricao: 20,
         yBotao: 170,
         textoBotao: 'CONTINUAR'

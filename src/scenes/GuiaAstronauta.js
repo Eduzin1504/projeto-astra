@@ -42,6 +42,17 @@ export default class GuiaAstronauta extends Phaser.Scene{
         this.modal.container.setDepth(20);
         this.modal.enableOverlay();
 
+        // Exibe instrução inicial antes da cena começar
+        this.cientista.disableInteractive();
+        this.modal.setPergunta({
+            ...instrucaoGuiaAstronauta[0],
+            acao: () => {
+                this.modal.destroy();
+                this.cientista.setInteractive();
+            }
+        });
+        this.modal.show();
+
         // Animação de caminhada usando frames 0 a 7 do sprisheet, em loop infinito
         this.anims.create({
             key: 'andar',
@@ -74,16 +85,6 @@ export default class GuiaAstronauta extends Phaser.Scene{
                     this.astronauta.setFrame(2);
                     // Imagem ampliada da cientista exibida ao lado do modal
                     this.cientista2 = this.add.image(1100, 700, 'cientista').setScale(1.1).setDepth(11);
-                    // Configura e exibe o modal com o diálogo da cientista
-                    this.modal.setPergunta({
-                        ...instrucaoGuiaAstronauta[0],
-                        acao: () => {
-                            this.modal.destroy();
-                            this.cientista2.destroy();
-                            this.nasa.setInteractive();
-                        }
-                    });
-                    this.modal.show();
                 }
             });
         });
