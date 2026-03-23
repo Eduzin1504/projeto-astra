@@ -232,21 +232,20 @@ Por fim, nossa gestão estratégica focará em converter o potencial educativo d
 
 ### 1.1.7. Objetivos, Metas e Indicadores
 
-<div style="display: flex; justify-content: center; gap: 20px;">
-
-  <div align="center">
-    Figura 4: "Meta: Entregar o MVP (Produto Mínimo Viável) inicial do projeto"<br><br>
-    <img src="../assets/fig4.png" width="40%" alt="Título"><br>
-    <sub>Fonte: Material produzido pelos autores (2026)</sub>
-  </div>
-
-  <div align="center">
-    Figura 5: "Meta: Entregar a documentação do projeto"<br><br>
-    <img src="../assets/fig5.png" width="40%" alt="Título"><br>
-    <sub>Fonte: Material produzido pelos autores (2026)</sub>
-  </div>
-
-</div>
+<table align="center">
+  <tr>
+    <td align="center">
+      Figura 4: "Meta: Entregar o MVP (Produto Mínimo Viável) inicial do projeto"<br><br>
+      <img src="../assets/fig4.png" width="50%"><br>
+      <sub>Fonte: Material produzido pelos autores (2026)</sub>
+    </td>
+    <td align="center">
+      Figura 5: "Meta: Entregar a documentação do projeto"<br><br>
+      <img src="../assets/fig5.png" width="50%"><br>
+      <sub>Fonte: Material produzido pelos autores (2026)</sub>
+    </td>
+  </tr>
+</table>
 
 Para garantir a efetividade do projeto, objetivamos nossas Metas com o *Framework* **SMART**, assegurando que sejam específicos, mensuráveis, alcançáveis, relevantes e temporais, como manda o uso dessa ferramenta. Para finalizar, utilizamos como indicadores de desempenho:
  - Número de cenas, fases e minijogos desenvolvidos;
