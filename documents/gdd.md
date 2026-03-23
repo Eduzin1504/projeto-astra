@@ -232,6 +232,10 @@ Por fim, nossa gestão estratégica focará em converter o potencial educativo d
 
 ### 1.1.7. Objetivos, Metas e Indicadores
 
+O *framework* **SMART***[¹](#7-referências-sprint-5) é uma metodologia para definir metas de forma clara e estruturada. Ele se baseia em cinco critérios base: específica, mensurável, alcançável, relevante e temporal, os quais auxiliam a tornar os objetivos mais bem definidos e realistas, além de permitirem acompanhar o progresso de forma eficiente. Assim, se utilizado corretamente, seu uso aumenta as chances de sucesso no planejamento e execução de projetos.
+
+Veja abaixo duas Metas do nosso projeto:
+
 <table align="center">
   <tr>
     <td align="center">
@@ -248,10 +252,12 @@ Por fim, nossa gestão estratégica focará em converter o potencial educativo d
 </table>
 
 Para garantir a efetividade do projeto, objetivamos nossas Metas com o *Framework* **SMART**, assegurando que sejam específicos, mensuráveis, alcançáveis, relevantes e temporais, como manda o uso dessa ferramenta. Para finalizar, utilizamos como indicadores de desempenho:
- - Número de cenas, fases e minijogos desenvolvidos;
- - Percentual de aprovação nos testes com usuários;
- - Cumprimento dos prazos estabelecidos no cronograma;
- - Nível de acessibilidade e usabilidade percebido pelos usuários.
+ • Número de cenas, fases e minijogos desenvolvidos;
+ • Percentual de aprovação nos testes com usuários;
+ • Cumprimento dos prazos estabelecidos no cronograma;
+ • Nível de acessibilidade e usabilidade percebido pelos usuários;
+ • Tempo médio de uso por sessão;
+ • Taxa de conclusão das atividades no jogo.
 
 ## 1.2. Requisitos do Projeto (sprints 1 e 2)
 
@@ -1010,6 +1016,8 @@ _Incluir as principais referências de seu projeto, para que seu parceiro possa 
 1.1.1.1: 5 Forças de Porter: https://www.santander.pt/salto/5-forcas-de-porter
 
 1.1.6: Matriz de Riscos: https://www.pmi.org/learning/library/risk-management-9096
+
+1.1.7: Objetivos, Metas e Indicadores: https://sebrae.com.br/Sebrae/Portal%20Sebrae/UFs/PE/Anexos/Guia%20completo%20para%20definir%20metas%20SMART%20na%20empresa.pdf
 
 3.2.3: (1): https://g1.globo.com/saude/noticia/2025/05/15/pesquisa-analisa-dna-do-brasileiro-e-descobre-que-pais-tem-a-maior-diversidade-genetica-do-mundo-veja-na-sua-regiao.ghtml
 (2):https://sinesp.org.br/images/2024/novembro/Brasil_e_regi%C3%B5es_2024_-_Popula%C3%A7%C3%A3o_negra1.pdf
