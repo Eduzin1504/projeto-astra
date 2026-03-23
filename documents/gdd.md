@@ -234,13 +234,13 @@ Por fim, nossa gestão estratégica focará em converter o potencial educativo d
 
 <div align="center">
  Figura 4: "Meta: Entregar o MVP (Produto Mínimo Viável) inicial do projeto"<br><br>
- <img src="../assets/fig4.png" width="100%" alt="Título"><br>
+ <img src="../assets/fig4.png" width="60%" alt="Título"><br>
  <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
 
 <div align="center">
  Figura 5: "Meta: Entregar a documentação do projeto"<br><br>
- <img src="../assets/fig5.png" width="100%" alt="Título"><br>
+ <img src="../assets/fig5.png" width="60%" alt="Título"><br>
  <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
 
