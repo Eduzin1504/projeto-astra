@@ -10,7 +10,11 @@ export default class Pause extends Phaser.Scene {
 
     }
 
-    create () {
+    create (data) {
+        
+        this.cenaAnterior = data?.cenaAnterior;
+
+        this.overlay = this.add.rectangle(640, 360, 1280, 720, 0x0A0D30, 1);
          //retângulo que sempre aparece
         this.graphics = this.add.graphics();
         this.graphics.fillStyle(0xffffff, 1);
@@ -113,7 +117,10 @@ export default class Pause extends Phaser.Scene {
             this.scene.restart();
         })
         
-
+        this.voltar.caixa.on('pointerdown', () => {
+            this.scene.stop('Pause');
+            this.scene.wake(this.cenaAnterior); 
+        });
 
         this.tela1 = this.add.container(0, 0, [this.som.caixa, this.som.botao, this.fonte.caixa, this.fonte.botao, this.voltar.caixa, this.voltar.botao, this.texto1]);
         this.tela2 = this.add.container(0, 0, [this.ligado.caixa, this.ligado.botao, this.desligado.caixa, this.desligado.botao, this.voltar2.caixa, this.voltar2.botao, this.texto2]);
