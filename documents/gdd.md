@@ -235,23 +235,21 @@ Por fim, nossa gestão estratégica focará em converter o potencial educativo d
 O *framework* **SMART**[¹](#7-referências-sprint-5) é uma metodologia para definir metas de forma clara e estruturada. Ele se baseia em cinco critérios base: específica, mensurável, alcançável, relevante e temporal, os quais auxiliam a tornar os objetivos mais bem definidos e realistas, além de permitirem acompanhar o progresso de forma eficiente. Assim, se utilizado corretamente, seu uso aumenta as chances de sucesso no planejamento e execução de projetos. Veja abaixo duas Metas do nosso projeto:
 
 #### Meta 1: Garantir o aprendizado do público-alvo.
-**Specific (Específica):** Garantir que adolescentes do Ensino Médio compreendam e apliquem conceitos fundamentais de Física por meio da interação com um jogo 2D educativo.
-**Measurable (Mensurável):** O aprendizado será considerado alcançado quando pelo menos 70% dos usuários acertarem 80% ou mais das questões e os jogadores completarem todas as fases e minijogos propostos em um tempo abaixo do tempo que fizeram em seu primeiro contato com o jogo.  
-**Assignable (Atribuível):** A equipe será responsável por garantir o aprendizado por meio do desenvolvimento de conteúdos alinhados à Base Nacional Comum Curricular do Ensino Médio, implementação de feedback imediato no jogo e uso de metodologias ativas e interativas baseadas em estudos pedagógicos.  
-**Realistic (Realista):** A meta é viável considerando o escopo educacional do jogo (MVP com conteúdo focado), os recursos disponíveis (tempo, equipe e conhecimento técnico, por exemplo) e a utilização de mecânicas simples e eficazes de ensino-aprendizagem.  
-**Time Bound (Temporal):** O aprendizado do público-alvo deverá ser validado até a data da apresentação final (10 de abril), com testes realizados previamente durante a fase final do desenvolvimento.
+***Specific* (Específica):** Garantir que adolescentes do Ensino Médio compreendam e apliquem conceitos fundamentais de Física por meio da interação com um jogo 2D educativo.
+***Measurable* (Mensurável):** O aprendizado será considerado alcançado quando pelo menos 70% dos usuários acertarem 80% ou mais das questões e os jogadores completarem todas as fases e minijogos propostos em um tempo abaixo do tempo que fizeram em seu primeiro contato com o jogo.  
+***Assignable* (Atribuível):** A equipe será responsável por garantir o aprendizado por meio do desenvolvimento de conteúdos alinhados à Base Nacional Comum Curricular do Ensino Médio, implementação de feedback imediato no jogo e uso de metodologias ativas e interativas baseadas em estudos pedagógicos.  
+***Realistic* (Realista):** A meta é viável considerando o escopo educacional do jogo (MVP com conteúdo focado), os recursos disponíveis (tempo, equipe e conhecimento técnico, por exemplo) e a utilização de mecânicas simples e eficazes de ensino-aprendizagem.  
+***Time Bound* (Temporal):** O aprendizado do público-alvo deverá ser validado até a data da apresentação final (10 de abril), com testes realizados previamente durante a fase final do desenvolvimento.
 
 #### Meta 2: Garantir acessibilidade ao público-alvo
-**Specific (Específica):** Garantir que o jogo 2D educativo seja acessível a adolescentes do Ensino Médio com diferentes necessidades, incluindo limitações visuais, auditivas e cognitivas, por meio de recursos de usabilidade, interface inclusiva e adaptações pedagógicas.  
-**Measurable (Mensurável):** A acessibilidade será considerada alcançada quando o jogo oferecer funcionalidades como legendas, ajustes de contraste e tamanho de texto, além de apresentar navegação intuitiva, sendo validado por testes em que pelo menos 70% dos usuários consigam utilizar todas ou a maioria das funcionalidades sem dificuldades significativas.  
-**Assignable (Atribuível):** A equipe será responsável por implementar práticas de acessibilidade durante o desenvolvimento, incluindo design minimalista, programação de recursos adaptativos e validação com base em diretrizes reconhecidas, utilizando os conhecimentos adquiridos ao longo do projeto.  
-**Realistic (Realista):** A meta é viável dentro do escopo do MVP, com soluções simples de acessibilidade compatíveis com os recursos e o tempo disponíveis.  
-**Time Bound (Temporal):** A garantia de acessibilidade também deverá ser implementada e validada até a apresentação final do projeto, no dia 10 de abril, incluindo testes prévios com usuários para verificação da efetividade das soluções adotadas.
+***Specific* (Específica):** Garantir que o jogo 2D educativo seja acessível a adolescentes do Ensino Médio com diferentes necessidades, incluindo limitações visuais, auditivas e cognitivas, por meio de recursos de usabilidade, interface inclusiva e adaptações pedagógicas.  
+***Measurable* (Mensurável):** A acessibilidade será considerada alcançada quando o jogo oferecer funcionalidades como legendas, ajustes de contraste e tamanho de texto, além de apresentar navegação intuitiva, sendo validado por testes em que pelo menos 70% dos usuários consigam utilizar todas ou a maioria das funcionalidades sem dificuldades significativas.  
+***Assignable* (Atribuível):** A equipe será responsável por implementar práticas de acessibilidade durante o desenvolvimento, incluindo design minimalista, programação de recursos adaptativos e validação com base em diretrizes reconhecidas, utilizando os conhecimentos adquiridos ao longo do projeto.  
+***Realistic* (Realista):** A meta é viável dentro do escopo do MVP, com soluções simples de acessibilidade compatíveis com os recursos e o tempo disponíveis.  
+***Time Bound* (Temporal):** A garantia de acessibilidade também deverá ser implementada e validada até a apresentação final do projeto, no dia 10 de abril, incluindo testes prévios com usuários para verificação da efetividade das soluções adotadas.
 
 Para garantir a efetividade do projeto, estruturamos as metas com o *framework* **SMART** e vinculamos diretamente os **KPIs** a elas, assegurando uma avaliação objetiva dos resultados.
-A **meta de aprendizado** é acompanhada pelo *percentual de aprovação, taxa de conclusão e tempo médio de uso*, enquanto a **meta de acessibilidade** se relaciona ao *nível de usabilidade e ao nível de satisfação dos usuários* percebido pelos usuários.
-
-Dessa forma, os KPIs funcionam como evidências diretas do alcance das metas, permitindo monitoramento contínuo e alinhado aos objetivos do projeto.
+A **meta de aprendizado** é acompanhada pelo *percentual de aprovação, taxa de conclusão e tempo médio de uso*, enquanto a **meta de acessibilidade** se relaciona ao *nível de usabilidade e ao nível de satisfação dos usuários* percebido pelos usuários. Dessa forma, os KPIs funcionam como evidências diretas do alcance das metas, permitindo monitoramento contínuo e alinhado aos objetivos do projeto.
 
 ## 1.2. Requisitos do Projeto (sprints 1 e 2)
 
