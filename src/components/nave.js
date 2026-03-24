@@ -2,18 +2,22 @@ export default class Nave {
 
     constructor(cena) {
         this.cena = cena;
+        const { width, height } = cena.scale;
 
-        this.sprite = cena.physics.add.image(150, 300, 'nave');
+        // sprite da nave começa oculto até a fase iniciar
+        this.sprite = cena.physics.add.image(width * 0.117, height * 0.416, 'nave');
         this.sprite.setScale(0.18);
         this.sprite.setCollideWorldBounds(true);
         this.sprite.setVisible(false);
+        this.sprite.setDepth(10);
         this.sprite.angle = 50;
         this.vx = 0;
         this.vy = 0;
     }
 
     mostrar() {
-        this.sprite.setPosition(150, 300);
+        const { width, height } = this.cena.scale;
+        this.sprite.setPosition(width * 0.117, height * 0.416);
         this.sprite.setVisible(true);
     }
 

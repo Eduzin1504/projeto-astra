@@ -31,7 +31,7 @@ export default class GuiaAstronauta extends Phaser.Scene{
         this.slide = new Slide(this, 40, 60, 1180, 600, 32, 
             ['\n\nSOU A ASTROFISICA JAMES, E IREI GUIÁ-LÓ EM SUA PROXIMA MISSÃO.\n\n\nPARA SEGUIR ADIANTE CLIQUE NA BASE DA NASA!\n\nESTOU LOGO ATRAS DE VOCÊ.'],
             ['SEJA BEM VINDO À TERRA!'],
-            140, 180, 800, 630, 180, 960, 620, 90, () => {this.slide.visivel(false); this.mostrarCenario(true); this.cientista2.setVisible(false)});
+            140, 180, 800, 630, 180, 960, 620, 90, 90, () => {this.slide.visivel(false); this.mostrarCenario(true); this.cientista2.setVisible(false)});
             
         // Fundo do cenário: imagem da Terra cobrindo toda a tela
         this.fundo = this.add.image(1280/2, 720/2, 'fundo').setDisplaySize(1280, 720).setDepth(-1);
