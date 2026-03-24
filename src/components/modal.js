@@ -89,7 +89,7 @@ export default class Modal {
         const estiloPadraoDesc = {
             fontSize: `${Math.round(45 * config.fonteEscolhida)}px`,
             fontFamily: 'APHONT',
-            fontWeight: '500',
+            fontWeight: '700',
             lineSpacing: 15,
             color: '#000000',
             align: 'center',
