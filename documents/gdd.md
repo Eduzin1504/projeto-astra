@@ -249,7 +249,6 @@ O *framework* **SMART**[¹](#7-referências-sprint-5) é uma metodologia para de
 **Time Bound (Temporal):** A garantia de acessibilidade também deverá ser implementada e validada até a apresentação final do projeto, no dia 10 de abril, incluindo testes prévios com usuários para verificação da efetividade das soluções adotadas.
 
 Para garantir a efetividade do projeto, estruturamos as metas com o *framework* **SMART** e vinculamos diretamente os **KPIs** a elas, assegurando uma avaliação objetiva dos resultados.
-
 A **meta de aprendizado** é acompanhada pelo *percentual de aprovação, taxa de conclusão e tempo médio de uso*, enquanto a **meta de acessibilidade** se relaciona ao *nível de usabilidade e ao nível de satisfação dos usuários* percebido pelos usuários.
 
 Dessa forma, os KPIs funcionam como evidências diretas do alcance das metas, permitindo monitoramento contínuo e alinhado aos objetivos do projeto.
