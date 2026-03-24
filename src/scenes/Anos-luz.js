@@ -1,19 +1,28 @@
+//Importa o tamanho da fonte a ser escolhida
+import config from '../global/config.js';
+// Importa o array de instruções exibidas na lousa (modal introdutório)
 import instrucaoLousa from '../mensagens/instrucao_lousa.js';
+// Importa o componente de modal reutilizável
 import Modal from '../components/modal.js';
+// Importa o componente de slide reutilizável
 import Slide from '../components/slide.js';
-
+ 
+/**
+ * Cena AnosLuz — apresenta conteúdo educativo sobre
+ * Unidade Astronômica (UA) e Ano-Luz em formato de slides.
+ */
 export default class AnosLuz extends Phaser.Scene {
     constructor() {
         super({ key: 'AnosLuz' });
     }
-
+ 
     preload() {
         this.load.image('direita',   'style/assets/seta_direita.png');
         this.load.image('esquerda',  'style/assets/seta_esquerda.png');
         this.load.image('cientista', 'style/assets/cientista-frente.svg');
-        this.load.image('pause',     'style/assets/botao_pause.svg');
+        this.load.image('pause', 'style/assets/botao_pause.svg');
     }
-
+ 
     create() {
         const { width, height } = this.scale;
 
@@ -55,11 +64,14 @@ export default class AnosLuz extends Phaser.Scene {
     }
 
     mostrarInstrucao() {
+        // Declaração das mensagens importadas
         const atual = this.instrucaoLousa[this.indicePergunta];
         atual.acao = () => {
             this.modal.container.destroy();
             this.slide.visivel(true);
         };
+ 
+        // Configuração do botão e exibição do modal
         this.modal.setPergunta(atual);
         this.modal.show_slow();
     }

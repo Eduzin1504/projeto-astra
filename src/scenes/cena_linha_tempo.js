@@ -1,4 +1,5 @@
-import Carta from "../components/carta.js";
+import config from '../global/config.js';
+import Carta from "../components/carta.js"; 
 import Carta_Target from "../components/carta_target.js";
 import Modal from "../components/modal.js";
 import instrucaoLinha from "../mensagens/instrucao_cena_linha_tempo.js";
@@ -13,18 +14,17 @@ export default class Cena_linha_tempo extends Phaser.Scene {
     preload() {
         this.load.image('pause', 'style/assets/botao_pause.svg');
         // assets visuais das cartas e do fundo dos modais
-        this.load.image('Via_lactea_Galaxias',         './style/assets/Via_lactea_Galaxias.svg');
-        this.load.image('Surgimento_do_sistema_solar', './style/assets/Surgimento_do_sistema_solar.svg');
-        this.load.image('Origem_da_vida',              './style/assets/Origem_da_vida.svg');
-        this.load.image('Primeiras_estrelas',          './style/assets/Primeiras_estrelas.svg');
-        this.load.image('Cartao',                      './style/assets/Modal_respostas.svg');
+        this.load.image('Via_lactea_Galaxias',          './style/assets/Via_lactea_Galaxias.svg');
+        this.load.image('Surgimento_do_sistema_solar',  './style/assets/Surgimento_do_sistema_solar.svg');
+        this.load.image('Origem_da_vida',               './style/assets/Origem_da_vida.svg');
+        this.load.image('Primeiras_estrelas',           './style/assets/Primeiras_estrelas.svg');
+        this.load.image('Cartao',                       './style/assets/Modal_respostas.svg');
+        this.load.image('pause', 'style/assets/botao_pause.svg');
     }
  
     create() {
-        const { width, height } = this.scale;
- 
-        this.pause = this.add.image(width * 0.95, height * 0.10, 'pause').setScale(0.1).setInteractive();
- 
+        this.pause = this.add.image(1220, 650, 'pause').setScale(0.1).setInteractive();
+
         //se o botão de pause for clicado
         this.pause.on('pointerdown', () => {
             //ele começa a tela de configuração e guarda o valor da cena anterior
@@ -32,7 +32,7 @@ export default class Cena_linha_tempo extends Phaser.Scene {
             //a tela anterior é "guardada"
             this.scene.sleep();
         });
- 
+
         // imagens associadas a cada carta, na ordem cronológica correta
         const listaImagens = [
             'Primeiras_estrelas',
@@ -89,9 +89,13 @@ export default class Cena_linha_tempo extends Phaser.Scene {
         // modal de instrução exibido no início da cena
         this.modalInstrucao = new Modal(this, width * 0.78, height * 0.19, 2, 100);
         this.mostrarModalInstrucao();
- 
-        // modal de feedback exibido após a tentativa
-        this.modalFeedback = new Modal(this, width * 0.625, height * 0.56, 2, 275);
+
+        // modal de feedback exibido após a tentativa (depth 0 = sem overlay)
+        this.modalFeedback = new Modal(this, 800, 400, 2, 275, 0xffffff, 32, 0);
+
+        this.events.on('atualizarFonte', () => {
+            this.mostrarModalInstrucao();
+        });
     }
  
     update() {
@@ -135,7 +139,11 @@ export default class Cena_linha_tempo extends Phaser.Scene {
  
     mostrarModalInstrucao() {
         const instrucaoAtual = this.instrucaoLinha[0];
- 
+
+        // recalcula o fontSize com o valor atual do config
+        instrucaoAtual.estiloTitulo.fontSize = `${Math.round(55 * config.fonteEscolhida)}px`;
+        instrucaoAtual.estiloTitulo.wordWrap = { width: Math.round(2000 * config.fonteEscolhida) };
+
         // ao confirmar: avalia todas as cartas e colore os targets com verde/vermelho
         instrucaoAtual.acao = () => {
             this.modalInstrucao.hide();
@@ -159,7 +167,10 @@ export default class Cena_linha_tempo extends Phaser.Scene {
     mostrarModalFeedback() {
         // índice 2 = mensagem de acerto total; índice 1 = mensagem de erro
         const feedbackAtual = this.instrucaoLinha[this.todasCorretas + 1];
- 
+
+        feedbackAtual.estiloTitulo.fontSize = `${Math.round(60 * config.fonteEscolhida)}px`;
+        feedbackAtual.estiloTitulo.wordWrap = { width: Math.round(1200 * config.fonteEscolhida) };
+
         feedbackAtual.acao = () => {
             this.modalFeedback.hide();
  

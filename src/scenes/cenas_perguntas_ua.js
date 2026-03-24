@@ -1,3 +1,4 @@
+import config from '../global/config.js';
 import perguntas2 from '../mensagens/perguntaspt2.js';
 import Modal from '../components/modal.js';
  
@@ -6,12 +7,12 @@ export default class Cena_Perguntas_Ua extends Phaser.Scene {
     constructor() {
         super("Cena_Perguntas_Ua");
     }
- 
+    preload() {
+        this.load.image('pause', 'style/assets/botao_pause.svg');
+    }
     create() {
-        const { width, height } = this.scale;
-              
-        this.pause = this.add.image(width * 0.95, height * 0.10, 'pause').setScale(0.1).setInteractive();
- 
+        this.pause = this.add.image(1220, 650, 'pause').setScale(0.1).setInteractive();
+
         //se o botão de pause for clicado
         this.pause.on('pointerdown', () => {
             //ele começa a tela de configuração e guarda o valor da cena anterior
@@ -19,7 +20,7 @@ export default class Cena_Perguntas_Ua extends Phaser.Scene {
             //a tela anterior é "guardada"
             this.scene.sleep();
         });
- 
+
         this.listaPeguntas  = perguntas2;
         this.indicePergunta = 0;
  
@@ -33,6 +34,10 @@ export default class Cena_Perguntas_Ua extends Phaser.Scene {
         );
  
         this.mostrarPergunta();
+
+        this.events.on('atualizarFonte', () => {
+            this.mostrarPergunta();
+        });
     }
  
     mostrarPergunta() {
@@ -43,7 +48,13 @@ export default class Cena_Perguntas_Ua extends Phaser.Scene {
         }
  
         const perguntaAtual = this.listaPeguntas[this.indicePergunta];
- 
+
+        // recalcula o fontSize com o valor atual do config
+        const fontSizeDescricaoOriginal = parseInt(perguntaAtual.estiloDescricao.fontSize) || 45;
+        perguntaAtual.estiloTitulo.fontSize = `${Math.round(80 * config.fonteEscolhida)}px`;
+        perguntaAtual.estiloDescricao.fontSize = `${Math.round(fontSizeDescricaoOriginal * config.fonteEscolhida)}px`;
+        perguntaAtual.estiloTitulo.wordWrap = { width: Math.round(1100 * config.fonteEscolhida) };
+
         this.modalPergunta.setPergunta({
             ...perguntaAtual,
  

@@ -1,3 +1,4 @@
+import config from '../global/config.js';
 import Modal from '../components/modal.js';
 import instrucaoModalSistema from '../mensagens/instrucao_sistema_solar_modal.js';
  
@@ -10,13 +11,12 @@ export default class SistemaSolarModal extends Phaser.Scene {
     preload() {
         this.load.image('pause', 'style/assets/botao_pause.svg');
         this.load.image('sistema_solar', './style/assets/Sistema_Solar.svg');
+        this.load.image('pause', 'style/assets/botao_pause.svg');
     }
  
     create() {
-        const { width, height } = this.scale;
- 
-        this.pause = this.add.image(width * 0.95, height * 0.10, 'pause').setScale(0.1).setInteractive();
- 
+        this.pause = this.add.image(1220, 650, 'pause').setScale(0.1).setInteractive();
+
         //se o botão de pause for clicado
         this.pause.on('pointerdown', () => {
             //ele começa a tela de configuração e guarda o valor da cena anterior
@@ -24,7 +24,7 @@ export default class SistemaSolarModal extends Phaser.Scene {
             //a tela anterior é "guardada"
             this.scene.sleep();
         });
- 
+
         // imagem do sistema solar exibida como plano de fundo da cena
         this.imagemSistemaSolar = this.add.image(width * 0.29, height * 0.51, 'sistema_solar').setScale(0.65);
  
@@ -35,11 +35,19 @@ export default class SistemaSolarModal extends Phaser.Scene {
         this.modalInstrucao = new Modal(this, width * 0.35, height * 0.69, 1000, 2);
  
         this.mostrarInstrucao();
+
+        this.events.on('atualizarFonte', () => {
+            this.mostrarInstrucao();
+        });
     }
  
     mostrarInstrucao() {
         const instrucaoAtual = this.instrucaoModalSistema[this.indicePergunta];
- 
+
+        instrucaoAtual.estiloTitulo.fontSize = `${Math.round(90 * config.fonteEscolhida)}px`;
+        instrucaoAtual.estiloTitulo.wordWrap = { width: Math.round(800 * config.fonteEscolhida) };
+
+
         // ao confirmar, avança para a cena de perguntas
         instrucaoAtual.acao = () => {
             this.scene.start("Cena_Perguntas_Ua");

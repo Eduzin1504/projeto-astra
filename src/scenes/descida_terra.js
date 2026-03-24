@@ -8,13 +8,12 @@ export default class Descida_Terra extends Phaser.Scene {
         this.load.image('pause', 'style/assets/botao_pause.svg');
         this.load.image('terra', 'style/assets/terra.png');
         this.load.image('nave',  'style/assets/nave.png');
+        this.load.image('pause', 'style/assets/botao_pause.svg');
     }
  
     create() {
-        const { width, height } = this.scale;
- 
-        this.pause = this.add.image(width * 0.95, height * 0.10, 'pause').setScale(0.1).setInteractive();
- 
+        this.pause = this.add.image(1220, 650, 'pause').setScale(0.1).setInteractive();
+
         //se o botão de pause for clicado
         this.pause.on('pointerdown', () => {
             //ele começa a tela de configuração e guarda o valor da cena anterior
@@ -22,7 +21,7 @@ export default class Descida_Terra extends Phaser.Scene {
             //a tela anterior é "guardada"
             this.scene.sleep();
         });
- 
+
         // planeta posicionado na base da tela como cenário de fundo
         const imagemTerra = this.add.image(width / 2, height + 500, 'terra');
         imagemTerra.setScale(1.8);

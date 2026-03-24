@@ -1,23 +1,26 @@
+import modal from '../components/modal.js';
+import instrucaoGuiaAstronauta from '../mensagens/instrucao_guia_astronauta.js';
+// Cena do Guia: apresenta o mapa com a base, o cientista e a NASA,
 import Slide from '../components/slide.js';
-
-export default class GuiaAstronauta extends Phaser.Scene {
+// permitindo o astronauta se mover ao clicar nos elementos necessarios.
+export default class GuiaAstronauta extends Phaser.Scene{
     constructor() {
         super({ key: 'GuiaAstronauta' });
     }
 
     preload() {
-        this.load.image('pause', 'style/assets/botao_pause.svg');
-        this.load.image('nves',       'style/assets/nves.png');
-        this.load.image('direita',    'style/assets/seta_direita.png');
-        this.load.image('esquerda',   'style/assets/seta_esquerda.png');
-        this.load.image('base',       'style/assets/base.png');
-        this.load.image('nasa',       'style/assets/nasa.svg');
-        this.load.image('fundo',      'style/assets/fundo_terra.png');
-        this.load.image('caminho',    'style/assets/caminho.png');
-        this.load.image('cientista',  'style/assets/cientista-frente.svg');
-        this.load.spritesheet('astronauta', 'style/assets/spritesheet_astronauta.png', {
-            frameWidth:  200,
-            frameHeight: 390,
+    this.load.image('nves', 'style/assets/nves.png');
+    this.load.image('pause', 'style/assets/botao_pause.svg');
+    this.load.image('direita', 'style/assets/seta_direita.png');
+    this.load.image('esquerda', 'style/assets/seta_esquerda.png');
+    this.load.image('base', 'style/assets/base.png');
+    this.load.image('nasa', 'style/assets/nasa.svg');
+    this.load.image('fundo', 'style/assets/fundo_terra.png');
+    this.load.image('caminho', 'style/assets/caminho.png');
+    this.load.image('cientista', 'style/assets/cientista-frente.svg');
+    this.load.spritesheet('astronauta', 'style/assets/spritesheet_astronauta.png', {
+        frameWidth: 200,
+        frameHeight: 390,
         });
     }
 
@@ -99,11 +102,9 @@ export default class GuiaAstronauta extends Phaser.Scene {
                 onComplete: () => {
                     this.astronauta.stop();
                     this.astronauta.setFrame(2);
-                    this.astronauta.setFlipX(true);
-                    
-                    // Ajuste da posição da James no diálogo
-                    this.cientista2 = this.add.image(width * 0.90, height * 0.85, 'cientista').setScale(1.0).setDepth(11);
-                    this.slide.visivel(true);
+                    // Imagem ampliada da cientista exibida dentro do painel de diálogo
+                    this.cientista2 = this.add.image(1175, 700, 'cientista').setScale(1.1).setDepth(11);
+                    this.slide.visivel(true); 
                     this.mostrarCenario(false);
                     this.nasa.setInteractive();
                 }
@@ -122,6 +123,13 @@ export default class GuiaAstronauta extends Phaser.Scene {
                 }
             });
         });
+
+        this.events.on('atualizarFonte', () => {
+            if (this.slide) {
+                this.slide.atualizarTamanho();
+            }
+        });
+
     }
 
     mostrarCenario(mostrar) {

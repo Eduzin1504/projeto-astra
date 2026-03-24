@@ -1,5 +1,6 @@
-//importação da classe de instrução telescopio no mensagens e da classe modal.
-import instrucaoTelescopio1 from '../mensagens/instrucao_telescopio1.js';
+//importação da classe de instrução telescopio no mensagens, da classe modal e da classe slide.
+import config from '../global/config.js';
+import instrucaoTelescopio1  from '../mensagens/instrucao_telescopio1.js';
 import Modal from '../components/modal.js';
 import Slide from '../components/slide.js';
  
@@ -43,8 +44,8 @@ export default class Telescopio extends Phaser.Scene {
         this.cenaTelescopio = this.add.container(0, 0, [this.fundo, this.telescopio, this.astronauta, this.cientista]);
  
         //adição do modal.
-        this.modal = new Modal(this, width / 2, height / 2, 2, 2);
-        //indice para o modal
+        this.modal = new Modal(this, 650, 400, 2, 2);
+        //indice para o moval
         this.indicePergunta = 0;
         //variavel é igual a mensagem importada
         this.instrucaoTelescopio1 = instrucaoTelescopio1;
@@ -85,7 +86,7 @@ export default class Telescopio extends Phaser.Scene {
             this.slide.visivel(true);
             this.mostrarTelescopio(false);
             this.telescopio.setInteractive();
-            this.cientista2 = this.add.image(width * 0.94, height * 0.97, 'cientista').setScale(1.1).setDepth(11);
+            this.cientista2 = this.add.image(1175, 700, 'cientista').setScale(1.1).setDepth(11);
         });
  
         //configuração do telescopio ser clicado.
@@ -93,17 +94,26 @@ export default class Telescopio extends Phaser.Scene {
             //se clicar no telescopio muda a cena
             this.scene.start('Cena_zoom');
         });
+
+        this.events.on('atualizarFonte', () => {
+            if (this.slide) {
+                this.slide.atualizarTamanho();
+            }
+        });
     }
- 
-    mostrarInstrucao() {
-        //declaração das mensagens importadas.
-        const atual = this.instrucaoTelescopio1[this.indicePergunta];
-        //configuração do botão e para mostrar o modal.
-        this.modal.setPergunta(atual);
-        this.modal.show();
-    }
- 
-    mostrarTelescopio(mostrar) {
-        this.cenaTelescopio.setVisible(mostrar);
-    }
+
+        mostrarInstrucao() {
+            //declaração dos mensagens importados.
+            const atual = this.instrucaoTelescopio1[this.indicePergunta];
+
+            atual.estiloTitulo.fontSize = `${Math.round(90 * config.fonteEscolhida)}px`;
+            atual.estiloTitulo.wordWrap = { width: Math.round(1100 * config.fonteEscolhida) };
+        
+            //configuração do botão e para mostrar o modal.
+            this.modal.setPergunta(atual);
+            this.modal.show();
+        }
+            mostrarTelescopio(mostrar) {
+            this.cenaTelescopio.setVisible(mostrar);
+        }
 }
