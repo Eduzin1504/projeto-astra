@@ -1,3 +1,5 @@
+//Importa o tamanho da fonte a ser escolhida
+import config from '../global/config.js';
 // importa os dados da mensagem de boas-vindas
 import instrucaoBemVindo from '../mensagens/instrucao_bem_vindo.js';
 // importa a classe modal 
@@ -37,11 +39,20 @@ export default class BemVindo extends Phaser.Scene
             //a tela anterior é "guardada"
             this.scene.sleep();
         });
+
+        this.events.on('atualizarFonte', () => {
+            this.mostrarInstrucao();
+        });
     }
 
     // método de exibição da mensagem no modal
     mostrarInstrucao() {
         const atual = this.instrucaoBemVindo [this.indicePergunta];
+
+        // recalcula o fontSize com o valor atual do config
+        atual.estiloTitulo.fontSize = `${Math.round(90 * config.fonteEscolhida)}px`;
+        atual.estiloDescricao.fontSize = `${Math.round(70 * config.fonteEscolhida)}px`;
+        atual.estiloTitulo.wordWrap = { width: Math.round(1100 * config.fonteEscolhida)};
         
         // ação de mudar de cena para "Sistema_Solar"
         atual.acao = () => {

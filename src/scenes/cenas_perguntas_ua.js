@@ -1,3 +1,4 @@
+import config from '../global/config.js';
 import perguntas2 from '../mensagens/perguntaspt2.js';
 import Modal from '../components/modal.js';
 
@@ -27,6 +28,10 @@ export default class Cena_Perguntas_Ua extends Phaser.Scene {
         this.modalPergunta = new Modal(this, 900, 600, 2, 2);
 
         this.mostrarPergunta();
+
+        this.events.on('atualizarFonte', () => {
+            this.mostrarPergunta();
+        });
     }
 
     mostrarPergunta() {
@@ -37,6 +42,12 @@ export default class Cena_Perguntas_Ua extends Phaser.Scene {
         }
 
         const perguntaAtual = this.listaPeguntas[this.indicePergunta];
+
+        // recalcula o fontSize com o valor atual do config
+        const fontSizeDescricaoOriginal = parseInt(perguntaAtual.estiloDescricao.fontSize) || 45;
+        perguntaAtual.estiloTitulo.fontSize = `${Math.round(80 * config.fonteEscolhida)}px`;
+        perguntaAtual.estiloDescricao.fontSize = `${Math.round(fontSizeDescricaoOriginal * config.fonteEscolhida)}px`;
+        perguntaAtual.estiloTitulo.wordWrap = { width: Math.round(1100 * config.fonteEscolhida) };
 
         this.modalPergunta.setPergunta({
             ...perguntaAtual,

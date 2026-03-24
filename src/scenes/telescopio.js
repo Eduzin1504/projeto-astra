@@ -1,4 +1,5 @@
 //importação da classe de instrução telescopio no mensagens, da classe modal e da classe slide.
+import config from '../global/config.js';
 import instrucaoTelescopio1  from '../mensagens/instrucao_telescopio1.js';
 import Modal from '../components/modal.js';
 import Slide from '../components/slide.js';
@@ -82,11 +83,20 @@ export default class Telescopio extends Phaser.Scene {
             //se clicar no telescopio muda a cena
             this.scene.start('Cena_zoom')
         });
+
+        this.events.on('atualizarFonte', () => {
+            if (this.slide) {
+                this.slide.atualizarTamanho();
+            }
+        });
     }
 
         mostrarInstrucao() {
             //declaração dos mensagens importados.
             const atual = this.instrucaoTelescopio1[this.indicePergunta];
+
+            atual.estiloTitulo.fontSize = `${Math.round(90 * config.fonteEscolhida)}px`;
+            atual.estiloTitulo.wordWrap = { width: Math.round(1100 * config.fonteEscolhida) };
         
             //configuração do botão e para mostrar o modal.
             this.modal.setPergunta(atual);
