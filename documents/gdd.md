@@ -320,6 +320,16 @@ Essa imagem representa uma concept art da primeira spritesheet do nosso jogo, a 
 
 Essas imagens representam os primeiros traços na criação de personagens do nosso jogo. Na imagem da esquerda, há a representação do astronauta que pilotará a nave , sendo possível vê-lo em algumas fases do jogo e tendo sido pensado do zero por integrantes do grupo. Já na da direita, vemos a personagem Dorothy, inspirada na personagem de mesmo nome no filme "Estrelas Além do Tempo", e ela será a cientista que será encontrada na fase da Terra
 
+### Itens Coletáveis
+
+<div align="center">
+ Figura 12: Concept Art - Itens coletáveis <br><br>
+ <img src="../assets/conceptart.png" width="500" alt="Título"><br>
+ <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
+</div>
+
+Esses desenhos são a primeira versão dos itens coletáveis do nosso jogo, que serão pegos na cena cinco de Marte. Esses traços representam elementos que serão usados para formar uma base espacial, como uma rocha, basalto, poeira, molécula de dióxido de carbono, gelo e cinzas vulcânicas. Essa concept art possui traços e cores bem simples, para facilitar a visualização das imagens pelo jogador.
+
 ### Mapa do jogo
 
 <div align="center">
