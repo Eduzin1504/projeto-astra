@@ -38,7 +38,7 @@ const config = {
         arcade: { debug: false }
     },
 
-    scene: [BemVindo, Telescopio, AnosLuz, Cena_Perguntas_Ua, Chegada_terra, Descida_Terra, Sistema_Solar, PrimeiroTutorial, Tutorial, Aterrissagem_terra, Lousa, Terra_Marte, Cena_linha_tempo, Cena_zoom, GuiaAstronauta, SistemaSolarModal, Pause]
+    scene: [BemVindo, Lousa, Telescopio, AnosLuz, Cena_Perguntas_Ua, Chegada_terra, Descida_Terra, Sistema_Solar, PrimeiroTutorial, Tutorial, Aterrissagem_terra, Terra_Marte, Cena_linha_tempo, Cena_zoom, GuiaAstronauta, SistemaSolarModal, Pause]
 
 };
 

@@ -25,6 +25,8 @@ export default class AnosLuz extends Phaser.Scene {
             this.scene.sleep();
         });
 
+        const textoSlide = 'O QUE É A UNIDADE ASTRONÔMICA (UA)?\n\nÉ A DISTÂNCIA MÉDIA ENTRE A TERRA E O SOL: CERCA DE 150 MILHÕES DE KM.\n\nUSADA PARA TORNAR OS CÁLCULOS DENTRO DO SISTEMA SOLAR MAIS PRÁTICOS.\n\nAPLICADA PARA MEDIR ÓRBITAS DE PLANETAS, ASTEROIDES E COMETAS.\n\nAPLICAÇÃO DA UNIDADE ASTRONÔMICA\n\nDE UA PARA QUILÔMETROS: DISTÂNCIA (KM) = UA X 149.597.870.\n\nDE QUILÔMETROS PARA UA: UA = DISTÂNCIA (KM) / 149.597.870.\n\nEXEMPLO: MARTE NÃO ESTÁ A 227 MILHÕES DE KM DO SOL, ESTÁ A APENAS 1,52 UA.\n\nO QUE É UM ANO-LUZ?\n\nÉ A DISTÂNCIA QUE A LUZ PERCORRE EM UM ANO NO VÁCUO.\n\nA LUZ VIAJA A 300.000 KM POR SEGUNDO.\n\n1 ANO-LUZ = CERCA DE 9,46 TRILHÕES DE QUILÔMETROS.\n\nUSADO PARA MEDIR DISTÂNCIAS ALÉM DO SISTEMA SOLAR, ENTRE ESTRELAS E GALÁXIAS.\n\nAPLICAÇÃO DE ANO-LUZ\n\nDISTÂNCIA = VELOCIDADE X TEMPO.\n\n1 ANO-LUZ = 300.000 KM/S X (365 X 24 X 3600).\n\nEXEMPLO: A ESTRELA PROXIMA CENTAURI, A MAIS PRÓXIMA DO SOL, ESTÁ A 4,24 ANOS-LUZ DA TERRA, ISSO SIGNIFICA QUE A LUZ QUE VEMOS DELA HOJE SAIU DE LÁ HÁ MAIS DE 4 ANOS.';
+
         this.slide = new Slide(
             this,
             width * 0.031,      
@@ -32,36 +34,8 @@ export default class AnosLuz extends Phaser.Scene {
             width * 0.922,      
             height * 0.833,     
             32,                 
-            [
-                '\n\n\n- É A DISTÂNCIA MÉDIA ENTRE A TERRA E O SOL: CERCA DE 150 MILHÕES DE KM',
-                '\n\n\n- USADA PARA TORNAR OS CÁLCULOS DENTRO DO SISTEMA SOLAR MAIS PRÁTICOS',
-                '\n\n\n- APLICADA PARA MEDIR ÓRBITAS DE PLANETAS, ASTEROIDES E COMETAS.',
-                '\n\n\n- DE UA PARA QUILÔMETROS: DISTÂNCIA (KM) = UA X 149.597.870',
-                '\n\n\n- DE QUILÔMETROS PARA UA: UA = DISTÂNCIA (KM) / 149.597.870',
-                '\n\n\n- EXEMPLO: MARTE NÃO ESTÁ A 227 MILHÕES DE KM DO SOL — ESTÁ A APENAS 1,52 UA',
-                '\n\n\n- É A DISTÂNCIA QUE A LUZ PERCORRE EM UM ANO NO VÁCUO',
-                '\n\n\n- A LUZ VIAJA A 300.000 KM POR SEGUNDO',
-                '\n\n\n- 1 ANO-LUZ = CERCA DE 9,46 TRILHÕES DE QUILÔMETROS',
-                '\n\n\n- USADO PARA MEDIR DISTÂNCIAS ALÉM DO SISTEMA SOLAR, ENTRE ESTRELAS E GALÁXIAS',
-                '\n\n\n- DISTÂNCIA = VELOCIDADE X TEMPO',
-                '\n\n\n- 1 ANO-LUZ = 300.000 KM/S X (365 X 24 X 3600)',
-                '\n\n\n- EXEMPLO: A ESTRELA PROXIMA CENTAURI, A MAIS PRÓXIMA DO SOL, ESTÁ A 4,24 ANOS-LUZ DA TERRA — ISSO SIGNIFICA QUE A LUZ QUE VEMOS DELA HOJE SAIU DE LÁ HÁ MAIS DE 4 ANOS'
-            ],
-            [
-                'O QUE É A UNIDADE ASTRONÔMICA (UA)?',
-                'O QUE É A UNIDADE ASTRONÔMICA (UA)?',
-                'O QUE É A UNIDADE ASTRONÔMICA (UA)?',
-                'APLICAÇÃO DA UNIDADE ASTRONÔMICA',
-                'APLICAÇÃO DA UNIDADE ASTRONÔMICA',
-                'APLICAÇÃO DA UNIDADE ASTRONÔMICA',
-                'O QUE É UM ANO-LUZ?',
-                'O QUE É UM ANO-LUZ?',
-                'O QUE É UM ANO-LUZ?',
-                'O QUE É UM ANO-LUZ?',
-                'APLICAÇÃO DE ANO-LUZ',
-                'APLICAÇÃO DE ANO-LUZ',
-                'APLICAÇÃO DE ANO-LUZ',
-            ],
+            textoSlide,
+            'ANOS-LUZ',
             width * 0.10,       
             height * 0.25,      
             width * 0.75,       
