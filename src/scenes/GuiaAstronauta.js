@@ -26,7 +26,7 @@ export default class GuiaAstronauta extends Phaser.Scene{
 
 // Monta o cenário: fundo, caminho, base, NASA, nave, cientista e astronauta.
     create() {
-        this.pause = this.add.image(1220, 650, 'pause').setScale(0.1).setInteractive().setDepth(100);
+        this.pause = this.add.image(1150, 120, 'pause').setScale(0.1).setInteractive().setDepth(100);
 
         this.slide = new Slide(this, 40, 60, 1180, 600, 32, 
             ['\n\nSOU A ASTROFISICA JAMES, E IREI GUIÁ-LÓ EM SUA PROXIMA MISSÃO.\n\n\nPARA SEGUIR ADIANTE CLIQUE NA BASE DA NASA!\n\nESTOU LOGO ATRAS DE VOCÊ.'],
@@ -137,8 +137,17 @@ export default class GuiaAstronauta extends Phaser.Scene{
                 }
             });
         });
+
+        this.events.on('atualizarFonte', () => {
+            if (this.slide) {
+                this.slide.atualizarTamanho();
+            }
+        });
+
     }
 
+
+    
         mostrarCenario(mostrar) {
             this.cena.setVisible(mostrar);
         }

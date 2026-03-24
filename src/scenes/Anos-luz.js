@@ -1,3 +1,5 @@
+//Importa o tamanho da fonte a ser escolhida
+import config from '../global/config.js';
 // Importa o array de instruções exibidas na lousa (modal introdutório)
 import instrucaoLousa from '../mensagens/instrucao_lousa.js';
 // Importa o componente de modal reutilizável
@@ -83,13 +85,23 @@ export default class AnosLuz extends Phaser.Scene {
  
         // Exibe o modal de instrução inicial
         this.mostrarInstrucao();
+
+        this.events.on('atualizarFonte', () => {
+            if (this.slide) {
+                this.slide.atualizarTamanho();
+            }
+        });
     }
  
     // Função de mostrar a instrução
     mostrarInstrucao() {
         // Declaração das mensagens importadas
         const atual = this.instrucaoLousa[this.indicePergunta];
- 
+        
+        // recalcula o fontSize com o valor atual do config
+        atual.estiloTitulo.fontSize = `${Math.round(90 * config.fonteEscolhida)}px`;
+        atual.estiloTitulo.wordWrap = { width: Math.round(1100 * config.fonteEscolhida)};
+
         // Quando o botão de continuar for acionado ele vai:
         atual.acao = () => {
             // Destruir o modal

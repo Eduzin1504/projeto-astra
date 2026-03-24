@@ -1,3 +1,4 @@
+import config from '../global/config.js';
 export default class Slide {
     constructor(cena, x, y, largura, altura, curva, textos, titulos, xTexto, yTexto, yLimite, xTitulo, yTitulo, xPlay, yPlay, xBotao, novaCena) {
         this.cena = cena;
@@ -11,7 +12,7 @@ export default class Slide {
 
         this.texto = cena.add.text(xTexto, yTexto, this.listaTextos[this.indiceAtual], {
         //tamanho do texto.
-        fontSize: '38px', 
+        fontSize: `${Math.round(38 * config.fonteEscolhida)}px`, 
         //tamanho do texto.
         fill: '#000000',
         //alinhamento do texto.
@@ -26,7 +27,7 @@ export default class Slide {
 
         this.titulo = cena.add.text(xTitulo, yTitulo, this.listaTitulo[this.indiceAtual], {
         //tamanho do título
-        fontSize: '60px', 
+        fontSize: `${Math.round(60 * config.fonteEscolhida)}px`, 
         //cor do título
         fill: '#000000',
         fontFamily: 'APHONT',
@@ -118,5 +119,11 @@ export default class Slide {
             if (mostrar) {
                 this.escreverTextoAnimado();
             }
+        }
+
+        atualizarTamanho () {
+            const escala = config.fonteEscolhida || 1;
+            this.texto.setFontSize(`${Math.round(38 * escala)}px`);
+            this.titulo.setFontSize(`${Math.round(60 * escala)}px`);
         }
 }

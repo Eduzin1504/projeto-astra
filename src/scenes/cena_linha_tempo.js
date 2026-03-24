@@ -1,3 +1,4 @@
+import config from '../global/config.js';
 import Carta from "../components/carta.js"; 
 import Carta_Target from "../components/carta_target.js";
 import Modal from "../components/modal.js";
@@ -87,9 +88,13 @@ export default class Cena_linha_tempo extends Phaser.Scene {
         // modal de instrução exibido no início da cena
         this.modalInstrucao = new Modal(this, 1000, 140, 2, 100);
         this.mostrarModalInstrucao();
-        
-        // modal de feedback exibido após a tentativa
-        this.modalFeedback = new Modal(this, 800, 400, 2, 275);
+
+        // modal de feedback exibido após a tentativa (depth 0 = sem overlay)
+        this.modalFeedback = new Modal(this, 800, 400, 2, 275, 0xffffff, 32, 0);
+
+        this.events.on('atualizarFonte', () => {
+            this.mostrarModalInstrucao();
+        });
     }
 
     update() {
@@ -134,6 +139,10 @@ export default class Cena_linha_tempo extends Phaser.Scene {
     mostrarModalInstrucao() {
         const instrucaoAtual = this.instrucaoLinha[0];
 
+        // recalcula o fontSize com o valor atual do config
+        instrucaoAtual.estiloTitulo.fontSize = `${Math.round(55 * config.fonteEscolhida)}px`;
+        instrucaoAtual.estiloTitulo.wordWrap = { width: Math.round(2000 * config.fonteEscolhida) };
+
         // ao confirmar: avalia todas as cartas e colore os targets com verde/vermelho
         instrucaoAtual.acao = () => {
             this.modalInstrucao.hide();
@@ -157,6 +166,9 @@ export default class Cena_linha_tempo extends Phaser.Scene {
     mostrarModalFeedback() {
         // índice 2 = mensagem de acerto total; índice 1 = mensagem de erro
         const feedbackAtual = this.instrucaoLinha[this.todasCorretas + 1];
+
+        feedbackAtual.estiloTitulo.fontSize = `${Math.round(60 * config.fonteEscolhida)}px`;
+        feedbackAtual.estiloTitulo.wordWrap = { width: Math.round(1200 * config.fonteEscolhida) };
 
         feedbackAtual.acao = () => {
             this.modalFeedback.hide();

@@ -1,4 +1,5 @@
 //importação da classe de instrução lousa no mensagens, da classe modal e da classe slide.
+import config from '../global/config.js';
 import instrucaoLousa from '../mensagens/instrucao_lousa.js';
 import Modal from '../components/modal.js';
 import Slide from '../components/slide.js';
@@ -67,11 +68,22 @@ export default class Lousa extends Phaser.Scene {
 
         //função para mostrar o modal.
         this.mostrarInstrucao();
+
+        this.events.on('atualizarFonte', () => {
+            this.mostrarInstrucao();
+            if (this.slide) {
+                this.slide.atualizarTamanho();
+            }
+        });
     }
         //fuunção de mostrar a instrução.
         mostrarInstrucao() {
             //declaração dos mensagens importados.
     const atual = this.instrucaoLousa[this.indicePergunta];
+
+        atual.estiloTitulo.fontSize = `${Math.round(90 * config.fonteEscolhida)}px`;
+        atual.estiloTitulo.wordWrap = { width: Math.round(1100 * config.fonteEscolhida) };
+
     // quando o botão de continuar ser acionado ele vai:
     atual.acao = () => {
         //destrutir o modal.

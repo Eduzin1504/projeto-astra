@@ -119,7 +119,8 @@ export default class Pause extends Phaser.Scene {
         
         this.voltar.caixa.on('pointerdown', () => {
             this.scene.stop('Pause');
-            this.scene.wake(this.cenaAnterior); 
+            this.scene.wake(this.cenaAnterior);
+            this.scene.get(this.cenaAnterior).events.emit('atualizarFonte');
         });
 
         this.tela1 = this.add.container(0, 0, [this.som.caixa, this.som.botao, this.fonte.caixa, this.fonte.botao, this.voltar.caixa, this.voltar.botao, this.texto1]);

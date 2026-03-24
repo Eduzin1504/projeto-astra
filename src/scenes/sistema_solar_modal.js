@@ -1,3 +1,4 @@
+import config from '../global/config.js';
 import Modal from '../components/modal.js';
 import instrucaoModalSistema from '../mensagens/instrucao_sistema_solar_modal.js';
 
@@ -33,10 +34,18 @@ export default class SistemaSolarModal extends Phaser.Scene {
         this.modalInstrucao = new Modal(this, 450, 500, 1000, 2);
 
         this.mostrarInstrucao();
+
+        this.events.on('atualizarFonte', () => {
+            this.mostrarInstrucao();
+        });
     }
 
     mostrarInstrucao() {
         const instrucaoAtual = this.instrucaoModalSistema[this.indicePergunta];
+
+        instrucaoAtual.estiloTitulo.fontSize = `${Math.round(90 * config.fonteEscolhida)}px`;
+        instrucaoAtual.estiloTitulo.wordWrap = { width: Math.round(800 * config.fonteEscolhida) };
+
 
         // ao confirmar, avança para a cena de perguntas
         instrucaoAtual.acao = () => {
