@@ -21,16 +21,20 @@ export default class PrimeiroTutorial extends Phaser.Scene {
         this.mostrarInstrucao();
         
         this.events.on('atualizarFonte', () => {
-            this.mostrarInstrucao();
+            // Mudou de 'this.modal' para 'this.modalInstrucao' e adicionou o '.scene'
+            if (this.modalInstrucao && this.modalInstrucao.container && this.modalInstrucao.container.scene && this.modalInstrucao.container.visible) {
+                this.mostrarInstrucao();
+            }
         });
     }
 
     mostrarInstrucao() {
         const instrucaoAtual = this.instrucaoTutorial[this.indicePergunta];
 
-        instrucaoAtual.estiloTitulo.fontSize = `${Math.round(70 * config.fonteEscolhida)}px`;
-        instrucaoAtual.estiloDescricao.fontSize = `${Math.round(45 * config.fonteEscolhida)}px`;
-        instrucaoAtual.estiloTitulo.wordWrap = { width: Math.round(1000 * config.fonteEscolhida) };
+        const escala = config.fonteEscolhida || 1;
+        instrucaoAtual.estiloTitulo.fontSize = `${Math.round(70 * escala)}px`;
+        instrucaoAtual.estiloDescricao.fontSize = `${Math.round(45 * escala)}px`;
+        instrucaoAtual.estiloTitulo.wordWrap = { width: Math.round(1000 * escala) };
 
         // ao confirmar, avança para a cena do tutorial
         instrucaoAtual.acao = () => {

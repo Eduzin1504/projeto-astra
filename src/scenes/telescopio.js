@@ -24,7 +24,7 @@ export default class Telescopio extends Phaser.Scene {
     create() {
         const { width, height } = this.scale;
  
-        this.pause = this.add.image(width * 0.95, height * 0.10, 'pause').setScale(0.1).setInteractive();
+        this.pause = this.add.image(width * 0.95, height * 0.10, 'pause').setScale(0.1).setInteractive().setDepth(21);
  
         //se o botão de pause for clicado
         this.pause.on('pointerdown', () => {
@@ -44,7 +44,9 @@ export default class Telescopio extends Phaser.Scene {
         this.cenaTelescopio = this.add.container(0, 0, [this.fundo, this.telescopio, this.astronauta, this.cientista]);
  
         //adição do modal.
-        this.modal = new Modal(this, 650, 400, 2, 2);
+        this.modal = new Modal(this, width / 1.7, height / 1.7, 2, 2);
+        this.modal.container.setDepth(20);
+        this.modal.enableOverlay();
         //indice para o moval
         this.indicePergunta = 0;
         //variavel é igual a mensagem importada
@@ -96,8 +98,11 @@ export default class Telescopio extends Phaser.Scene {
         });
 
         this.events.on('atualizarFonte', () => {
+            if (this.modal && this.modal.container && this.modal.container.scene && this.modal.container.visible){
+            this.mostrarInstrucao();
+            }
             if (this.slide) {
-                this.slide.atualizarTamanho();
+            this.slide.atualizarTamanho(); 
             }
         });
     }
@@ -106,8 +111,9 @@ export default class Telescopio extends Phaser.Scene {
             //declaração dos mensagens importados.
             const atual = this.instrucaoTelescopio1[this.indicePergunta];
 
-            atual.estiloTitulo.fontSize = `${Math.round(90 * config.fonteEscolhida)}px`;
-            atual.estiloTitulo.wordWrap = { width: Math.round(1100 * config.fonteEscolhida) };
+            const escala = config.fonteEscolhida || 1;
+            atual.estiloTitulo.fontSize = `${Math.round(90 * escala)}px`;
+            atual.estiloTitulo.wordWrap = { width: Math.round(1100 * escala) };
         
             //configuração do botão e para mostrar o modal.
             this.modal.setPergunta(atual);

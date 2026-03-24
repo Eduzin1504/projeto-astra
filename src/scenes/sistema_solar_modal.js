@@ -36,15 +36,18 @@ export default class SistemaSolarModal extends Phaser.Scene {
         this.mostrarInstrucao();
 
         this.events.on('atualizarFonte', () => {
-            this.mostrarInstrucao();
+            if (this.modalInstrucao && this.modalInstrucao.container && this.modalInstrucao.container.scene && this.modalInstrucao.container.visible) {
+                this.mostrarInstrucao();
+            }
         });
     }
 
     mostrarInstrucao() {
         const instrucaoAtual = this.instrucaoModalSistema[this.indicePergunta];
 
-        instrucaoAtual.estiloTitulo.fontSize = `${Math.round(90 * config.fonteEscolhida)}px`;
-        instrucaoAtual.estiloTitulo.wordWrap = { width: Math.round(800 * config.fonteEscolhida) };
+        const escala = config.fonteEscolhida || 1;
+        instrucaoAtual.estiloTitulo.fontSize = `${Math.round(90 * escala)}px`;
+        instrucaoAtual.estiloTitulo.wordWrap = { width: Math.round(800 * escala) };
 
 
         // ao confirmar, avança para a cena de perguntas

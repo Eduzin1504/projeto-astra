@@ -78,7 +78,9 @@ export default class Cena_zoom extends Phaser.Scene {
         this.modalConcluido = new Modal(this, 600, 450, 2, 2, 0xffffff, 20);
 
         this.events.on('atualizarFonte', () => {
+            if (this.modalConcluido && this.modalConcluido.container && this.modalConcluido.container.scene && this.modalConcluido.container.visible) {
             this.conquistouBadges();
+            }
         });
     }
 
@@ -109,10 +111,12 @@ export default class Cena_zoom extends Phaser.Scene {
             // exibe modal de conclusão e avança para a próxima cena ao confirmar
             const instrucaoConclusao = this.instrucaoTelescopio[3];
 
+            const escala = config.fonteEscolhida || 1;
+
             // recalcula o fontSize com o valor atual do config
-            instrucaoConclusao.estiloTitulo.fontSize = `${Math.round(90 * config.fonteEscolhida)}px`;
-            instrucaoConclusao.estiloTitulo.wordWrap = { width: Math.round(1100 * config.fonteEscolhida) };
-            instrucaoConclusao.estiloDescricao.fontSize = `${Math.round(70 * config.fonteEscolhida)}px`;
+            instrucaoConclusao.estiloTitulo.fontSize = `${Math.round(90 * escala)}px`;
+            instrucaoConclusao.estiloTitulo.wordWrap = { width: Math.round(1100 * escala) };
+            instrucaoConclusao.estiloDescricao.fontSize = `${Math.round(70 * escala)}px`;
 
             instrucaoConclusao.acao = () => {
                 this.scene.start("AnosLuz");

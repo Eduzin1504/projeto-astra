@@ -61,6 +61,15 @@ export default class AnosLuz extends Phaser.Scene {
         this.instrucaoLousa = instrucaoLousa;
         this.indicePergunta = 0;
         this.mostrarInstrucao();
+
+        this.events.on('atualizarFonte', () => {
+            if (this.modal && this.modal.container && this.modal.container.visible) {
+            this.mostrarInstrucao(); 
+            }
+            if (this.slide) {
+            this.slide.atualizarTamanho(); 
+            }
+        });
     }
 
 
@@ -68,8 +77,10 @@ export default class AnosLuz extends Phaser.Scene {
 
         const atual = this.instrucaoLousa[this.indicePergunta];
 
-        atual.estiloTitulo.fontSize = `${Math.round(90 * config.fonteEscolhida)}px`;
-        atual.estiloTitulo.wordWrap = { width: Math.round(1100 * config.fonteEscolhida) };
+        const escala = config.fonteEscolhida || 1;
+
+        atual.estiloTitulo.fontSize = `${Math.round(90 * escala)}px`;
+        atual.estiloTitulo.wordWrap = { width: Math.round(1100 * escala) };
 
 
         atual.acao = () => {

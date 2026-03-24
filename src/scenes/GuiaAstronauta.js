@@ -1,4 +1,5 @@
 import modal from '../components/modal.js';
+import config from '../global/config.js';
 import instrucaoGuiaAstronauta from '../mensagens/instrucao_guia_astronauta.js';
 // Cena do Guia: apresenta o mapa com a base, o cientista e a NASA,
 import Slide from '../components/slide.js';
@@ -55,13 +56,7 @@ export default class GuiaAstronauta extends Phaser.Scene{
 
         // Exibe instrução inicial antes da cena começar
         this.cientista.disableInteractive();
-        this.modal.setPergunta({
-            ...instrucaoGuiaAstronauta[0],
-            acao: () => {
-                this.modal.destroy();
-                this.cientista.setInteractive();
-            }
-        });
+        this.mostrarInstrucao();
         this.modal.show();
 
         // Animação de caminhada usando frames 0 a 7 do sprisheet, em loop infinito
@@ -112,6 +107,7 @@ export default class GuiaAstronauta extends Phaser.Scene{
                     this.nasa.setInteractive();
                 }
             });
+            
         });
         // Clique na NASA: astronauta caminha até ela
         this.nasa.on('pointerdown', () => {
@@ -139,14 +135,33 @@ export default class GuiaAstronauta extends Phaser.Scene{
         });
 
         this.events.on('atualizarFonte', () => {
+            if (this.modal && this.modal.container && this.modal.container.scene && this.modal.container.visible) {
+                this.mostrarInstrucao(); 
+            }
             if (this.slide) {
-                this.slide.atualizarTamanho();
+                this.slide.atualizarTamanho(); 
             }
         });
 
+
     }
 
+        mostrarInstrucao() {
+    const instrucaoAtual = instrucaoGuiaAstronauta[0];
+    const escala = config.fonteEscolhida || 1;
 
+    if (instrucaoAtual.estiloTitulo) instrucaoAtual.estiloTitulo.fontSize = `${Math.round(60 * escala)}px`;
+    if (instrucaoAtual.estiloDescricao) instrucaoAtual.estiloDescricao.fontSize = `${Math.round(40 * escala)}px`;
+
+    this.modal.setPergunta({
+        ...instrucaoAtual,
+        acao: () => {
+            this.modal.hide(); // hide() no lugar de destroy() evita erros futuros
+            this.cientista.setInteractive();
+        }
+    });
+        this.modal.show();
+    }
     
         mostrarCenario(mostrar) {
             this.cena.setVisible(mostrar);

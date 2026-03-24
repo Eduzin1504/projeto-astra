@@ -58,7 +58,9 @@ export default class Sistema_Solar extends Phaser.Scene {
         this.mostrarInstrucao();
 
         this.events.on('atualizarFonte', () => {
-            this.mostrarInstrucao();
+            if (this.modal && this.modal.container && this.modal.container.scene && this.modal.container.visible) {
+                this.mostrarInstrucao();
+            }
         });
     }
 
@@ -66,10 +68,11 @@ export default class Sistema_Solar extends Phaser.Scene {
     mostrarInstrucao() {
         const atual = this.instrucaoSistema [0];
 
-        atual.estiloTitulo.fontSize = `${Math.round(55 * config.fonteEscolhida)}px`;
-        atual.estiloTitulo.wordWrap = { width: Math.round(900 * config.fonteEscolhida) };
-        atual.estiloDescricao.fontSize = `${Math.round(38 * config.fonteEscolhida)}px`;
-        atual.estiloDescricao.wordWrap = { width: Math.round(700 * config.fonteEscolhida) };
+        const escala = config.fonteEscolhida || 1;
+        atual.estiloTitulo.fontSize = `${Math.round(55 * escala)}px`;
+        atual.estiloTitulo.wordWrap = { width: Math.round(900 * escala) };
+        atual.estiloDescricao.fontSize = `${Math.round(38 * escala)}px`;
+        atual.estiloDescricao.wordWrap = { width: Math.round(700 * escala) };
 
         this.modal.setPergunta(atual);
         

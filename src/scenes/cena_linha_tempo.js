@@ -93,7 +93,12 @@ export default class Cena_linha_tempo extends Phaser.Scene {
         this.modalFeedback = new Modal(this, 800, 400, 2, 275, 0xffffff, 32, 0);
 
         this.events.on('atualizarFonte', () => {
-            this.mostrarModalInstrucao();
+            if (this.modalInstrucao && this.modalInstrucao.container && this.modalInstrucao.container.scene && this.modalInstrucao.container.visible) {
+                this.mostrarModalInstrucao();
+            }
+            if (this.modalFeedback && this.modalFeedback.container && this.modalFeedback.container.scene && this.modalFeedback.container.visible) {
+                this.mostrarModalFeedback();
+            }
         });
     }
 
@@ -139,9 +144,11 @@ export default class Cena_linha_tempo extends Phaser.Scene {
     mostrarModalInstrucao() {
         const instrucaoAtual = this.instrucaoLinha[0];
 
+        const escala = config.fonteEscolhida || 1;
+
         // recalcula o fontSize com o valor atual do config
-        instrucaoAtual.estiloTitulo.fontSize = `${Math.round(55 * config.fonteEscolhida)}px`;
-        instrucaoAtual.estiloTitulo.wordWrap = { width: Math.round(2000 * config.fonteEscolhida) };
+        instrucaoAtual.estiloTitulo.fontSize = `${Math.round(55 * escala)}px`;
+        instrucaoAtual.estiloTitulo.wordWrap = { width: Math.round(2000 * escala) };
 
         // ao confirmar: avalia todas as cartas e colore os targets com verde/vermelho
         instrucaoAtual.acao = () => {
@@ -167,8 +174,10 @@ export default class Cena_linha_tempo extends Phaser.Scene {
         // índice 2 = mensagem de acerto total; índice 1 = mensagem de erro
         const feedbackAtual = this.instrucaoLinha[this.todasCorretas + 1];
 
-        feedbackAtual.estiloTitulo.fontSize = `${Math.round(60 * config.fonteEscolhida)}px`;
-        feedbackAtual.estiloTitulo.wordWrap = { width: Math.round(1200 * config.fonteEscolhida) };
+        const escala = config.fonteEscolhida || 1;
+
+        feedbackAtual.estiloTitulo.fontSize = `${Math.round(60 * escala)}px`;
+        feedbackAtual.estiloTitulo.wordWrap = { width: Math.round(1200 * escala) };
 
         feedbackAtual.acao = () => {
             this.modalFeedback.hide();

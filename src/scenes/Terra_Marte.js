@@ -27,7 +27,9 @@ export default class Terra_Marte extends ChuvaMeteoros {
         }
 
         this.events.on('atualizarFonte', () => {
+            if (this.modal && this.modal.container && this.modal.container.visible) {
             this.mostrarPergunta();
+            }
         });
     }
 
@@ -49,8 +51,9 @@ export default class Terra_Marte extends ChuvaMeteoros {
         const atual = this.perguntas[this.indicePergunta];
         this.pararChuva();
 
-        atual.estiloTitulo.fontSize = `${Math.round(parseInt(atual.estiloTitulo.fontSize) * config.fonteEscolhida)}px`;
-        atual.estiloDescricao.fontSize = `${Math.round(parseInt(atual.estiloDescricao.fontSize) * config.fonteEscolhida)}px`;
+        const escala = config.fonteEscolhida || 1;
+        atual.estiloTitulo.fontSize = `${Math.round(60 * escala)}px`;
+        atual.estiloDescricao.fontSize = `${Math.round(40 * escala)}px`;
         atual.estiloTitulo.wordWrap = { width: Math.round(1100 * config.fonteEscolhida) };
 
         this.modal.setPergunta({

@@ -1,3 +1,4 @@
+import config from '../global/config.js';
 export default class TextScroll {
     constructor(scene, x, y, texto, largura, altura) {
         this.scrollY    = 0;
@@ -14,10 +15,10 @@ export default class TextScroll {
         };
 
         this.container = scene.add.container(x, y);
-        const textoObjeto = scene.add.text(0, 0, texto, style);
-        this.container.add(textoObjeto);
+        this.textoObjeto = scene.add.text(0, 0, texto, style);
+        this.container.add(this.textoObjeto);
 
-        this.alturaTotal = textoObjeto.height;
+        this.alturaTotal = this.textoObjeto.height;
 
         const maskShape = scene.add.graphics();
         maskShape.fillRect(x, y, largura, altura);
@@ -53,4 +54,10 @@ export default class TextScroll {
         this.container.setVisible(mostrar);
         this.zona.setVisible(mostrar);
     }
+
+    atualizarTamanhoFonte() { 
+        const escala = config.fonteEscolhida || 1;
+        this.textoObjeto.setFontSize(`${Math.round(42 * escala)}px`);
+        this.alturaTotal = this.textoObjeto.height;
+    } 
 }
