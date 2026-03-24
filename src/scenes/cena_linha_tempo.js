@@ -84,12 +84,12 @@ export default class Cena_linha_tempo extends Phaser.Scene {
 
         this.instrucaoLinha = instrucaoLinha;
 
-        // modal de instrução exibido no início da cena (depth 0 = sem overlay, cartas ficam visíveis)
-        this.modalInstrucao = new Modal(this, 1000, 140, 2, 100, 0xffffff, 32, 0);
+        // modal de instrução exibido no início da cena
+        this.modalInstrucao = new Modal(this, 1000, 140, 2, 100);
         this.mostrarModalInstrucao();
-
-        // modal de feedback exibido após a tentativa (depth 0 = sem overlay)
-        this.modalFeedback = new Modal(this, 800, 400, 2, 275, 0xffffff, 32, 0);
+        
+        // modal de feedback exibido após a tentativa
+        this.modalFeedback = new Modal(this, 800, 400, 2, 275);
     }
 
     update() {
