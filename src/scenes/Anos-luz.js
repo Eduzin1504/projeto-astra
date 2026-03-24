@@ -63,16 +63,21 @@ export default class AnosLuz extends Phaser.Scene {
         this.mostrarInstrucao();
     }
 
+
     mostrarInstrucao() {
-        // Declaração das mensagens importadas
+
         const atual = this.instrucaoLousa[this.indicePergunta];
+
+        atual.estiloTitulo.fontSize = `${Math.round(90 * config.fonteEscolhida)}px`;
+        atual.estiloTitulo.wordWrap = { width: Math.round(1100 * config.fonteEscolhida) };
+
+
         atual.acao = () => {
             this.modal.container.destroy();
             this.slide.visivel(true);
         };
- 
-        // Configuração do botão e exibição do modal
+
         this.modal.setPergunta(atual);
-        this.modal.show_slow();
+        this.modal.show();
     }
 }

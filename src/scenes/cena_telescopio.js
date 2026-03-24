@@ -3,15 +3,14 @@ import Astro from "../components/astros.js"
 import Badge from "../components/Badge.js";
 import Modal from "../components/modal.js";
 import instrucaoTelescopio from "../mensagens/instrucao_telescopio.js";
- 
+
 export default class Cena_zoom extends Phaser.Scene {
- 
+
     constructor() {
         super({ key: 'Cena_zoom' });
     }
- 
+
     preload() {
-        this.load.image('pause', 'style/assets/botao_pause.svg');
         // assets dos astros observáveis e elementos visuais da cena
         this.load.image('astro1',     './style/assets/Buraco_Negro.svg');
         this.load.image('astro2',     './style/assets/Galaxia_Andromeda.svg');
@@ -23,7 +22,7 @@ export default class Cena_zoom extends Phaser.Scene {
         this.load.image('Badge3',     './style/assets/Medalha_Nubulosa.svg');
         this.load.image('pause', 'style/assets/botao_pause.svg');
     }
- 
+
     create() {
         this.pause = this.add.image(1220, 650, 'pause').setScale(0.1).setInteractive();
 
@@ -38,17 +37,17 @@ export default class Cena_zoom extends Phaser.Scene {
         // posição inicial da câmera para restaurar ao voltar o zoom
         this.posicaoInicialX = this.cameras.main.centerX;
         this.posicaoInicialY = this.cameras.main.centerY;
- 
+
         // rastreia quais badges já foram desbloqueados pelo jogador
         this.listaAcertos = [false, false, false];
- 
+
         // cria os três astros posicionados na cena com escala e índice próprios
         this.listaAstros = [
             new Astro(this, 775,  120, 'astro1', 0.40, 0),
             new Astro(this, 450,  550, 'astro2', 0.20, 1),
             new Astro(this, 1000, 500, 'astro3', 0.30, 2),
         ];
- 
+
         // lente de destaque posicionada atrás dos astros
         this.imagemLente = this.add.image(650, 350, 'Lente').setDepth(-1);
         this.imagemLente.setScale(0.6);
@@ -56,25 +55,25 @@ export default class Cena_zoom extends Phaser.Scene {
         // container lateral que exibe os badges coletados
         this.imagemContainer = this.add.image(-50, 350, 'Container');
         this.imagemContainer.setScale(1.2);
- 
+
         // badges distribuídos verticalmente dentro do container
         this.listaBadges = [
             new Badge(this, -50, 190, 'Badge1'),
             new Badge(this, -50, 350, 'Badge2'),
             new Badge(this, -50, 510, 'Badge3'),
         ];
- 
+
         this.cameras.main.zoom = 0.8;
- 
+
         // clique fora de qualquer objeto retorna a câmera à posição inicial
         this.input.on('pointerdown', (pointer, listaObjetosClicados) => {
             if (listaObjetosClicados.length === 0) {
                 this.voltar();
             }
         });
- 
+
         this.instrucaoTelescopio = instrucaoTelescopio;
- 
+
         // modal exibido ao concluir a coleta de todos os badges
         this.modalConcluido = new Modal(this, 600, 450, 2, 2, 0xffffff, 20);
 
@@ -82,19 +81,19 @@ export default class Cena_zoom extends Phaser.Scene {
             this.conquistouBadges();
         });
     }
- 
+
     fecharModais() {
         // esconde o painel de informações de todos os astros
         this.listaAstros.forEach(astro => astro.hide());
     }
- 
+
     voltar() {
         // retorna câmera suavemente à posição e zoom iniciais
         this.cameras.main.pan(this.posicaoInicialX, this.posicaoInicialY, 600, 'Power2');
         this.cameras.main.zoomTo(0.8, 600, 'Power2');
         this.fecharModais();
     }
- 
+
     conquistouBadges() {
         // verifica se todos os badges foram desbloqueados
         let todosDesbloqueados = true;
@@ -103,10 +102,10 @@ export default class Cena_zoom extends Phaser.Scene {
                 todosDesbloqueados = false;
             }
         }
- 
+
         if (todosDesbloqueados) {
             this.voltar();
- 
+
             // exibe modal de conclusão e avança para a próxima cena ao confirmar
             const instrucaoConclusao = this.instrucaoTelescopio[3];
 
@@ -118,7 +117,7 @@ export default class Cena_zoom extends Phaser.Scene {
             instrucaoConclusao.acao = () => {
                 this.scene.start("AnosLuz");
             };
- 
+
             this.modalConcluido.setPergunta(instrucaoConclusao);
             this.modalConcluido.show_slow();
         }

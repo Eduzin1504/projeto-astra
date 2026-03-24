@@ -1,9 +1,7 @@
-//importação da classe de instrução lousa no mensagens, da classe modal e da classe slide.
-import config from '../global/config.js';
 import instrucaoLousa from '../mensagens/instrucao_lousa.js';
 import Modal from '../components/modal.js';
 import Slide from '../components/slide.js';
-import TextScroll from '../components/textScroll.js';
+import config from '../global/config.js';
 
 export default class Lousa extends Phaser.Scene {
 
@@ -15,7 +13,6 @@ export default class Lousa extends Phaser.Scene {
         this.load.image('direita',   'style/assets/seta_direita.png');
         this.load.image('esquerda',  'style/assets/seta_esquerda.png');
         this.load.image('cientista', 'style/assets/cientista-frente.svg');
-        this.load.image('pause', 'style/assets/botao_pause.svg');
     }
 
     create() {
@@ -28,7 +25,6 @@ export default class Lousa extends Phaser.Scene {
 
         const textoSlide = 'BIG BANG\n\nO QUE FOI: O SURGIMENTO DO PRÓPRIO ESPAÇO-TEMPO A PARTIR DE UM PONTO MENOR QUE UM ÁTOMO.\nRESULTADO: O UNIVERSO ESFRIOU, PERMITINDO QUE A "SOPA" DE PARTÍCULAS FORMASSE OS PRIMEIROS GASES (HIDROGÊNIO E HÉLIO).\n\nAS PRIMEIRAS ESTRELAS\n\nO QUE FOI: A GRAVIDADE ESPREMEU NUVENS DE GÁS DE HIDROGÊNIO ATÉ ELAS "ACENDEREM", SURGINDO AS PRIMEIRAS ESTRELAS.\nIMPORTÂNCIA: FUNCIONARAM COMO FÁBRICAS QUÍMICAS, CRIANDO ELEMENTOS COMO CARBONO E OXIGÊNIO (ESSENCIAIS PARA A VIDA).\n\nVIA LÁCTEA E GALÁXIAS\n\nO QUE FOI: AGRUPAMENTOS MASSIVOS DE ESTRELAS QUE SE ATRAÍRAM.\nFORMAÇÃO: A VIA LÁCTEA SE FORMOU HÁ 13 BILHÕES DE ANOS, CRESCENDO AO "ENGOLIR" GALÁXIAS MENORES ATÉ VIRAR UMA ESPIRAL.\n\nSURGIMENTO DO SISTEMA SOLAR\n\nO QUE FOI: HÁ 4,6 BILHÕES DE ANOS, UMA NUVEM DE POEIRA ESTELAR COLAPSOU.\nRESULTADO: O SOL NASCEU NO CENTRO, E OS RESTOS DE POEIRA AO REDOR COLIDIRAM PARA FORMAR OS PLANETAS, INCLUINDO A TERRA (INICIALMENTE UMA BOLA DE FOGO DERRETIDA).\n\nORIGEM DA VIDA\n\nO QUE FOI: A TERRA ESFRIOU, CRIANDO OCEANOS E UMA ATMOSFERA PRIMITIVA.\nO SALTO: HÁ 3,8 BILHÕES DE ANOS, MOLÉCULAS SIMPLES SE TORNARAM AUTORREPLICANTES, GERANDO AS PRIMEIRAS BACTÉRIAS.';
 
-        //adicionando o slide com todos os elementos.
         this.slide = new Slide(
             this,
             width * 0.031,      // x
@@ -37,7 +33,7 @@ export default class Lousa extends Phaser.Scene {
             height * 0.833,     // altura
             32,                 // curva
             textoSlide,
-            'A HISTÓRIA DO UNIVERSO',
+            'BIG BANG E A ORIGEM DO UNIVERSO',
             width * 0.10,       // xTexto
             height * 0.32,      // yTexto
             width * 0.65,       // yLimite (Wrap do texto)
@@ -54,38 +50,22 @@ export default class Lousa extends Phaser.Scene {
         this.instrucaoLousa = instrucaoLousa;
         this.indicePergunta = 0;
         this.mostrarInstrucao();
-
-        this.events.on('atualizarFonte', () => {
-            this.mostrarInstrucao();
-            if (this.slide) {
-                this.slide.atualizarTamanho();
-            }
-        });
     }
-        //fuunção de mostrar a instrução.
-        mostrarInstrucao() {
-            //declaração dos mensagens importados.
-    const atual = this.instrucaoLousa[this.indicePergunta];
+
+    mostrarInstrucao() {
+
+
+        const atual = this.instrucaoLousa[this.indicePergunta];
 
         atual.estiloTitulo.fontSize = `${Math.round(90 * config.fonteEscolhida)}px`;
         atual.estiloTitulo.wordWrap = { width: Math.round(1100 * config.fonteEscolhida) };
 
-    // quando o botão de continuar ser acionado ele vai:
-    atual.acao = () => {
-        //destrutir o modal.
-        this.modal.destroy()
-        //configurar o retangulo, texto, título, e botão apenas para avançar.
-        this.slide.visivel(true);
-    };
-
-    mostrarInstrucao() {
-        const atual = this.instrucaoLousa[this.indicePergunta];
         atual.acao = () => {
             this.modal.container.destroy();
             this.slide.visivel(true);
         };
 
         this.modal.setPergunta(atual);
-        this.modal.show_slow ? this.modal.show_slow() : this.modal.show();
+        this.modal.show();
     }
 }

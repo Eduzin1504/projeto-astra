@@ -1,4 +1,5 @@
 import TextScroll from "./textScroll.js";
+import config from "../global/config.js";
 
 export default class Slide {
     constructor(cena, x, y, largura, altura, curva, texto, titulo, xTexto, yTexto, yLimite, xTitulo, yTitulo, xPlay, yPlay, xBotao, yBotao, novaCena) {
@@ -23,7 +24,6 @@ export default class Slide {
             fill: '#000000',
             fontFamily: 'APHONT',
             fontStyle: 'bold',
-            align: 'center',
             wordWrap: { width: yLimite },
         }).setOrigin(0.5);
 
@@ -44,5 +44,11 @@ export default class Slide {
         this.tituloObj.setVisible(mostrar);
         this.play.setVisible(mostrar);
         this.textoScroll.setVisivel(mostrar);
+    }
+
+    atualizarTamanho () {
+        const escala = config.fonteEscolhida || 1;
+        this.texto.setFontSize(`${Math.round(38 * escala)}px`);
+        this.titulo.setFontSize(`${Math.round(60 * escala)}px`);
     }
 }

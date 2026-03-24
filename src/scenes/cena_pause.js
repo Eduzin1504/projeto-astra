@@ -6,9 +6,7 @@ export default class Pause extends Phaser.Scene {
         super({ key: 'Pause' });
     }
 
-    create (data) {
-        const { width, height } = this.scale;
-        this.cenaAnterior = data?.cenaAnterior;
+    preload () {
 
     }
 
@@ -20,34 +18,25 @@ export default class Pause extends Phaser.Scene {
          //retângulo que sempre aparece
         this.graphics = this.add.graphics();
         this.graphics.fillStyle(0xffffff, 1);
-        this.graphics.fillRoundedRect(
-            (width - rectWidth) / 2, 
-            (height - rectHeight) / 2, 
-            rectWidth, 
-            rectHeight, 
-            32
-        ); 
-
-        const centerX = width / 2;
-        const centerY = height / 2;
+        this.graphics.fillRoundedRect(240, 60, 800, 600, 32); 
 
         //tela 1 de opções de configuração: som, fonte e voltar.
-        this.som = new Botao(this, centerX, centerY + height * 0.125, 'SOM');
-        this.fonte = new Botao(this, centerX, centerY - height * 0.05, 'FONTE');
-        this.voltar = new Botao(this, centerX, centerY + height * 0.3, 'VOLTAR');
+        this.som = new Botao(this, 640, 450, 'SOM');
+        this.fonte = new Botao(this, 640, 320, 'FONTE');
+        this.voltar = new Botao(this, 640, 580, 'VOLTAR');
 
         //tela 2 de opções de som: ligado, desligado e voltar.
-        this.voltar2 = new Botao(this, centerX, centerY + height * 0.3, 'VOLTAR');
-        this.ligado = new Botao(this, centerX - width * 0.17, centerY - height * 0.22, 'LIGADO');
-        this.desligado = new Botao(this, centerX + width * 0.17, centerY - height * 0.22, 'DESLIGADO');
+        this.voltar2 = new Botao(this, 640, 580, 'VOLTAR');
+        this.ligado = new Botao(this, 420, 200, 'LIGADO');
+        this.desligado = new Botao(this, 860, 200, 'DESLIGADO');
 
         //tela 3 de opções de tamanho de fonte: pequeno, médio, grande e voltar. 
-        this.voltar3 = new Botao(this, centerX, centerY + height * 0.3, 'VOLTAR');
-        this.pequeno = new Botao(this, centerX - width * 0.2, centerY + height * 0.03, 'PEQUENO');
-        this.medio = new Botao(this, centerX, centerY + height * 0.03, 'MÉDIO');
-        this.grande = new Botao(this, centerX + width * 0.2, centerY + height * 0.03, 'GRANDE');
+        this.voltar3 = new Botao(this, 640, 580, 'VOLTAR');
+        this.pequeno = new Botao(this, 380, 380, 'PEQUENO');
+        this.medio = new Botao(this, 640, 380, 'MÉDIO');
+        this.grande = new Botao(this, 900, 380, 'GRANDE');
 
-        this.texto1 = this.add.text(centerX, centerY - height * 0.26, 'CONFIGURAÇÕES', {
+        this.texto1 = this.add.text(640, 170, 'CONFIGURAÇÕES', {
             fontSize: `${Math.round(38 * config.fonteEscolhida)}px`, 
             //tamanho do texto.
             fill: '#000000',
@@ -58,7 +47,7 @@ export default class Pause extends Phaser.Scene {
             fontStyle: 'bold',
         }).setOrigin(0.5);
 
-        this.texto2 = this.add.text(centerX, centerY - height * 0.36, 'SOM', {
+        this.texto2 = this.add.text(640, 100, 'SOM', {
             fontSize: `${Math.round(38 * config.fonteEscolhida)}px`, 
             //tamanho do texto.
             fill: '#000000',
@@ -69,7 +58,7 @@ export default class Pause extends Phaser.Scene {
             fontStyle: 'bold',
         }).setOrigin(0.5);
 
-        this.texto3 = this.add.text(centerX, centerY - height * 0.36, 'FONTE', {
+        this.texto3 = this.add.text(640, 100, 'FONTE', {
             fontSize: `${Math.round(38 * config.fonteEscolhida)}px`, 
             //tamanho do texto.
             fill: '#000000',
@@ -80,7 +69,7 @@ export default class Pause extends Phaser.Scene {
             fontStyle: 'bold',
         }).setOrigin(0.5);
 
-        this.texto4 = this.add.text(centerX - width * 0.14, centerY - height * 0.15, 'TAMANHO DA FONTE:', {
+        this.texto4 = this.add.text(460, 250, 'TAMANHO DA FONTE:', {
             fontSize: `${Math.round(38 * config.fonteEscolhida)}px`, 
             //tamanho do texto.
             fill: '#000000',
@@ -141,17 +130,19 @@ export default class Pause extends Phaser.Scene {
         this.mostrarTela1(true);
         this.mostrarTela2(false);
         this.mostrarTela3(false);
+        
     }
 
-    mostrarTela1(mostrar) {
-        this.tela1.setVisible(mostrar);
-    }
+        mostrarTela1(mostrar) {
+            this.tela1.setVisible(mostrar);
 
-    mostrarTela2(visivel) {
-        this.tela2.setVisible(visivel);
-    }
+        }
+        mostrarTela2(visivel) {
+            this.tela2.setVisible(visivel);
 
-    mostrarTela3(show) {
-        this.tela3.setVisible(show);
-    }
+        }
+        mostrarTela3(show) {
+            this.tela3.setVisible(show);
+        }
+        
 }

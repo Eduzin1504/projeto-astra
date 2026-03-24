@@ -1,19 +1,18 @@
 import config from '../global/config.js';
 import Modal from '../components/modal.js';
 import instrucaoModalSistema from '../mensagens/instrucao_sistema_solar_modal.js';
- 
+
 export default class SistemaSolarModal extends Phaser.Scene {
- 
+
     constructor() {
         super("SistemaSolarModal");
     }
- 
+
     preload() {
-        this.load.image('pause', 'style/assets/botao_pause.svg');
         this.load.image('sistema_solar', './style/assets/Sistema_Solar.svg');
         this.load.image('pause', 'style/assets/botao_pause.svg');
     }
- 
+
     create() {
         this.pause = this.add.image(1220, 650, 'pause').setScale(0.1).setInteractive();
 
@@ -26,21 +25,21 @@ export default class SistemaSolarModal extends Phaser.Scene {
         });
 
         // imagem do sistema solar exibida como plano de fundo da cena
-        this.imagemSistemaSolar = this.add.image(width * 0.29, height * 0.51, 'sistema_solar').setScale(0.65);
- 
+        this.imagemSistemaSolar = this.add.image(370, 370, 'sistema_solar').setScale(0.65);
+
         this.instrucaoModalSistema  = instrucaoModalSistema;
         this.indicePergunta         = 0;
- 
+
         // modal posicionado à direita da imagem
-        this.modalInstrucao = new Modal(this, width * 0.35, height * 0.69, 1000, 2);
- 
+        this.modalInstrucao = new Modal(this, 450, 500, 1000, 2);
+
         this.mostrarInstrucao();
 
         this.events.on('atualizarFonte', () => {
             this.mostrarInstrucao();
         });
     }
- 
+
     mostrarInstrucao() {
         const instrucaoAtual = this.instrucaoModalSistema[this.indicePergunta];
 
@@ -52,7 +51,7 @@ export default class SistemaSolarModal extends Phaser.Scene {
         instrucaoAtual.acao = () => {
             this.scene.start("Cena_Perguntas_Ua");
         };
- 
+
         this.modalInstrucao.setPergunta(instrucaoAtual);
         this.modalInstrucao.show();
     }
