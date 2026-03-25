@@ -236,14 +236,12 @@ Os ***objetivos estratégicos*** do projeto consistem em promover o **aprendizad
 
 O *framework* **SMART**[¹](#7-referências-sprint-5) é uma metodologia para definir metas de forma clara e estruturada. Ele se baseia em cinco critérios base: específica, mensurável, alcançável, relevante e temporal, os quais auxiliam a tornar os objetivos mais bem definidos e realistas, além de permitirem acompanhar o progresso de forma eficiente. Assim, se utilizado corretamente, seu uso aumenta as chances de sucesso no planejamento e execução de projetos. Veja abaixo duas Metas do nosso projeto:
 
-
 **Meta 1:** Garantir o aprendizado do público-alvo.
 ***Specific* (Específica):** Garantir que adolescentes do Ensino Médio compreendam e apliquem conceitos fundamentais de Física por meio da interação com um jogo 2D educativo.
 ***Measurable* (Mensurável):** O aprendizado será considerado alcançado quando pelo menos 70% dos usuários acertarem 80% ou mais das questões e os jogadores completarem todas as fases e minijogos propostos em um tempo abaixo do tempo que fizeram em seu primeiro contato com o jogo.
 ***Assignable* (Atribuível):** A equipe será responsável por garantir o aprendizado por meio do desenvolvimento de conteúdos alinhados a Base Nacional Comum Curricular do Ensino Médio, implementação de feedback imediato no jogo e uso de metodologias ativas e interativas baseadas em estudos pedagógicos.
 ***Realistic* (Realista):** A meta é viável considerando o escopo educacional do jogo (MVP com conteúdo focado), os recursos disponíveis (tempo, equipe e conhecimento técnico, por exemplo) e a utilização de mecânicas simples e eficazes de ensino-aprendizagem.
 ***Time Bound* (Temporal):** O aprendizado do público-alvo deverá ser validado até a data da apresentação final (10 de abril), com testes realizados previamente durante a fase final do desenvolvimento.
-
 
 **Meta 2:** Garantir acessibilidade ao público-alvo
 ***Specific* (Específica):** Garantir que o jogo 2D educativo seja acessível a adolescentes do Ensino Médio com diferentes necessidades, incluindo limitações visuais, auditivas e cognitivas, por meio de recursos de usabilidade, interface inclusiva e adaptações pedagógicas.
