@@ -1016,6 +1016,12 @@ _Incluir as principais referências de seu projeto, para que seu parceiro possa 
 
 1.1.1.1: 5 Forças de Porter: https://www.santander.pt/salto/5-forcas-de-porter
 
+1.1.5: Descrição da Solução Desenvolvida: 
+(1) https://reatechbrasil.com.br/16/equipamentos-avancados-oferecem-seguranca-e-conforto-para-pessoas-com-deficiencia/ ;
+(2) https://g1.globo.com/educacao/blog/andrea-ramal/post/nao-e-o-aluno-e-sim-escola-que-e-deficiente.html ;
+(3) https://www.oecd.org/en/publications/pisa-2022-results-volume-i-and-ii-country-notes_ed6fbcc5-en/brazil_61690648-en.html ;
+(4) https://www.edgeeye.com.br/.
+
 1.1.6: Matriz de Riscos: https://www.pmi.org/learning/library/risk-management-9096
 
 1.1.7: Objetivos, Metas e Indicadores: https://sebrae.com.br/Sebrae/Portal%20Sebrae/UFs/PE/Anexos/Guia%20completo%20para%20definir%20metas%20SMART%20na%20empresa.pdf
