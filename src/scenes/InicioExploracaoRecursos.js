@@ -20,11 +20,12 @@ export default class InicioExploracaoRecursos extends Phaser.Scene {
     }
 
     create() {
+        const { width, height } = this.scale;
 
         // Monta o cenário: fundo, nave parada, nave com propulsor (oculta), bases, do foguete e humana.
-        this.add.image(640, 360, 'fundoMarte').setScale(720 / 1080).setDisplaySize(1380, 780);
-        this.nave = this.add.image(330, 290, 'nves').setScale(0.35);
-        this.astronauta = this.add.sprite(400, 500, 'astronauta').setScale(0.6);
+        this.add.image(width * 0.50, height * 0.50, 'fundoMarte').setScale(720 / 1080).setDisplaySize(width * 1.08, height * 1.08);
+        this.nave = this.add.image(width * 0.26, height * 0.40, 'nves').setScale(0.35);
+        this.astronauta = this.add.sprite(width * 0.31, height * 0.69, 'astronauta').setScale(0.6);
         this.anims.create({
             key: 'andar',
             frames: this.anims.generateFrameNumbers('astronauta', { start: 0, end: 5 }),
@@ -32,19 +33,19 @@ export default class InicioExploracaoRecursos extends Phaser.Scene {
             repeat: -1
         });
         this.astronauta.setFrame(2);
-        //this.add.image(330, 500, 'base').setScale(0.3);
+        //this.add.image(width * 0.26, height * 0.69, 'base').setScale(0.3);
 
         // Cria e exibe o modal de encerramento com mensagem e botão de confirmação
-        this.modal = new modal(this, 600, 400, 900, 465);
+        this.modal = new modal(this, width * 0.47, height * 0.56, width * 0.70, height * 0.65);
         this.modal.container.setDepth(10);
         this.modal.setPergunta({
             titulo: '',
             descricao: 'EXPLORE A REGIÃO E ENCONTRE RECURSOS PARA AJUDAR OS HUMANOS A VIVER AQUI.',
-            yDescricao: -100,
-            yBotao: 62,
+            yDescricao: -(height * 0.14),
+            yBotao: height * 0.09,
             textoBotao: 'ESTOU PRONTO (A)!',
-            larguraBotao: 340,
-            alturaBotao: 55,
+            larguraBotao: width * 0.27,
+            alturaBotao: height * 0.08,
             acao: () => {
                 // Ao confirmar: oculta modal, troca nave parada pela nave com fogo
                 // e anima a decolagem para cima antes de iniciar o quiz final
@@ -53,7 +54,7 @@ export default class InicioExploracaoRecursos extends Phaser.Scene {
                 this.astronauta.play('andar');
                 this.tweens.add({
                     targets: this.astronauta,
-                    x: -100,           // move a nave para fora da tela (acima)
+                    x: -(width * 0.08),          // move a nave para fora da tela (acima)
                     duration: 3000,
                     ease: 'Linear',
                     onComplete: () => {

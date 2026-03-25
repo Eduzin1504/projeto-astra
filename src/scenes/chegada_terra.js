@@ -10,7 +10,9 @@ export default class Chegada_terra extends Phaser.Scene {
     }
 
     create() {
-        this.pause = this.add.image(1220, 650, 'pause').setScale(0.1).setInteractive();
+        const { width, height } = this.scale;
+
+        this.pause = this.add.image(width * 0.95, height * 0.90, 'pause').setScale(0.1).setInteractive();
 
         //se o botão de pause for clicado
         this.pause.on('pointerdown', () => {
@@ -20,15 +22,15 @@ export default class Chegada_terra extends Phaser.Scene {
             this.scene.sleep();
         });
 
-        this.add.image(500, 100, 'terra').setOrigin(0, 0);
+        this.add.image(width * 0.39, height * 0.14, 'terra').setOrigin(0, 0);
 
         this.nave = this.add.image(0, 0, 'nave').setScale(0.18);
         this.nave.angle = 90;
 
         this.tweens.add({
             targets: this.nave,
-            x: 560,
-            y: 460,
+            x: width * 0.44,
+            y: height * 0.64,
             duration: 2000,
             ease: 'Sine.easeInOut',
         });

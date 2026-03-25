@@ -11,32 +11,32 @@ export default class Pause extends Phaser.Scene {
     }
 
     create (data) {
-        
+        const { width, height } = this.scale;
         this.cenaAnterior = data?.cenaAnterior;
 
-        this.overlay = this.add.rectangle(640, 360, 1280, 720, 0x0A0D30, 1);
+        this.overlay = this.add.rectangle(width * 0.5, height * 0.5, width, height, 0x0A0D30, 1);
          //retângulo que sempre aparece
         this.graphics = this.add.graphics();
         this.graphics.fillStyle(0xffffff, 1);
-        this.graphics.fillRoundedRect(240, 60, 800, 600, 32); 
+        this.graphics.fillRoundedRect(width * 0.1, height * 0.083, width * 0.8, height * 0.833, 32); 
 
         //tela 1 de opções de configuração: som, fonte e voltar.
-        this.som = new Botao(this, 640, 450, 'SOM');
-        this.fonte = new Botao(this, 640, 320, 'FONTE');
-        this.voltar = new Botao(this, 640, 580, 'VOLTAR');
+        this.som = new Botao(this, width * 0.5, height * 0.625, 'SOM');
+        this.fonte = new Botao(this, width * 0.5, height * 0.444, 'FONTE');
+        this.voltar = new Botao(this, width * 0.5, height * 0.806, 'VOLTAR');
 
         //tela 2 de opções de som: ligado, desligado e voltar.
-        this.voltar2 = new Botao(this, 640, 580, 'VOLTAR');
-        this.ligado = new Botao(this, 420, 200, 'LIGADO');
-        this.desligado = new Botao(this, 860, 200, 'DESLIGADO');
+        this.voltar2 = new Botao(this, width * 0.5, height * 0.806, 'VOLTAR');
+        this.ligado = new Botao(this, width * 0.333, height * 0.5, 'LIGADO');
+        this.desligado = new Botao(this, width * 0.675, height * 0.5, 'DESLIGADO');
 
         //tela 3 de opções de tamanho de fonte: pequeno, médio, grande e voltar. 
-        this.voltar3 = new Botao(this, 640, 580, 'VOLTAR');
-        this.pequeno = new Botao(this, 380, 380, 'PEQUENO');
-        this.medio = new Botao(this, 640, 380, 'MÉDIO');
-        this.grande = new Botao(this, 900, 380, 'GRANDE');
+        this.voltar3 = new Botao(this, width * 0.5, height * 0.806, 'VOLTAR');
+        this.pequeno = new Botao(this, width * 0.25, height * 0.529, 'PEQUENO');
+        this.medio = new Botao(this, width * 0.5, height * 0.529, 'MÉDIO');
+        this.grande = new Botao(this, width * 0.75, height * 0.529, 'GRANDE');
 
-        this.texto1 = this.add.text(640, 170, 'CONFIGURAÇÕES', {
+        this.texto1 = this.add.text(width * 0.5, height * 0.238, 'CONFIGURAÇÕES', {
             fontSize: `${Math.round(38 * config.fonteEscolhida)}px`, 
             //tamanho do texto.
             fill: '#000000',
@@ -47,7 +47,7 @@ export default class Pause extends Phaser.Scene {
             fontStyle: 'bold',
         }).setOrigin(0.5);
 
-        this.texto2 = this.add.text(640, 100, 'SOM', {
+        this.texto2 = this.add.text(width * 0.5, height * 0.208, 'SOM', {
             fontSize: `${Math.round(38 * config.fonteEscolhida)}px`, 
             //tamanho do texto.
             fill: '#000000',
@@ -58,7 +58,7 @@ export default class Pause extends Phaser.Scene {
             fontStyle: 'bold',
         }).setOrigin(0.5);
 
-        this.texto3 = this.add.text(640, 100, 'FONTE', {
+        this.texto3 = this.add.text(width * 0.5, height * 0.138, 'FONTE', {
             fontSize: `${Math.round(38 * config.fonteEscolhida)}px`, 
             //tamanho do texto.
             fill: '#000000',
@@ -69,7 +69,7 @@ export default class Pause extends Phaser.Scene {
             fontStyle: 'bold',
         }).setOrigin(0.5);
 
-        this.texto4 = this.add.text(460, 250, 'TAMANHO DA FONTE:', {
+        this.texto4 = this.add.text(width * 0.359, height * 0.347, 'TAMANHO DA FONTE:', {
             fontSize: `${Math.round(38 * config.fonteEscolhida)}px`, 
             //tamanho do texto.
             fill: '#000000',
@@ -122,6 +122,16 @@ export default class Pause extends Phaser.Scene {
             this.scene.wake(this.cenaAnterior);
             this.scene.get(this.cenaAnterior).events.emit('atualizarFonte');
         });
+
+        this.ligado.caixa.on('pointerdown', () =>{
+            config.somAtivo = true;
+            this.scene.restart();
+        })
+
+        this.desligado.caixa.on('pointerdown', () =>{
+            config.somAtivo = false;
+            this.scene.restart();
+        })
 
         this.tela1 = this.add.container(0, 0, [this.som.caixa, this.som.botao, this.fonte.caixa, this.fonte.botao, this.voltar.caixa, this.voltar.botao, this.texto1]);
         this.tela2 = this.add.container(0, 0, [this.ligado.caixa, this.ligado.botao, this.desligado.caixa, this.desligado.botao, this.voltar2.caixa, this.voltar2.botao, this.texto2]);
