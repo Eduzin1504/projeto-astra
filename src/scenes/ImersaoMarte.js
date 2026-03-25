@@ -14,15 +14,14 @@ export default class ImersaoMarte extends Phaser.Scene
     preload ()
     {
         this.load.image('lente', './style/assets/Telescópio_de_Marte.svg')
-        this.load.image('cenario', './style/assets/ZOOM.png');
+        this.load.image('cenario', './style/assets/Fundo_Marte_Gelo.svg');
         this.load.image('container',  './style/assets/container.svg');
-        this.load.image('carbono', './style/assets/caminho.png');
-        this.load.image('poeira', './style/assets/venus.png');
-        this.load.image('rocha', './style/assets/Pause.svg');
-        this.load.image('gelo', './style/assets/Pause.svg');
-        this.load.image('basalto', './style/assets/Pause.svg');
-        this.load.image('energia', './style/assets/Pause.svg');
-        this.load.image('cinza', './style/assets/Pause.svg');
+        this.load.image('carbono', './style/assets/Carbono.svg');
+        this.load.image('poeira', './style/assets/Poeira.svg');
+        this.load.image('rocha', './style/assets/Rocha.svg');
+        this.load.image('gelo', './style/assets/Gelo.svg');
+        this.load.image('energia', './style/assets/Energia.svg');
+        this.load.image('cinza', './style/assets/Cinza_Vulcânica.svg');
     }
 
     create ()
@@ -33,7 +32,7 @@ export default class ImersaoMarte extends Phaser.Scene
         const centerY = height / 2;
 
         this.container = this.add.image(100, 380, 'container');
-        this.container.setScale(0.6);
+        this.container.setScale(0.8);
         this.container.setDepth(2);
 
         // container mundo
@@ -41,31 +40,29 @@ export default class ImersaoMarte extends Phaser.Scene
 
         // cenário
         const image = this.add.image(0, 0, 'cenario');
+        image.setScale(1.35);
         this.mundo.add(image);
 
         // coletáveis em posições 
-        const carbono = this.add.image(-200, 100, 'carbono');
-        carbono.setScale(0.2);
+        const carbono = this.add.image(300, -500, 'carbono');
+        carbono.setScale(0.3);
 
-        const poeira = this.add.image(150, -50, 'poeira');
-        poeira.setScale(0.1);
+        const poeira = this.add.image(-400, -450, 'poeira');
+        poeira.setScale(0.3);
 
-        const rocha = this.add.image(150, -50, 'rocha');
-        rocha.setScale(0.1);
+        const rocha = this.add.image(170, -50, 'rocha');
+        rocha.setScale(0.3);
 
-        const gelo = this.add.image(150, -50, 'gelo');
-        gelo.setScale(0.1);
+        const gelo = this.add.image(100, 550, 'gelo');
+        gelo.setScale(0.15);
 
-        const basalto = this.add.image(300, 200, 'basalto');
-        basalto.setScale(0.1);
+        const energia = this.add.image(-300, 250, 'energia');
+        energia.setScale(0.3);
 
-        const energia = this.add.image(100, 200, 'energia');
-        energia.setScale(0.1);
+        const cinza = this.add.image(550, 150, 'cinza');
+        cinza.setScale(0.2);
 
-        const cinza = this.add.image(100, 200, 'cinza');
-        cinza.setScale(0.1);
-
-        this.mundo.add([carbono, poeira, rocha, gelo, basalto, energia, cinza]);
+        this.mundo.add([carbono, poeira, rocha, gelo, energia, cinza]);
 
         // máscara (continua igual)
         const shape = this.make.graphics();
@@ -87,8 +84,9 @@ export default class ImersaoMarte extends Phaser.Scene
         // movimento do container
         this.input.on('pointermove', (pointer) => {
 
-            const intensidade = 0.9;
+            if (this.modalAberto) return;
 
+            const intensidade = 0.9;
             this.mundo.x = centerX + (centerX - pointer.x) * intensidade;
             this.mundo.y = centerY + (centerY - pointer.y) * intensidade;
 
@@ -98,29 +96,43 @@ export default class ImersaoMarte extends Phaser.Scene
         this.listaAcertos = [false, false, false, false, false, false, false];
 
         this.listaBadges = [
-            new Badge(this, 100, 250, 'carbono'),
-            new Badge(this, 100, 300, 'poeira'),
-            new Badge(this, 100, 350, 'rocha'),
-            new Badge(this, 100, 400, 'gelo'),
-            new Badge(this, 100, 450, 'basalto'),
-            new Badge(this, 100, 500, 'energia'),
-            new Badge(this, 100, 550, 'cinza'),
+            new Badge(this, 100, 150, 'carbono'),
+            new Badge(this, 100, 240, 'poeira'),
+            new Badge(this, 100, 321, 'rocha'),
+            new Badge(this, 100, 420, 'gelo'),
+            new Badge(this, 100, 510, 'energia'),
+            new Badge(this, 100, 600, 'cinza'),
         ];
 
         this.listaBadges.forEach(badge => {
             badge.imagemBadge.setDepth(10);        
-            badge.imagemBadge.setScale(0.1);
+            badge.imagemBadge.setScale(0.08);
         });
 
         // modal
+        this.modalAberto = false;
         this.modal = new Modal(this, 500, 350, 2, 2);
         this.modal.visible = false;
+
+        const hideSlowOriginal = this.modal.hide_slow.bind(this.modal);
+        this.modal.hide_slow = () => {
+            hideSlowOriginal();
+            this.time.delayedCall(400, () => {
+                this.modalAberto = false;
+                this.tweens.add({
+                    targets: this.mundo,
+                    x: centerX,
+                    y: centerY,
+                    duration: 300,
+                    ease: 'Power2'
+                });
+            });
+        };
 
         carbono.setInteractive();
         poeira.setInteractive();
         rocha.setInteractive();
         gelo.setInteractive();
-        basalto.setInteractive();
         energia.setInteractive();
         cinza.setInteractive();
 
@@ -133,11 +145,14 @@ export default class ImersaoMarte extends Phaser.Scene
             explicacao[index].estiloTitulo.wordWrap = { width: Math.round(1100 * config.fonteEscolhida) };
 
             explicacao[index].acao = () => {
-                console.log("ACIONOU");
-                this.listaBadges[index].ativar();
-                this.listaAcertos[index] = true;
+                if (!this.listaAcertos[index]) {
+                    this.listaBadges[index].ativar();
+                    this.listaAcertos[index] = true;
+                }
+                this.verificarConclusao();
             };
 
+            this.modalAberto = true;
             this.modal.setPergunta(explicacao[index]);
             this.modal.show();
         });
@@ -154,8 +169,10 @@ export default class ImersaoMarte extends Phaser.Scene
                     this.listaBadges[index].ativar();
                     this.listaAcertos[index] = true;
                 }
+                this.verificarConclusao();
             };
 
+            this.modalAberto = true;
             this.modal.setPergunta(explicacao[index]);
             this.modal.show();
         });
@@ -172,7 +189,9 @@ export default class ImersaoMarte extends Phaser.Scene
                     this.listaBadges[index].ativar();
                     this.listaAcertos[index] = true;
                 }
+                this.verificarConclusao();
             };
+            this.modalAberto = true;
 
             this.modal.setPergunta(explicacao[index]);
             this.modal.show();
@@ -190,13 +209,15 @@ export default class ImersaoMarte extends Phaser.Scene
                     this.listaBadges[index].ativar();
                     this.listaAcertos[index] = true;
                 }
+                this.verificarConclusao();
             };
 
+            this.modalAberto = true;
             this.modal.setPergunta(explicacao[index]);
             this.modal.show();
         });
 
-        basalto.on('pointerdown', () => {
+        energia.on('pointerdown', () => {
             const index = 4;
 
                 explicacao[index].estiloTitulo.fontSize = `${Math.round(80 * config.fonteEscolhida)}px`;
@@ -208,13 +229,15 @@ export default class ImersaoMarte extends Phaser.Scene
                     this.listaBadges[index].ativar();
                     this.listaAcertos[index] = true;
                 }
+                this.verificarConclusao();
             };
 
+            this.modalAberto = true;
             this.modal.setPergunta(explicacao[index]);
             this.modal.show();
         });
 
-        energia.on('pointerdown', () => {
+        cinza.on('pointerdown', () => {
             const index = 5;
 
                 explicacao[index].estiloTitulo.fontSize = `${Math.round(80 * config.fonteEscolhida)}px`;
@@ -226,29 +249,23 @@ export default class ImersaoMarte extends Phaser.Scene
                     this.listaBadges[index].ativar();
                     this.listaAcertos[index] = true;
                 }
+                this.verificarConclusao();
             };
 
+            this.modalAberto = true;
             this.modal.setPergunta(explicacao[index]);
             this.modal.show();
         });
 
-        cinza.on('pointerdown', () => {
-            const index = 6;
-
-                explicacao[index].estiloTitulo.fontSize = `${Math.round(80 * config.fonteEscolhida)}px`;
-                explicacao[index].estiloDescricao.fontSize = `${Math.round(40 * config.fonteEscolhida)}px`;
-                explicacao[index].estiloTitulo.wordWrap = { width: Math.round(1100 * config.fonteEscolhida) };
-
-            explicacao[index].acao = () => {
-                if (!this.listaAcertos[index]) {
-                    this.listaBadges[index].ativar();
-                    this.listaAcertos[index] = true;
-                }
-            };
-
-            this.modal.setPergunta(explicacao[index]);
-            this.modal.show();
-        });
+        // verifica se todos os badges foram coletados
+        this.verificarConclusao = () => {
+            const todosColetados = this.listaAcertos.slice(0, 6).every(v => v === true);
+            if (todosColetados) {
+                this.time.delayedCall(800, () => {
+                    this.scene.start('CriacaoBase');
+                });
+            }
+        };
 
     }
 }
