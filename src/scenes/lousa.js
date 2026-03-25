@@ -14,6 +14,7 @@ export default class Lousa extends Phaser.Scene {
         this.load.image('esquerda',  'style/assets/seta_esquerda.png');
         this.load.image('cientista', 'style/assets/cientista-frente.svg');
         this.load.image('pause', 'style/assets/botao_pause.svg');
+        this.load.audio('instrucao', '../assets/audios/Primeira_instrucao.mp3');
     }
 
     create() {
@@ -23,6 +24,8 @@ export default class Lousa extends Phaser.Scene {
 
         //se o botão de pause for clicado
         this.pause.on('pointerdown', () => {
+            //para todos os audio
+            this.sound.pauseAll()
             //ele começa a tela de configuração e guarda o valor da cena anterior
             this.scene.launch('Pause', { cenaAnterior: 'Lousa' });
             //a tela anterior é "guardada"
@@ -54,7 +57,7 @@ export default class Lousa extends Phaser.Scene {
             height * 0.81,      // yPlay
             width * 0.18,       // xBotao (Esquerda)
             height * 0.795,     // yBotao
-            "Cena_linha_tempo"  // novaCena
+            () => {this.sound.stopByKey('instrucao'); this.scene.start("Cena_linha_tempo");}  // para o audio e vai para a novaCena
         );
 
         this.modal = new Modal(this, width / 2, height / 2, 2, 2);
@@ -70,11 +73,16 @@ export default class Lousa extends Phaser.Scene {
             this.slide.atualizarTamanho(); 
             }
         });
+
+        this.events.on('wake', () => {
+            // Retoma todos os áudios que estavam pausados
+            if (config.somAtivo) {
+                this.sound.resumeAll();
+            }
+        });
     }
 
     mostrarInstrucao() {
-
-
         const atual = this.instrucaoLousa[this.indicePergunta];
 
         const escala = config.fonteEscolhida || 1;
@@ -84,6 +92,7 @@ export default class Lousa extends Phaser.Scene {
         atual.acao = () => {
             this.modal.hide();
             this.slide.visivel(true);
+            this.sound.play('instrucao', {volume: 0.5});
         };
 
         this.modal.setPergunta(atual);

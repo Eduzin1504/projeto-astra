@@ -19,6 +19,8 @@ export default class GuiaAstronauta extends Phaser.Scene{
     this.load.image('fundo', 'style/assets/fundo_terra.png');
     this.load.image('caminho', 'style/assets/caminho.png');
     this.load.image('cientista', 'style/assets/cientista-frente.svg');
+    this.load.audio('comeco', '../assets/audios/Comecar_instrucao.mp3');
+    this.load.audio('astrofisica', '../assets/audios/Introducao_astrofisica.mp3');
     this.load.spritesheet('astronauta', 'style/assets/spritesheet_astronauta.png', {
         frameWidth: 200,
         frameHeight: 390,
@@ -27,14 +29,16 @@ export default class GuiaAstronauta extends Phaser.Scene{
 
 // Monta o cenário: fundo, caminho, base, NASA, nave, cientista e astronauta.
     create() {
+        this.sound.play('comeco', {volume: 0.5});
+
         const { width, height } = this.scale;
 
         this.pause = this.add.image(width * 0.90, height * 0.17, 'pause').setScale(0.1).setInteractive().setDepth(100);
 
         this.slide = new Slide(this, width * 0.03, height * 0.08, width * 0.92, height * 0.83, 32, 
-            ['\n\nSOU A ASTROFISICA JAMES, E IREI GUIÁ-LÓ EM SUA PROXIMA MISSÃO.\n\n\nPARA SEGUIR ADIANTE CLIQUE NA BASE DA NASA!\n\nESTOU LOGO ATRAS DE VOCÊ.'],
+            ['\n\nSOU A ASTROFISICA DOROTHY, E IREI GUIÁ-LÓ EM SUA PROXIMA MISSÃO.\n\n\nPARA SEGUIR ADIANTE CLIQUE NA BASE DA NASA!\n\nESTOU LOGO ATRAS DE VOCÊ.'],
             ['SEJA BEM VINDO À TERRA!'],
-            width * 0.11, height * 0.25, width * 0.63, height * 0.88, width * 0.14, width * 0.75, height * 0.86, 90, 90, () => {this.slide.visivel(false); this.mostrarCenario(true); this.cientista2.setVisible(false)});
+            width * 0.11, height * 0.25, width * 0.63, height * 0.88, width * 0.14, width * 0.75, height * 0.86, 90, 90, () => {this.slide.visivel(false); this.mostrarCenario(true); this.cientista2.setVisible(false); this.sound.stopByKey('astrofisica');});
             
         // Fundo do cenário: imagem da Terra cobrindo toda a tela
         this.fundo = this.add.image(width * 0.50, height * 0.50, 'fundo').setDisplaySize(width, height).setDepth(-1);
@@ -71,6 +75,8 @@ export default class GuiaAstronauta extends Phaser.Scene{
 
         //se o botão de pause for clicado
         this.pause.on('pointerdown', () => {
+            //para todos os audios
+            this.sound.pauseAll()
             //ele começa a tela de configuração e guarda o valor da cena anterior
             this.scene.launch('Pause', { cenaAnterior: 'GuiaAstronauta' });
             //a tela anterior é "guardada"
@@ -99,6 +105,7 @@ export default class GuiaAstronauta extends Phaser.Scene{
                 duration: 2000,
         // Executado ao término do movimento: para a animação e exibe o diálogo com a cientista
                 onComplete: () => {
+                    this.sound.play('astrofisica', {volume: 0.5});
                     this.astronauta.setFlipX(true);
                     this.astronauta.anims.stop();
                     this.astronauta.setFrame(2);
@@ -145,6 +152,11 @@ export default class GuiaAstronauta extends Phaser.Scene{
             }
         });
 
+        this.events.on('wake', () => {
+            // Retoma todos os áudios que estavam pausados
+            if (config.somAtivo) this.sound.resumeAll();
+            
+        });
 
     }
 
@@ -158,6 +170,7 @@ export default class GuiaAstronauta extends Phaser.Scene{
     this.modal.setPergunta({
         ...instrucaoAtual,
         acao: () => {
+            this.sound.stopByKey('comeco');
             this.modal.hide(); // hide() no lugar de destroy() evita erros futuros
             this.cientista.setInteractive();
         }

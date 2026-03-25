@@ -21,6 +21,7 @@ export default class AnosLuz extends Phaser.Scene {
         this.load.image('esquerda',  'style/assets/seta_esquerda.png');
         this.load.image('cientista', 'style/assets/cientista-frente.svg');
         this.load.image('pause', 'style/assets/botao_pause.svg');
+        this.load.audio('audioUa', '../assets/audios/Audio_Ua.mp3')
     }
  
     create() {
@@ -30,6 +31,7 @@ export default class AnosLuz extends Phaser.Scene {
         this.pause = this.add.image(width * 0.90, height * 0.166, 'pause').setScale(0.1).setInteractive().setDepth(20);
 
         this.pause.on('pointerdown', () => {
+            this.sound.pauseAll()
             this.scene.launch('Pause', { cenaAnterior: 'AnosLuz' });
             this.scene.sleep();
         });
@@ -54,7 +56,7 @@ export default class AnosLuz extends Phaser.Scene {
             height * 0.81,
             width * 0.18,
             height * 0.795,
-            'SistemaSolarModal'
+            () => {this.sound.stopByKey('audioUa'); this.scene.start("SistemaSolarModal");} 
         );
 
         this.modal = new Modal(this, width * 0.5, height * 0.5, width / 2, height / 2);
@@ -68,6 +70,13 @@ export default class AnosLuz extends Phaser.Scene {
             }
             if (this.slide) {
             this.slide.atualizarTamanho(); 
+            }
+        });
+
+        this.events.on('wake', () => {
+            // Retoma todos os áudios que estavam pausados
+            if (config.somAtivo) {
+                this.sound.resumeAll();
             }
         });
     }
@@ -84,8 +93,9 @@ export default class AnosLuz extends Phaser.Scene {
 
 
         atual.acao = () => {
-            this.modal.container.destroy();
+            this.modal.hide();
             this.slide.visivel(true);
+            this.sound.play('audioUa', {volume: 0.5});
         };
 
         this.modal.setPergunta(atual);
