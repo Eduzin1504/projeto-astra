@@ -11,12 +11,14 @@ export default class PrimeiroTutorial extends Phaser.Scene {
         this.load.image('pause', 'style/assets/botao_pause.svg');
     }
     create() {
-        this.pause = this.add.image(1220, 650, 'pause').setScale(0.1).setInteractive();
+        const { width, height } = this.scale;
+
+        this.pause = this.add.image(width * 0.95, height * 0.90, 'pause').setScale(0.1).setInteractive();
         this.instrucaoTutorial  = instrucaoTutorial;
         this.indicePergunta     = 0;
 
         // modal que exibe a instrução antes de iniciar o tutorial
-        this.modalInstrucao = new Modal(this, 650, 400, 2, 2);
+        this.modalInstrucao = new Modal(this, width * 0.51, height * 0.55, 2, 2);
 
         this.mostrarInstrucao();
         

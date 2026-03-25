@@ -32,7 +32,7 @@ export default class ImersaoMarte extends Phaser.Scene
         const centerX = width / 2;
         const centerY = height / 2;
 
-        this.container = this.add.image(100, 380, 'container');
+        this.container = this.add.image(width * 0.08, height * 0.53, 'container');
         this.container.setScale(0.6);
         this.container.setDepth(2);
 
@@ -44,25 +44,25 @@ export default class ImersaoMarte extends Phaser.Scene
         this.mundo.add(image);
 
         // coletáveis em posições 
-        const carbono = this.add.image(-200, 100, 'carbono');
+        const carbono = this.add.image(width * -0.16, height * 0.14, 'carbono');
         carbono.setScale(0.2);
 
-        const poeira = this.add.image(150, -50, 'poeira');
+        const poeira = this.add.image(width * 0.12, height * -0.07, 'poeira');
         poeira.setScale(0.1);
 
-        const rocha = this.add.image(150, -50, 'rocha');
+        const rocha = this.add.image(width * 0.12, height * -0.07, 'rocha');
         rocha.setScale(0.1);
 
-        const gelo = this.add.image(150, -50, 'gelo');
+        const gelo = this.add.image(width * 0.12, height * -0.07, 'gelo');
         gelo.setScale(0.1);
 
-        const basalto = this.add.image(300, 200, 'basalto');
+        const basalto = this.add.image(width * 0.23, height * 0.28, 'basalto');
         basalto.setScale(0.1);
 
-        const energia = this.add.image(100, 200, 'energia');
+        const energia = this.add.image(width * 0.08, height * 0.28, 'energia');
         energia.setScale(0.1);
 
-        const cinza = this.add.image(100, 200, 'cinza');
+        const cinza = this.add.image(width * 0.08, height * 0.28, 'cinza');
         cinza.setScale(0.1);
 
         this.mundo.add([carbono, poeira, rocha, gelo, basalto, energia, cinza]);
@@ -71,7 +71,7 @@ export default class ImersaoMarte extends Phaser.Scene
         const shape = this.make.graphics();
         shape.fillStyle(0xffffff);
         shape.beginPath();
-        shape.arc(centerX, centerY, 470, 0, Math.PI * 2);
+        shape.arc(centerX, centerY, height * 0.65, 0, Math.PI * 2);
         shape.fillPath();
 
         const mask = shape.createGeometryMask();
@@ -80,8 +80,8 @@ export default class ImersaoMarte extends Phaser.Scene
         // lente (fica fora do mundo)
         const lente = this.add.image(centerX, centerY, 'lente');
         lente.setScale(0.67);
-        lente.y -= 80;
-        lente.x += 80;
+        lente.y -= (height * 0.11);
+        lente.x += (width * 0.06);
         lente.setDepth(1);
 
         // movimento do container
@@ -98,13 +98,13 @@ export default class ImersaoMarte extends Phaser.Scene
         this.listaAcertos = [false, false, false, false, false, false, false];
 
         this.listaBadges = [
-            new Badge(this, 100, 250, 'carbono'),
-            new Badge(this, 100, 300, 'poeira'),
-            new Badge(this, 100, 350, 'rocha'),
-            new Badge(this, 100, 400, 'gelo'),
-            new Badge(this, 100, 450, 'basalto'),
-            new Badge(this, 100, 500, 'energia'),
-            new Badge(this, 100, 550, 'cinza'),
+            new Badge(this, width * 0.08, height * 0.35, 'carbono'),
+            new Badge(this, width * 0.08, height * 0.42, 'poeira'),
+            new Badge(this, width * 0.08, height * 0.49, 'rocha'),
+            new Badge(this, width * 0.08, height * 0.56, 'gelo'),
+            new Badge(this, width * 0.08, height * 0.63, 'basalto'),
+            new Badge(this, width * 0.08, height * 0.69, 'energia'),
+            new Badge(this, width * 0.08, height * 0.76, 'cinza'),
         ];
 
         this.listaBadges.forEach(badge => {
@@ -113,7 +113,7 @@ export default class ImersaoMarte extends Phaser.Scene
         });
 
         // modal
-        this.modal = new Modal(this, 500, 350, 2, 2);
+        this.modal = new Modal(this, width * 0.39, height * 0.49, 2, 2);
         this.modal.visible = false;
 
         carbono.setInteractive();

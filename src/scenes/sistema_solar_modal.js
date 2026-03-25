@@ -14,7 +14,9 @@ export default class SistemaSolarModal extends Phaser.Scene {
     }
 
     create() {
-        this.pause = this.add.image(1220, 650, 'pause').setScale(0.1).setInteractive();
+        const { width, height } = this.scale;
+
+        this.pause = this.add.image(width * 0.95, height * 0.90, 'pause').setScale(0.1).setInteractive();
 
         //se o botão de pause for clicado
         this.pause.on('pointerdown', () => {
@@ -25,13 +27,13 @@ export default class SistemaSolarModal extends Phaser.Scene {
         });
 
         // imagem do sistema solar exibida como plano de fundo da cena
-        this.imagemSistemaSolar = this.add.image(370, 370, 'sistema_solar').setScale(0.65);
+        this.imagemSistemaSolar = this.add.image(width * 0.29, height * 0.51, 'sistema_solar').setScale(0.65);
 
         this.instrucaoModalSistema  = instrucaoModalSistema;
         this.indicePergunta         = 0;
 
         // modal posicionado à direita da imagem
-        this.modalInstrucao = new Modal(this, 450, 500, 1000, 2);
+        this.modalInstrucao = new Modal(this, width * 0.35, height * 0.69, width * 0.78, 2);
 
         this.mostrarInstrucao();
 

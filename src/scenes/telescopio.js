@@ -78,7 +78,7 @@ export default class Telescopio extends Phaser.Scene {
             () => { 
                 this.slide.visivel(false); 
                 this.mostrarTelescopio(true); 
-                this.cientista2.setVisible(false); 
+                if(this.cientista2) this.cientista2.setVisible(false); 
             } // Callback de encerramento
         );
 
@@ -88,7 +88,7 @@ export default class Telescopio extends Phaser.Scene {
             this.slide.visivel(true);
             this.mostrarTelescopio(false);
             this.telescopio.setInteractive();
-            this.cientista2 = this.add.image(1175, 700, 'cientista').setScale(1.1).setDepth(11);
+            this.cientista2 = this.add.image(width * 0.91, height * 0.97, 'cientista').setScale(height / 650).setDepth(11);
         });
  
         //configuração do telescopio ser clicado.

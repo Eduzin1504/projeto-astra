@@ -22,7 +22,8 @@ export default class Cena_linha_tempo extends Phaser.Scene {
     }
 
     create() {
-        this.pause = this.add.image(1220, 650, 'pause').setScale(0.1).setInteractive();
+        const { width, height } = this.scale;
+        this.pause = this.add.image(width * 0.95, height * 0.10, 'pause').setScale(0.1).setInteractive();
 
         //se o botão de pause for clicado
         this.pause.on('pointerdown', () => {
@@ -48,7 +49,7 @@ export default class Cena_linha_tempo extends Phaser.Scene {
         this.listaCartasTarget  = [];
 
         for (let i = 0; i < 4; i++) {
-            let cartaTargetAtual = new Carta_Target(this, this.grupoTargets, 'Cartao', 200 + i * 300, 530, i);
+            let cartaTargetAtual = new Carta_Target(this, this.grupoTargets, 'Cartao', width * 0.16 + i * (width * 0.23), height * 0.74, i);
             cartaTargetAtual.criar();
             this.listaCartasTarget.push(cartaTargetAtual);
         }
@@ -61,7 +62,7 @@ export default class Cena_linha_tempo extends Phaser.Scene {
 
         for (let i = 0; i < 4; i++) {
             let posAtual    = posicaoEmbaralhada[i];
-            let cartaAtual  = new Carta(this, this.grupoCartas, listaImagens[i], 200 + posAtual * 300, 290, i);
+            let cartaAtual = new Carta(this, this.grupoCartas, listaImagens[i], width * 0.16 + posAtual * (width * 0.23), height * 0.40, i);
             cartaAtual.criar();
             this.listaCartas.push(cartaAtual);
         }
@@ -86,11 +87,11 @@ export default class Cena_linha_tempo extends Phaser.Scene {
         this.instrucaoLinha = instrucaoLinha;
 
         // modal de instrução exibido no início da cena
-        this.modalInstrucao = new Modal(this, 1000, 140, 2, 100);
+        this.modalInstrucao = new Modal(this, width * 0.78, height * 0.19, 2, 100);
         this.mostrarModalInstrucao();
 
         // modal de feedback exibido após a tentativa (depth 0 = sem overlay)
-        this.modalFeedback = new Modal(this, 800, 400, 2, 275, 0xffffff, 32, 0);
+        this.modalFeedback = new Modal(this, width * 0.625, height * 0.56, 2, 275, 0xffffff, 32, 0);
 
         this.events.on('atualizarFonte', () => {
             if (this.modalInstrucao && this.modalInstrucao.container && this.modalInstrucao.container.scene && this.modalInstrucao.container.visible) {

@@ -27,30 +27,32 @@ export default class GuiaAstronauta extends Phaser.Scene{
 
 // Monta o cenário: fundo, caminho, base, NASA, nave, cientista e astronauta.
     create() {
-        this.pause = this.add.image(1150, 120, 'pause').setScale(0.1).setInteractive().setDepth(100);
+        const { width, height } = this.scale;
 
-        this.slide = new Slide(this, 40, 60, 1180, 600, 32, 
+        this.pause = this.add.image(width * 0.90, height * 0.17, 'pause').setScale(0.1).setInteractive().setDepth(100);
+
+        this.slide = new Slide(this, width * 0.03, height * 0.08, width * 0.92, height * 0.83, 32, 
             ['\n\nSOU A ASTROFISICA JAMES, E IREI GUIÁ-LÓ EM SUA PROXIMA MISSÃO.\n\n\nPARA SEGUIR ADIANTE CLIQUE NA BASE DA NASA!\n\nESTOU LOGO ATRAS DE VOCÊ.'],
             ['SEJA BEM VINDO À TERRA!'],
-            140, 180, 800, 630, 180, 960, 620, 90, 90, () => {this.slide.visivel(false); this.mostrarCenario(true); this.cientista2.setVisible(false)});
+            width * 0.11, height * 0.25, width * 0.63, height * 0.88, width * 0.14, width * 0.75, height * 0.86, 90, 90, () => {this.slide.visivel(false); this.mostrarCenario(true); this.cientista2.setVisible(false)});
             
         // Fundo do cenário: imagem da Terra cobrindo toda a tela
-        this.fundo = this.add.image(1280/2, 720/2, 'fundo').setDisplaySize(1280, 720).setDepth(-1);
+        this.fundo = this.add.image(width * 0.50, height * 0.50, 'fundo').setDisplaySize(width, height).setDepth(-1);
         // Caminho entre a nave/base e a NASA
-        this.caminho = this.add.image(560, 500, 'caminho');
+        this.caminho = this.add.image(width * 0.44, height * 0.69, 'caminho');
         // NASA: começa sem interatividade; é liberada após o diálogo com a cientista
-        this.nasa = this.add.image(1020, 250, 'nasa').setScale(0.5);
+        this.nasa = this.add.image(width * 0.80, height * 0.35, 'nasa').setScale(0.5);
         // Base de pouso do astronauta
-        this.base = this.add.image(170, 585, 'base').setScale(0.5);
+        this.base = this.add.image(width * 0.13, height * 0.81, 'base').setScale(0.5);
         // Cientista: interativa desde o início para iniciar o diálogo
-        this.cientista = this.add.image(700, 450, 'cientista').setScale(0.3).setInteractive();
+        this.cientista = this.add.image(width * 0.55, height * 0.63, 'cientista').setScale(0.3).setInteractive();
         // Nave pousada ao lado da base, com ângulo inicial zerado (sem inclinação)
-        this.nave = this.add.image(170, 395, 'nves').setScale(0.20);
+        this.nave = this.add.image(width * 0.13, height * 0.55, 'nves').setScale(0.20);
         this.nave.angle = 0;
         // Sprite do astronauta posicionado próximo à nave
-        this.astronauta = this.add.sprite(400, 600, 'astronauta').setScale(0.6);
+        this.astronauta = this.add.sprite(width * 0.31, height * 0.83, 'astronauta').setScale(0.6);
         // Carrega os modais no jogo
-        this.modal = new modal(this, 1000, 480, 2, 2);
+        this.modal = new modal(this, width * 0.78, height * 0.67, 2, 2);
         this.modal.container.setDepth(20);
         this.modal.enableOverlay();
 
@@ -81,7 +83,7 @@ export default class GuiaAstronauta extends Phaser.Scene{
         this.cena = this.add.container(0, 0, [this.fundo, this.caminho, this.cientista, this.base, this.nasa, this.nave, this.astronauta,]);
 
         this.cientista.on('pointerdown', () => {
-            const destinoX = this.cientista.x + 80;
+            const destinoX = this.cientista.x + (width * 0.06);
             const destinoY = this.cientista.y;
 
             if (destinoX < this.astronauta.x) {
@@ -101,7 +103,7 @@ export default class GuiaAstronauta extends Phaser.Scene{
                     this.astronauta.anims.stop();
                     this.astronauta.setFrame(2);
                     // Imagem ampliada da cientista exibida dentro do painel de diálogo
-                    this.cientista2 = this.add.image(1175, 700, 'cientista').setScale(1.1).setDepth(11);
+                    this.cientista2 = this.add.image(width * 0.92, height * 0.97, 'cientista').setScale(1.1).setDepth(11);
                     this.slide.visivel(true); 
                     this.mostrarCenario(false);
                     this.nasa.setInteractive();
@@ -111,8 +113,8 @@ export default class GuiaAstronauta extends Phaser.Scene{
         });
         // Clique na NASA: astronauta caminha até ela
         this.nasa.on('pointerdown', () => {
-            const destinoX = this.nasa.x - 50;
-            const destinoY = this.nasa.y + 150;
+            const destinoX = this.nasa.x - (width * 0.04);
+            const destinoY = this.nasa.y + (height * 0.21);
         //Vira o astronauta na direção do destino
             if (destinoX < this.astronauta.x) {
                 this.astronauta.setFlipX(true);
