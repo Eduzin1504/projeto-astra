@@ -32,9 +32,9 @@ export default class Pause extends Phaser.Scene {
 
         //tela 3 de opções de tamanho de fonte: pequeno, médio, grande e voltar. 
         this.voltar3 = new Botao(this, width * 0.5, height * 0.806, 'VOLTAR');
-        this.pequeno = new Botao(this, width * 0.297, height * 0.529, 'PEQUENO');
+        this.pequeno = new Botao(this, width * 0.25, height * 0.529, 'PEQUENO');
         this.medio = new Botao(this, width * 0.5, height * 0.529, 'MÉDIO');
-        this.grande = new Botao(this, width * 0.704, height * 0.529, 'GRANDE');
+        this.grande = new Botao(this, width * 0.75, height * 0.529, 'GRANDE');
 
         this.texto1 = this.add.text(width * 0.5, height * 0.238, 'CONFIGURAÇÕES', {
             fontSize: `${Math.round(38 * config.fonteEscolhida)}px`, 
@@ -122,6 +122,16 @@ export default class Pause extends Phaser.Scene {
             this.scene.wake(this.cenaAnterior);
             this.scene.get(this.cenaAnterior).events.emit('atualizarFonte');
         });
+
+        this.ligado.caixa.on('pointerdown', () =>{
+            config.somAtivo = true;
+            this.scene.restart();
+        })
+
+        this.desligado.caixa.on('pointerdown', () =>{
+            config.somAtivo = false;
+            this.scene.restart();
+        })
 
         this.tela1 = this.add.container(0, 0, [this.som.caixa, this.som.botao, this.fonte.caixa, this.fonte.botao, this.voltar.caixa, this.voltar.botao, this.texto1]);
         this.tela2 = this.add.container(0, 0, [this.ligado.caixa, this.ligado.botao, this.desligado.caixa, this.desligado.botao, this.voltar2.caixa, this.voltar2.botao, this.texto2]);
