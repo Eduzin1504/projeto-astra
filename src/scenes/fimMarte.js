@@ -19,16 +19,17 @@ export default class fimMarte extends Phaser.Scene {
     }
 
     create() {
+        const { width, height } = this.scale;
 
         // Monta o cenário: fundo, nave parada, nave com propulsor (oculta), bases, do foguete e humana.
-        this.add.image(640, 360, 'fundoMarte').setScale(720 / 1080).setDisplaySize(1380, 780);
-        this.nave = this.add.image(330, 290, 'nves').setScale(0.46);
-        this.naveFogo = this.add.image(330, 310, 'naveFogo').setScale(0.46).setAngle(-38).setVisible(false);
-        //this.add.image(330, 500, 'base').setScale(0.3);
-        this.add.image(935, 285, 'baseHumana').setScale(0.5);
+        this.add.image(width * 0.50, height * 0.50, 'fundoMarte').setScale(720 / 1080).setDisplaySize(width * 1.08, height * 1.08);
+        this.nave = this.add.image(width * 0.26, height * 0.40, 'nves').setScale(0.46);
+        this.naveFogo = this.add.image(width * 0.26, height * 0.43, 'naveFogo').setScale(0.46).setAngle(-38).setVisible(false);
+        //this.add.image(width * 0.26, height * 0.69, 'base').setScale(0.3);
+        this.add.image(width * 0.73, height * 0.40, 'baseHumana').setScale(0.5);
 
         // Cria e exibe o modal de encerramento com mensagem e botão de confirmação
-        this.modal = new modal(this, 600, 200, 900, 565);
+        this.modal = new modal(this, width * 0.47, height * 0.28, width * 0.70, height * 0.78);
         this.modal.container.setDepth(10);
         this.modal.setPergunta({
             ...instrucaoFimMarte[0],
@@ -40,7 +41,7 @@ export default class fimMarte extends Phaser.Scene {
                 this.naveFogo.setVisible(true);
                 this.tweens.add({
                     targets: this.naveFogo,
-                    y: -230,           // move a nave para fora da tela (acima)
+                    y: height * -0.32,           // move a nave para fora da tela (acima)
                     duration: 2000,
                     ease: 'Cubic.easeIn',
                     onComplete: () => {

@@ -10,6 +10,8 @@ export default class Terra_Marte extends ChuvaMeteoros {
     }
 
     create() {
+        const { width, height } = this.scale;
+
         // Inicia a nave e grupo de meteoros
         super.create(); 
         
@@ -17,7 +19,7 @@ export default class Terra_Marte extends ChuvaMeteoros {
         this.indicePergunta = 0;
 
         // instancia o modal
-        this.modal = new Modal(this, 900, 600, 2, 2);
+        this.modal = new Modal(this, width * 0.70, height * 0.83, 2, 2);
 
         // garante que o modal esteja no topo
         if (this.modal.container) {
@@ -27,7 +29,9 @@ export default class Terra_Marte extends ChuvaMeteoros {
         }
 
         this.events.on('atualizarFonte', () => {
+            if (this.modal && this.modal.container && this.modal.container.visible) {
             this.mostrarPergunta();
+            }
         });
     }
 
@@ -46,12 +50,14 @@ export default class Terra_Marte extends ChuvaMeteoros {
     }
 
     mostrarPergunta() {
+        const { width } = this.scale;
         const atual = this.perguntas[this.indicePergunta];
         this.pararChuva();
 
-        atual.estiloTitulo.fontSize = `${Math.round(parseInt(atual.estiloTitulo.fontSize) * config.fonteEscolhida)}px`;
-        atual.estiloDescricao.fontSize = `${Math.round(parseInt(atual.estiloDescricao.fontSize) * config.fonteEscolhida)}px`;
-        atual.estiloTitulo.wordWrap = { width: Math.round(1100 * config.fonteEscolhida) };
+        const escala = config.fonteEscolhida || 1;
+        atual.estiloTitulo.fontSize = `${Math.round(60 * escala)}px`;
+        atual.estiloDescricao.fontSize = `${Math.round(40 * escala)}px`;
+        atual.estiloTitulo.wordWrap = { width: Math.round(width * 0.85) }; // Ajustado para ser proporcional à largura da tela
 
         this.modal.setPergunta({
             ...atual,
