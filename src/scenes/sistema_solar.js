@@ -1,4 +1,6 @@
 // importa as classes de lógica Planeta e Terra
+import config from '../global/config.js';
+
 import { Planeta, Terra } from '../components/planeta.js';
 
 import instrucaoSistema from '../mensagens/instrucao_sistema_solar.js'
@@ -18,10 +20,20 @@ export default class Sistema_Solar extends Phaser.Scene {
         this.load.image('venus', 'style/assets/venus.png');
         this.load.image('mercurio', 'style/assets/mercurio.png');
         this.load.image('sol', 'style/assets/sol.png');
+        this.load.image('pause', 'style/assets/botao_pause.svg');
     }
 
     // Método onde os objetos são criados
     create() {
+        this.pause = this.add.image(1220, 650, 'pause').setScale(0.1).setInteractive();
+
+        //se o botão de pause for clicado
+        this.pause.on('pointerdown', () => {
+            //ele começa a tela de configuração e guarda o valor da cena anterior
+            this.scene.launch('Pause', { cenaAnterior: 'Sistema_Solar' });
+            //a tela anterior é "guardada"
+            this.scene.sleep();
+        });
 
         this.instrucaoSistema = instrucaoSistema;
         
@@ -42,13 +54,22 @@ export default class Sistema_Solar extends Phaser.Scene {
         const xTerra =  xVenus + 300; const yTerra = yVenus + 100;
         const terra = new Terra(this, xTerra,yTerra, 'terra'); // abaixo do centro
 
-        this.modal = new Modal(this, 430, 230, 1000, 130, 0xffffff, 20);
+        this.modal = new Modal(this, 530, 230, 1000, 130, 0xffffff, 20);
         this.mostrarInstrucao();
+
+        this.events.on('atualizarFonte', () => {
+            this.mostrarInstrucao();
+        });
     }
 
 
     mostrarInstrucao() {
         const atual = this.instrucaoSistema [0];
+
+        atual.estiloTitulo.fontSize = `${Math.round(55 * config.fonteEscolhida)}px`;
+        atual.estiloTitulo.wordWrap = { width: Math.round(900 * config.fonteEscolhida) };
+        atual.estiloDescricao.fontSize = `${Math.round(38 * config.fonteEscolhida)}px`;
+        atual.estiloDescricao.wordWrap = { width: Math.round(700 * config.fonteEscolhida) };
 
         this.modal.setPergunta(atual);
         

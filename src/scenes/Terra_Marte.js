@@ -1,3 +1,4 @@
+import config from '../global/config.js';
 import ChuvaMeteoros from '../scenes/ChuvaMeteoros.js';
 import perguntas from '../mensagens/perguntas.js';
 import { iniciarCicloPerguntas } from '../mensagens/ciclo_de_perguntas.js';
@@ -25,6 +26,9 @@ export default class Terra_Marte extends ChuvaMeteoros {
             this.modal.setDepth(100);
         }
 
+        this.events.on('atualizarFonte', () => {
+            this.mostrarPergunta();
+        });
     }
 
     aoColidir(nave, meteoro) {
@@ -44,6 +48,10 @@ export default class Terra_Marte extends ChuvaMeteoros {
     mostrarPergunta() {
         const atual = this.perguntas[this.indicePergunta];
         this.pararChuva();
+
+        atual.estiloTitulo.fontSize = `${Math.round(parseInt(atual.estiloTitulo.fontSize) * config.fonteEscolhida)}px`;
+        atual.estiloDescricao.fontSize = `${Math.round(parseInt(atual.estiloDescricao.fontSize) * config.fonteEscolhida)}px`;
+        atual.estiloTitulo.wordWrap = { width: Math.round(1100 * config.fonteEscolhida) };
 
         this.modal.setPergunta({
             ...atual,

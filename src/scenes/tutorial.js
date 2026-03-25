@@ -1,3 +1,4 @@
+import config from '../global/config.js';
 import ChuvaMeteoros from './ChuvaMeteoros.js';
 import Modal from '../components/modal.js';
 
