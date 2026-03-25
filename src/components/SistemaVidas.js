@@ -12,9 +12,13 @@ export default class SistemaVidas {
         this.escala      = escala;       // quão grande é o coração (0.08 = bem pequenininho)
         this.coracoes    = [];           // lista com todos os corações que foram criados
 
-        cena.load.image('coracao', 'style/assets/coracao.svg');
-        cena.load.once('complete', () => this.criarCoracoes()); // espera carregar a imagem antes de criar
-        cena.load.start();
+        if (cena.textures.exists('coracao')) {
+            this.criarCoracoes(); // textura já em cache (ex: após scene.restart)
+        } else {
+            cena.load.image('coracao', 'style/assets/coracao.svg');
+            cena.load.once('complete', () => this.criarCoracoes());
+            cena.load.start();
+        }
     }
 
     criarCoracoes() {
@@ -72,7 +76,7 @@ export default class SistemaVidas {
         const { width, height } = this.cena.scale; // tamanho da tela
 
         // escurece a tela toda
-        const overlay = this.cena.add.rectangle(width * 0.50, height * 0.50, width, height, 0x000000, 0.6)
+        const overlay = this.cena.add.rectangle(width * 0.50, height * 0.50, width, height, 0x000000, )
             .setDepth(200);
 
         const texto = this.cena.add.text(width * 0.50, height * 0.50, 'Sem vidas!\nReiniciando...', {
