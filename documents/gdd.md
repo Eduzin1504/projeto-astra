@@ -232,7 +232,6 @@ Por fim, nossa gestão estratégica focará em converter o potencial educativo d
 
 ### 1.1.7. Objetivos, Metas e Indicadores
 
-<<<<<<< HEAD
 Os ***objetivos estratégicos*** do projeto consistem em promover o **aprendizado** eficaz de conceitos fundamentais de Física para adolescentes do Ensino Médio por meio de um jogo 2D educativo interativo, garantindo que o conteúdo seja compreendido e aplicado de forma significativa. Além disso, buscamos assegurar a **acessibilidade** e **inclusão**, permitindo que usuários com limitações visuais consigam utilizar o jogo de maneira autônoma. Por fim, o projeto também tem como objetivo reduzir barreiras de usabilidade e o esforço cognitivo, oferecendo uma experiência intuitiva, clara e engajadora para todos os usuários.
 
 O *framework* **SMART**[¹](#7-referências-sprint-5) é uma metodologia para definir metas de forma clara e estruturada. Ele se baseia em cinco critérios base: específica, mensurável, alcançável, relevante e temporal, os quais auxiliam a tornar os objetivos mais bem definidos e realistas, além de permitirem acompanhar o progresso de forma eficiente. Assim, se utilizado corretamente, seu uso aumenta as chances de sucesso no planejamento e execução de projetos. Veja abaixo duas Metas do nosso projeto:
