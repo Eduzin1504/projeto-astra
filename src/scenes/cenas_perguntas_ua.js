@@ -71,6 +71,6 @@ export default class Cena_Perguntas_Ua extends Phaser.Scene {
     }
 
     irParaFinal() {
-        this.scene.start("Terra_Marte");
+        this.scene.start("fimTerra");
     }
 }
