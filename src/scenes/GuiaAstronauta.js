@@ -16,7 +16,7 @@ export default class GuiaAstronauta extends Phaser.Scene{
     this.load.image('esquerda', 'style/assets/seta_esquerda.png');
     this.load.image('base', 'style/assets/base.png');
     this.load.image('nasa', 'style/assets/nasa.svg');
-    this.load.image('fundo', 'style/assets/fundo_terra.png');
+    this.load.image('fundo', 'style/assets/fundo_terra.svg');
     this.load.image('caminho', 'style/assets/caminho.png');
     this.load.image('cientista', 'style/assets/cientista-frente.svg');
     this.load.spritesheet('astronauta', 'style/assets/spritesheet_astronauta.png', {
@@ -47,7 +47,7 @@ export default class GuiaAstronauta extends Phaser.Scene{
         // Cientista: interativa desde o início para iniciar o diálogo
         this.cientista = this.add.image(width * 0.55, height * 0.63, 'cientista').setScale(0.3).setInteractive();
         // Nave pousada ao lado da base, com ângulo inicial zerado (sem inclinação)
-        this.nave = this.add.image(width * 0.13, height * 0.55, 'nves').setScale(0.20);
+        this.nave = this.add.image(width * 0.13, height * 0.51, 'nves').setScale(0.34);
         this.nave.angle = 0;
         // Sprite do astronauta posicionado próximo à nave
         this.astronauta = this.add.sprite(width * 0.31, height * 0.83, 'astronauta').setScale(0.6);

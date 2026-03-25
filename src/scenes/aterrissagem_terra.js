@@ -8,7 +8,7 @@ export default class Aterrissagem_terra extends Phaser.Scene {
         this.load.image('nave', 'style/assets/nave.png');
         this.load.image('base', 'style/assets/base.png');
         this.load.image('nasa', 'style/assets/Nasa.svg');
-        this.load.image('fundo', 'style/assets/fundo_terra.png');
+        this.load.image('fundo', 'style/assets/fundo_terra.svg');
         this.load.image('caminho', 'style/assets/caminho.png');
         this.load.image('guia', 'style/assets/cientista-frente.svg');
         this.load.image('pause', 'style/assets/botao_pause.svg');
@@ -32,7 +32,7 @@ export default class Aterrissagem_terra extends Phaser.Scene {
         this.add.image(width * 0.44,     height * 0.69,     'caminho');
         this.add.image(width * 0.80,     height * 0.35,     'nasa').setScale(0.5);
         this.add.image(width * 0.13,     height * 0.81,     'base').setScale(0.5);
-        this.nave = this.add.image(width * 0.13, height * 0.06, 'nave').setScale(0.27);
+        this.nave = this.add.image(width * 0.13, height * 0.06, 'nave').setScale(0.34);
         this.guia = this.add.image(width * 0.55, height * 0.63, 'guia').setScale(0.3);
  
         //angulação da nave.
@@ -42,7 +42,7 @@ export default class Aterrissagem_terra extends Phaser.Scene {
         this.tweens.add({
             targets: this.nave,
             //posição final da nave.
-            y: height * 0.57,
+            y: height * 0.54,
             //duração da animação.
             duration: 2000,
             //Quint.easeOut é o modelo de animação, ou seja, uma queda desacelerada.
