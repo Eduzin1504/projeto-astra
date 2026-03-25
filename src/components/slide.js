@@ -48,7 +48,12 @@ export default class Slide {
 
     atualizarTamanho () {
         const escala = config.fonteEscolhida || 1;
-        this.texto.setFontSize(`${Math.round(38 * escala)}px`);
-        this.titulo.setFontSize(`${Math.round(60 * escala)}px`);
+        if (this.tituloObj) {
+            this.tituloObj.setFontSize(`${Math.round(60 * escala)}px`);
+            this.tituloObj.setWordWrapWidth(this.larguraTexto);
+        }
+        if (this.textoScroll) {
+            this.textoScroll.atualizarTamanhoFonte();
+        }
     }
 }

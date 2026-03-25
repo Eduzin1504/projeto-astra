@@ -68,7 +68,7 @@ export default class ImersaoMarte extends Phaser.Scene
         const shape = this.make.graphics();
         shape.fillStyle(0xffffff);
         shape.beginPath();
-        shape.arc(centerX, centerY, 470, 0, Math.PI * 2);
+        shape.arc(centerX, centerY, height * 0.65, 0, Math.PI * 2);
         shape.fillPath();
 
         const mask = shape.createGeometryMask();
@@ -77,8 +77,8 @@ export default class ImersaoMarte extends Phaser.Scene
         // lente (fica fora do mundo)
         const lente = this.add.image(centerX, centerY, 'lente');
         lente.setScale(0.67);
-        lente.y -= 80;
-        lente.x += 80;
+        lente.y -= (height * 0.11);
+        lente.x += (width * 0.06);
         lente.setDepth(1);
 
         // movimento do container

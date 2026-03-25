@@ -19,15 +19,18 @@ export default class Telescopio extends Phaser.Scene {
         this.load.image('direita',               'style/assets/seta_direita.png');
         this.load.image('esquerda',              'style/assets/seta_esquerda.png');
         this.load.image('cientista',             'style/assets/cientista-frente.svg');
+        this.load.audio('audioTelescopio', '../assets/audios/Audio_Telescopio.mp3');
     }
  
     create() {
         const { width, height } = this.scale;
  
-        this.pause = this.add.image(width * 0.95, height * 0.10, 'pause').setScale(0.1).setInteractive();
+        this.pause = this.add.image(width * 0.95, height * 0.10, 'pause').setScale(0.1).setInteractive().setDepth(21);
  
         //se o botão de pause for clicado
         this.pause.on('pointerdown', () => {
+            //para todos os audio
+            this.sound.pauseAll()
             //ele começa a tela de configuração e guarda o valor da cena anterior
             this.scene.launch('Pause', { cenaAnterior: 'Telescopio' });
             //a tela anterior é "guardada"
@@ -38,13 +41,16 @@ export default class Telescopio extends Phaser.Scene {
         this.fundo      = this.add.image(width / 2,       height * 0.52, 'observatorio').setDisplaySize(width, height * 0.97).setDepth(-1).setVisible(true);
         this.telescopio = this.add.image(width * 0.47,    height * 0.50, 'telescopio').setScale(1.1).setVisible(true);
         this.astronauta = this.add.image(width * 0.16,    height * 0.83, 'astronauta-telescopio').setScale(0.3).setVisible(true);
-        this.cientista  = this.add.image(width * 0.27,    height * 0.86, 'cientista-telescopio').setScale(0.3).setFlipX(true).setInteractive().setVisible(true);
+        this.cientista  = this.add.image(width * 0.27,    height * 0.86, 'cientista-telescopio').setScale(0.3).setFlipX(true).setVisible(true);
+        this.telescopio.disableInteractive();
  
         //adicionando todos os elementos da tela telescópio a um container, para colocar na função mostrarTelescopio para fazer setVisible de uma só vez.
         this.cenaTelescopio = this.add.container(0, 0, [this.fundo, this.telescopio, this.astronauta, this.cientista]);
  
         //adição do modal.
-        this.modal = new Modal(this, 650, 400, 2, 2);
+        this.modal = new Modal(this, width / 1.7, height / 1.7, 2, 2);
+        this.modal.container.setDepth(20);
+        this.modal.enableOverlay();
         //indice para o moval
         this.indicePergunta = 0;
         //variavel é igual a mensagem importada
@@ -52,7 +58,7 @@ export default class Telescopio extends Phaser.Scene {
         //função para mostrar o modal.
         this.mostrarInstrucao();
  
-        const textoSlide = 'TELESCÓPIO ESPACIAL HUBBLE\n\nPOR QUE PRECISÁVAMOS SAIR DA TERRA?\n\nA ATMOSFERA DISTORCE A LUZ DAS ESTRELAS, DIFICULTANDO AS OBSERVAÇÕES.\n\nEM 1990, NASA E ESA LANÇARAM O HUBBLE A 600 KM DE ALTITUDE.\n\nPESA 11 TONELADAS, TEM ESPELHO DE 2,40 M E ORBITA A TERRA A CADA 95 MINUTOS.\n\nUM COMEÇO DIFÍCIL, MAS SUPERADO\n\nO ESPELHO FOI FABRICADO COM ERRO E AS IMAGENS SAÍAM BORRADAS.\n\nEM 1993, ASTRONAUTAS FORAM AO ESPAÇO E CORRIGIRAM O PROBLEMA.\n\nAPÓS O REPARO, SUA PRECISÃO SE TORNOU HISTÓRICA: ENXERGA UMA BOLA DE FUTEBOL A 51 KM.\n\nUMA REVOLUÇÃO PARA A CIÊNCIA\n\nREVELOU O NASCIMENTO E A MORTE DE ESTRELAS.\n\nDETECTOU BURACOS NEGROS E FOTOGRAFOU MAIS DE 1.500 GALÁXIAS EM UMA ÚNICA IMAGEM.\n\nHOJE PASSA O BASTÃO AO JAMES WEBB, MAS SEU LEGADO MUDOU PARA SEMPRE A FORMA COMO A HUMANIDADE SE ENXERGA NO UNIVERSO.';
+        const textoSlide = 'POR QUE PRECISÁVAMOS SAIR DA TERRA?\n\nA ATMOSFERA DISTORCE A LUZ DAS ESTRELAS, DIFICULTANDO AS OBSERVAÇÕES.\n\nEM 1990, NASA E ESA LANÇARAM O HUBBLE A 600 KM DE ALTITUDE.\n\nPESA 11 TONELADAS, TEM ESPELHO DE 2,40 M E ORBITA A TERRA A CADA 95 MINUTOS.\n\nO ESPELHO FOI FABRICADO COM ERRO E AS IMAGENS SAÍAM BORRADAS.\n\nEM 1993, ASTRONAUTAS FORAM AO ESPAÇO E CORRIGIRAM O PROBLEMA.\n\nAPÓS O REPARO, SUA PRECISÃO SE TORNOU HISTÓRICA: ENXERGA UMA BOLA DE FUTEBOL A 51 KM.\n\nREVELOU O NASCIMENTO E A MORTE DE ESTRELAS.\n\nDETECTOU BURACOS NEGROS E FOTOGRAFOU MAIS DE 1.500 GALÁXIAS EM UMA ÚNICA IMAGEM.\n\nHOJE PASSA O BASTÃO AO JAMES WEBB, MAS SEU LEGADO MUDOU PARA SEMPRE A FORMA COMO A HUMANIDADE SE ENXERGA NO UNIVERSO.';
 
         //adicionando o slide com todos os elementos.
         this.slide = new Slide(
@@ -74,9 +80,10 @@ export default class Telescopio extends Phaser.Scene {
             width * 0.18,       // xBotao (Esquerda)
             height * 0.795,      // yBotao (Y Esquerda - Alinhado)
             () => { 
+                this.sound.stopByKey('audioTelescopio');
                 this.slide.visivel(false); 
                 this.mostrarTelescopio(true); 
-                this.cientista2.setVisible(false); 
+                if(this.cientista2) this.cientista2.setVisible(false); 
             } // Callback de encerramento
         );
 
@@ -84,9 +91,10 @@ export default class Telescopio extends Phaser.Scene {
         this.cientista.on('pointerdown', () => {
             //se ela for clicada vai deixar invisivel a cena antiga e começa uma cena de explicação.
             this.slide.visivel(true);
+            this.sound.play('audioTelescopio', {volume: 0.5});
             this.mostrarTelescopio(false);
             this.telescopio.setInteractive();
-            this.cientista2 = this.add.image(1175, 700, 'cientista').setScale(1.1).setDepth(11);
+            this.cientista2 = this.add.image(width * 0.91, height * 0.97, 'cientista').setScale(height / 650).setDepth(11);
         });
  
         //configuração do telescopio ser clicado.
@@ -96,8 +104,18 @@ export default class Telescopio extends Phaser.Scene {
         });
 
         this.events.on('atualizarFonte', () => {
+            if (this.modal && this.modal.container && this.modal.container.scene && this.modal.container.visible){
+            this.mostrarInstrucao();
+            }
             if (this.slide) {
-                this.slide.atualizarTamanho();
+            this.slide.atualizarTamanho(); 
+            }
+        });
+
+        this.events.on('wake', () => {
+            // Retoma todos os áudios que estavam pausados
+            if (config.somAtivo) {
+                this.sound.resumeAll();
             }
         });
     }
@@ -106,8 +124,14 @@ export default class Telescopio extends Phaser.Scene {
             //declaração dos mensagens importados.
             const atual = this.instrucaoTelescopio1[this.indicePergunta];
 
-            atual.estiloTitulo.fontSize = `${Math.round(90 * config.fonteEscolhida)}px`;
-            atual.estiloTitulo.wordWrap = { width: Math.round(1100 * config.fonteEscolhida) };
+            const escala = config.fonteEscolhida || 1;
+            atual.estiloTitulo.fontSize = `${Math.round(90 * escala)}px`;
+            atual.estiloTitulo.wordWrap = { width: Math.round(1100 * escala) };
+
+            atual.acao = () => {
+                this.modal.hide(); 
+                this.cientista.setInteractive(); 
+            };
         
             //configuração do botão e para mostrar o modal.
             this.modal.setPergunta(atual);

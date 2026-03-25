@@ -13,10 +13,24 @@ export default class Lousa extends Phaser.Scene {
         this.load.image('direita',   'style/assets/seta_direita.png');
         this.load.image('esquerda',  'style/assets/seta_esquerda.png');
         this.load.image('cientista', 'style/assets/cientista-frente.svg');
+        this.load.image('pause', 'style/assets/botao_pause.svg');
+        this.load.audio('instrucao', '../assets/audios/Primeira_instrucao.mp3');
     }
 
     create() {
         const { width, height } = this.scale;
+
+        this.pause = this.add.image(width * 0.95, height * 0.10, 'pause').setScale(0.1).setInteractive().setDepth(21);
+
+        //se o botão de pause for clicado
+        this.pause.on('pointerdown', () => {
+            //para todos os audio
+            this.sound.pauseAll()
+            //ele começa a tela de configuração e guarda o valor da cena anterior
+            this.scene.launch('Pause', { cenaAnterior: 'Lousa' });
+            //a tela anterior é "guardada"
+            this.scene.sleep();
+        });
 
         this.input.setTopOnly(false);
 
@@ -43,26 +57,42 @@ export default class Lousa extends Phaser.Scene {
             height * 0.81,      // yPlay
             width * 0.18,       // xBotao (Esquerda)
             height * 0.795,     // yBotao
-            "Cena_linha_tempo"  // novaCena
+            () => {this.sound.stopByKey('instrucao'); this.scene.start("Cena_linha_tempo");}  // para o audio e vai para a novaCena
         );
 
         this.modal = new Modal(this, width / 2, height / 2, 2, 2);
         this.instrucaoLousa = instrucaoLousa;
         this.indicePergunta = 0;
         this.mostrarInstrucao();
+
+        this.events.on('atualizarFonte', () => {
+            if (this.modal && this.modal.container && this.modal.container.scene && this.modal.container.visible){
+            this.mostrarInstrucao();
+            }
+            if (this.slide) {
+            this.slide.atualizarTamanho(); 
+            }
+        });
+
+        this.events.on('wake', () => {
+            // Retoma todos os áudios que estavam pausados
+            if (config.somAtivo) {
+                this.sound.resumeAll();
+            }
+        });
     }
 
     mostrarInstrucao() {
-
-
         const atual = this.instrucaoLousa[this.indicePergunta];
 
-        atual.estiloTitulo.fontSize = `${Math.round(90 * config.fonteEscolhida)}px`;
-        atual.estiloTitulo.wordWrap = { width: Math.round(1100 * config.fonteEscolhida) };
+        const escala = config.fonteEscolhida || 1;
+        atual.estiloTitulo.fontSize = `${Math.round(90 * escala)}px`;
+        atual.estiloTitulo.wordWrap = { width: Math.round(1100 * escala) };
 
         atual.acao = () => {
-            this.modal.container.destroy();
+            this.modal.hide();
             this.slide.visivel(true);
+            this.sound.play('instrucao', {volume: 0.5});
         };
 
         this.modal.setPergunta(atual);

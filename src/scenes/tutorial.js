@@ -8,8 +8,10 @@ export default class Tutorial extends ChuvaMeteoros {
     }
 
     create() {
+        const { width, height } = this.scale;
+
         super.create(); 
-        this.modal = new Modal(this, 650, 400, 2, 2);
+        this.modal = new Modal(this, width * 0.51, height * 0.55, 2, 2);
 
         // modal acima de todos os elementos
         if (this.modal.container) {
