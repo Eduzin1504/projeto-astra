@@ -30,7 +30,8 @@ export default class SistemaVidas {
 
         // espera as fontes carregarem pra não aparecer fonte errada no modal
         document.fonts.ready.then(() => {
-            this.modalAviso = new Modal(this.cena, 900, 400, 2, 2);
+            const { width: w, height: h } = this.cena.scale;
+            this.modalAviso = new Modal(this.cena, w * 0.70, h * 0.56, 2, 2);
             this.modalAviso.container.setDepth(300);
             this.modalAviso.setPergunta({
                 titulo: `ATENÇÃO! \n\nVOCE TEM ${this.vidaMaxima} VIDAS.\n SE PERDER TODAS, O QUIZ REINICIA.`,
@@ -71,10 +72,10 @@ export default class SistemaVidas {
         const { width, height } = this.cena.scale; // tamanho da tela
 
         // escurece a tela toda
-        const overlay = this.cena.add.rectangle(width / 2, height / 2, width, height, 0x000000, 0.6)
+        const overlay = this.cena.add.rectangle(width * 0.50, height * 0.50, width, height, 0x000000, 0.6)
             .setDepth(200);
 
-        const texto = this.cena.add.text(width / 2, height / 2, 'Sem vidas!\nReiniciando...', {
+        const texto = this.cena.add.text(width * 0.50, height * 0.50, 'Sem vidas!\nReiniciando...', {
             fontSize: '32px',
             fontFamily: 'APHONT',
             fontStyle: 'bold',

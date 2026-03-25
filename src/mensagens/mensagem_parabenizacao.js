@@ -1,8 +1,8 @@
 import Modal from '../components/modal.js';
 
 export default function exibirModalParabenizacao(cena) {
-    // Instancia o modal com a altura de 300
-    const modalConfigurado = new Modal(cena, 800, 300, 640, 500);
+    const { width, height } = cena.scale;
+    const modalConfigurado = new Modal(cena, width * 0.63, height * 0.42, width * 0.50, height * 0.69);
 
     // Configura os textos da missão
     modalConfigurado.setPergunta({

@@ -11,8 +11,10 @@ export default class cenaParabenizacao extends Phaser.Scene {
     }
 
     create() {
+        const { width, height } = this.scale;
+
         // 1. Coloca a logo na tela
-        this.add.image(640, 175, 'logo');
+        this.add.image(width * 0.50, height * 0.24, 'logo');
 
         // 2. Chama o modal com todas as configurações do outro arquivo!
         this.modal = exibirModalParabenizacao(this);
