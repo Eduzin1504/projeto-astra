@@ -42,7 +42,9 @@ export default class BemVindo extends Phaser.Scene {
         });
 
         this.events.on('atualizarFonte', () => {
-            this.mostrarInstrucao();
+            if (this.modal && this.modal.container && this.modal.container.scene && this.modal.container.visible) {
+            this.mostrarInstrucao(); 
+            }
         });
     }
  
@@ -50,10 +52,12 @@ export default class BemVindo extends Phaser.Scene {
     mostrarInstrucao() {
         const atual = this.instrucaoBemVindo [this.indicePergunta];
 
+        const escala = config.fonteEscolhida || 1;
+
         // recalcula o fontSize com o valor atual do config
-        atual.estiloTitulo.fontSize = `${Math.round(90 * config.fonteEscolhida)}px`;
-        atual.estiloDescricao.fontSize = `${Math.round(70 * config.fonteEscolhida)}px`;
-        atual.estiloTitulo.wordWrap = { width: Math.round(1100 * config.fonteEscolhida)};
+        atual.estiloTitulo.fontSize = `${Math.round(90 * escala)}px`;
+        atual.estiloDescricao.fontSize = `${Math.round(70 * escala)}px`;
+        atual.estiloTitulo.wordWrap = { width: Math.round(1100 * escala)};
         
         // ação de mudar de cena para "Sistema_Solar"
         atual.acao = () => {

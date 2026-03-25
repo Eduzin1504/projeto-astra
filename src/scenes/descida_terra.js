@@ -11,7 +11,9 @@ export default class Descida_Terra extends Phaser.Scene {
     }
 
     create() {
-        this.pause = this.add.image(1220, 650, 'pause').setScale(0.1).setInteractive();
+        const { width, height } = this.scale;
+
+        this.pause = this.add.image(width * 0.95, height * 0.10, 'pause').setScale(0.1).setInteractive();
 
         //se o botão de pause for clicado
         this.pause.on('pointerdown', () => {
@@ -22,16 +24,16 @@ export default class Descida_Terra extends Phaser.Scene {
         });
 
         // planeta posicionado na base da tela como cenário de fundo
-        const imagemTerra = this.add.image(600, innerHeight + 500, 'terra');
+        const imagemTerra = this.add.image(width * 0.47, height * 1.69, 'terra');
         imagemTerra.setScale(1.8);
 
         // nave começa no topo e desce em direção ao planeta
-        this.imagemNave = this.add.image(600, 0, 'nave').setScale(0.23);
+        this.imagemNave = this.add.image(width * 0.47, 0, 'nave').setScale(0.23);
         this.imagemNave.angle = -35;
 
         this.tweens.add({
             targets:  this.imagemNave,
-            y:        350,
+            y: height * 0.49,
             duration: 1500,
         });
 

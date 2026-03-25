@@ -13,10 +13,21 @@ export default class Lousa extends Phaser.Scene {
         this.load.image('direita',   'style/assets/seta_direita.png');
         this.load.image('esquerda',  'style/assets/seta_esquerda.png');
         this.load.image('cientista', 'style/assets/cientista-frente.svg');
+        this.load.image('pause', 'style/assets/botao_pause.svg');
     }
 
     create() {
         const { width, height } = this.scale;
+
+        this.pause = this.add.image(width * 0.95, height * 0.10, 'pause').setScale(0.1).setInteractive().setDepth(21);
+
+        //se o botão de pause for clicado
+        this.pause.on('pointerdown', () => {
+            //ele começa a tela de configuração e guarda o valor da cena anterior
+            this.scene.launch('Pause', { cenaAnterior: 'Lousa' });
+            //a tela anterior é "guardada"
+            this.scene.sleep();
+        });
 
         this.input.setTopOnly(false);
 
@@ -50,6 +61,15 @@ export default class Lousa extends Phaser.Scene {
         this.instrucaoLousa = instrucaoLousa;
         this.indicePergunta = 0;
         this.mostrarInstrucao();
+
+        this.events.on('atualizarFonte', () => {
+            if (this.modal && this.modal.container && this.modal.container.scene && this.modal.container.visible){
+            this.mostrarInstrucao();
+            }
+            if (this.slide) {
+            this.slide.atualizarTamanho(); 
+            }
+        });
     }
 
     mostrarInstrucao() {
@@ -57,11 +77,12 @@ export default class Lousa extends Phaser.Scene {
 
         const atual = this.instrucaoLousa[this.indicePergunta];
 
-        atual.estiloTitulo.fontSize = `${Math.round(90 * config.fonteEscolhida)}px`;
-        atual.estiloTitulo.wordWrap = { width: Math.round(1100 * config.fonteEscolhida) };
+        const escala = config.fonteEscolhida || 1;
+        atual.estiloTitulo.fontSize = `${Math.round(90 * escala)}px`;
+        atual.estiloTitulo.wordWrap = { width: Math.round(1100 * escala) };
 
         atual.acao = () => {
-            this.modal.container.destroy();
+            this.modal.hide();
             this.slide.visivel(true);
         };
 
