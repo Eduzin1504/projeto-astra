@@ -24,7 +24,9 @@ export default class Cena_zoom extends Phaser.Scene {
     }
 
     create() {
-        this.pause = this.add.image(1220, 650, 'pause').setScale(0.1).setInteractive();
+        const { width, height } = this.scale;
+        
+        this.pause = this.add.image(width * 0.95, height * 0.10, 'pause').setScale(0.1).setInteractive();
 
         //se o botão de pause for clicado
         this.pause.on('pointerdown', () => {
@@ -43,24 +45,24 @@ export default class Cena_zoom extends Phaser.Scene {
 
         // cria os três astros posicionados na cena com escala e índice próprios
         this.listaAstros = [
-            new Astro(this, 775,  120, 'astro1', 0.40, 0),
-            new Astro(this, 450,  550, 'astro2', 0.20, 1),
-            new Astro(this, 1000, 500, 'astro3', 0.30, 2),
+            new Astro(this, width * 0.61, height * 0.17, 'astro1', 0.40, 0),
+            new Astro(this, width * 0.35, height * 0.76, 'astro2', 0.20, 1),
+            new Astro(this, width * 0.78, height * 0.69, 'astro3', 0.30, 2),
         ];
 
         // lente de destaque posicionada atrás dos astros
-        this.imagemLente = this.add.image(650, 350, 'Lente').setDepth(-1);
+        this.imagemLente = this.add.image(width * 0.51, height * 0.49, 'Lente').setDepth(-1);
         this.imagemLente.setScale(0.6);
 
         // container lateral que exibe os badges coletados
-        this.imagemContainer = this.add.image(-50, 350, 'Container');
+        this.imagemContainer = this.add.image(width * -0.04, height * 0.49, 'Container');
         this.imagemContainer.setScale(1.2);
 
         // badges distribuídos verticalmente dentro do container
         this.listaBadges = [
-            new Badge(this, -50, 190, 'Badge1'),
-            new Badge(this, -50, 350, 'Badge2'),
-            new Badge(this, -50, 510, 'Badge3'),
+            new Badge(this, width * -0.04, height * 0.26, 'Badge1'),
+            new Badge(this, width * -0.04, height * 0.49, 'Badge2'),
+            new Badge(this, width * -0.04, height * 0.71, 'Badge3'),
         ];
 
         this.cameras.main.zoom = 0.8;
@@ -75,10 +77,12 @@ export default class Cena_zoom extends Phaser.Scene {
         this.instrucaoTelescopio = instrucaoTelescopio;
 
         // modal exibido ao concluir a coleta de todos os badges
-        this.modalConcluido = new Modal(this, 600, 450, 2, 2, 0xffffff, 20);
+        this.modalConcluido = new Modal(this, width * 0.47, height * 0.63, 2, 2, 0xffffff, 20);
 
         this.events.on('atualizarFonte', () => {
+            if (this.modalConcluido && this.modalConcluido.container && this.modalConcluido.container.scene && this.modalConcluido.container.visible) {
             this.conquistouBadges();
+            }
         });
     }
 
@@ -109,10 +113,12 @@ export default class Cena_zoom extends Phaser.Scene {
             // exibe modal de conclusão e avança para a próxima cena ao confirmar
             const instrucaoConclusao = this.instrucaoTelescopio[3];
 
+            const escala = config.fonteEscolhida || 1;
+
             // recalcula o fontSize com o valor atual do config
-            instrucaoConclusao.estiloTitulo.fontSize = `${Math.round(90 * config.fonteEscolhida)}px`;
-            instrucaoConclusao.estiloTitulo.wordWrap = { width: Math.round(1100 * config.fonteEscolhida) };
-            instrucaoConclusao.estiloDescricao.fontSize = `${Math.round(70 * config.fonteEscolhida)}px`;
+            instrucaoConclusao.estiloTitulo.fontSize = `${Math.round(90 * escala)}px`;
+            instrucaoConclusao.estiloTitulo.wordWrap = { width: Math.round(1100 * escala) };
+            instrucaoConclusao.estiloDescricao.fontSize = `${Math.round(70 * escala)}px`;
 
             instrucaoConclusao.acao = () => {
                 this.scene.start("AnosLuz");

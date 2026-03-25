@@ -3,7 +3,7 @@ const instrucaoTelescopio1  = [
         titulo: "CLIQUE NA CIENTISTA E, APÓS ISSO, CLIQUE NO TELESCÓPIO",
         
         // posição vertical do título em relação ao centro do modal
-        yTitulo: -110, 
+        yTitulo: -90, 
         // posição vertical do botão
         yBotao: 70,
         // Posição vertical da descrição

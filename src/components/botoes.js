@@ -4,7 +4,7 @@ export default class Botao {
 
         this.cena = cena;
 
-        const largura = 240;
+        const largura = 260;
         const altura = 70
         const caixaX = x - largura/2;
         const caixaY = y - altura/2;

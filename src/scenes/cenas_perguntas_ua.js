@@ -8,19 +8,9 @@ export default class Cena_Perguntas_Ua extends Phaser.Scene {
     constructor() {
         super("Cena_Perguntas_Ua");
     }
-    preload() {
-        this.load.image('pause', 'style/assets/botao_pause.svg');
-    }
-    create() {
-        this.pause = this.add.image(1220, 650, 'pause').setScale(0.1).setInteractive();
 
-        //se o botão de pause for clicado
-        this.pause.on('pointerdown', () => {
-            //ele começa a tela de configuração e guarda o valor da cena anterior
-            this.scene.launch('Pause', { cenaAnterior: 'Cena_Perguntas_Ua' });
-            //a tela anterior é "guardada"
-            this.scene.sleep();
-        });
+    create() {
+        const { width, height } = this.scale;
 
         this.listaPeguntas  = perguntas2;
         this.indicePergunta = 0;
@@ -28,13 +18,15 @@ export default class Cena_Perguntas_Ua extends Phaser.Scene {
         this.vidas = new sistemaVidas(this, 40, 40);
 
         // modal reutilizado para exibir todas as perguntas em sequência
-        this.modalPergunta = new Modal(this, 900, 600, 2, 2);
+        this.modalPergunta = new Modal(this, width * 0.70, height * 0.83, 2, 2);
 
         // aguarda o modal de aviso do SistemaVidas ser fechado antes de começar
         this.events.once('vidasPronto', () => this.mostrarPergunta());
 
         this.events.on('atualizarFonte', () => {
-            this.mostrarPergunta();
+            if (this.modalPergunta && this.modalPergunta.container && this.modalPergunta.container.scene && this.modalPergunta.container.visible) {
+                this.mostrarPergunta();
+            }
         });
     }
 
@@ -48,14 +40,16 @@ export default class Cena_Perguntas_Ua extends Phaser.Scene {
         const perguntaAtual = this.listaPeguntas[this.indicePergunta];
 
         // recalcula o fontSize com o valor atual do config
-        const fontSizeDescricaoOriginal = parseInt(perguntaAtual.estiloDescricao.fontSize) || 45;
-        perguntaAtual.estiloTitulo.fontSize = `${Math.round(80 * config.fonteEscolhida)}px`;
-        perguntaAtual.estiloDescricao.fontSize = `${Math.round(fontSizeDescricaoOriginal * config.fonteEscolhida)}px`;
-        perguntaAtual.estiloTitulo.wordWrap = { width: Math.round(1100 * config.fonteEscolhida) };
+        const escala = config.fonteEscolhida || 1;
+
+        perguntaAtual.estiloTitulo.fontSize = `${Math.round(80 * escala)}px`;
+        perguntaAtual.estiloDescricao.fontSize = `${Math.round(45 * escala)}px`;
+        perguntaAtual.estiloTitulo.wordWrap = { width: Math.round(1100 * escala) };
 
         this.modalPergunta.setPergunta({
             ...perguntaAtual,
 
+            
             // valida a alternativa selecionada e exibe o feedback antes de avançar
             acaoCheck: () => {
                 if (this.modalPergunta.alternativaSelecionada === null) return;
