@@ -1,3 +1,5 @@
+import modal from '../components/modal.js';
+import instrucaoGuiaAstronauta from '../mensagens/instrucao_guia_astronauta.js';
 // Cena do Guia: apresenta o mapa com a base, o cientista e a NASA,
 import Slide from '../components/slide.js';
 // permitindo o astronauta se mover ao clicar nos elementos necessarios.
@@ -24,12 +26,12 @@ export default class GuiaAstronauta extends Phaser.Scene{
 
 // Monta o cenário: fundo, caminho, base, NASA, nave, cientista e astronauta.
     create() {
-        this.pause = this.add.image(1220, 650, 'pause').setScale(0.1).setInteractive().setDepth(100);
+        this.pause = this.add.image(1150, 120, 'pause').setScale(0.1).setInteractive().setDepth(100);
 
         this.slide = new Slide(this, 40, 60, 1180, 600, 32, 
             ['\n\nSOU A ASTROFISICA JAMES, E IREI GUIÁ-LÓ EM SUA PROXIMA MISSÃO.\n\n\nPARA SEGUIR ADIANTE CLIQUE NA BASE DA NASA!\n\nESTOU LOGO ATRAS DE VOCÊ.'],
             ['SEJA BEM VINDO À TERRA!'],
-            140, 180, 800, 630, 180, 960, 620, 90, () => {this.slide.visivel(false); this.mostrarCenario(true); this.cientista2.setVisible(false)});
+            140, 180, 800, 630, 180, 960, 620, 90, 90, () => {this.slide.visivel(false); this.mostrarCenario(true); this.cientista2.setVisible(false)});
             
         // Fundo do cenário: imagem da Terra cobrindo toda a tela
         this.fundo = this.add.image(1280/2, 720/2, 'fundo').setDisplaySize(1280, 720).setDepth(-1);
@@ -46,6 +48,22 @@ export default class GuiaAstronauta extends Phaser.Scene{
         this.nave.angle = 0;
         // Sprite do astronauta posicionado próximo à nave
         this.astronauta = this.add.sprite(400, 600, 'astronauta').setScale(0.6);
+        // Carrega os modais no jogo
+        this.modal = new modal(this, 1000, 480, 2, 2);
+        this.modal.container.setDepth(20);
+        this.modal.enableOverlay();
+
+        // Exibe instrução inicial antes da cena começar
+        this.cientista.disableInteractive();
+        this.modal.setPergunta({
+            ...instrucaoGuiaAstronauta[0],
+            acao: () => {
+                this.modal.destroy();
+                this.cientista.setInteractive();
+            }
+        });
+        this.modal.show();
+
         // Animação de caminhada usando frames 0 a 7 do sprisheet, em loop infinito
         this.anims.create({
             key: 'andar',
@@ -119,8 +137,17 @@ export default class GuiaAstronauta extends Phaser.Scene{
                 }
             });
         });
+
+        this.events.on('atualizarFonte', () => {
+            if (this.slide) {
+                this.slide.atualizarTamanho();
+            }
+        });
+
     }
 
+
+    
         mostrarCenario(mostrar) {
             this.cena.setVisible(mostrar);
         }

@@ -1,3 +1,4 @@
+import config from '../global/config.js';
 import Badge from "../components/Badge.js";
 import Modal from "../components/modal.js";
 import explicacao from "../mensagens/modal_imersao.js"
@@ -126,6 +127,10 @@ export default class ImersaoMarte extends Phaser.Scene
         // eventos separados para cada objeto
         carbono.on('pointerdown', () => {
             const index = 0;
+        
+            explicacao[index].estiloTitulo.fontSize = `${Math.round(80 * config.fonteEscolhida)}px`;
+            explicacao[index].estiloDescricao.fontSize = `${Math.round(40 * config.fonteEscolhida)}px`;
+            explicacao[index].estiloTitulo.wordWrap = { width: Math.round(1100 * config.fonteEscolhida) };
 
             explicacao[index].acao = () => {
                 console.log("ACIONOU");
@@ -139,6 +144,10 @@ export default class ImersaoMarte extends Phaser.Scene
 
         poeira.on('pointerdown', () => {
             const index = 1;
+
+                explicacao[index].estiloTitulo.fontSize = `${Math.round(80 * config.fonteEscolhida)}px`;
+                explicacao[index].estiloDescricao.fontSize = `${Math.round(40 * config.fonteEscolhida)}px`;
+                explicacao[index].estiloTitulo.wordWrap = { width: Math.round(1100 * config.fonteEscolhida) };
 
             explicacao[index].acao = () => {
                 if (!this.listaAcertos[index]) {
@@ -154,6 +163,10 @@ export default class ImersaoMarte extends Phaser.Scene
         rocha.on('pointerdown', () => {
             const index = 2;
 
+                explicacao[index].estiloTitulo.fontSize = `${Math.round(80 * config.fonteEscolhida)}px`;
+                explicacao[index].estiloDescricao.fontSize = `${Math.round(40 * config.fonteEscolhida)}px`;
+                explicacao[index].estiloTitulo.wordWrap = { width: Math.round(1100 * config.fonteEscolhida) };
+
             explicacao[index].acao = () => {
                 if (!this.listaAcertos[index]) {
                     this.listaBadges[index].ativar();
@@ -167,6 +180,10 @@ export default class ImersaoMarte extends Phaser.Scene
 
         gelo.on('pointerdown', () => {
             const index = 3;
+
+                explicacao[index].estiloTitulo.fontSize = `${Math.round(80 * config.fonteEscolhida)}px`;
+                explicacao[index].estiloDescricao.fontSize = `${Math.round(40 * config.fonteEscolhida)}px`;
+                explicacao[index].estiloTitulo.wordWrap = { width: Math.round(1100 * config.fonteEscolhida) };
 
             explicacao[index].acao = () => {
                 if (!this.listaAcertos[index]) {
@@ -182,6 +199,10 @@ export default class ImersaoMarte extends Phaser.Scene
         basalto.on('pointerdown', () => {
             const index = 4;
 
+                explicacao[index].estiloTitulo.fontSize = `${Math.round(80 * config.fonteEscolhida)}px`;
+                explicacao[index].estiloDescricao.fontSize = `${Math.round(40 * config.fonteEscolhida)}px`;
+                explicacao[index].estiloTitulo.wordWrap = { width: Math.round(1100 * config.fonteEscolhida) };
+
             explicacao[index].acao = () => {
                 if (!this.listaAcertos[index]) {
                     this.listaBadges[index].ativar();
@@ -196,6 +217,10 @@ export default class ImersaoMarte extends Phaser.Scene
         energia.on('pointerdown', () => {
             const index = 5;
 
+                explicacao[index].estiloTitulo.fontSize = `${Math.round(80 * config.fonteEscolhida)}px`;
+                explicacao[index].estiloDescricao.fontSize = `${Math.round(40 * config.fonteEscolhida)}px`;
+                explicacao[index].estiloTitulo.wordWrap = { width: Math.round(1100 * config.fonteEscolhida) };
+
             explicacao[index].acao = () => {
                 if (!this.listaAcertos[index]) {
                     this.listaBadges[index].ativar();
@@ -209,6 +234,10 @@ export default class ImersaoMarte extends Phaser.Scene
 
         cinza.on('pointerdown', () => {
             const index = 6;
+
+                explicacao[index].estiloTitulo.fontSize = `${Math.round(80 * config.fonteEscolhida)}px`;
+                explicacao[index].estiloDescricao.fontSize = `${Math.round(40 * config.fonteEscolhida)}px`;
+                explicacao[index].estiloTitulo.wordWrap = { width: Math.round(1100 * config.fonteEscolhida) };
 
             explicacao[index].acao = () => {
                 if (!this.listaAcertos[index]) {

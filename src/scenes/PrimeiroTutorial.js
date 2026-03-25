@@ -1,3 +1,4 @@
+import config from '../global/config.js';
 import instrucaoTutorial from '../mensagens/instrucao_tutorial.js';
 import Modal from '../components/modal.js';
 
@@ -18,10 +19,18 @@ export default class PrimeiroTutorial extends Phaser.Scene {
         this.modalInstrucao = new Modal(this, 650, 400, 2, 2);
 
         this.mostrarInstrucao();
+        
+        this.events.on('atualizarFonte', () => {
+            this.mostrarInstrucao();
+        });
     }
 
     mostrarInstrucao() {
         const instrucaoAtual = this.instrucaoTutorial[this.indicePergunta];
+
+        instrucaoAtual.estiloTitulo.fontSize = `${Math.round(70 * config.fonteEscolhida)}px`;
+        instrucaoAtual.estiloDescricao.fontSize = `${Math.round(45 * config.fonteEscolhida)}px`;
+        instrucaoAtual.estiloTitulo.wordWrap = { width: Math.round(1000 * config.fonteEscolhida) };
 
         // ao confirmar, avança para a cena do tutorial
         instrucaoAtual.acao = () => {

@@ -6,8 +6,9 @@ export default class Meteoro {
     }
 
     lancar() {
-        const posicaoYAleatoria = Phaser.Math.Between(50, 550);
-        const spritemeteoro     = this.grupo.create(outerWidth, posicaoYAleatoria, 'meteoro');
+        const { width, height } = this.cena.scale;
+        const posicaoYAleatoria = Phaser.Math.Between(height * 0.1, height * 0.9);
+        const spritemeteoro     = this.grupo.create(width + 100, posicaoYAleatoria, 'meteoro');
 
         spritemeteoro.setScale(0.2);
         spritemeteoro.setDepth(5); // atrás da nave (10) e do modal (100)

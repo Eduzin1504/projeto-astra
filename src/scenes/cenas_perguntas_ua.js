@@ -6,20 +6,8 @@ export default class Cena_Perguntas_Ua extends Phaser.Scene {
     constructor() {
         super("Cena_Perguntas_Ua");
     }
-    preload() {
-        this.load.image('pause', 'style/assets/botao_pause.svg');
-    }
+
     create() {
-        this.pause = this.add.image(1220, 650, 'pause').setScale(0.1).setInteractive();
-
-        //se o botão de pause for clicado
-        this.pause.on('pointerdown', () => {
-            //ele começa a tela de configuração e guarda o valor da cena anterior
-            this.scene.launch('Pause', { cenaAnterior: 'Cena_Perguntas_Ua' });
-            //a tela anterior é "guardada"
-            this.scene.sleep();
-        });
-
         this.listaPeguntas  = perguntas2;
         this.indicePergunta = 0;
 

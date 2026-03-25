@@ -18,6 +18,8 @@ import loop_marte from './scenes/Loop_marte.js';
 import ImersaoMarte from './scenes/ImersaoMarte.js';
 import Pause from './scenes/cena_pause.js';
 import CriacaoBase from './scenes/CriacaoBase.js'
+import fimMarte from './scenes/fimMarte.js';
+import InicioExploracaoRecursos from './scenes/InicioExploracaoRecursos.js';
 
 const config = {
     type: Phaser.AUTO, 
@@ -40,11 +42,10 @@ const config = {
         arcade: { debug: false }
     },
 
-    scene: [BemVindo, Telescopio, AnosLuz, Cena_Perguntas_Ua, Chegada_terra, Descida_Terra, Sistema_Solar, PrimeiroTutorial, Tutorial, Aterrissagem_terra, Lousa, Terra_Marte, Cena_linha_tempo, Cena_zoom, GuiaAstronauta, SistemaSolarModal, loop_marte, Pause, ImersaoMarte, CriacaoBase]
+    scene: [BemVindo, Telescopio, AnosLuz, Cena_Perguntas_Ua, Chegada_terra, Descida_Terra, Sistema_Solar, PrimeiroTutorial, Tutorial, Aterrissagem_terra, Lousa, Terra_Marte, Cena_linha_tempo, Cena_zoom, GuiaAstronauta, SistemaSolarModal, InicioExploracaoRecursos, loop_marte, fimMarte, Pause, ImersaoMarte, CriacaoBase]
 
 };
 
 document.fonts.ready.then(() => {
     new Phaser.Game(config);
 });
-
