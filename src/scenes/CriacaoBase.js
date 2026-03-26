@@ -13,15 +13,14 @@ export default class CriacaoBase extends Phaser.Scene {
     // carrega todas as imagens da cena
     preload() {
         this.load.image('pause', 'style/assets/botao_pause.svg');
-        this.load.image('cenario', './style/assets/Fundo_Marte_Gelo.svg');
+        this.load.image('cenario', './style/assets/fundo_marte.svg');
         this.load.image('container', './style/assets/container.svg');
         this.load.image('carbono', './style/assets/Carbono.svg');
         this.load.image('poeira', './style/assets/Poeira.svg');
-        this.load.image('rocha', './style/assets/Rocha.svg');
+        this.load.image('painel', './style/assets/painel_solar.svg');
         this.load.image('gelo', './style/assets/Gelo.svg');
         this.load.image('energia', './style/assets/Energia.svg');
-        this.load.image('cinza', './style/assets/Cinza_Vulcânica.svg');
-        this.load.image('basalto', './style/assets/Bola_Branca.svg');
+        this.load.image('impressora', './style/assets/impressora_3d.svg');
     }
 
     create() {
@@ -67,6 +66,7 @@ export default class CriacaoBase extends Phaser.Scene {
                 this.carregarDesafio(this.indiceDesafio);
             }
         });
+        
     }
 
     mostrarInstrucao() {
@@ -104,8 +104,9 @@ export default class CriacaoBase extends Phaser.Scene {
         this.mundo = this.add.container(centerX, centerY);
 
         // aplica o container (prateleira) a cena
-        this.containerImg = this.add.image(width * 0.039, height * 0.5, 'container');
-        this.containerImg.setScale(0.76);
+        this.containerImg = this.add.image(width * 0.039, 0, 'container');
+        this.containerImg.setOrigin(0.5, 0);
+        this.containerImg.setScale(height / this.textures.get('container').getSourceImage().height);
         this.containerImg.setDepth(2);
 
         // adiciona a imagem do cenário
@@ -113,15 +114,18 @@ export default class CriacaoBase extends Phaser.Scene {
         this.cenarioImg.setDisplaySize(width, height);
         this.mundo.add(this.cenarioImg); // aplica o cenário ao mundo
 
+        const badgeKeys = ['carbono', 'poeira', 'painel', 'gelo', 'energia', 'impressora'];
+        const totalBadges = badgeKeys.length;
+        const slotHeight = height / totalBadges;
+
         // lista com os badges (elementos coletáveis) já organizados no container
         this.listaBadges = [
-            new Badge(this, width * 0.039, height * 0.069, 'carbono'),
-            new Badge(this, width * 0.039, height * 0.222, 'poeira'),
-            new Badge(this, width * 0.039, height * 0.375, 'rocha'),
-            new Badge(this, width * 0.039, height * 0.513, 'gelo'),
-            new Badge(this, width * 0.039, height * 0.625, 'basalto'),
-            new Badge(this, width * 0.039, height * 0.763, 'energia'),
-            new Badge(this, width * 0.039, height * 0.902, 'cinza'),
+            new Badge(this, width * 0.039, slotHeight * 0 + slotHeight * 0.5, 'carbono'),
+            new Badge(this, width * 0.039, slotHeight * 1 + slotHeight * 0.5, 'poeira'),
+            new Badge(this, width * 0.039, slotHeight * 2 + slotHeight * 0.5, 'painel'),
+            new Badge(this, width * 0.039, slotHeight * 3 + slotHeight * 0.5, 'gelo'),
+            new Badge(this, width * 0.039, slotHeight * 4 + slotHeight * 0.5, 'impressora'),
+            new Badge(this, width * 0.039, slotHeight * 5 + slotHeight * 0.5, 'energia'),
         ];
 
         // configuração dos badges
