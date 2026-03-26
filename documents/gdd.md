@@ -978,22 +978,26 @@ Apesar dessas ideias terem sido discutidas no planejamento do projeto, nenhum re
 
 A terceira sprint teve como objetivo implementar algumas melhorias no jogo para deixar a experiência do jogador melhor e organizar o funcionamento das fases. Nessa etapa, o foco principal foi melhorar algumas telas do jogo, ajustar as transições entre cenas e criar novos jogadores com elementos do cenário. Também foram feitos alguns ajustes no código para melhorar o funcionamento do jogo e facilitar a criação das próximas fases.
 
+Durante a quarta sprint, desenvolvemos toda a dinâmica que será realizada no segundo planeta do jogo, ou seja, em Marte. Serão seis cenas presenciadas pelo jogador, sendo que quatro serão jogáveis (escolha do lugar, coleta de recursos, junção de recursos e saída do buraco negro). Essas duas semanas foram de grande importância para nosso projeto, pois foram nelas que conseguimos desenvolver a segunda parte do jogo e o final, que poderá ser expandido futuramente. Além dessas novas fases, também aplicamos um sistema de som para nosso jogo, que tornará ele muito mais acessível, facilitando no compreendimento de cenas com diálogos maiores.
+
 #### Interface e Navegação do Jogo:
 
 Foram adicionadas novas cenas, enriquecendo a experiência do jogador e tornando a progressão entre as fases mais clara e intuitiva.
 
 Além disso, novos personagens foram incorporados, assim como suas interações com elementos do cenário. Ajustes na organização do código também foram realizados, facilitando o gerenciamento das cenas e das mecânicas do jogo nas próximas etapas do desenvolvimento.
 
+#### Sistema de vidas
+
+Adicionamos um sistema de vidas que servirá para as partes que envolvem o quiz. Nessas fases, será necessário responder uma pergunta, sendo que haverá apenas quatro opções disponíveis para serem escolhidas, com apenas uma correta. Após a escolha ser feita, o jogador receberá um feedback e, caso seja negativo, ele perderá uma de suas três vidas. Após a perda de todas, uma tela de Game Over será mostrada e será necessário o reinício da cena, até que o jogador consiga avançar com no mínimo uma vida.
+
 #### Ilustrações (prints de tela):
 <div align="center">
 Figura 26: Tela dos Meteoros<br><br>
- <img src="../assets/tela_mini_tutorial.png" width="500" alt="Título"><br>
+ <img src="../assets/tela_mini_tutorial.png" width="500" alt="Título"><br>
  <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
 
 Fizemos pequenos ajustes na fase dos asteroides (src/cenas/ChuvaMeteoros.js), pois o código apresentou um pequeno conflito que fazia aparecer dois asteroides e duas perguntas ao mesmo tempo, o que acabava gerando certo desconforto para o usuário durante a jogabilidade. Assim, realizamos correções para garantir que os elementos apareçam um por vez, deixando a experiência do jogador melhor e mais organizada.
-
-
 
 <div align="center">
 Figura 27: Personagens do jogo<br><br>
@@ -1005,25 +1009,28 @@ Pensando na jogabilidade, descartamos a ideia inicial de ter quatro personagens 
 
 Já o personagem guia, na esquerda da imagem, foi desenvolvido com inspiração na representatividade. A referência veio da história retratada no filme Estrelas Além do Tempo, que mostra a trajetória de superação de cientistas negras na NASA. Em especial, nos inspiramos em Dorothy Vaughan (1910–2008), matemática e “computador humano” essencial para a NASA, cuja história de inteligência, persistência e contribuição científica motivou a criação desse personagem orientador no jogo.
 
-<div align="center">
+<div
+align="center">
 Figura 28: Chegada a terra<br><br>
- <img src="../assets/Chegada_terra.png" width="380" alt="Título"><br>
+ <img src="../assets/Chegada_terra.png" width="380" alt="Título"><br>
  <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
 
 Foi adicionada uma nova cena mostrando a chegada à Terra, na qual o jogador visualiza a nave e a astrofísica que atuará como guia. Essa inclusão enriquece a experiência do jogador e facilita a compreensão da progressão entre as fases.
 
-<div align="center">
+<div
+align="center">
 Figura 29: Construção da linha do tempo<br><br>
- <img src="../assets/Construção_da_linha_do_tempo.png" width="500" alt="Título"><br>
+ <img src="../assets/Construção_da_linha_do_tempo.png" width="500" alt="Título"><br>
  <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
 
 Uma nova cena foi adicionada, relacionada à dinâmica da linha do tempo estelar. Nessa cena, o jogador organiza cartas com termos como “Big Bang”, “Origem da Vida” e outros eventos, posicionando-as corretamente ao longo da linha do tempo. Essa atividade ajuda a compreender a sequência histórica do universo e reforça o aprendizado de forma interativa.
 
-<div align="center">
+<div
+align="center">
 Figura 30: Simulador do telescópio<br><br>
- <img src="../assets/telescópio.png" width="500" alt="Título"><br>
+ <img src="../assets/Simulador_de_telescópio.png" width="500" alt="Título"><br>
  <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
 
@@ -1031,16 +1038,23 @@ Foi adicionada uma nova cena com o telescópio, onde o jogador tem a sensação 
 
 Quando o jogador foca o olhar em um desses elementos, ele se expande, permitindo que seja visualizado com mais detalhes. Ao mesmo tempo, ao lado do elemento, aparecem informações relacionadas, como características da nebulosa, da galáxia ou do buraco negro. Dessa forma, o jogador consegue explorar e aprender sobre cada corpo celeste de maneira interativa e intuitiva, reforçando o conteúdo educativo do jogo.
 
+<div
+align="center">
+Figura 31: Saída da Terra<br><br>
+ <img src="../assets/tela_pergunta.png" width="500" alt="Título"><br>
+ <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
+</div>
+
+Após a fase do telescópio, o jogador sairá da Terra e irá em direção à Marte. No processo, ele terá que desviar de meteoros, assim como tinha feito mais cedo, e caso acerte, ele terá que responder perguntas como a da imagem acima. Caso erre três vezes, uma tela de Game Over aparecerá, e ele terá que jogar a fase novamente.
+
+
 #### Dificuldades encontradas:
 
 Phaser: Uma das principais dificuldades foi estudar o framework Phaser e compreender suas mecânicas para conseguir implementar corretamente o código no jogo. Como a equipe ainda estava se familiarizando com a ferramenta, foi necessário dedicar tempo para entender sua estrutura, funcionamento das cenas, organização dos elementos e formas de interação dentro do jogo.
 
-
 Mecânica de click and drag: Também tivemos dificuldades ao implementar a mecânica de click and drag. Precisamos modificar códigos já existentes do Phaser e adaptá-los pensando em acessibilidade, já que o jogo é voltado para pessoas com baixa visão. Por isso, foi necessário desenvolver uma mecânica própria que funcionasse de forma mais clara e intuitiva para o jogador.
 
-
 Modal: A implementação do modal também apresentou desafios, principalmente para inserir elementos que fossem totalmente adaptáveis. Foi necessário estruturar corretamente títulos, descrições, alternativas e outros conteúdos dentro do modal, garantindo organização visual e boa legibilidade.
-
 
 Animações: No início do desenvolvimento, a criação e implementação de animações também foi um ponto de dificuldade. Tivemos que estudar como funcionam as animações dentro do Phaser para conseguir aplicá-las corretamente nos elementos do jogo, contribuindo para uma experiência mais dinâmica e interativa.
 
@@ -1049,10 +1063,13 @@ Animações: No início do desenvolvimento, a criação e implementação de ani
 Implementação da narração em todo o jogo: Inserir a narração ao longo de todas as fases para guiar o jogador e explicar os conceitos apresentados durante a experiência.
 
 
+
 Desenvolvimento das cenas de Marte: Implementar as cenas planejadas, como a análise das regiões do planeta, o giro da nave, a aterrissagem e a exploração do ambiente marciano.
 
 
+
 Sistema de interação com os elementos: Programar a interação com os objetos do cenário, permitindo que o jogador clique nos elementos para abrir modais com informações e coletar itens.
+
 
 
 Ajustes e melhorias no código existente: Revisar e ajustar o código que já foi desenvolvido no jogo para garantir que as novas funcionalidades funcionem corretamente dentro da estrutura atual.
@@ -1060,8 +1077,7 @@ Ajustes e melhorias no código existente: Revisar e ajustar o código que já fo
 
 Implementação das perguntas finais: Desenvolver a etapa final do jogo com perguntas relacionadas ao conteúdo aprendido, oferecendo feedback para as respostas do jogador.
 
-Melhorias na experiência do jogo: Adicionar ajustes visuais, animações e melhorias na navegação para tornar o jogo mais claro e imersivo para o jogador. 
-
+Melhorias na experiência do jogo: Adicionar ajustes visuais, animações e melhorias na navegação para tornar o jogo mais claro e imersivo para o jogador.
 
 ## 4.4. Desenvolvimento final do MVP (sprint 4)
 
