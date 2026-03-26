@@ -43,7 +43,7 @@ export default class fimMarte extends Phaser.Scene {
                     duration: 2000,
                     ease: 'Cubic.easeIn',
                     onComplete: () => {
-                        this.scene.start('');
+                        this.scene.start('Marte_BuracoNegro');
                     }
                 });
             }

@@ -34,7 +34,7 @@ export default class RegioesMarte extends Phaser.Scene {
 
         this.add.image(width * 0.5, height * 0.68, 'mapa').setScale(0.73);
 
-       // Certifique-se de que o "this.slide =" está aqui
+       //classe slide_marte aplicada
         this.slide = new Slide_Marte(
     this,
     width * 0.03,
@@ -66,6 +66,7 @@ export default class RegioesMarte extends Phaser.Scene {
     // Só depois você chama a função
     this.slide.visivel(true);
     
+    //atualiza o tamanho da fonte
     this.events.on('wake', () => {
         this.slide.atualizarTamanho();
     });
