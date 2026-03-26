@@ -117,13 +117,153 @@ Visando mitigar as lacunas na educação inclusiva, o Astra foi desenvolvido com
 Nosso projeto é um jogo criado para democratizar o acesso ao conhecimento, permitindo que o usuário controle um avatar em diferentes astros, interagindo com personagens não jogáveis (NPCs) e superando desafios em mini jogos pedagógicos. Sob a ótica da tecnologia assistiva, o software foi projetado para operar exclusivamente via cursor (mouse). Essa arquitetura de controle permite a integração direta com dispositivos de [Eye Tracking](https://www.edgeeye.com.br/) , viabilizando a jogabilidade e o aprendizado autônomo para estudantes com severas limitações motoras.
 
 
-### 1.1.6. Matriz de Riscos (sprint 4)
+### 1.1.6. Matriz de Riscos
 
-*Registre na matriz os riscos identificados no projeto, visando avaliar situações que possam representar ameaças e oportunidades, bem como os impactos relevantes sobre o projeto. Apresente os riscos, ressaltando, para cada um, impactos e probabilidades com plano de ação e respostas.*
+A **Matriz de Riscos** é um *framework* de gestão estratégica utilizado para identificar, analisar e priorizar as incertezas de um projeto. Segundo os padrões do **PMI (Project Management Institute)**[¹](#7-referências-sprint-5), a ferramenta cruza a probabilidade de ocorrência de um evento com o seu impacto. Essa análise resulta em um escore de criticidade que permite classificar as ameaças em níveis de severidade.
 
-### 1.1.7. Objetivos, Metas e Indicadores (sprint 4)
+A leitura da matriz fundamenta a tomada de decisão: eventos de alta probabilidade e alto impacto são classificados como **críticos**, exigindo respostas imediatas. Inversamente, eventos com baixos índices em ambos os fatores são considerados de **baixo risco**. Já as combinações intermediárias, como alto impacto com baixa probabilidade, definem o **risco médio**.
 
-*Definição de metas SMART (específicas, mensuráveis, alcançáveis, relevantes e temporais) para seu projeto, com indicadores claros para mensuração*
+Veja abaixo a Matriz de Riscos do nosso projeto:
+
+
+<div align="center">
+ Figura 3: Matriz de Riscos<br><br>
+ <img src="../assets/MatrizDeRiscos.png" width="100%" alt="Título"><br>
+ <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
+</div>
+
+
+### Ameaças
+
+#### 1. Documentação gramaticalmente incorreta (Risco do trabalho em grupo)
+- **Impacto:** Moderado  
+- **Classificação:** Interno
+- **Probabilidade:** 30%  
+- **Descrição:** Erros gramaticais na documentação demonstrarão um trabalho mal feito por parte dos nossos membros, impactando a credibilidade de nosso projeto.  
+- **Responsável:** Membros do grupo  
+- **Plano de Ação:** Utilizar ferramentas de Inteligência Artificial para corrigir a gramática e, além disso, adicionar tarefas de revisão para outros integrantes do grupo revisarem a gramática uns dos outros.  
+
+#### 2. Documentação incoerente com o projeto (Risco do trabalho em grupo)
+- **Impacto:** Alto  
+- **Classificação:** Interno
+- **Probabilidade:** 30%  
+- **Descrição:** O fato de a documentação não apresentar coerência com nossa proposta demonstraria descuido dos indivíduos do grupo, podendo acarretar em uma avaliação negativa, demandando tempo para retrabalhar essas seções e, principalmente, descredibilizando nosso projeto.  
+- **Responsável:** Membros do grupo  
+- **Plano de Ação:** Organizar o Kanban de forma a assegurar que nenhuma parte seja finalizada sem revisão de coerência feita por outro integrante.  
+
+#### 3. Erros de código (Risco do trabalho em grupo)
+- **Impacto:** Altíssimo
+- **Classificação:** Interno
+- **Probabilidade:** 50%  
+- **Descrição:** Erros no código do jogo quebrarão toda a proposta de, ao fim das 10 semanas, entregar um jogo inicial funcional, um MVP (Produto Mínimo Viável).  
+- **Responsável:** Membros do grupo  
+- **Plano de Ação:** Revisão dos códigos em busca de erros. Nesse processo, o revisor pode ter o auxílio de uma Inteligência Artificial que o ajude a encontrar esses “bugs”.  
+
+#### 4. Sobrecarga de trabalho (Risco do trabalho em grupo)
+- **Impacto:** Alto
+- **Classificação:** Interno
+- **Probabilidade:** 50%  
+- **Descrição:** A desigualdade na divisão das tarefas do nosso grupo acarretará na exaustão de alguns integrantes, enquanto outros poderiam realizar essas tarefas, podendo gerar uma bola de neve de tarefas atrasadas.  
+- **Responsável:** Scrum Master da semana  
+- **Plano de Ação:** Designar as tarefas para os membros do grupo com base nas horas de trabalho individuais.  
+
+#### 5. Integrante faltar/não conseguir apresentar (Risco do trabalho em grupo)
+- **Impacto:** Moderado
+- **Classificação:** Interno
+- **Probabilidade:** 10%  
+- **Descrição:** Nos casos de algum integrante não comparecer em uma das apresentações, enfrentaremos dificuldades ao inserir um membro que não esperava realizar essa função.  
+- **Responsável:** Membro da apresentação da “Sprint”  
+- **Plano de Ação:** Preparar de dois a três membros como “backup” para apresentar caso algum dos responsáveis não possa apresentar.  
+
+#### 6. Falta de acessibilidade (Risco de Stakeholder e Usabilidade/Acessibilidade)
+- **Impacto:** Altíssimo
+- **Classificação:** Interno
+- **Probabilidade:** 30%  
+- **Descrição:** A falta de acessibilidade desrespeitaria um dos pilares do projeto, que é ser acessível a adolescentes com baixa visão que estão no Ensino Médio.  
+- **Responsável:** Membros do grupo  
+- **Plano de Ação:** Realizar pesquisas sobre acessibilidade e, nas “Sprints Review”, aproveitar o conhecimento dos profissionais do Departamento de Oftalmologia da Unifesp (Universidade Federal de São Paulo) para aprimorar a acessibilidade do nosso projeto.  
+
+#### 7. Dependência do uso da tecnologia de rastreamento ocular (Risco Tecnológico)
+- **Impacto:** Alto  
+- **Classificação:** Externo
+- **Probabilidade:** 70%  
+- **Descrição:** A dependência de dispositivos “Eye Tracker” faz com que nosso projeto esteja vulnerável a ser dispensado. Apesar de essa tecnologia existir, ela ainda é muito recente e, por isso, possui um valor de mercado considerado elevado.  
+- **Plano de Ação:** Projetar nosso jogo com o maior nível de acessibilidade possível para que ele seja jogável em quaisquer níveis de tecnologias de rastreamento ocular.
+
+
+### Oportunidades
+
+#### 1. Os adolescentes aprenderem com o jogo (Oportunidade Pedagógica)
+- **Impacto:** Altíssimo  
+- **Classificação:** Interno e Externo
+- **Probabilidade:** 70%  
+- **Descrição:** Se os usuários aprenderem com o jogo, atingiremos nosso objetivo completo de ser um jogo educacional acessível, ajudando a incluir nosso público-alvo na sociedade.  
+- **Plano de Ação:** Verificar, por meio de pesquisas pedagógicas e com os parceiros do projeto, se estamos no caminho certo e, caso não estejamos, buscar formas de levar educação a esses adolescentes.  
+
+#### 2. Unifesp difundir o jogo para escolas (Oportunidade de Stakeholder, Pedagógico e de Engajamento)
+- **Impacto:** Altíssimo 
+- **Classificação:** Externo 
+- **Probabilidade:** 90%  
+- **Descrição:** Conforme discutido entre nosso PO (“Product Owner”) e os parceiros do projeto, o Departamento de Oftalmologia da Unifesp deseja validar os jogos do nosso Ateliê e integrá-los a algumas escolas para difundir a inclusão do nosso público-alvo no meio educacional.  
+- **Plano de Ação:** Entregar um projeto bem feito e coerente com a dor inicial dos parceiros.  
+
+#### 3. Aprimorar as skills dos integrantes (Oportunidade de trabalho em grupo)
+- **Impacto:** Alto  
+- **Classificação:** Interno
+- **Probabilidade:** 70%  
+- **Descrição:** O aprimoramento das “soft” e “hard” skills dos integrantes do grupo contribuiria para o desenvolvimento individual no mercado de trabalho.  
+- **Plano de Ação:** Instruir o grupo de forma a uni-los para que repassem “feedbacks” uns aos outros.  
+
+#### 4. Sensibilização da sociedade pelo tópico (Oportunidade de Engajamento)
+- **Impacto:** Altíssimo  
+- **Classificação:** Externo
+- **Probabilidade:** 50%  
+- **Descrição:** Se nosso jogo se tornar relevante em um cenário regional ou até mesmo nacional, isso fará com que a sociedade olhe com outros olhos para um tema tão sensível quanto a acessibilidade na adolescência.  
+- **Plano de Ação:** Aperfeiçoar nosso projeto para que os parceiros possam divulgá-lo para mais instituições de ensino.  
+
+#### 5. Nosso projeto se tornar um jogo famoso (Oportunidade de Engajamento)
+- **Impacto:** Altíssimo  
+- **Classificação:** Externo
+- **Probabilidade:** 10%  
+- **Descrição:** A popularização do nosso projeto atrairia olhares para a dor do Departamento de Oftalmologia da Unifesp, a falta de acessibilidade no meio educacional na faixa etária dos adolescentes. Tal fato poderia acarretar em mais projetos voltados a essa problemática.  
+- **Plano de Ação:** Aperfeiçoar nosso projeto para que este venha a ser um exemplo de criação nesse meio.  
+
+
+Embora apresente vulnerabilidades técnicas críticas em relação à acessibilidade e à dependência de hardware, nossa Matriz de Riscos revela um projeto de alto impacto social com oportunidades sólidas de expansão institucional por meio da nossa parceira, a Unifesp.
+
+Para mitigar essas ameaças, priorizaremos processos de revisão cruzados e o uso Inteligente de Inteligência Artificial, assegurando a integridade do código e a qualidade da documentação.
+
+Por fim, nossa gestão estratégica focará em converter o potencial educativo do jogo em um MVP funcional que equilibre inovação tecnológica com a viabilidade prática para o público-alvo.
+
+### 1.1.7. Objetivos, Metas e Indicadores
+
+Os ***objetivos estratégicos*** do projeto consistem em promover o **aprendizado** eficaz de conceitos fundamentais de Física para adolescentes do Ensino Médio por meio de um jogo 2D educativo interativo, garantindo que o conteúdo seja compreendido e aplicado de forma significativa. Além disso, buscamos assegurar a **acessibilidade** e **inclusão**, permitindo que usuários com limitações visuais consigam utilizar o jogo de maneira autônoma. Por fim, o projeto também tem como objetivo reduzir barreiras de usabilidade e o esforço cognitivo, oferecendo uma experiência intuitiva, clara e engajadora para todos os usuários.
+
+O ***framework*** **SMART**[¹](#7-referências-sprint-5) é uma metodologia para definir metas de forma clara e estruturada. Ele se baseia em cinco critérios base: **específica**, **mensurável**, **alcançável**, **relevante** e **temporal**, os quais auxiliam a tornar os objetivos mais bem definidos e realistas, além de permitirem acompanhar o progresso de forma eficiente. Assim, se utilizado corretamente, seu uso aumenta as chances de sucesso no planejamento e execução de projetos. Veja abaixo duas Metas do nosso projeto: 
+
+**Meta 1:** Garantir o aprendizado do público-alvo.
+ - ***Specific* (Específica):** Garantir que adolescentes do Ensino Médio compreendam e apliquem conceitos fundamentais de Física por meio da interação com um jogo 2D educativo.
+
+ - ***Measurable* (Mensurável):** O aprendizado será considerado alcançado quando pelo menos 70% dos usuários acertarem 80% ou mais das questões e os jogadores completarem todas as fases e minijogos propostos em um tempo abaixo do tempo que fizeram em seu primeiro contato com o jogo.
+
+ - ***Achievable* (Alcançável):** A equipe será responsável por garantir o aprendizado por meio do desenvolvimento de conteúdos alinhados a Base Nacional Comum Curricular do Ensino Médio, implementação de feedback imediato no jogo e uso de metodologias ativas e interativas baseadas em estudos pedagógicos.
+
+ - ***Realistic* (Realista):** A meta é viável considerando o escopo educacional do jogo (MVP com conteúdo focado), os recursos disponíveis (tempo, equipe e conhecimento técnico, por exemplo) e a utilização de mecânicas simples e eficazes de ensino-aprendizagem.
+
+ - ***Time Bound* (Temporal):** O aprendizado do público-alvo deverá ser validado até a data da apresentação final (10 de abril), com testes realizados previamente durante a fase final do desenvolvimento.
+
+**Meta 2:** Garantir acessibilidade ao público-alvo
+ - ***Specific* (Específica):** Garantir que o jogo 2D educativo seja acessível a adolescentes do Ensino Médio com diferentes necessidades, incluindo limitações visuais, auditivas e cognitivas, por meio de recursos de usabilidade, interface inclusiva e adaptações pedagógicas.
+
+ - ***Measurable* (Mensurável):** A acessibilidade será considerada alcançada quando o jogo oferecer funcionalidades como legendas, ajustes de contraste e tamanho de texto, além de apresentar navegação intuitiva, sendo validado por testes em que pelo menos 70% dos usuários consigam utilizar todas ou a maioria das funcionalidades sem dificuldades significativas.
+
+ - ***Achievable* (Alcançável):** A equipe será responsável por implementar práticas de acessibilidade durante o desenvolvimento, incluindo design minimalista, programação de recursos adaptativos e validação com base em diretrizes reconhecidas, utilizando os conhecimentos adquiridos ao longo do projeto.
+
+ - ***Realistic* (Realista):** A meta é viável dentro do escopo do MVP, com soluções simples de acessibilidade compatíveis com os recursos e o tempo disponíveis.
+
+ - ***Time Bound* (Temporal):** A garantia de acessibilidade também deverá ser implementada e validada até a apresentação final do projeto, no dia 10 de abril, incluindo testes prévios com usuários para verificação da efetividade das soluções adotadas. 
+
+Para garantir a efetividade do projeto, estruturamos as metas com o *framework* **SMART** e vinculamos diretamente os **KPIs** a elas, assegurando uma avaliação objetiva dos resultados. A **meta de aprendizado** é acompanhada pelo *percentual de aprovação*, *taxa de conclusão* e *tempo médio de uso*, enquanto a **meta de acessibilidade** se relaciona ao *nível de usabilidade* e ao *nível de satisfação dos usuários* percebido pelos usuários. Dessa forma, os KPIs funcionam como evidências diretas do alcance das metas, permitindo monitoramento contínuo e alinhado aos objetivos do projeto.
 
 ## 1.2. Requisitos do Projeto (sprints 1 e 2)
 
@@ -979,7 +1119,15 @@ _Incluir as principais referências de seu projeto, para que seu parceiro possa 
 
 1.1.1.1: 5 Forças de Porter: https://www.santander.pt/salto/5-forcas-de-porter
 
-1.1.5: Descrição da Solução Desenvolvida: (1) https://reatechbrasil.com.br/16/equipamentos-avancados-oferecem-seguranca-e-conforto-para-pessoas-com-deficiencia/ ; (2) https://g1.globo.com/educacao/blog/andrea-ramal/post/nao-e-o-aluno-e-sim-escola-que-e-deficiente.html ; (3) https://www.oecd.org/en/publications/pisa-2022-results-volume-i-and-ii-country-notes_ed6fbcc5-en/brazil_61690648-en.html ; (4) https://www.edgeeye.com.br/ 
+1.1.5: Descrição da Solução Desenvolvida: 
+(1) https://reatechbrasil.com.br/16/equipamentos-avancados-oferecem-seguranca-e-conforto-para-pessoas-com-deficiencia/ ;
+(2) https://g1.globo.com/educacao/blog/andrea-ramal/post/nao-e-o-aluno-e-sim-escola-que-e-deficiente.html ;
+(3) https://www.oecd.org/en/publications/pisa-2022-results-volume-i-and-ii-country-notes_ed6fbcc5-en/brazil_61690648-en.html ;
+(4) https://www.edgeeye.com.br/.
+
+1.1.6: Matriz de Riscos: https://www.pmi.org/learning/library/risk-management-9096
+
+1.1.7: Objetivos, Metas e Indicadores: https://sebrae.com.br/Sebrae/Portal%20Sebrae/UFs/PE/Anexos/Guia%20completo%20para%20definir%20metas%20SMART%20na%20empresa.pdf
 
 3.2.3: (1): https://g1.globo.com/saude/noticia/2025/05/15/pesquisa-analisa-dna-do-brasileiro-e-descobre-que-pais-tem-a-maior-diversidade-genetica-do-mundo-veja-na-sua-regiao.ghtml
 (2):https://sinesp.org.br/images/2024/novembro/Brasil_e_regi%C3%B5es_2024_-_Popula%C3%A7%C3%A3o_negra1.pdf
