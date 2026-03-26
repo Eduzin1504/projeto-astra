@@ -54,7 +54,7 @@ export default class Cena_Perguntas_Ua extends Phaser.Scene {
             acaoCheck: () => {
                 if (this.modalPergunta.alternativaSelecionada === null) return;
 
-                if (this.modalPergunta.alternativaSelecionada !== perguntaAtual.correta) {
+                if (!perguntaAtual.correta.includes(this.modalPergunta.alternativaSelecionada)) {
                     this.vidas.perderVida();
                 }
 
