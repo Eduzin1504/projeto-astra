@@ -13,7 +13,6 @@ export default class fimMarte extends Phaser.Scene {
     preload() {
         this.load.image('nves', 'style/assets/nves.png');
         this.load.image('naveFogo', 'style/assets/nave.png');
-        this.load.image('base', 'style/assets/base.png');
         this.load.image('fundoMarte', 'style/assets/fundo marte.png');
         this.load.image('baseHumana', 'style/assets/base humana.png');
     }
@@ -23,9 +22,8 @@ export default class fimMarte extends Phaser.Scene {
 
         // Monta o cenário: fundo, nave parada, nave com propulsor (oculta), bases, do foguete e humana.
         this.add.image(width * 0.50, height * 0.50, 'fundoMarte').setScale(720 / 1080).setDisplaySize(width * 1.08, height * 1.08);
-        this.nave = this.add.image(width * 0.26, height * 0.40, 'nves').setScale(0.46);
-        this.naveFogo = this.add.image(width * 0.26, height * 0.43, 'naveFogo').setScale(0.46).setAngle(-38).setVisible(false);
-        //this.add.image(width * 0.26, height * 0.69, 'base').setScale(0.3);
+        this.nave = this.add.image(width * 0.26, height * 0.40, 'nves').setScale(0.46).setAngle(-1);
+        this.naveFogo = this.add.image(width * 0.26, height * 0.45, 'naveFogo').setScale(0.46).setAngle(-38).setVisible(false);
         this.add.image(width * 0.73, height * 0.40, 'baseHumana').setScale(0.5);
 
         // Cria e exibe o modal de encerramento com mensagem e botão de confirmação
@@ -45,7 +43,7 @@ export default class fimMarte extends Phaser.Scene {
                     duration: 2000,
                     ease: 'Cubic.easeIn',
                     onComplete: () => {
-                        this.scene.start('UltimoQuiz');
+                        this.scene.start('');
                     }
                 });
             }

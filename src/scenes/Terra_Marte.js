@@ -88,6 +88,6 @@ export default class Terra_Marte extends ChuvaMeteoros {
 
     irParaFinal() {
         console.log("Todas as perguntas respondidas! Missão cumprida.");
-        // this.scene.start("Marte"); 
+        this.scene.start("loop_marte"); 
     }
 }
