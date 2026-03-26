@@ -1,7 +1,7 @@
 const instrucaoFimMarte = [
     {
         titulo: '',
-        descricao: 'CLIQUE NA CIENTISTA PARA MAIS INSTRUÇÔES',
+        descricao: 'A EXPLORAÇÃO DE MARTE ACABA AQUI…\nAGORA TEMOS UM DESAFIO FINAL PARA VOCÊ!',
         yDescricao: -30,
         yBotao: 62,
         textoBotao: 'ESTOU PRONTO (A)!',
