@@ -38,7 +38,7 @@ const perguntas = [
             "5 ANOS-LUZ",
             "6 ANOS-LUZ"
         ],
-        correta: 1 // indice da opção correta
+        correta: [1] // indice da opção correta
     },
     {
         ...stylePadrao,
@@ -50,7 +50,7 @@ const perguntas = [
             "MONITORAR O CLIMA E AS NUVENS DA ATMOSFERA TERRESTRE.",
             "ENVIAR ASTRONAUTAS PARA EXPLORAR OUTROS PLANETAS."
         ],
-        correta: 1
+        correta: [1]
     },
     {
         ...stylePadrao,
@@ -66,7 +66,7 @@ const perguntas = [
             "A GRANDE EXPANSÃO INICIAL QUE DEU ORIGEM AO UNIVERSO.",
             "A FORMAÇÃO DO SISTEMA SOLAR."
         ],
-        correta: 2
+        correta: [2]
     }
 ];
 

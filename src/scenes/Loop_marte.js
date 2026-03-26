@@ -24,7 +24,7 @@ export default class loop_marte extends Phaser.Scene {
             ease: 'Sine.easeInOut',
             onComplete: () => {
                 // Chama a próxima cena após o giro
-                this.scene.start('Descida_Terra'); 
+                this.scene.start('RegioesMarte'); 
             }
         });
 
