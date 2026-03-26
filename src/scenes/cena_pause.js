@@ -21,9 +21,10 @@ export default class Pause extends Phaser.Scene {
         this.graphics.fillRoundedRect(width * 0.1, height * 0.083, width * 0.8, height * 0.833, 32); 
 
         //tela 1 de opções de configuração: som, fonte e voltar.
-        this.som = new Botao(this, width * 0.5, height * 0.625, 'SOM');
-        this.fonte = new Botao(this, width * 0.5, height * 0.444, 'FONTE');
-        this.voltar = new Botao(this, width * 0.5, height * 0.806, 'VOLTAR');
+        this.fonte = new Botao(this, width * 0.5, height * 0.35, 'FONTE');
+        this.som = new Botao(this, width * 0.5, height * 0.50, 'SOM');
+        this.telaCheia = new Botao(this, width * 0.5, height * 0.65, 'TELA CHEIA');
+        this.voltar = new Botao(this, width * 0.5, height * 0.80, 'VOLTAR');
 
         //tela 2 de opções de som: ligado, desligado e voltar.
         this.voltar2 = new Botao(this, width * 0.5, height * 0.806, 'VOLTAR');
@@ -80,6 +81,10 @@ export default class Pause extends Phaser.Scene {
             fontStyle: 'bold',
         }).setOrigin(0.5);
 
+        this.telaCheia.caixa.on('pointerdown', () => {
+            this.scale.toggleFullscreen();
+        });
+
         this.som.caixa.on('pointerdown', () =>{
             this.mostrarTela1(false);
             this.mostrarTela2(true);
@@ -133,7 +138,7 @@ export default class Pause extends Phaser.Scene {
             this.scene.restart();
         })
 
-        this.tela1 = this.add.container(0, 0, [this.som.caixa, this.som.botao, this.fonte.caixa, this.fonte.botao, this.voltar.caixa, this.voltar.botao, this.texto1]);
+        this.tela1 = this.add.container(0, 0, [this.som.caixa, this.som.botao, this.telaCheia.caixa, this.telaCheia.botao, this.fonte.caixa, this.fonte.botao, this.voltar.caixa, this.voltar.botao, this.texto1]);
         this.tela2 = this.add.container(0, 0, [this.ligado.caixa, this.ligado.botao, this.desligado.caixa, this.desligado.botao, this.voltar2.caixa, this.voltar2.botao, this.texto2]);
         this.tela3 = this.add.container(0, 0, [this.pequeno.caixa, this.pequeno.botao, this.medio.caixa, this.medio.botao, this.grande.caixa, this.grande.botao, this.voltar3.caixa, this.voltar3.botao, this.texto3, this.texto4]);
 

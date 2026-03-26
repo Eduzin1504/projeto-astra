@@ -2,9 +2,9 @@ const instrucaoModalSistema = [
     {
         titulo: "TENDO EM MENTE O NOSSO SISTEMA SOLAR...",
         // posição vertical do título em relação ao centro do modal
-        yTitulo: -110, 
+        yTitulo: -70, 
         // posição vertical do botão
-        yBotao: 70,
+        yBotao: 180,
         // Posição vertical da descrição
         yDescricao: -45, 
 

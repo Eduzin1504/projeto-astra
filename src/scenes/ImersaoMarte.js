@@ -111,7 +111,7 @@ export default class ImersaoMarte extends Phaser.Scene
 
         // modal
         this.modalAberto = false;
-        this.modal = new Modal(this, 500, 350, 2, 2);
+        this.modal = new Modal(this, 500, 450, 2, 2);
         this.modal.visible = false;
 
         const hideSlowOriginal = this.modal.hide_slow.bind(this.modal);

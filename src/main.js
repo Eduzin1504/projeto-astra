@@ -36,6 +36,7 @@ const config = {
         autoCenter: Phaser.Scale.CENTER_BOTH, // centraliza vertical e horizontalmente
         width: 1280, 
         height: 720, 
+        fullscreenTarget: document.documentElement,
     },
 
     resolution: window.devicePixelRatio || 1, 

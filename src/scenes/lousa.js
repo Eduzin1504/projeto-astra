@@ -35,16 +35,16 @@ export default class Lousa extends Phaser.Scene {
         this.input.setTopOnly(false);
 
 
-        this.add.image(width * 0.94, height * 0.97, 'cientista').setScale(height / 650).setDepth(11);
+        this.add.image(width * 0.94, height * 0.97, 'cientista').setScale(0.8).setDepth(11);
 
         const textoSlide = 'BIG BANG\n\nO QUE FOI: O SURGIMENTO DO PRÓPRIO ESPAÇO-TEMPO A PARTIR DE UM PONTO MENOR QUE UM ÁTOMO.\nRESULTADO: O UNIVERSO ESFRIOU, PERMITINDO QUE A "SOPA" DE PARTÍCULAS FORMASSE OS PRIMEIROS GASES (HIDROGÊNIO E HÉLIO).\n\nAS PRIMEIRAS ESTRELAS\n\nO QUE FOI: A GRAVIDADE ESPREMEU NUVENS DE GÁS DE HIDROGÊNIO ATÉ ELAS "ACENDEREM", SURGINDO AS PRIMEIRAS ESTRELAS.\nIMPORTÂNCIA: FUNCIONARAM COMO FÁBRICAS QUÍMICAS, CRIANDO ELEMENTOS COMO CARBONO E OXIGÊNIO (ESSENCIAIS PARA A VIDA).\n\nVIA LÁCTEA E GALÁXIAS\n\nO QUE FOI: AGRUPAMENTOS MASSIVOS DE ESTRELAS QUE SE ATRAÍRAM.\nFORMAÇÃO: A VIA LÁCTEA SE FORMOU HÁ 13 BILHÕES DE ANOS, CRESCENDO AO "ENGOLIR" GALÁXIAS MENORES ATÉ VIRAR UMA ESPIRAL.\n\nSURGIMENTO DO SISTEMA SOLAR\n\nO QUE FOI: HÁ 4,6 BILHÕES DE ANOS, UMA NUVEM DE POEIRA ESTELAR COLAPSOU.\nRESULTADO: O SOL NASCEU NO CENTRO, E OS RESTOS DE POEIRA AO REDOR COLIDIRAM PARA FORMAR OS PLANETAS, INCLUINDO A TERRA (INICIALMENTE UMA BOLA DE FOGO DERRETIDA).\n\nORIGEM DA VIDA\n\nO QUE FOI: A TERRA ESFRIOU, CRIANDO OCEANOS E UMA ATMOSFERA PRIMITIVA.\nO SALTO: HÁ 3,8 BILHÕES DE ANOS, MOLÉCULAS SIMPLES SE TORNARAM AUTORREPLICANTES, GERANDO AS PRIMEIRAS BACTÉRIAS.';
 
         this.slide = new Slide(
             this,
-            width * 0.031,      // x
-            height * 0.083,     // y
-            width * 0.800,      // largura
-            height * 0.833,     // altura
+            width * 0.03,      // x
+            height * 0.08,     // y
+            width * 0.92,      // largura
+            height * 0.83,     // altura
             32,                 // curva
             textoSlide,
             'BIG BANG E A ORIGEM DO UNIVERSO',

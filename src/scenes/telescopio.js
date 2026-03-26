@@ -38,7 +38,7 @@ export default class Telescopio extends Phaser.Scene {
         });
  
         //adição dos elementos, com as posições específicas, escala e ordem de aparecer na tela e interatividade.
-        this.fundo      = this.add.image(width / 2,       height * 0.52, 'observatorio').setDisplaySize(width, height * 0.97).setDepth(-1).setVisible(true);
+        this.fundo      = this.add.image(width / 2,       height * 0.52, 'observatorio').setDisplaySize(width, height * 1.04).setDepth(-1).setVisible(true);
         this.telescopio = this.add.image(width * 0.47,    height * 0.50, 'telescopio').setScale(1.1).setVisible(true);
         this.astronauta = this.add.image(width * 0.16,    height * 0.83, 'astronauta-telescopio').setScale(0.3).setVisible(true);
         this.cientista  = this.add.image(width * 0.27,    height * 0.86, 'cientista-telescopio').setScale(0.3).setFlipX(true).setVisible(true);
@@ -94,7 +94,7 @@ export default class Telescopio extends Phaser.Scene {
             this.sound.play('audioTelescopio', {volume: 0.5});
             this.mostrarTelescopio(false);
             this.telescopio.setInteractive();
-            this.cientista2 = this.add.image(width * 0.91, height * 0.97, 'cientista').setScale(height / 650).setDepth(11);
+            this.cientista2 = this.add.image(width * 0.91, height * 0.97, 'cientista').setScale(0.8).setDepth(11);
         });
  
         //configuração do telescopio ser clicado.

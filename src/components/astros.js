@@ -12,10 +12,10 @@ export default class Astro {
         // sprite estático interativo que representa o astro na cena
         this.spriteAstro = scene.physics.add.staticImage(x, y, imagem).setScale(escala);
         this.spriteAstro.setInteractive();
-        this.spriteAstro.setDepth(5);
+        this.spriteAstro.setDepth(-1);
 
         // modal de informações exibido ao clicar no astro
-        this.modalAstro = new Modal(scene, 230, 150, x + 120, y - 50, 0xffffff, 20);
+        this.modalAstro = new Modal(scene, 300, 150, x + 200, y - 50, 0xffffff, 20);
         this.instrucaoTelescopio = instrucaoTelescopio;
 
         const fontSizesTitulo    = [30, 34, 34];
