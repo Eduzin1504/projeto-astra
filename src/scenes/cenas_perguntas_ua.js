@@ -1,6 +1,7 @@
 import config from '../global/config.js';
 import perguntas2 from '../mensagens/perguntaspt2.js';
 import Modal from '../components/modal.js';
+import sistemaVidas from '../components/SistemaVidas.js';
 
 export default class Cena_Perguntas_Ua extends Phaser.Scene {
 
@@ -14,10 +15,13 @@ export default class Cena_Perguntas_Ua extends Phaser.Scene {
         this.listaPeguntas  = perguntas2;
         this.indicePergunta = 0;
 
+        this.vidas = new sistemaVidas(this, 40, 40);
+
         // modal reutilizado para exibir todas as perguntas em sequência
         this.modalPergunta = new Modal(this, width * 0.70, height * 0.83, 2, 2);
 
-        this.mostrarPergunta();
+        // aguarda o modal de aviso do SistemaVidas ser fechado antes de começar
+        this.events.once('vidasPronto', () => this.mostrarPergunta());
 
         this.events.on('atualizarFonte', () => {
             if (this.modalPergunta && this.modalPergunta.container && this.modalPergunta.container.scene && this.modalPergunta.container.visible) {
@@ -50,7 +54,9 @@ export default class Cena_Perguntas_Ua extends Phaser.Scene {
             acaoCheck: () => {
                 if (this.modalPergunta.alternativaSelecionada === null) return;
 
-                this.modalPergunta.apresentarFeedback(perguntaAtual.correta);
+                if (this.modalPergunta.alternativaSelecionada !== perguntaAtual.correta) {
+                    this.vidas.perderVida();
+                }
 
                 this.time.delayedCall(2000, () => {
                     this.modalPergunta.hide();
@@ -71,6 +77,6 @@ export default class Cena_Perguntas_Ua extends Phaser.Scene {
     }
 
     irParaFinal() {
-        this.scene.start("Terra_Marte");
+        this.scene.start("fimTerra");
     }
 }

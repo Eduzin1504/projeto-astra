@@ -13,6 +13,7 @@ export default class Nave {
         this.sprite.angle = 50;
         this.vx = 0;
         this.vy = 0;
+        this.tempo = 0;
     }
 
     mostrar() {
@@ -21,7 +22,7 @@ export default class Nave {
         this.sprite.setVisible(true);
     }
 
-    seguirMouse(posicaoFinalX, posicaoFinalY) {
+    seguirMouse(posicaoFinalX, posicaoFinalY, delta) {
         const posicaoInicialX = this.sprite.x;
         const posicaoInicialY = this.sprite.y
         const dx = posicaoFinalX - posicaoInicialX;
@@ -35,6 +36,15 @@ export default class Nave {
         const velocidadeMaxY = 30;
         const órbita = 0.35;
 
+        const emMovimento = distanciaX >= limiteParada || distanciaY >= limiteParada;
+ 
+        if (emMovimento) {
+            this.tempo += delta/1000;
+        } else {
+            this.tempo = 0;
+        }
+
+
         if (distanciaY < limiteParada) {
             this.sprite.y = posicaoFinalY;
             this.vy = 0;
@@ -43,13 +53,6 @@ export default class Nave {
             const velocidadeY = Math.min(velocidadeMaxY, distanciaY * 0.15);
             this.sprite.y += direcaoY * velocidadeY;
 
-            console.log(
-                `[MU  - Eixo Y]`,
-                `| posicao inicial: (${posicaoInicialY.toFixed(2)})`,
-                `| posicao final: (${posicaoFinalY.toFixed(2)})`,
-                `| velocidade: ${(Math.min(velocidadeMaxY, distanciaY * 0.15) * (dy / distanciaY)).toFixed(4)}`,
-                `| posicao resultante: ${this.sprite.y.toFixed(2)}`
-            );
         }
 
         if (distanciaX < limiteParada) {
@@ -62,15 +65,6 @@ export default class Nave {
             this.vx += direcaoX * aceleracaoComOrbita;
             this.vx = Math.max(-velocidadeLimitada, Math.min(velocidadeLimitada, this.vx));
             this.sprite.x += this.vx;
-
-            console.log(
-                `[MUV - Eixo X]`,
-                `| posicao inicial: (${posicaoInicialX.toFixed(2)})`,
-                `| posicao final: (${posicaoFinalX.toFixed(2)})`,
-                `| aceleracao: ${(aceleracaoComOrbita).toFixed(4)}`,
-                `| velocidade: ${this.vx.toFixed(4)}`,
-                `| posicao resultante: ${this.sprite.x.toFixed(2)}`
-            );
         }
     }
 }

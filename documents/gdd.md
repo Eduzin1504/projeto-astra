@@ -117,13 +117,153 @@ Visando mitigar as lacunas na educação inclusiva, o Astra foi desenvolvido com
 Nosso projeto é um jogo criado para democratizar o acesso ao conhecimento, permitindo que o usuário controle um avatar em diferentes astros, interagindo com personagens não jogáveis (NPCs) e superando desafios em mini jogos pedagógicos. Sob a ótica da tecnologia assistiva, o software foi projetado para operar exclusivamente via cursor (mouse). Essa arquitetura de controle permite a integração direta com dispositivos de [Eye Tracking](https://www.edgeeye.com.br/) , viabilizando a jogabilidade e o aprendizado autônomo para estudantes com severas limitações motoras.
 
 
-### 1.1.6. Matriz de Riscos (sprint 4)
+### 1.1.6. Matriz de Riscos
 
-*Registre na matriz os riscos identificados no projeto, visando avaliar situações que possam representar ameaças e oportunidades, bem como os impactos relevantes sobre o projeto. Apresente os riscos, ressaltando, para cada um, impactos e probabilidades com plano de ação e respostas.*
+A **Matriz de Riscos** é um *framework* de gestão estratégica utilizado para identificar, analisar e priorizar as incertezas de um projeto. Segundo os padrões do **PMI (Project Management Institute)**[¹](#7-referências-sprint-5), a ferramenta cruza a probabilidade de ocorrência de um evento com o seu impacto. Essa análise resulta em um escore de criticidade que permite classificar as ameaças em níveis de severidade.
 
-### 1.1.7. Objetivos, Metas e Indicadores (sprint 4)
+A leitura da matriz fundamenta a tomada de decisão: eventos de alta probabilidade e alto impacto são classificados como **críticos**, exigindo respostas imediatas. Inversamente, eventos com baixos índices em ambos os fatores são considerados de **baixo risco**. Já as combinações intermediárias, como alto impacto com baixa probabilidade, definem o **risco médio**.
 
-*Definição de metas SMART (específicas, mensuráveis, alcançáveis, relevantes e temporais) para seu projeto, com indicadores claros para mensuração*
+Veja abaixo a Matriz de Riscos do nosso projeto:
+
+
+<div align="center">
+ Figura 3: Matriz de Riscos<br><br>
+ <img src="../assets/MatrizDeRiscos.png" width="100%" alt="Título"><br>
+ <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
+</div>
+
+
+### Ameaças
+
+#### 1. Documentação gramaticalmente incorreta (Risco do trabalho em grupo)
+- **Impacto:** Moderado  
+- **Classificação:** Interno
+- **Probabilidade:** 30%  
+- **Descrição:** Erros gramaticais na documentação demonstrarão um trabalho mal feito por parte dos nossos membros, impactando a credibilidade de nosso projeto.  
+- **Responsável:** Membros do grupo  
+- **Plano de Ação:** Utilizar ferramentas de Inteligência Artificial para corrigir a gramática e, além disso, adicionar tarefas de revisão para outros integrantes do grupo revisarem a gramática uns dos outros.  
+
+#### 2. Documentação incoerente com o projeto (Risco do trabalho em grupo)
+- **Impacto:** Alto  
+- **Classificação:** Interno
+- **Probabilidade:** 30%  
+- **Descrição:** O fato de a documentação não apresentar coerência com nossa proposta demonstraria descuido dos indivíduos do grupo, podendo acarretar em uma avaliação negativa, demandando tempo para retrabalhar essas seções e, principalmente, descredibilizando nosso projeto.  
+- **Responsável:** Membros do grupo  
+- **Plano de Ação:** Organizar o Kanban de forma a assegurar que nenhuma parte seja finalizada sem revisão de coerência feita por outro integrante.  
+
+#### 3. Erros de código (Risco do trabalho em grupo)
+- **Impacto:** Altíssimo
+- **Classificação:** Interno
+- **Probabilidade:** 50%  
+- **Descrição:** Erros no código do jogo quebrarão toda a proposta de, ao fim das 10 semanas, entregar um jogo inicial funcional, um MVP (Produto Mínimo Viável).  
+- **Responsável:** Membros do grupo  
+- **Plano de Ação:** Revisão dos códigos em busca de erros. Nesse processo, o revisor pode ter o auxílio de uma Inteligência Artificial que o ajude a encontrar esses “bugs”.  
+
+#### 4. Sobrecarga de trabalho (Risco do trabalho em grupo)
+- **Impacto:** Alto
+- **Classificação:** Interno
+- **Probabilidade:** 50%  
+- **Descrição:** A desigualdade na divisão das tarefas do nosso grupo acarretará na exaustão de alguns integrantes, enquanto outros poderiam realizar essas tarefas, podendo gerar uma bola de neve de tarefas atrasadas.  
+- **Responsável:** Scrum Master da semana  
+- **Plano de Ação:** Designar as tarefas para os membros do grupo com base nas horas de trabalho individuais.  
+
+#### 5. Integrante faltar/não conseguir apresentar (Risco do trabalho em grupo)
+- **Impacto:** Moderado
+- **Classificação:** Interno
+- **Probabilidade:** 10%  
+- **Descrição:** Nos casos de algum integrante não comparecer em uma das apresentações, enfrentaremos dificuldades ao inserir um membro que não esperava realizar essa função.  
+- **Responsável:** Membro da apresentação da “Sprint”  
+- **Plano de Ação:** Preparar de dois a três membros como “backup” para apresentar caso algum dos responsáveis não possa apresentar.  
+
+#### 6. Falta de acessibilidade (Risco de Stakeholder e Usabilidade/Acessibilidade)
+- **Impacto:** Altíssimo
+- **Classificação:** Interno
+- **Probabilidade:** 30%  
+- **Descrição:** A falta de acessibilidade desrespeitaria um dos pilares do projeto, que é ser acessível a adolescentes com baixa visão que estão no Ensino Médio.  
+- **Responsável:** Membros do grupo  
+- **Plano de Ação:** Realizar pesquisas sobre acessibilidade e, nas “Sprints Review”, aproveitar o conhecimento dos profissionais do Departamento de Oftalmologia da Unifesp (Universidade Federal de São Paulo) para aprimorar a acessibilidade do nosso projeto.  
+
+#### 7. Dependência do uso da tecnologia de rastreamento ocular (Risco Tecnológico)
+- **Impacto:** Alto  
+- **Classificação:** Externo
+- **Probabilidade:** 70%  
+- **Descrição:** A dependência de dispositivos “Eye Tracker” faz com que nosso projeto esteja vulnerável a ser dispensado. Apesar de essa tecnologia existir, ela ainda é muito recente e, por isso, possui um valor de mercado considerado elevado.  
+- **Plano de Ação:** Projetar nosso jogo com o maior nível de acessibilidade possível para que ele seja jogável em quaisquer níveis de tecnologias de rastreamento ocular.
+
+
+### Oportunidades
+
+#### 1. Os adolescentes aprenderem com o jogo (Oportunidade Pedagógica)
+- **Impacto:** Altíssimo  
+- **Classificação:** Interno e Externo
+- **Probabilidade:** 70%  
+- **Descrição:** Se os usuários aprenderem com o jogo, atingiremos nosso objetivo completo de ser um jogo educacional acessível, ajudando a incluir nosso público-alvo na sociedade.  
+- **Plano de Ação:** Verificar, por meio de pesquisas pedagógicas e com os parceiros do projeto, se estamos no caminho certo e, caso não estejamos, buscar formas de levar educação a esses adolescentes.  
+
+#### 2. Unifesp difundir o jogo para escolas (Oportunidade de Stakeholder, Pedagógico e de Engajamento)
+- **Impacto:** Altíssimo 
+- **Classificação:** Externo 
+- **Probabilidade:** 90%  
+- **Descrição:** Conforme discutido entre nosso PO (“Product Owner”) e os parceiros do projeto, o Departamento de Oftalmologia da Unifesp deseja validar os jogos do nosso Ateliê e integrá-los a algumas escolas para difundir a inclusão do nosso público-alvo no meio educacional.  
+- **Plano de Ação:** Entregar um projeto bem feito e coerente com a dor inicial dos parceiros.  
+
+#### 3. Aprimorar as skills dos integrantes (Oportunidade de trabalho em grupo)
+- **Impacto:** Alto  
+- **Classificação:** Interno
+- **Probabilidade:** 70%  
+- **Descrição:** O aprimoramento das “soft” e “hard” skills dos integrantes do grupo contribuiria para o desenvolvimento individual no mercado de trabalho.  
+- **Plano de Ação:** Instruir o grupo de forma a uni-los para que repassem “feedbacks” uns aos outros.  
+
+#### 4. Sensibilização da sociedade pelo tópico (Oportunidade de Engajamento)
+- **Impacto:** Altíssimo  
+- **Classificação:** Externo
+- **Probabilidade:** 50%  
+- **Descrição:** Se nosso jogo se tornar relevante em um cenário regional ou até mesmo nacional, isso fará com que a sociedade olhe com outros olhos para um tema tão sensível quanto a acessibilidade na adolescência.  
+- **Plano de Ação:** Aperfeiçoar nosso projeto para que os parceiros possam divulgá-lo para mais instituições de ensino.  
+
+#### 5. Nosso projeto se tornar um jogo famoso (Oportunidade de Engajamento)
+- **Impacto:** Altíssimo  
+- **Classificação:** Externo
+- **Probabilidade:** 10%  
+- **Descrição:** A popularização do nosso projeto atrairia olhares para a dor do Departamento de Oftalmologia da Unifesp, a falta de acessibilidade no meio educacional na faixa etária dos adolescentes. Tal fato poderia acarretar em mais projetos voltados a essa problemática.  
+- **Plano de Ação:** Aperfeiçoar nosso projeto para que este venha a ser um exemplo de criação nesse meio.  
+
+
+Embora apresente vulnerabilidades técnicas críticas em relação à acessibilidade e à dependência de hardware, nossa Matriz de Riscos revela um projeto de alto impacto social com oportunidades sólidas de expansão institucional por meio da nossa parceira, a Unifesp.
+
+Para mitigar essas ameaças, priorizaremos processos de revisão cruzados e o uso Inteligente de Inteligência Artificial, assegurando a integridade do código e a qualidade da documentação.
+
+Por fim, nossa gestão estratégica focará em converter o potencial educativo do jogo em um MVP funcional que equilibre inovação tecnológica com a viabilidade prática para o público-alvo.
+
+### 1.1.7. Objetivos, Metas e Indicadores
+
+Os ***objetivos estratégicos*** do projeto consistem em promover o **aprendizado** eficaz de conceitos fundamentais de Física para adolescentes do Ensino Médio por meio de um jogo 2D educativo interativo, garantindo que o conteúdo seja compreendido e aplicado de forma significativa. Além disso, buscamos assegurar a **acessibilidade** e **inclusão**, permitindo que usuários com limitações visuais consigam utilizar o jogo de maneira autônoma. Por fim, o projeto também tem como objetivo reduzir barreiras de usabilidade e o esforço cognitivo, oferecendo uma experiência intuitiva, clara e engajadora para todos os usuários.
+
+O ***framework*** **SMART**[¹](#7-referências-sprint-5) é uma metodologia para definir metas de forma clara e estruturada. Ele se baseia em cinco critérios base: **específica**, **mensurável**, **alcançável**, **relevante** e **temporal**, os quais auxiliam a tornar os objetivos mais bem definidos e realistas, além de permitirem acompanhar o progresso de forma eficiente. Assim, se utilizado corretamente, seu uso aumenta as chances de sucesso no planejamento e execução de projetos. Veja abaixo duas Metas do nosso projeto: 
+
+**Meta 1:** Garantir o aprendizado do público-alvo.
+ - ***Specific* (Específica):** Garantir que adolescentes do Ensino Médio compreendam e apliquem conceitos fundamentais de Física por meio da interação com um jogo 2D educativo.
+
+ - ***Measurable* (Mensurável):** O aprendizado será considerado alcançado quando pelo menos 70% dos usuários acertarem 80% ou mais das questões e os jogadores completarem todas as fases e minijogos propostos em um tempo abaixo do tempo que fizeram em seu primeiro contato com o jogo.
+
+ - ***Achievable* (Alcançável):** A equipe será responsável por garantir o aprendizado por meio do desenvolvimento de conteúdos alinhados a Base Nacional Comum Curricular do Ensino Médio, implementação de feedback imediato no jogo e uso de metodologias ativas e interativas baseadas em estudos pedagógicos.
+
+ - ***Realistic* (Realista):** A meta é viável considerando o escopo educacional do jogo (MVP com conteúdo focado), os recursos disponíveis (tempo, equipe e conhecimento técnico, por exemplo) e a utilização de mecânicas simples e eficazes de ensino-aprendizagem.
+
+ - ***Time Bound* (Temporal):** O aprendizado do público-alvo deverá ser validado até a data da apresentação final (10 de abril), com testes realizados previamente durante a fase final do desenvolvimento.
+
+**Meta 2:** Garantir acessibilidade ao público-alvo
+ - ***Specific* (Específica):** Garantir que o jogo 2D educativo seja acessível a adolescentes do Ensino Médio com diferentes necessidades, incluindo limitações visuais, auditivas e cognitivas, por meio de recursos de usabilidade, interface inclusiva e adaptações pedagógicas.
+
+ - ***Measurable* (Mensurável):** A acessibilidade será considerada alcançada quando o jogo oferecer funcionalidades como legendas, ajustes de contraste e tamanho de texto, além de apresentar navegação intuitiva, sendo validado por testes em que pelo menos 70% dos usuários consigam utilizar todas ou a maioria das funcionalidades sem dificuldades significativas.
+
+ - ***Achievable* (Alcançável):** A equipe será responsável por implementar práticas de acessibilidade durante o desenvolvimento, incluindo design minimalista, programação de recursos adaptativos e validação com base em diretrizes reconhecidas, utilizando os conhecimentos adquiridos ao longo do projeto.
+
+ - ***Realistic* (Realista):** A meta é viável dentro do escopo do MVP, com soluções simples de acessibilidade compatíveis com os recursos e o tempo disponíveis.
+
+ - ***Time Bound* (Temporal):** A garantia de acessibilidade também deverá ser implementada e validada até a apresentação final do projeto, no dia 10 de abril, incluindo testes prévios com usuários para verificação da efetividade das soluções adotadas. 
+
+Para garantir a efetividade do projeto, estruturamos as metas com o *framework* **SMART** e vinculamos diretamente os **KPIs** a elas, assegurando uma avaliação objetiva dos resultados. A **meta de aprendizado** é acompanhada pelo *percentual de aprovação*, *taxa de conclusão* e *tempo médio de uso*, enquanto a **meta de acessibilidade** se relaciona ao *nível de usabilidade* e ao *nível de satisfação dos usuários* percebido pelos usuários. Dessa forma, os KPIs funcionam como evidências diretas do alcance das metas, permitindo monitoramento contínuo e alinhado aos objetivos do projeto.
 
 ## 1.2. Requisitos do Projeto (sprints 1 e 2)
 
@@ -479,96 +619,118 @@ O jogador deverá ser cuidadoso com suas “vidas” e não perdê-las ao colidi
 | Escolha incorreta após a colisão | Perda de vida | O jogador precisa continuar com mais atenção. |
 | Perder todas as vidas | Game Over | O jogo exibe a tela final, dando a opção de reiniciar. |
 
-## 3.8 Modelagem Matemática e Conexão com a Implementação
+## 3.8 Modelagem Matemática — Movimento do Meteoro
 
-O Movimento Uniforme (MU) ocorre quando a velocidade de uma partícula é constante ao longo do tempo, resultando em deslocamentos iguais em intervalos de tempo iguais. Já o Movimento Uniformemente Variado (MUV) ocorre quando a aceleração é constante, fazendo com que a velocidade varie de forma linear com o tempo, conforme a função horária $v(t) = v_0 + a \cdot t$.
+Buscando maior fluidez e dinamicidade no mini game de Chuva de Meteoros, implementamos um movimento com cálculo cinemático nos asteroides. A movimentação bidimensional do meteoro foi implementada com base nos conceitos de Movimento Uniforme (MU) e Movimento Uniformemente Variado (MUV), aplicados de forma independente em cada eixo. O eixo X adota o modelo MU, em que o meteoro percorre a tela com velocidade constante, e o eixo Y adota o modelo MUV, em que o meteoro parte do repouso e acelera progressivamente em direção à posição final. A implementação está no arquivo `meteoro.js`, nas funções `lancar()` e `atualizar()`.
 
-A implementação dos conceitos matemáticos de Movimento Uniforme (MU) e Movimento Uniformemente Variado (MUV) ocorreram diretamente aos eixos Y e X, respectivamente; São encontrados no arquivo nave.js e usados na movimentação da nave no minigame de Chuva de asteroides, em que o foguete segue o mouse/cursor do eyetracker. Esses cálculos causarão uma mecânica de deslocamento suave que seja ao mesmo tempo simples, acessível e divertida para o usuário.
+### 3.8.1 Parâmetros do Modelo
 
-O Eixo Y adota um modelo de MU, mas que possue também uma breve desaceleração MUV para adicionar fluidez na frenagem da nave.
-
-Já o Eixo X implementa principalmente um MUV para acelerar a nave, chegar em uma velocidade máxima em que se movimentará como MU nessa rapidez determinada, e ao chegar próximo com a posição final, sofrer outro MUV para chegar em uma velocidade 0. No eixo Y também foi implementado um offset na aceleração chamado de órbita, para simular a nave sofrendo a mesma força que atrai os meteoros na direção para a esquerda da cena.
-
-
-### 3.8.1. Decomposição Vetorial e Direcionamento
-
-Para que a nave se desloque corretamente em direção ao alvo (a posição do cursor do eytracker), o código utiliza o conceito de vetores unitários, para normalizar a direção do movimento.
-
-*   **Vetor Deslocamento ($\vec{d}$):** Definido pela diferença entre a posição final e a inicial, é a base da movimentação em direção ao cursor ($\Delta x = x_f - x_i$ e $\Delta y = y_f - y_i$).
-*   **Vetor Unitário (Direção):** Para isolar apenas a direção do movimento sem interferência da magnitude da distância, o código calcula as variáveis  direcaoX($\hat{u}_x$) e direcaoY($\hat{u}_y$) (linhas 38 e 55):
-$$\hat{u}_x = \frac{\Delta x}{|\Delta x|} \quad \text{e} \quad \hat{u}_y = \frac{\Delta y}{|\Delta y|}$$
-Esses valores resultam em 1 (para a direita/baixo) ou -1 (para a esquerda/cima), para ser implementado no cálculo da aceleração e velocidade, ao garantir que ambas sejam aplicadas no sentido correto do alvo, independentemente do módulo do valor da distância absoluta.
-
-### 3.8.2. Parâmetros do Modelo e Variáveis no Código
-
-Os parâmetros físicos são representados no código nave.js da seguinte forma:
+Os parâmetros de entrada do modelo são os seguintes:
 
 | Parâmetro | Variável no Código | Descrição |
 | :--- | :--- | :--- |
-| Posição Inicial ($x_i, y_i$) | `posicaoInicialX`, `posicaoInicialY` | Coordenadas de partida da nave, obtidas de `this.sprite.x` e `this.sprite.y`. |
-| Posição Final ($x_f, y_f$) | `posicaoFinalX`, `posicaoFinalY` | Coordenadas de destino da nave, recebidas como argumentos da função `seguirMouse`, baseadas na posição do cursor do eyetracker. |
-| Tempo ($t$) | Ciclo de Atualização | O tempo é implícito e medido em *frames*. Cada execução da função representa um passo que quando "reunidos" formam o tempo possível de ser colocado em uma única função. |
+| Posição inicial ($x_i, y_i$) | `xi`, `yi` | Ponto de origem do meteoro: borda direita da tela, altura aleatória |
+| Posição final ($x_f, y_f$) | `xf`, `yf` | Ponto de destino: posição horizontal fixa em `100px`, altura aleatória |
+| Duração total ($T$) | `this.T` | Tempo total da animação em segundos |
+| Tempo decorrido ($t$) | `dados.tempoDecorrido` | Tempo acumulado a cada quadro (frame) via `delta / 1000` |
 
-### 3.8.3. Execução Iterativa e Discreta
+### 3.8.2 Decomposição dos Eixos
 
-Os cálculos dos movimentos cinemáticos não são feito na forma explícita como na fórmula em função de tempo. A lógica ocorre objetivamente em função do tempo, mas está estruturada de maneira iterativa, ou seja, atualizada a cada frame de maneira repetitiva a adicionar/retirar velocidade e posição baseado na situação anterior, não em uma fórmula única em função de s ou ms.
+Para que o meteoro se mova em duas dimensões simultaneamente, o movimento é decomposto em dois eixos independentes, cada um seguindo um modelo cinemático diferente. Essa separação é baseada no princípio da independência dos movimentos, que afirma que o que acontece no eixo X não interfere no eixo Y e vice-versa (HALLIDAY; RESNICK; WALKER, 2023, p. 13).
 
-### 3.8.4. Movimento Uniforme (MU) - Eixo Y
+O eixo X segue o modelo MU: o meteoro percorre a distância entre $x_i$ e $x_f$ com velocidade constante ao longo do tempo $T$, garantindo uma chegada previsível ao ponto de destino.
 
-*   **a. Modelo Teórico ($y(t)$):**
-    A movimentação do Eixo Y corresponde à função horária do MRU:
-    $$y_{novo} = y_{atual} + v_y \cdot \Delta t$$
-    De um modo como se o $y_{atual}$ fosse o número equivalente ao $y_{novo}$ anterior, ocorrendo de maneira iterativa.
+O eixo Y segue o modelo MUV: o meteoro parte do repouso ($v_{0y} = 0$) e é acelerado uniformemente em direção a $y_f$, chegando exatamente nessa posição ao final do tempo $T$. Isso cria um efeito de curvatura na trajetória, tornando o desvio mais desafiador.
 
-*   **b. Implementação no código:**
-    O cálculo está localizado na linha 40, em que $y_{novo}$ é o equivalente ao y do sprite, e a variável $v_y$ é a velocidade com sua direção:
+### 3.8.3 Movimento Uniforme — Eixo X
+
+O movimento no eixo X é uniforme porque a velocidade é constante ao longo de toda a trajetória. O meteoro percorre a distância entre $x_i$ e $x_f$ em exatamente $T$ segundos.
+
+**a. Velocidade**
+
+A velocidade no eixo X é calculada a partir dos parâmetros de posição e da duração total:
+
+$$v_x = \frac{x_f - x_i}{T}$$
+
+*encontrado na linha 17 em meteoro.js*
 ```javascript
-    this.sprite.y += direcaoY * velocidadeY
-```
-*   **c. Cálculo do valor da velocidade**
-    A velocidade é uniforme ao longo do trajeto da nave, mas também possue um efeito de chegada suave, em que é diminuida ao chegar próxima ao destino de Posição Final. Esse efeito ocorre ao encontrar o valor mínimo entre a velocidade e a Distância pelo coeficiente que vai desacelerar o objeto.
-    Implementado da seguinte maneira na linha 39:
-```javascript
-    const velocidadeY = Math.min(velocidadeMaxY, distanciaY * 0.15);
-```
-
-### 3.8.5. Movimento Uniformemente Variado (MUV) - Eixo X
-
-&emsp;&emsp;O movimento no eixo X é composto por três fases: aceleração, velocidade máxima e desaceleração na chegada.
-
-*   **a. Modelo Teórico:**
-    O movimento segue três fases distintas:
-
-    1. **Aceleração (MRUV):** ao sair, uma aceleração constante aumenta a velocidade a cada frame, seguindo a função horária da velocidade do MUV:
-    $$v(t) = v_0 + a \cdot t$$
-    2. **Velocidade máxima (MRU):** quando a velocidade atinge o teto permitido, a nave passa a se mover com velocidade constante.
-    3. **Desaceleração na chegada:** conforme a distância ao destino diminui, o teto de velocidade também diminui proporcionalmente, forçando a nave a desacelerar suavemente.
-
-*   **b. Implementação no código:**
-    A aceleração é constante e modificada apenas pelo órbita (linha 56):
-```javascript
-const aceleracaoComOrbita = aceleracao * (direcaoX < 0 ? 1 + órbita : 1 - órbita);
-```
-&emsp;&emsp; A velocidade é acumulada iterativamente e limitada por um teto dinâmico baseado na distância ao destino (linhas 57 a 59):
-```javascript
-const velocidadeLimitada = Math.min(velocidadeMax, distanciaX * 0.15);
-this.vx += direcaoX * aceleracaoComOrbita;
-this.vx = Math.max(-velocidadeLimitada, Math.min(velocidadeLimitada, this.vx));
-```
-&emsp;&emsp;Enquanto a `distanciaX` for grande, `distanciaX * 0.15` ultrapassa `velocidadeMax`, não interferindo na aceleração. Quando a nave se aproxima do destino, `distanciaX * 0.15` cai abaixo de `velocidadeMax` e passa a reduzir o teto progressivamente. Por fim, a posição é atualizada somando a velocidade atual (linha 60):
-```javascript
-this.sprite.x += this.vx;
+const velocidadeX = (xf - xi) / this.T;
 ```
 
-*   **c. Efeito da "órbita" no cálculo da aceleração:**
-    O `órbita` (0.35) atua como um offset (um deslocamento) na aceleração dependendo da direção do movimento (linha 56):
+**b. Coordenada**
+
+A posição no eixo X é atualizada somando a velocidade constante a cada quadro, reproduzindo a equação horária do MU $x(t) = x_i + v_x \cdot t$:
+
+$$x_{n+1} = x_n + v_x \cdot \Delta t$$
+
+*encontrado na linha 41 em meteoro.js*
 ```javascript
-const aceleracaoComOrbita = aceleracao * (direcaoX < 0 ? 1 + órbita : 1 - órbita);
+elemento.x += dados.velocidadeX * deltaSegundos;
 ```
-&emsp;&emsp;Esse efeito é criado com a intenção de simular a mesma força de órbita que move todos os asteroides, gerando uma maior aceleração se for no mesmo sentido, e um atrito conflitante caso ele vá contra o fluxo de meteoros.
+
+### 3.8.4 Movimento Uniformemente Variado — Eixo Y
+
+O movimento no eixo Y é uniformemente variado porque o meteoro parte do repouso ($v_{0y} = 0$) e a aceleração é constante ao longo do tempo, fazendo com que ele chegue exatamente em $y_f$ ao final de $T$ segundos.
+
+**a. Aceleração**
+
+A aceleração é calculada a partir dos parâmetros de posição e da duração total, a partir da equação horária do MUV com velocidade inicial nula $\left(y_f = y_i + \frac{1}{2}a_y \cdot T^2\right)$:
+
+$$a_y = \frac{2(y_f - y_i)}{T^2}$$
+
+*encontrado na linha 18 em meteoro.js*
+```javascript
+const aceleracaoY = 2 * (yf - yi) / (this.T * this.T);
+```
+
+**b. Velocidade**
+
+A velocidade vertical cresce linearmente com o tempo a partir do repouso ($v_{0y} = 0$), seguindo a função horária do MUV:
+
+$$v_y(t) = v_{0y} + a_y \cdot t = a_y \cdot t$$
+
+A cada quadro isso é calculado a partir do estado anterior:
+
+$$v_{y_{n+1}} = v_{y_n} + a_y \cdot \Delta t$$
+
+*encontrado na linha 42 em meteoro.js*
+```javascript
+dados.velocidadeY += dados.aceleracaoY * deltaSegundos;
+```
+
+**c. Coordenada**
+
+A posição no eixo Y é atualizada somando a velocidade atual a cada quadro, equivalente à equação horária contínua $y(t) = y_i + \frac{1}{2}a_y \cdot t^2$:
+
+$$y_{n+1} = y_n + v_{y_n} \cdot \Delta t$$
+
+*encontrado na linha 43 em meteoro.js*
+```javascript
+elemento.y += dados.velocidadeY * deltaSegundos;
+```
 
 
-# <a name="c4"></a>4. Desenvolvimento do Jogo
+### 3.8.5 Síntese das Funções Matemáticas
+
+A tabela abaixo reúne todas as funções matemáticas do modelo nos dois eixos:
+
+| Grandeza | Eixo X (MU) | Eixo Y (MUV) |
+| :--- | :--- | :--- |
+| Velocidade inicial | $v_x = \dfrac{x_f - x_i}{T}$ | $v_{0y} = 0$ |
+| Aceleração | $a_x = 0$ | $a_y = \dfrac{2(y_f - y_i)}{T^2}$ |
+| Velocidade em $t$ | $v_x(t) = v_x$ | $v_y(t) = a_y \cdot t$ |
+| Posição em $t$ | $x(t) = x_i + v_x \cdot t$ | $y(t) = y_i + \dfrac{1}{2}a_y \cdot t^2$ |
+
+### 3.8.6 Localização no Código
+
+A função `lancar()` está localizada da linha 9 até a 26 do arquivo `src/components/meteoro.js` é responsável por sortear as posições iniciais e finais do meteoro e calcular `velocidadeX` e `aceleracaoY` diretamente a partir de `(xi, xf, T)` e `(yi, yf, T)`, inicializando também `velocidadeY: 0` para o ponto de partida do repouso. A função `atualizar(delta)`, localizada da linha 28 até a 48 do arquivo `src/components/meteoro.js`, é chamada a cada quadro pelo método `update()` da cena e realiza as atualizações iterativas de velocidade e posição em ambos os eixos. O movimento é encerrado quando `tempoDecorrido >= T`, garantindo que o meteoro percorra exatamente a trajetória calculada.
+
+### 3.8.7 Referências
+
+HALLIDAY, David; RESNICK, Robert; WALKER, Jearl. **Fundamentos de Física — Mecânica — Volume 1**. 12. ed. Rio de Janeiro: LTC, 2023. p. 13. ISBN 9788521638551. Disponível em: https://integrada.minhabiblioteca.com.br/reader/books/9788521638551/. Acesso em: 19 mar. 2026.19 mar. 2026.# 
+
+
+<a name="c4"></a>4. Desenvolvimento do Jogo
 
 ## 4.1. Desenvolvimento preliminar do jogo (sprint 1)
 
@@ -979,7 +1141,15 @@ _Incluir as principais referências de seu projeto, para que seu parceiro possa 
 
 1.1.1.1: 5 Forças de Porter: https://www.santander.pt/salto/5-forcas-de-porter
 
-1.1.5: Descrição da Solução Desenvolvida: (1) https://reatechbrasil.com.br/16/equipamentos-avancados-oferecem-seguranca-e-conforto-para-pessoas-com-deficiencia/ ; (2) https://g1.globo.com/educacao/blog/andrea-ramal/post/nao-e-o-aluno-e-sim-escola-que-e-deficiente.html ; (3) https://www.oecd.org/en/publications/pisa-2022-results-volume-i-and-ii-country-notes_ed6fbcc5-en/brazil_61690648-en.html ; (4) https://www.edgeeye.com.br/ 
+1.1.5: Descrição da Solução Desenvolvida: 
+(1) https://reatechbrasil.com.br/16/equipamentos-avancados-oferecem-seguranca-e-conforto-para-pessoas-com-deficiencia/ ;
+(2) https://g1.globo.com/educacao/blog/andrea-ramal/post/nao-e-o-aluno-e-sim-escola-que-e-deficiente.html ;
+(3) https://www.oecd.org/en/publications/pisa-2022-results-volume-i-and-ii-country-notes_ed6fbcc5-en/brazil_61690648-en.html ;
+(4) https://www.edgeeye.com.br/.
+
+1.1.6: Matriz de Riscos: https://www.pmi.org/learning/library/risk-management-9096
+
+1.1.7: Objetivos, Metas e Indicadores: https://sebrae.com.br/Sebrae/Portal%20Sebrae/UFs/PE/Anexos/Guia%20completo%20para%20definir%20metas%20SMART%20na%20empresa.pdf
 
 3.2.3: (1): https://g1.globo.com/saude/noticia/2025/05/15/pesquisa-analisa-dna-do-brasileiro-e-descobre-que-pais-tem-a-maior-diversidade-genetica-do-mundo-veja-na-sua-regiao.ghtml
 (2):https://sinesp.org.br/images/2024/novembro/Brasil_e_regi%C3%B5es_2024_-_Popula%C3%A7%C3%A3o_negra1.pdf

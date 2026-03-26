@@ -23,13 +23,13 @@ export default class Modal {
         var x;
         var y;
         if(posx == 2){
-            x = scene.scale.width / 2;
+            x = scene.scale.width * 0.50;
         }
         else{
             x = posx;
         }
         if(posy == 2){
-            y = scene.scale.height / 2;
+            y = scene.scale.height * 0.50;
         }
         else{
             y = posy;
@@ -54,6 +54,8 @@ export default class Modal {
 
     // monta o conteúdo do modal (pergunta, texto, alternativas e botões)
     setPergunta(dados) {
+        this.perguntaMarte = dados.perguntaMarte === true;
+
         // remove todos os elementos anteriores
         this.container.removeAll(true);
         // redesenha o fundo
@@ -89,7 +91,7 @@ export default class Modal {
         const estiloPadraoDesc = {
             fontSize: `${Math.round(45 * config.fonteEscolhida)}px`,
             fontFamily: 'APHONT',
-            fontWeight: '500',
+            fontWeight: '700',
             lineSpacing: 15,
             color: '#000000',
             align: 'center',
@@ -272,24 +274,26 @@ export default class Modal {
     // mostra o feedback visual (certo / errado)
     apresentarFeedback(indiceCorreto) {
         this.objetosAlternativas.forEach((obj, i) => {
-            obj.graphics.clear();
+            if (!this.perguntaMarte) {
+                obj.graphics.clear();
 
-            let corFinal;
-            let alpha = 1;
+                let corFinal;
+                let alpha = 1;
 
-            if (i === indiceCorreto) {
-                // Se for a correta, fica verde
-                corFinal = 0x7DA854; 
-            } else if (i === this.alternativaSelecionada) {
-                // Se escolher a errada, fica vermelha
-                corFinal = 0xFF0000; 
-            } else {
-                // Mantém a cor original (0xEF766D), mas com transparência (0.3)
-                corFinal = 0xEF766D; 
-                alpha = 0.3; 
-            }
+                if (indiceCorreto.includes(i)) {
+                    // Se for a correta, fica verde
+                    corFinal = 0x7DA854; 
+                } else if (i === this.alternativaSelecionada) {
+                    // Se escolher a errada, fica vermelha
+                    corFinal = 0xFF0000; 
+                } else {
+                    // Mantém a cor original (0xEF766D), mas com transparência (0.3)
+                    corFinal = 0xEF766D; 
+                    alpha = 0.3; 
+                }
 
-            obj.graphics.fillStyle(corFinal, alpha);
+                obj.graphics.fillStyle(corFinal, alpha);
+            } 
             
             // Redesenha usando as propriedades salvas no objeto
             obj.graphics.fillRoundedRect(
@@ -305,7 +309,7 @@ export default class Modal {
     // ativa o overlay escuro — chamar só nas cenas que precisam
     enableOverlay() {
         this.overlay = this.scene.add.rectangle(
-            this.scene.scale.width / 2, this.scene.scale.height / 2,
+            this.scene.scale.width * 0.50, this.scene.scale.height * 0.50,
             this.scene.scale.width, this.scene.scale.height,
             0x0a0d30
         ).setDepth(this.container.depth - 1).setVisible(false);

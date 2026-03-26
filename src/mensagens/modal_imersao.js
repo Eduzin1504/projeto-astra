@@ -53,12 +53,6 @@ const explicacao = [
     },
     {
         ...stylePadrao,
-        titulo: "BASALTO",
-        descricao: "ROCHA ABUNDANTE EM MARTE, FORMADA POR LAVAS ANTIGAS. PODE VIRAR BLOCOS DE CONSTRUÇÃO, PAVIMENTAÇÃO OU SER USADA EM IMPRESSÃO 3D.",
-        textoBotao: 'EXPLORAR',
-    },
-    {
-        ...stylePadrao,
         titulo: "ENERGIA IN SITU",
         descricao: "MARTE TEM SOL, VENTO E VARIAÇÃO DE TEMPERATURA. PAINÉIS SOLARES E GERADORES TERMOELÉTRICOS CONVERTEM ESSAS FONTES EM ELETRICIDADE.",
         textoBotao: 'EXPLORAR',
