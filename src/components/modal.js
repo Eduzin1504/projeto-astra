@@ -23,13 +23,13 @@ export default class Modal {
         var x;
         var y;
         if(posx == 2){
-            x = scene.scale.width / 2;
+            x = scene.scale.width * 0.50;
         }
         else{
             x = posx;
         }
         if(posy == 2){
-            y = scene.scale.height / 2;
+            y = scene.scale.height * 0.50;
         }
         else{
             y = posy;
@@ -91,7 +91,7 @@ export default class Modal {
         const estiloPadraoDesc = {
             fontSize: `${Math.round(45 * config.fonteEscolhida)}px`,
             fontFamily: 'APHONT',
-            fontWeight: '500',
+            fontWeight: '700',
             lineSpacing: 15,
             color: '#000000',
             align: 'center',
@@ -309,7 +309,7 @@ export default class Modal {
     // ativa o overlay escuro — chamar só nas cenas que precisam
     enableOverlay() {
         this.overlay = this.scene.add.rectangle(
-            this.scene.scale.width / 2, this.scene.scale.height / 2,
+            this.scene.scale.width * 0.50, this.scene.scale.height * 0.50,
             this.scene.scale.width, this.scene.scale.height,
             0x0a0d30
         ).setDepth(this.container.depth - 1).setVisible(false);

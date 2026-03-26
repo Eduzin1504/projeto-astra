@@ -22,6 +22,8 @@ import fimMarte from './scenes/fimMarte.js';
 import InicioExploracaoRecursos from './scenes/InicioExploracaoRecursos.js';
 import RegioesMarte from './scenes/Regioes_Marte.js';
 import pergunta_Marte from './scenes/pergunta_Marte.js';
+import cenaParabenizacao from './scenes/cenaParabenizacao.js';
+
 
 const config = {
     type: Phaser.AUTO, 
@@ -44,7 +46,8 @@ const config = {
         arcade: { debug: false }
     },
 
-    scene: [BemVindo, Telescopio, pergunta_Marte, AnosLuz, Cena_Perguntas_Ua, Chegada_terra, Descida_Terra, Sistema_Solar, PrimeiroTutorial, Tutorial, Aterrissagem_terra, Lousa, Terra_Marte, Cena_linha_tempo, Cena_zoom, GuiaAstronauta, SistemaSolarModal, InicioExploracaoRecursos, loop_marte, fimMarte, Pause, ImersaoMarte, CriacaoBase, RegioesMarte]
+
+    scene: [BemVindo, Telescopio, pergunta_Marte, AnosLuz, Cena_Perguntas_Ua, Chegada_terra, Descida_Terra, Sistema_Solar, PrimeiroTutorial, Tutorial, Aterrissagem_terra, Lousa, Terra_Marte, Cena_linha_tempo, Cena_zoom, GuiaAstronauta, SistemaSolarModal, InicioExploracaoRecursos, loop_marte, fimMarte, Pause, ImersaoMarte, CriacaoBase, RegioesMarte, cenaParabenizacao]
 
 };
 
