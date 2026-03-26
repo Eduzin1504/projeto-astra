@@ -157,7 +157,7 @@ export default class modal_circulo {
             // cria a img do badge dentro do círculo 1
             this.chave1  = chave;
             this.imagem1 = this.scene.add.image(this.c1x, this.c1y, chave)
-                .setDisplaySize(90, 90);
+                .setScale(0.08);
             this.container.add(this.imagem1);
             this.container.bringToTop(this.imagem1); // garante que fica acima dos círculos
 
@@ -171,7 +171,7 @@ export default class modal_circulo {
             // cria a img do badge dentro do círculo 2
             this.chave2  = chave;
             this.imagem2 = this.scene.add.image(this.c2x, this.c2y, chave)
-                .setDisplaySize(90, 90);
+                .setScale(0.08);
             this.container.add(this.imagem2);
             this.container.bringToTop(this.imagem2);
 

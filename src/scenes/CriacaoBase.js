@@ -1,3 +1,4 @@
+import config from '../global/config.js';
 import instrucaoCriacaoBase from '../mensagens/instrucao_criacao_base.js';
 import Modal from '../components/modal.js';
 import Badge from "../components/Badge.js";
@@ -12,24 +13,25 @@ export default class CriacaoBase extends Phaser.Scene {
     // carrega todas as imagens da cena
     preload() {
         this.load.image('pause', 'style/assets/botao_pause.svg');
-        this.load.image('cenario','./style/assets/fundo_marte.svg');
+        this.load.image('cenario', './style/assets/fundo_marte.svg');
         this.load.image('container', './style/assets/container.svg');
-        this.load.image('carbono','./style/assets/caminho.png');
-        this.load.image('poeira', './style/assets/venus.png');
-        this.load.image('rocha','./style/assets/Pause.svg');
-        this.load.image('gelo', './style/assets/Pause.svg');
-        this.load.image('basalto', './style/assets/Pause.svg');
-        this.load.image('energia', './style/assets/Pause.svg');
-        this.load.image('cinza', './style/assets/Pause.svg');
+        this.load.image('carbono', './style/assets/Carbono.svg');
+        this.load.image('poeira', './style/assets/Poeira.svg');
+        this.load.image('painel', './style/assets/painel_solar.svg');
+        this.load.image('gelo', './style/assets/Gelo.svg');
+        this.load.image('energia', './style/assets/Energia.svg');
+        this.load.image('impressora', './style/assets/impressora_3d.svg');
     }
 
     create() {
 
+        const { width, height } = this.scale;
+
         // sistema de pause
-        this.pause = this.add.image(1220, 650, 'pause').setScale(0.1).setInteractive();
+        this.pause = this.add.image(width * 0.953, height * 0.902, 'pause').setScale(0.1).setInteractive().setDepth(21);
 
         this.pause.on('pointerdown', () => {
-            this.scene.launch('Pause', { cenaAnterior: 'BemVindo' });
+            this.scene.launch('Pause', { cenaAnterior: 'CriacaoBase' });
             this.scene.sleep();
         });
 
@@ -40,18 +42,50 @@ export default class CriacaoBase extends Phaser.Scene {
 
         // índice do desafio atual (0 a 3)
         this.indiceDesafio = 0;
+        
+        this.ultimoFeedback = '';
 
         // modal de instrução 
-        this.modal = new Modal(this, 800, 500, 2, 2);
+        this.modal = new Modal(this, width * 0.625, height * 0.694, 2, 2);
         this.mostrarInstrucao();
+
+        this.events.on('atualizarFonte', () => {
+            if (this.modal && this.modal.container && this.modal.container.scene && this.modal.container.visible) {
+                this.mostrarInstrucao(); 
+            }
+            
+            if (this.modalFeedback && this.modalFeedback.container && this.modalFeedback.container.scene && this.modalFeedback.container.visible) {
+                if (this.ultimoFeedback === 'correto') {
+                    this.mostrarFeedbackCorreto(desafios[this.indiceDesafio]);
+                } else if (this.ultimoFeedback === 'errado') {
+                    this.mostrarFeedbackErrado(desafios[this.indiceDesafio]);
+                }
+            }
+            
+            if (this.modalCirculo && this.modalCirculo.container && this.modalCirculo.container.scene && this.modalCirculo.container.visible) {
+                this.carregarDesafio(this.indiceDesafio);
+            }
+        });
+        
     }
 
     mostrarInstrucao() {
         const atual = this.instrucaoCriacaoBase[this.indicePergunta];
+        
+        const escala = config.fonteEscolhida || 1;
+
+        if (atual.estiloTitulo) {
+            atual.estiloTitulo.fontSize = `${Math.round(70 * escala)}px`;
+            atual.estiloTitulo.wordWrap = { width: Math.round(1100 * escala) };
+        }
+        if (atual.estiloDescricao) {
+            atual.estiloDescricao.fontSize = `${Math.round(50 * escala)}px`;
+            atual.estiloDescricao.wordWrap = { width: Math.round(1500 * escala) }
+        }
 
         // quando clicar no botão, o modal ficará invisível
         atual.acao = () => {
-            this.modal.visible = false;
+            this.modal.hide();
             this.dinamica_clique(); // aparecerá a dinâmica de clique de elementos
         };
 
@@ -64,29 +98,34 @@ export default class CriacaoBase extends Phaser.Scene {
 
         // variáveis de tamanho de tela
         const { width, height } = this.scale;
-        const centerX = width / 2;
-        const centerY = height / 2;
+        const centerX = width * 0.5;
+        const centerY = height * 0.5;
 
         this.mundo = this.add.container(centerX, centerY);
 
         // aplica o container (prateleira) a cena
-        this.containerImg = this.add.image(50, 360, 'container');
-        this.containerImg.setScale(0.76);
+        this.containerImg = this.add.image(width * 0.039, 0, 'container');
+        this.containerImg.setOrigin(0.5, 0);
+        this.containerImg.setScale(height / this.textures.get('container').getSourceImage().height);
         this.containerImg.setDepth(2);
 
         // adiciona a imagem do cenário
-        const image = this.add.image(0, 0, 'cenario');
-        this.mundo.add(image); // aplica o cenário ao mundo
+        this.cenarioImg = this.add.image(0, 0, 'cenario');
+        this.cenarioImg.setDisplaySize(width, height);
+        this.mundo.add(this.cenarioImg); // aplica o cenário ao mundo
+
+        const badgeKeys = ['carbono', 'poeira', 'painel', 'gelo', 'energia', 'impressora'];
+        const totalBadges = badgeKeys.length;
+        const slotHeight = height / totalBadges;
 
         // lista com os badges (elementos coletáveis) já organizados no container
         this.listaBadges = [
-            new Badge(this, 50, 50,  'carbono'),
-            new Badge(this, 50, 160, 'poeira'),
-            new Badge(this, 50, 270, 'rocha'),
-            new Badge(this, 50, 370, 'gelo'),
-            new Badge(this, 50, 450, 'basalto'),
-            new Badge(this, 50, 550, 'energia'),
-            new Badge(this, 50, 650, 'cinza'),
+            new Badge(this, width * 0.039, slotHeight * 0 + slotHeight * 0.5, 'carbono'),
+            new Badge(this, width * 0.039, slotHeight * 1 + slotHeight * 0.5, 'poeira'),
+            new Badge(this, width * 0.039, slotHeight * 2 + slotHeight * 0.5, 'painel'),
+            new Badge(this, width * 0.039, slotHeight * 3 + slotHeight * 0.5, 'gelo'),
+            new Badge(this, width * 0.039, slotHeight * 4 + slotHeight * 0.5, 'impressora'),
+            new Badge(this, width * 0.039, slotHeight * 5 + slotHeight * 0.5, 'energia'),
         ];
 
         // configuração dos badges
@@ -106,7 +145,7 @@ export default class CriacaoBase extends Phaser.Scene {
         });
 
         // modal de feedback - correto/errado
-        this.modalFeedback = new Modal(this, 800, 500, 2, 2);
+        this.modalFeedback = new Modal(this, width * 0.625, height * 0.694, 2, 2);
 
         // cria o modal de círculos e carrega o primeiro desafio
         this.modalCirculo = new modal_circulo(this, '');
@@ -157,13 +196,24 @@ export default class CriacaoBase extends Phaser.Scene {
 
     // chama o modal de feedback com a mensagem referente ao index do desafio
     mostrarFeedbackCorreto(desafio) {
+        this.ultimoFeedback = 'correto';
+        
+        const escala = config.fonteEscolhida || 1;
+
         this.modalFeedback.setPergunta({
             titulo: 'ESTÁ CORRETO! ✓',
             descricao: desafio.descricaoConsequencia,
             botao: 'Vamos continuar!',
+            estiloTitulo: {
+                fontSize: `${Math.round(70 * escala)}px`,
+                wordWrap: { width: Math.round(1100 * escala) }
+            },
+            estiloDescricao: {
+                fontSize: `${Math.round(50 * escala)}px`
+            },
             acao: () => {
                 // quando fechar o modal é somado 1 ao index anterior para que apareça o próximo
-                this.modalFeedback.visible = false;
+                this.modalFeedback.hide();
                 this.indiceDesafio++;
 
                 if (this.indiceDesafio < desafios.length) {
@@ -171,7 +221,7 @@ export default class CriacaoBase extends Phaser.Scene {
                     this.carregarDesafio(this.indiceDesafio);
                 } else {
                     // todos os desafios concluídos =  avança de cena
-                    this.scene.start('ProximaCena');
+                    this.scene.start('fimMarte');
                 }
             }
         });
@@ -183,13 +233,24 @@ export default class CriacaoBase extends Phaser.Scene {
 
     // chama o modal de feedback com a mensagem referente ao index do desafio
     mostrarFeedbackErrado(desafio) {
+        this.ultimoFeedback = 'errado';
+        
+        const escala = config.fonteEscolhida || 1;
+
         this.modalFeedback.setPergunta({
             titulo: 'ESTÁ ERRADO! ✗',
             descricao: desafio.descricaoConsequencia,
             botao: 'Vamos refazer!',
+            estiloTitulo: {
+                fontSize: `${Math.round(70 * escala)}px`,
+                wordWrap: { width: Math.round(1100 * escala) }
+            },
+            estiloDescricao: {
+                fontSize: `${Math.round(50 * escala)}px`
+            },
             // o jogador terá que responder novamente ao desafio
             acao: () => {
-                this.modalFeedback.visible = false;
+                this.modalFeedback.hide();
                 this.carregarDesafio(this.indiceDesafio);
             }
         });

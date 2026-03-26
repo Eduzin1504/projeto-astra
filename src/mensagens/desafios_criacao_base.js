@@ -15,12 +15,12 @@ export default [
     },
     {
         titulo: 'PARA QUE EXISTA A CONSTRUÇÃO DE MÓDULOS DA BASE, É NECESSÁRIO:',
-        respostaCorreta: ['rocha', 'basalto'],
+        respostaCorreta: ['poeira', 'impressora'],
         descricaoConsequencia: 'O REGOLITO É O SOLO SOLTO QUE COBRE MARTE. COM A IMPRESSORA 3D, ELE É AQUECIDO E MOLDADO PARA FORMAR OS MÓDULOS QUE VÃO COMPOR A BASE HUMANA.',
     },
     {
         titulo: 'PARA QUE EXISTA UM SISTEMA DE ENERGIA, É NECESSÁRIO:',
-        respostaCorreta: ['cinza', 'poeira'],
+        respostaCorreta: ['painel', 'energia'],
         descricaoConsequencia: 'OS PAINÉIS SOLARES CAPTAM A LUZ DO SOL E CONVERTEM EM ELETRICIDADE, FORNECENDO ENERGIA PARA TODOS OS SISTEMAS DA BASE FUNCIONAREM.',
     },
 ];
