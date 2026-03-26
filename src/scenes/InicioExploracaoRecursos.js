@@ -15,6 +15,7 @@ export default class InicioExploracaoRecursos extends Phaser.Scene {
         frameHeight: 390,
         });
         this.load.image('nves', 'style/assets/nves.png');
+        this.load.image('naveFogo', 'style/assets/nave.png');
         this.load.image('base', 'style/assets/base.png');
         this.load.image('fundoMarte', 'style/assets/fundo marte.png');
     }
@@ -22,10 +23,11 @@ export default class InicioExploracaoRecursos extends Phaser.Scene {
     create() {
         const { width, height } = this.scale;
 
-        // Monta o cenário: fundo, nave parada, nave com propulsor (oculta), bases, do foguete e humana.
+        // Monta o cenário: fundo, nave parada (oculta), nave com propulsor descendo, astronauta.
         this.add.image(width * 0.50, height * 0.50, 'fundoMarte').setScale(720 / 1080).setDisplaySize(width * 1.08, height * 1.08);
-        this.nave = this.add.image(width * 0.26, height * 0.40, 'nves').setScale(0.35);
-        this.astronauta = this.add.sprite(width * 0.31, height * 0.69, 'astronauta').setScale(0.6);
+        this.nave = this.add.image(width * 0.26, height * 0.40, 'nves').setScale(0.46).setVisible(false);
+        this.naveFogo = this.add.image(width * 0.26, height * -0.32, 'naveFogo').setScale(0.46).setAngle(-38);
+        this.astronauta = this.add.sprite(width * 0.31, height * 0.69, 'astronauta').setScale(0.6).setVisible(false);
         this.anims.create({
             key: 'andar',
             frames: this.anims.generateFrameNumbers('astronauta', { start: 0, end: 5 }),
@@ -35,7 +37,21 @@ export default class InicioExploracaoRecursos extends Phaser.Scene {
         this.astronauta.setFrame(2);
         //this.add.image(width * 0.26, height * 0.69, 'base').setScale(0.3);
 
-        // Cria e exibe o modal de encerramento com mensagem e botão de confirmação
+        // Anima a nave descendo de fora da tela até a posição final, depois troca para nave parada e exibe o modal
+        this.tweens.add({
+            targets: this.naveFogo,
+            y: height * 0.43,
+            duration: 2000,
+            ease: 'Cubic.easeOut',
+            onComplete: () => {
+                this.naveFogo.setVisible(false);
+                this.nave.setVisible(true);
+                this.astronauta.setVisible(true);
+                this.modal.show();
+            }
+        });
+
+        // Cria o modal mas não exibe ainda (será exibido após a nave pousar)
         this.modal = new modal(this, width * 0.47, height * 0.56, width * 0.70, height * 0.65);
         this.modal.container.setDepth(10);
         this.modal.setPergunta({
@@ -63,6 +79,5 @@ export default class InicioExploracaoRecursos extends Phaser.Scene {
                 });
             }
         });
-        this.modal.show();
     }
 }
