@@ -111,7 +111,7 @@ Veja abaixo o **Canvas de Perfil do Cliente** do nosso projeto:
 
 <div align="center">
  Figura 3: Proposta de Valor<br><br>
- <img src="../assets/1.1.4_1.png" width="75%" alt="Título"><br>
+ <img src="../assets/1.1.4_1.png" width="85%" alt="Título"><br>
  <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
 
@@ -120,7 +120,7 @@ Veja abaixo o **Mapa de Valor** do nosso projeto:
 
 <div align="center">
  Figura 4: Mapa de Valor<br><br>
- <img src="../assets/1.1.4_2.png" width="75%" alt="Título"><br>
+ <img src="../assets/1.1.4_2.png" width="85%" alt="Título"><br>
  <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
 
