@@ -21,14 +21,13 @@ export default class pergunta_Marte extends Phaser.Scene {
 
         //se o botão de pause for clicado
         this.pause.on('pointerdown', () => {
-            //para todos os audio
-            this.sound.pauseAll()
             //ele começa a tela de configuração e guarda o valor da cena anterior
             this.scene.launch('Pause', { cenaAnterior: 'pergunta_Marte' });
             //a tela anterior é "guardada"
             this.scene.sleep();
         });
 
+        //declarações e indices para os modais
         this.listaPeguntas  = perguntaMarte;
         this.instrucaoCorretaMarte = instrucaoCorretaMarte;
         this.instrucaoErradaMarte = instrucaoErradaMarte;
@@ -41,10 +40,12 @@ export default class pergunta_Marte extends Phaser.Scene {
         this.modalCorreto = new Modal(this, width * 0.70, height * 0.83, 2, 2);
         this.modalErrado = new Modal(this, width * 0.70, height * 0.83, 2, 2);
 
+        //funções para os modais
         this.mostrarPergunta();
         this.mostrarInstrucao(); 
         this.mostrarInstrucaoErrada();
 
+        //faz o atualizar fonte funcionar em todos os modais e funções
         this.events.on('atualizarFonte', () => {
         if (this.modalPergunta && this.modalPergunta.container && this.modalPergunta.container.scene && this.modalPergunta.container.visible) {
             this.mostrarPergunta();
