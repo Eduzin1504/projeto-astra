@@ -7,7 +7,6 @@ export default class ChuvaMeteoros extends Phaser.Scene {
         this.jogoAtivo = false;
     }
 
-    // Criamos um método para carregar o básico, que pode ser expandido
     preload() {
         this.load.image('nave', 'style/assets/nave.png');
         this.load.image('meteoro', 'style/assets/meteoro.png');
@@ -16,9 +15,7 @@ export default class ChuvaMeteoros extends Phaser.Scene {
     create() {
         this.meteoros = this.physics.add.group();
         this.nave = new Nave(this);
-
-        // Definimos a profundidade inicial da nave
-        this.nave.sprite.setDepth(10); 
+        this.nave.sprite.setDepth(10);
 
         this.gerenciadorMeteoro = new Meteoro(this, this.meteoros);
 
@@ -35,17 +32,13 @@ export default class ChuvaMeteoros extends Phaser.Scene {
 
     comecarChuva() {
         this.jogoAtivo = true;
-        this.physics.world.resume(); 
-
-       
-        // Certifica-se de que a nave está visível e na profundidade correta
+        this.physics.world.resume();
         this.nave.sprite.setVisible(true);
-        this.nave.sprite.setDepth(10); 
+        this.nave.sprite.setDepth(10);
 
         this.timerMeteoros = this.time.addEvent({
             delay: 3500,
             callback: () => {
-                // Apenas lança se o jogo estiver ativo para evitar o acúmulo
                 if (this.jogoAtivo) {
                     this.gerenciadorMeteoro.lancar();
                 }
@@ -56,20 +49,20 @@ export default class ChuvaMeteoros extends Phaser.Scene {
 
     pararChuva() {
         this.jogoAtivo = false;
-        this.physics.world.pause(); 
+        this.physics.world.pause();
         if (this.timerMeteoros) {
-            this.timerMeteoros.remove(); 
+            this.timerMeteoros.remove();
         }
     }
 
-    update() {
+    update(time, delta) {
         if (this.jogoAtivo) {
-            this.nave.seguirMouse(this.input.x, this.input.y);
+            this.nave.seguirMouse(this.input.x, this.input.y, delta);
+            this.gerenciadorMeteoro.atualizar(delta);
             this.gerenciadorMeteoro.limparForaDaTela();
         }
     }
 
-    // Placeholder para ser sobrescrito nas cenas específicas
     aoColidir(nave, meteoro) {
         meteoro.destroy();
     }
