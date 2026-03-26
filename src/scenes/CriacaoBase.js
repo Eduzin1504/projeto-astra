@@ -46,8 +46,9 @@ export default class CriacaoBase extends Phaser.Scene {
         
         this.ultimoFeedback = '';
 
-        // modal de instrução 
+        // modal de instrução
         this.modal = new Modal(this, width * 0.625, height * 0.694, 2, 2);
+
         this.mostrarInstrucao();
 
         this.events.on('atualizarFonte', () => {
@@ -183,7 +184,7 @@ export default class CriacaoBase extends Phaser.Scene {
 
         if (acertou) {
             this.mostrarFeedbackCorreto(desafio);
-        } else {          
+        } else {
             this.mostrarFeedbackErrado(desafio);
         }
     }

@@ -3,6 +3,7 @@ import ChuvaMeteoros from '../scenes/ChuvaMeteoros.js';
 import perguntas from '../mensagens/perguntas.js';
 import { iniciarCicloPerguntas } from '../mensagens/ciclo_de_perguntas.js';
 import Modal from '../components/modal.js';
+import sistemaVidas from '../components/SistemaVidas.js';
 
 export default class Terra_Marte extends ChuvaMeteoros {
     constructor() {
@@ -12,9 +13,6 @@ export default class Terra_Marte extends ChuvaMeteoros {
     create() {
         const { width, height } = this.scale;
 
-        // Inicia a nave e grupo de meteoros
-        super.create(); 
-        
         this.perguntas = perguntas;
         this.indicePergunta = 0;
 
@@ -27,6 +25,14 @@ export default class Terra_Marte extends ChuvaMeteoros {
         } else {
             this.modal.setDepth(100);
         }
+
+        this.vidas = new sistemaVidas(this, 2);
+
+        // aguarda o aviso de vidas ser fechado antes de iniciar a chuva
+        this.events.once('vidasPronto', () => {
+            this.indicePergunta = 0;
+            super.create();
+        });
 
         this.events.on('atualizarFonte', () => {
             if (this.modal && this.modal.container && this.modal.container.visible) {
@@ -64,10 +70,14 @@ export default class Terra_Marte extends ChuvaMeteoros {
             acaoCheck: () => {
                 if (this.modal.alternativaSelecionada === null) return;
 
-                // mostra se acertou ou errou 
+                if (!atual.correta.includes(this.modal.alternativaSelecionada)) {
+                    this.vidas.perderVida();
+                }
+
+                // mostra se acertou ou errou
                 this.modal.apresentarFeedback(atual.correta);
 
-                // trava cliques repetidos 
+                // trava cliques repetidos
                 if (this.modal.travarAlternativas) this.modal.travarAlternativas();
 
                 // espera o feedback ser lido e avança

@@ -15,7 +15,7 @@ export default class Cena_Perguntas_Ua extends Phaser.Scene {
         this.listaPeguntas  = perguntas2;
         this.indicePergunta = 0;
 
-        this.vidas = new sistemaVidas(this, 40, 40);
+        this.vidas = new sistemaVidas(this);
 
         // modal reutilizado para exibir todas as perguntas em sequência
         this.modalPergunta = new Modal(this, width * 0.70, height * 0.83, 2, 2);
