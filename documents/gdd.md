@@ -364,14 +364,22 @@ Em sua primeira versão, esta concepção visual apresenta as perguntas abordada
 
 ### 3.3.5. Trilha sonora (sprint 4)
 
-*Descreva a trilha sonora do jogo, indicando quais músicas serão utilizadas no mundo e nas fases. Utilize listas ou tabelas para organizar esta seção. Caso utilize material de terceiros em licença Creative Commons, não deixe de citar os autores/fontes.*
+Nosso jogo não possuirá áudios como trilha sonora, visando em deixar a jogatina mais simples e fluida. Em compensação, adicionamos áudios nas partes de explicação e diálogo, pensando em dar opções ao jogador de como ele gostará de aprender o conteúdo que está sendo ensinado.
 
-*Exemplo de tabela*
+
 \# | titulo | ocorrência | autoria
 --- | --- | --- | ---
-1 | tema de abertura | tela de início | própria
-2 | tema de combate | cena de combate com inimigos comuns | Hans Zimmer
-3 | ... 
+1 | Comecar_instrucao | Início do jogo na Terra | Própria com uso da IA ElevenLabs
+2 | Introducao_astrofisica | Apresentação da NPC para o astronauta |Própria com uso da IA ElevenLabs
+3 | Primeira_instrucao | Primeiros ensinamentos (serão usados na fase das cartas) | Própria com uso da IA ElevenLabs
+4 | Audio_Telescopio | Ensinamentos dados antes da fase do telescópio |Própria com uso da IA ElevenLabs
+5 | Audio_Ua | Ensinamentos dados antes do jogador ir para o quiz | Própria com uso da IA ElevenLabs
+6 | NBasalto | Estudo do Basalto em Marte (fase dos coletáveis) |Própria com uso da IA ElevenLabs
+7 | NCinzaV | Estudo das Cinzas Vulcânicas em Marte (fase dos coletáveis) |Própria com uso da IA ElevenLabs
+8 | NGás | Estudo da Molécula de Dióxido de Hidrogênio em Marte (fase dos coletáveis) |Própria com uso da IA ElevenLabs
+9 | NGelo | Estudo do Gelo em Marte (fase dos coletáveis) |Própria com uso da IA ElevenLabs
+10 | NPoeira | Estudo da Poeira em Marte (fase dos coletáveis) |Própria com uso da IA ElevenLabs
+11 | NBasalto | Estudo da Rocha em Marte (fase dos coletáveis) |Própria com uso da IA ElevenLabs
 
 
 ## 3.4. Inventário e Bestiário (sprint 3)
@@ -880,6 +888,8 @@ _Incluir as principais referências de seu projeto, para que seu parceiro possa 
 (2):https://sinesp.org.br/images/2024/novembro/Brasil_e_regi%C3%B5es_2024_-_Popula%C3%A7%C3%A3o_negra1.pdf
 (3):https://www.nintendo.com/pt-br/store/products/drag-x-drive-switch-2/?srsltid=AfmBOooL8isAP-PVDFtfKkuz_HFlLPG1T3pGeatmRZTv5f0pUTODgEJ9
 (4):https://www.adorocinema.com/filmes/filme-219070/
+
+3.3.5: Áudios : https://elevenlabs.io/pt/conversational-ai?utm_source=google&utm_medium=cpc&utm_campaign=worldwide_nonbrandsearch_conversationalai_portuguese&utm_id=23289887225&utm_term=ia%20que%20fala&utm_content=conversational_ai_-_talking_ai&gad_source=1&gad_campaignid=23289887225&gbraid=0AAAAA_PU6FZDbOOPjKzBB3ii4OqfgNC0H&gclid=Cj0KCQjw9-PNBhDfARIsABHN6-0bJbri2ghB9GIm7LV6pKrCA61f90l7R6gBj8pLl_jLGFmuroKm8bkaAs_MEALw_wcB
 
 SINESP. Brasil e regiões 2024 – População negra. Brasília: SINESP, 2024.
 Disponível em: https://sinesp.org.br/images/2024/novembro/Brasil_e_regi%C3%B5es_2024_-_Popula%C3%A7%C3%A3o_negra1.pdf.
