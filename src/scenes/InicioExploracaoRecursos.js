@@ -31,7 +31,7 @@ export default class InicioExploracaoRecursos extends Phaser.Scene {
         this.add.image(width * 0.50, height * 0.50, 'fundoMarte').setScale(720 / 1080).setDisplaySize(width * 1.08, height * 1.08);
         this.nave = this.add.image(width * 0.26, height * 0.40, 'nves').setScale(0.46).setVisible(false);
         this.naveFogo = this.add.image(width * 0.26, height * -0.32, 'naveFogo').setScale(0.46).setAngle(-38);
-        this.astronauta = this.add.sprite(width * 0.31, height * 0.69, 'astronauta').setScale(0.6).setVisible(false);
+        this.astronauta = this.add.sprite(width * 0.31, height * 0.80, 'astronauta').setScale(0.6).setVisible(false);
         this.anims.create({
             key: 'andar',
             frames: this.anims.generateFrameNumbers('astronauta', { start: 0, end: 5 }),
@@ -80,7 +80,7 @@ export default class InicioExploracaoRecursos extends Phaser.Scene {
                 });
             }
         });
-        this.modal.show();
+
 
         this.events.on('atualizarFonte', () => {
             if (this.modal && this.modal.container && this.modal.container.scene && this.modal.container.visible) {

@@ -2,14 +2,15 @@ import Modal from '../components/modal.js';
 
 export default class SistemaVidas {
 
-    constructor(cena, x, y, vidas = 3, espacamento = 60, escala = 0.08) {
+    constructor(cena, vidas = 3, escala = 0.08) {
+        const { width, height } = cena.scale;
         this.cena        = cena;         // a cena onde os corações vão aparecer
-        this.x           = x;
-        this.y           = y;
+        this.x           = width  * 0.03;
+        this.y           = height * 0.07;
         this.vidaMaxima  = vidas;        // quantas vidas o jogador tem no total
         this.vidas       = vidas;        // quantas ainda restam (esse vai diminuindo)
-        this.espacamento = espacamento;  // espaço entre um coração e outro
-        this.escala      = escala;       // quão grande é o coração (0.08 = bem pequenininho)
+        this.espacamento = width  * 0.05; // espaço entre um coração e outro
+        this.escala      = escala;        // quão grande é o coração (0.08 = bem pequenininho)
         this.coracoes    = [];           // lista com todos os corações que foram criados
 
         if (cena.textures.exists('coracao')) {
@@ -91,6 +92,7 @@ export default class SistemaVidas {
         this.cena.time.delayedCall(1500, () => {
             overlay.destroy();
             texto.destroy();
+            this.cena.time.removeAllEvents(); // cancela timers pendentes (ex: indicePergunta++) antes de reiniciar
             this.cena.scene.restart();
         });
     }

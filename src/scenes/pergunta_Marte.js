@@ -41,9 +41,9 @@ export default class pergunta_Marte extends Phaser.Scene {
         this.modalErrado = new Modal(this, width * 0.70, height * 0.83, 2, 2);
 
         //funções para os modais
-        this.mostrarPergunta();
-        this.mostrarInstrucao(); 
+        this.mostrarInstrucao();
         this.mostrarInstrucaoErrada();
+        this.mostrarPergunta();
 
         //faz o atualizar fonte funcionar em todos os modais e funções
         this.events.on('atualizarFonte', () => {
