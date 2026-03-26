@@ -17,7 +17,7 @@ export default class Aterrissagem_terra extends Phaser.Scene {
     create() {
         const { width, height } = this.scale;
  
-        this.pause = this.add.image(width * 0.95, height * 0.10, 'pause').setScale(0.1).setInteractive();
+        this.pause = this.add.image(width * 0.90, height * 0.17, 'pause').setScale(0.1).setInteractive().setDepth(100);
  
         //se o botão de pause for clicado
         this.pause.on('pointerdown', () => {
@@ -33,7 +33,7 @@ export default class Aterrissagem_terra extends Phaser.Scene {
         this.add.image(width * 0.80,     height * 0.35,     'nasa').setScale(0.5);
         this.add.image(width * 0.13,     height * 0.81,     'base').setScale(0.5);
         this.nave = this.add.image(width * 0.13, height * 0.06, 'nave').setScale(0.34);
-        this.guia = this.add.image(width * 0.55, height * 0.63, 'guia').setScale(0.3);
+        this.guia = this.add.image(width * 0.55, height * 0.63, 'guia').setScale(0.2);
  
         //angulação da nave.
         this.nave.angle = -38;

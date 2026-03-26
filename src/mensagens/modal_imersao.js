@@ -1,13 +1,13 @@
 // define o estilo e posicionamento padrão
 const stylePadrao = {
-    yTitulo: -130, // Posição vertical do título
+    yTitulo: -170, // Posição vertical do título
     yDescricao: -20, // Posição vertical da descrição
 
     // Posição vertical onde as alternativas começam a ser renderizadas
     yAlternativas: -10,
 
     // Posição vertical do botão
-    yBotao: 100,
+    yBotao: 150,
 
     // style do titulo
     estiloTitulo: {

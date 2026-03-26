@@ -63,7 +63,7 @@ export default class BemVindo extends Phaser.Scene {
         atual.acao = () => {
             console.log("Indo para o Tutorial...");
 
-            this.scene.start("Sistema_Solar");
+            this.scene.start("AnosLuz"); 
         };
  
         this.modal.setPergunta(atual);

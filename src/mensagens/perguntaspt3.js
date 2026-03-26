@@ -17,7 +17,7 @@ const stylePadrao = {
 
     // style da descrição
     estiloDescricao: {
-        fontSize: '45px',
+        fontSize: '32px',
         color: '#151515',
         fontWeight: '700',
         lineSpacing: 15 // espaçamento entre as linhas do parágrafo
@@ -33,10 +33,10 @@ const perguntaspt3 = [
         descricao: "POR QUE AS PLANÍCIES DO NORTE SÃO CONSIDERADAS O MELHOR LUGAR PARA CONSTRUIR UMA BASE HUMANA EM MARTE?",
         // lista com as alternativas exibidas nas cards
         alternativas: [
-            "POR TEREM GRANDES RESERVAS DE GELO NA SUPERFÍCIE E TEMPERATURA MAIS AMENA.",
-            "POR SEREM RICAS EM CINZAS VULCÂNICAS PRONTAS PARA USO NA CONSTRUÇÃO.",
-            "POR ESTAREM PROTEGIDAS DA RADIAÇÃO SOLAR PELAS MONTANHAS AO REDOR.",
-            "POR SEREM REGIÕES PLANAS, JOVENS E COM POUCAS CRATERAS, FACILITANDO O POUSO E A CONSTRUÇÃO."
+            "GRANDES RESERVAS DE GELO E TEMPERATURA MAIS AMENA.",
+            "RICAS EM CINZAS VULCÂNICAS PRONTAS PARA USO NA CONSTRUÇÃO.",
+            "PROTEGIDAS DA RADIAÇÃO SOLAR PELAS MONTANHAS.",
+            "REGIÕES PLANAS E JOVENS, COM POUCAS CRATERAS."
         ],
         correta: [3] // índice da opção correta (letra D)
     },
@@ -45,10 +45,10 @@ const perguntaspt3 = [
         titulo: "VAMOS PRATICAR!",
         descricao: "O QUE É UMA UNIDADE ASTRONÔMICA (UA) E POR QUE ELA É USADA PELOS CIENTISTAS?",
         alternativas: [
-            "É A VELOCIDADE MÁXIMA QUE UMA NAVE ESPACIAL CONSEGUE ATINGIR NO ESPAÇO.",
-            "É A DISTÂNCIA ENTRE A TERRA E A LUA, USADA PARA MEDIR ÓRBITAS PRÓXIMAS.",
-            "É A DISTÂNCIA MÉDIA ENTRE A TERRA E O SOL, USADA PARA MEDIR DISTÂNCIAS DENTRO DO SISTEMA SOLAR.",
-            "É O TAMANHO MÉDIO DE UMA ESTRELA, USADO PARA COMPARAR CORPOS CELESTES."
+            "A VELOCIDADE MÁXIMA QUE UMA NAVE ATINGE NO ESPAÇO.",
+            "A DISTÂNCIA ENTRE A TERRA E A LUA.",
+            "A DISTÂNCIA MÉDIA ENTRE A TERRA E O SOL.",
+            "O TAMANHO MÉDIO DE UMA ESTRELA."
         ],
         correta: [2] // índice da opção correta (letra C)
     },
@@ -62,10 +62,10 @@ const perguntaspt3 = [
         titulo: "VAMOS PRATICAR!",
         descricao: "POR QUE O TELESCÓPIO HUBBLE CONSEGUE CAPTURAR IMAGENS MUITO MAIS NÍTIDAS DO QUE OS TELESCÓPIOS INSTALADOS NA SUPERFÍCIE DA TERRA?",
         alternativas: [
-            "PORQUE USA LENTES MAIORES E MAIS POTENTES DO QUE QUALQUER TELESCÓPIO TERRESTRE JÁ CONSTRUÍDO.",
-            "PORQUE ESTÁ FORA DA ATMOSFERA TERRESTRE, ELIMINANDO A INTERFERÊNCIA DO AR QUE DISTORCE A LUZ DAS ESTRELAS.",
-            "PORQUE ÓRBITA MAIS PERTO DAS ESTRELAS, REDUZINDO A DISTÂNCIA ENTRE O TELESCÓPIO E OS OBJETOS OBSERVADOS.",
-            "PORQUE FUNCIONA APENAS COM LUZ INFRAVERMELHA, QUE ATRAVESSA QUALQUER OBSTÁCULO NO ESPAÇO."
+            "USA LENTES MAIORES DO QUE QUALQUER TELESCÓPIO TERRESTRE.",
+            "ESTÁ FORA DA ATMOSFERA, SEM INTERFERÊNCIA DO AR.",
+            "ÓRBITA MAIS PERTO DAS ESTRELAS OBSERVADAS.",
+            "FUNCIONA SÓ COM LUZ INFRAVERMELHA."
         ],
         correta: [1] // índice da opção correta (letra B)
     }
