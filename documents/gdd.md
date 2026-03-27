@@ -1120,7 +1120,135 @@ Melhorias na experiência do jogo: Adicionar ajustes visuais, animações e melh
 
 ## 4.4. Desenvolvimento final do MVP
 
-*Descreva e ilustre aqui o desenvolvimento da versão final do jogo, explicando brevemente o que foi entregue em termos de MVP. Utilize prints de tela para ilustrar. Indique as eventuais dificuldades e planos futuros.*
+O Mínimo Produto Viável (MVP) consiste em uma versão simplificada do projeto, contendo apenas suas funcionalidades essenciais. Dessa forma, seu principal objetivo é validar o produto junto ao parceiro, promovendo o alinhamento das expectativas e verificando se as funcionalidades desenvolvidas atendem ao que foi proposto.
+
+A implementação do MVP permite que a equipe de desenvolvimento dê continuidade às funcionalidades que estejam de acordo com as necessidades do parceiro. Caso necessário, também possibilita a reavaliação de decisões já tomadas, contribuindo para o redirecionamento do projeto conforme o escopo mais adequado. Além disso, a entrega do MVP auxilia na redução de custos de manutenção, ao evitar investimentos em funcionalidades que ainda não foram validadas.
+
+Durante a Sprint 4, a equipe concentrou seus esforços na finalização do MVP. Foram realizados aprimoramentos na Fase da Terra, incluindo ajustes de design para melhor contraste, implementação de um sistema de leitura nos modais explicativos e melhorias de responsividade. Adicionalmente, novas cenas foram incorporadas ao jogo com a introdução da Fase Marte, contemplando telas de apresentação de conteúdo, maior imersão no cenário e dinâmicas voltadas à validação do conhecimento.
+
+### Configurações gerais
+
+Como configurações gerais do jogo, foi implementado o recurso de responsividade em todas as cenas, garantindo que não haja diferenças visuais entre diferentes tamanhos de tela ou monitor. Isso permitiu padronizar a experiência dos jogadores, independentemente do dispositivo utilizado.
+
+Além disso, foi incorporada a fonte tipográfica Aphont, desenvolvida pela American Printing House for the Blind, com foco em legibilidade e acessibilidade para pessoas com baixa visão. A adoção dessa fonte, sugerida pelas parceiras do projeto, contribui para maior clareza e distinção entre os caracteres. A seguir, apresenta-se o código de aplicação:
+
+```javascript
+@font-face {
+    font-family: 'APHONT';
+    src: url('./assets/fonts/aphont.ttf');
+}
+```
+
+Para reforçar a acessibilidade adaptativa, também foram implementadas configurações de tamanho de fonte, permitindo ao usuário escolher entre pequena, média e grande, sendo a opção média definida como padrão. A seguir, a Figura 31 apresenta o design do recurso de alteração.
+
+<div
+align="center">
+Figura 31: Configuração do tamanho da fonte<br><br>
+ <img src="../assets/Tamanho_Fonte.png" width="500" alt="Título"><br>
+ <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
+</div>
+
+Adicionalmente, foram inseridos áudios explicativos como suporte à aprendizagem, oferecendo ao jogador a possibilidade de complementar a leitura com conteúdo sonoro. Esse recurso pode ser ativado ou desativado a qualquer momento no menu de configurações, como mostrado na Figura 32, conforme a necessidade do usuário.
+
+<div
+align="center">
+Figura 32: Configuração do som<br><br>
+ <img src="../assets/Config_Som.png" width="500" alt="Título"><br>
+ <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
+</div>
+
+Outro recurso implementado foi o modo de tela cheia, que proporciona maior imersão ao eliminar distrações externas, como notificações ou outras abas do navegador, permitindo que o estudante foque exclusivamente no jogo. Este diferencial pode ser encontrado no menu de configurações, como mostrado na Figura 33 a seguir.
+
+<div
+align="center">
+Figura 33: Ativação do recurso de tela cheia<br><br>
+ <img src="../assets/Config_TelaCheia.png" width="500" alt="Título"><br>
+ <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
+</div>
+
+Por fim, como representado na Figura 34, foi adicionado um sistema de vidas às cenas de chuva de meteoros, integrado a perguntas sobre o conteúdo aprendido. Nessas situações, o jogador deve responder a uma questão com quatro alternativas, sendo apenas uma correta. Após a resposta, é fornecido um feedback imediato, em caso de erro, o jogador perde uma vida - representada pelo coração. Ao esgotar todas as vidas, é exibida uma mensagem de “Tente novamente”, redirecionando o jogador para reiniciar o desafio até conseguir avançar com pelo menos uma vida restante.
+
+<div
+align="center">
+Figura 34: Sistema de Vidas<br><br>
+ <img src="../assets/Sistema_Vida.png" width="500" alt="Título"><br>
+ <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
+</div>
+
+### Modelagem do Movimento dos Meteoros
+
+Para tornar o jogo mais dinâmico e proporcionar uma experiência mais desafiadora ao jogador, foi implementado um modelo cinemático para a movimentação dos meteoros. Esse modelo conta com a implementação de um deslocamento que ocorre em dois eixos independentes: no eixo X, com velocidade constante (Movimento Uniforme), e no eixo Y, com aceleração progressiva (Movimento Uniformemente Variado). Sendo assim, essa combinação gera uma trajetória curva, tornando a movimentação mais natural e imprevisível durante o jogo. 
+
+Para uma descrição mais detalhada do modelo e de sua implementação, consulte a Seção 3.8 desse documento.
+
+### Fase Terra
+
+No decorrer da Sprint 3, foram desenvolvidos os elementos visuais e a estrutura lógica de programação da fase na Terra. A partir dos feedbacks dos parceiros de projeto, foram identificados pontos de melhoria, como a necessidade de aumentar o contraste de cores e incorporar novas funcionalidades sugeridas pelos professores, que foram adicionados durante a Sprint 4.
+
+Na Figura 35, observa-se o contraste inicial da interface, no qual o botão amarelo sobre o fundo branco apresentava baixa distinção visual, comprometendo a identificação e a compreensão do elemento.
+
+<div
+align="center">
+Figura 35: Botão com baixo contraste<br><br>
+ <img src="../assets/botao_baixo_contraste.png" width="500" alt="Título"><br>
+ <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
+</div>
+
+Diante disso, foi adicionada uma borda preta ao visual, aumentando significativamente o contraste e tornando-o mais perceptível. Essa adaptação contribui para a acessibilidade visual, atendendo melhor aos diferentes níveis de percepção do público-alvo. A melhoria pode ser visualizada na Figura 36 a seguir.
+
+<div
+align="center">
+Figura 36: Botão com alto contraste<br><br>
+ <img src="../assets/botao_alto_contraste.png" width="500" alt="Título"><br>
+ <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
+</div>
+
+Esse ajuste exemplifica a aplicação do uso estratégico de contraste para destacar elementos interativos. Além dos botões, outros componentes também foram aprimorados com esse mesmo objetivo, como cenários e objetos coletáveis, reforçando a clareza visual em toda a experiência.
+
+Além das melhorias visuais, a equipe buscou evoluir a experiência do usuário com a implementação de novas funcionalidades. Entre elas, destaca-se o sistema de leitura baseado no movimento dos olhos, que realiza a rolagem automática do texto conforme o jogador avança na leitura dentro do modal.
+
+Diferentemente de um sistema tradicional de “slides”, que exige cliques constantes para avançar ou retroceder, essa abordagem mantém o conteúdo em um único espaço contínuo. Isso permite que o jogador navegue pelo texto de forma mais fluida, podendo retomar informações com facilidade e sem interrupções, favorecendo uma compreensão mais eficiente do conteúdo apresentado.
+
+### Fase Marte
+
+Para ampliar a imersão do jogo Astra no contexto espacial, foi incorporada uma nova fase ambientada em Marte. Nessa etapa, o design foi construído com base em uma paleta de cores terrosas, reforçando a identidade visual do planeta. Também foram introduzidas mecânicas inéditas, voltadas à imersão e à validação do aprendizado por meio da combinação de itens coletados.
+
+A fase se inicia com uma breve animação: a nave percorre o espaço e pousa em Marte. Esse momento estabelece o contexto e prepara o jogador para a introdução de novos conteúdos.
+
+<div align="center"> Figura 37: Chegada em Marte<br><br> <img src="../assets/chegadamarte.png" width="500" alt="Título"><br> <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br> </div>
+
+Em seguida, o jogador deve escolher uma região adequada para a construção de uma base espacial. Para tomar essa decisão, é necessário compreender as características de cada área. São apresentadas cinco opções, sendo duas corretas (Planícies do Norte e Bacias de Impacto) e três inadequadas (Terras Altas do Sul, Regiões Cobertas por Poeira e Zonas Polares).
+
+<div align="center"> Figura 38: Escolha do lugar<br><br> <img src="../assets/escolherlugar.png" width="500" alt="Título"><br> <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br> </div>
+
+Após a escolha, o sistema apresenta um retorno imediato, indicando acerto ou erro, acompanhado de uma justificativa. Assim, o jogador compreende se a região selecionada é apropriada para habitação humana. Em seguida, ocorre uma nova animação mostrando o pouso da nave, que leva até um modal introdutório com a opção de iniciar a exploração.
+
+<div align="center"> Figura 39: Pouso em Marte<br><br> <img src="../assets/pousoemmarte.png" width="500" alt="Título"><br> <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br> </div>
+
+Na etapa seguinte, o jogador explora o ambiente marciano em um cenário dinâmico, com itens distribuídos pelo espaço. Ao interagir com cada elemento, são exibidas descrições breves que explicam suas características. Esses itens são armazenados automaticamente em uma “prateleira” de coletáveis. Após reunir todos os recursos, a etapa de construção da base é liberada.
+
+<div align="center"> Figura 40: Coleta de recursos<br><br> <img src="../assets/coletáveisMarte.png" width="500" alt="Título"><br> <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br> </div>
+
+Na fase de criação da base espacial, os itens coletados são utilizados na formação de estruturas e funcionalidades essenciais para a sobrevivência humana. Com base nos enunciados, o jogador deve combinar corretamente dois elementos para atender ao objetivo proposto. Em caso de erro, o sistema apresenta um direcionamento que auxilia no raciocínio, permitindo novas tentativas. Ao concluir todas as combinações, o jogador é encaminhado para a próxima etapa.
+
+<div align="center"> Figura 41: Criação da base espacial<br><br> <img src="../assets/criar.png" width="500" alt="Título"><br> <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br> </div>
+
+m seguida, é apresentada a última cena da fase de Marte, com um modal que parabeniza o jogador pela conclusão, ao mesmo tempo em que o prepara para o desafio final. Ao clicar no botão “Estou pronto”, o jogador é direcionado para a fase final do jogo Astra.
+
+<div align="center"> Figura 42: Finalização da Fase Marte<br><br> <img src="../assets/fim_marte.png" width="500" alt="Título"><br> <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br> </div>
+
+O desafio final consiste em responder perguntas relacionadas a todo o conteúdo aprendido ao longo do jogo. Com apenas duas vidas disponíveis, o jogador pode cometer apenas um erro antes de encerrar essa fase. Ao concluir essa etapa com sucesso, é exibido um modal parabenizando pela vitória.
+
+<div align="center"> Figura 43: Finalização do jogo Astra <br><br> <img src="../assets/missao_cumprida.png" width="500" alt="Título"><br> <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br> </div>
+
+### Finalização do jogo ASTRA
+
+O desenvolvimento das fases da Terra e de Marte evidencia a evolução do jogo Astra em aspectos visuais e técnicos. Na fase terrestre, melhorias como aumento de contraste e novos recursos, como o sistema de leitura, tornaram a experiência mais acessível e fluida. Já na fase de Marte, esses avanços foram ampliados com mecânicas interativas que estimulam a participação e a aplicação prática do conhecimento. Assim, o jogo se consolida como uma experiência imersiva, acessível e centrada no aprendizado do jogador.
+
+Durante a implementação, surgiram desafios importantes, como a criação de uma estrutura responsiva consistente para diferentes tamanhos de tela e dispositivos. Também exigiu atenção a alteração da estrutura inicial do modal adaptado, com objetivo de incluir um overlay sem alterar o código já existente.
+
+Como próximos passos, estão previstos o acréscimo de áudios explicativos na fase de Marte e melhorias na dinâmica da linha do tempo, com a implementação de seleção automática de campos, deixando ao jogador apenas a ação de escolher a carta correspondente. Além disso, será removido o sistema de exibição contínua de texto na apresentação das regiões de Marte, devido à identificação de poluição visual e alta carga cognitiva.
+
 
 ## 4.5. Revisão do MVP
 
@@ -1252,6 +1380,8 @@ INTELI. Adalove. Disponível em: https://adalove.inteli.edu.br/feed. Acesso em: 
 SOBRENOME, Nome. Título do site. Disponível em: link do site. Acesso em: Dia Mês Ano
 
 HALLIDAY, David; RESNICK, Robert; WALKER, Jearl. Fundamentos de Física - Mecânica - Volume 1. 12. ed. Rio de Janeiro: LTC, 2023. E-book. p.13. ISBN 9788521638551. Disponível em: https://integrada.minhabiblioteca.com.br/reader/books/9788521638551/. Acesso em: 19 mar. 2026.
+
+PUCPR. MVP: o que é, como aplicar e por que é importante. PUC PR Digital, [s.d.]. Disponível em: https://posdigital.pucpr.br/blog/mvp. Acesso em: 25 mar. 2026.
 
 
 # <a name="c8"></a>Anexos
