@@ -39,17 +39,17 @@
 <br>
 
 
-# <a name="c1"></a>1. Introdução (sprints 1 a 4)
+# <a name="c1"></a>1. Introdução
 
 ## 1.1. Plano Estratégico do Projeto
 
-### 1.1.1. Contexto da indústria (sprint 2)
+### 1.1.1. Contexto da indústria
 
 O projeto de desenvolvimento de jogos educacionais acessíveis integra-se à indústria de tecnologia assistiva, um setor em expansão que busca mitigar barreiras de aprendizagem por meio da inovação digital. Nesse cenário, a iniciativa da Universidade Federal de São Paulo (Unifesp) — instituição que atua no setor de serviços com foco em educação superior e saúde — ganha relevância estratégica. Ao unir seu sólido tripé de ensino, pesquisa e assistência médica à expertise tecnológica do Inteli, a Unifesp deixa de ser apenas uma prestadora de serviços para se posicionar como um player de inovação em um nicho competitivo que demanda soluções baseadas na inclusão. Essa colaboração foca na criação de jogos interativos integrados com aparelhos Eyetrackers , atacando uma lacuna crítica do mercado:  a falta de softwares pedagógicos que sejam compatíveis com hardware acessível para crianças com baixa visão ou deficiências motoras.
 
 #### 1.1.1.1. Cinco Forças de Porter
 
-O modelo das 5 Forças de Porter, desenvolvido pelo professor Michael Porter[¹](#7-referências-sprint-5), consolidou-se como uma ferramenta estratégica para o diagnóstico do ambiente competitivo e a formulação de estratégias para esse setor. Ao analisar as forças que moldam a estrutura de uma indústria — Rivalidade entre Concorrentes, Poder de Negociação de Fornecedores e Clientes, Ameaça de Novos Entrantes e Substitutos —, conseguimos mapear não apenas as pressões externas, mas também os diferenciais competitivos que sustentam o valor da nossa solução. A seguir, apresentamos a aplicação desse framework ao nosso projeto, evidenciando como a integração entre a gamificação e tecnologia viabiliza a inserção e sustentabilidade do nosso projeto no mercado.
+O modelo das 5 Forças de Porter, desenvolvido pelo professor Michael Porter[¹](#7-referências), consolidou-se como uma ferramenta estratégica para o diagnóstico do ambiente competitivo e a formulação de estratégias para esse setor. Ao analisar as forças que moldam a estrutura de uma indústria — Rivalidade entre Concorrentes, Poder de Negociação de Fornecedores e Clientes, Ameaça de Novos Entrantes e Substitutos —, conseguimos mapear não apenas as pressões externas, mas também os diferenciais competitivos que sustentam o valor da nossa solução. A seguir, apresentamos a aplicação desse framework ao nosso projeto, evidenciando como a integração entre a gamificação e tecnologia viabiliza a inserção e sustentabilidade do nosso projeto no mercado.
 
 <div align="center">
 Figura 1: 5 Forças de Porter<br><br>
@@ -96,7 +96,7 @@ A análise SWOT foi aplicada ao projeto do jogo em parceria com a UNIFESP, consi
 O projeto do jogo possui pontos fortes, como credibilidade institucional e alinhamento com educação inclusiva. Porém, enfrenta desafio como dependência de tecnologia específica. Mesmo assim, o crescimento da tecnologia educacional cria um cenário favorável para sua continuidade e expansão.
 
 
-### 1.1.3. Missão / Visão / Valores (sprint 2)
+### 1.1.3. Missão / Visão / Valores
 
 **Missão:** Democratizar o ensino de física e astronomia por meio de uma experiência tecnológica inclusiva, oferecendo ferramentas lúdicas que rompam barreiras motoras e visuais, transformando o aprendizado em uma jornada de autonomia e descoberta.
 
@@ -106,7 +106,7 @@ O projeto do jogo possui pontos fortes, como credibilidade institucional e alinh
 
 ### 1.1.4. Proposta de Valor
 
-O **Canvas de Perfil do Cliente** faz parte da etapa de observação do ***Value Proposition Canvas***, ferramenta idealizada por Alexander Osterwalder[¹](#7-referências-sprint-5) para mapear o universo do usuário. Esta "metade direita" do diagrama foca em compreender as tarefas, dores e ganhos reais do público-alvo, antes mesmo de se definir a solução técnica. O objetivo central é garantir o fit estratégico, assegurando que os recursos do jogo educacional respondam precisamente às necessidades e desafios das crianças usuárias de *Eye Tracker*.
+O **Canvas de Perfil do Cliente** faz parte da etapa de observação do ***Value Proposition Canvas***, ferramenta idealizada por Alexander Osterwalder[¹](#7-referências) para mapear o universo do usuário. Esta "metade direita" do diagrama foca em compreender as tarefas, dores e ganhos reais do público-alvo, antes mesmo de se definir a solução técnica. O objetivo central é garantir o fit estratégico, assegurando que os recursos do jogo educacional respondam precisamente às necessidades e desafios das crianças usuárias de *Eye Tracker*.
 Veja abaixo o **Canvas de Perfil do Cliente** do nosso projeto:
 
 <div align="center">
@@ -132,16 +132,16 @@ Como resultado, os **ganhos** são claros: maior engajamento e concentração, r
 
 ### 1.1.5. Descrição da Solução Desenvolvida
 
-Observa-se um avanço progressivo no desenvolvimento de tecnologias assistivas voltadas à autonomia em atividades da vida diária, exemplificado pela implementação de cadeiras de rodas motorizadas[¹](#7-referências-sprint-5). Contudo, essa evolução tecnológica não se manifesta de forma igual em todos os setores; o campo da educação, por exemplo,ainda carece de metodologias e recursos pedagógicos com o grau de especialização necessário para assegurar a estudantes com deficiência um processo de aprendizagem equivalente ao oferecido aos demais alunos[²](#7-referências-sprint-5).
+Observa-se um avanço progressivo no desenvolvimento de tecnologias assistivas voltadas à autonomia em atividades da vida diária, exemplificado pela implementação de cadeiras de rodas motorizadas[¹](#7-referências). Contudo, essa evolução tecnológica não se manifesta de forma igual em todos os setores; o campo da educação, por exemplo,ainda carece de metodologias e recursos pedagógicos com o grau de especialização necessário para assegurar a estudantes com deficiência um processo de aprendizagem equivalente ao oferecido aos demais alunos[²](#7-referências).
 
-Visando mitigar as lacunas na educação inclusiva, o Astra foi desenvolvido como uma solução tecnológica voltada ao ensino de Astronomia e Astrofísica. A escolha desta área fundamenta-se em evidências de que estudantes enfrentam obstáculos significativos na compreensão de conceitos abstratos, os quais demandam elevado esforço cognitivo.Isso pode ser comprovado por uma pesquisa realizada pela Organização para a Cooperação e Desenvolvimento Econômico (OCDE)[³](#7-referências-sprint-5).
+Visando mitigar as lacunas na educação inclusiva, o Astra foi desenvolvido como uma solução tecnológica voltada ao ensino de Astronomia e Astrofísica. A escolha desta área fundamenta-se em evidências de que estudantes enfrentam obstáculos significativos na compreensão de conceitos abstratos, os quais demandam elevado esforço cognitivo.Isso pode ser comprovado por uma pesquisa realizada pela Organização para a Cooperação e Desenvolvimento Econômico (OCDE)[³](#7-referências).
 
-Nosso projeto é um jogo criado para democratizar o acesso ao conhecimento, permitindo que o usuário controle um avatar em diferentes astros, interagindo com personagens não jogáveis (NPCs) e superando desafios em mini jogos pedagógicos. Sob a ótica da tecnologia assistiva, o software foi projetado para operar exclusivamente via cursor (mouse). Essa arquitetura de controle permite a integração direta com dispositivos de Eye Tracking[⁴](#7-referências-sprint-5), viabilizando a jogabilidade e o aprendizado autônomo para estudantes com severas limitações motoras.
+Nosso projeto é um jogo criado para democratizar o acesso ao conhecimento, permitindo que o usuário controle um avatar em diferentes astros, interagindo com personagens não jogáveis (NPCs) e superando desafios em mini jogos pedagógicos. Sob a ótica da tecnologia assistiva, o software foi projetado para operar exclusivamente via cursor (mouse). Essa arquitetura de controle permite a integração direta com dispositivos de Eye Tracking[⁴](#7-referências), viabilizando a jogabilidade e o aprendizado autônomo para estudantes com severas limitações motoras.
 
 
 ### 1.1.6. Matriz de Riscos
 
-A **Matriz de Riscos** é um *framework* de gestão estratégica utilizado para identificar, analisar e priorizar as incertezas de um projeto. Segundo os padrões do **PMI (Project Management Institute)**[¹](#7-referências-sprint-5), a ferramenta cruza a probabilidade de ocorrência de um evento com o seu impacto. Essa análise resulta em um escore de criticidade que permite classificar as ameaças em níveis de severidade.
+A **Matriz de Riscos** é um *framework* de gestão estratégica utilizado para identificar, analisar e priorizar as incertezas de um projeto. Segundo os padrões do **PMI (Project Management Institute)**[¹](#7-referências), a ferramenta cruza a probabilidade de ocorrência de um evento com o seu impacto. Essa análise resulta em um escore de criticidade que permite classificar as ameaças em níveis de severidade.
 
 A leitura da matriz fundamenta a tomada de decisão: eventos de alta probabilidade e alto impacto são classificados como **críticos**, exigindo respostas imediatas. Inversamente, eventos com baixos índices em ambos os fatores são considerados de **baixo risco**. Já as combinações intermediárias, como alto impacto com baixa probabilidade, definem o **risco médio**.
 
@@ -261,7 +261,7 @@ Por fim, nossa gestão estratégica focará em converter o potencial educativo d
 
 Os ***objetivos estratégicos*** do projeto consistem em promover o **aprendizado** eficaz de conceitos fundamentais de Física para adolescentes do Ensino Médio por meio de um jogo 2D educativo interativo, garantindo que o conteúdo seja compreendido e aplicado de forma significativa. Além disso, buscamos assegurar a **acessibilidade** e **inclusão**, permitindo que usuários com limitações visuais consigam utilizar o jogo de maneira autônoma. Por fim, o projeto também tem como objetivo reduzir barreiras de usabilidade e o esforço cognitivo, oferecendo uma experiência intuitiva, clara e engajadora para todos os usuários.
 
-O ***framework*** **SMART**[¹](#7-referências-sprint-5) é uma metodologia para definir metas de forma clara e estruturada. Ele se baseia em cinco critérios base: **específica**, **mensurável**, **alcançável**, **relevante** e **temporal**, os quais auxiliam a tornar os objetivos mais bem definidos e realistas, além de permitirem acompanhar o progresso de forma eficiente. Assim, se utilizado corretamente, seu uso aumenta as chances de sucesso no planejamento e execução de projetos. Veja abaixo duas Metas do nosso projeto: 
+O ***framework*** **SMART**[¹](#7-referências) é uma metodologia para definir metas de forma clara e estruturada. Ele se baseia em cinco critérios base: **específica**, **mensurável**, **alcançável**, **relevante** e **temporal**, os quais auxiliam a tornar os objetivos mais bem definidos e realistas, além de permitirem acompanhar o progresso de forma eficiente. Assim, se utilizado corretamente, seu uso aumenta as chances de sucesso no planejamento e execução de projetos. Veja abaixo duas Metas do nosso projeto: 
 
 **Meta 1:** Garantir o aprendizado do público-alvo.
  - ***Specific* (Específica):** Garantir que adolescentes do Ensino Médio compreendam e apliquem conceitos fundamentais de Física por meio da interação com um jogo 2D educativo.
@@ -287,7 +287,7 @@ O ***framework*** **SMART**[¹](#7-referências-sprint-5) é uma metodologia par
 
 Para garantir a efetividade do projeto, estruturamos as metas com o *framework* **SMART** e vinculamos diretamente os **KPIs** a elas, assegurando uma avaliação objetiva dos resultados. A **meta de aprendizado** é acompanhada pelo *percentual de aprovação*, *taxa de conclusão* e *tempo médio de uso*, enquanto a **meta de acessibilidade** se relaciona ao *nível de usabilidade* e ao *nível de satisfação dos usuários* percebido pelos usuários. Dessa forma, os KPIs funcionam como evidências diretas do alcance das metas, permitindo monitoramento contínuo e alinhado aos objetivos do projeto.
 
-## 1.2. Requisitos do Projeto (sprints 1 e 2)
+## 1.2. Requisitos do Projeto
 
 \#| Requisito
 --- | ---
@@ -301,22 +301,22 @@ Para garantir a efetividade do projeto, estruturamos as metas com o *framework* 
 8 | O jogo deve reiniciar caso o player perca 3 barras de propelente.
 9 | O jogo deve apresentar um desafio após a chuva de meteoros, em que a nave será desgastada e deverá entrar no planeta Marte para exploração e reconstrução, para assim aprender sobre o planeta enquanto se diverte.
 
-## 1.3. Público-alvo do Projeto (sprint 2)
+## 1.3. Público-alvo do Projeto
 
 Em parceria com o Departamento de Oftalmologia da UNIFESP, Universidade Federal de São Paulo, nosso projeto pretende integrar matérias do Ensino Médio a adolescentes com deficiência visual por meio de jogos não infantilizados. O público-alvo de nossa iniciativa são adolescentes na faixa etária de 14 a 17 anos, mas não necessariamente restritos. Temos como objetivo integrá-los a um jogo que os ensina e os ajuda a revisar conteúdos programáticos do Ensino Médio. Dentro de nossa proposta, temos como prioridade total a acessibilidade a esse conteúdo e, além disso, não infantilizar o jogo, atendendo ao desejo daqueles que o utilizarão.
 Idade: 14 a 17 anos.
 Perfil: Estudantes do Ensino Médio.
 Motivação: Integração não infantilizada de adolescentes com deficiência visual ao conteúdo do Ensino Médio.
 
-# <a name="c2"></a>2. Visão Geral do Jogo (sprint 2)
+# <a name="c2"></a>2. Visão Geral do Jogo
 
-## 2.1. Objetivos do Jogo (sprint 2)
+## 2.1. Objetivos do Jogo
 
 O objetivo principal do jogo é ensinar conteúdos da base curricular do Ensino Médio a adolescentes com deficiência visual. Em nosso jogo, o jogador estudará temas como a origem do universo, a cinemática e os planetas do sistema solar, inserindo-se totalmente em uma das áreas mais fascinantes do conhecimento: a física. Nesse contexto, pretendemos criar um projeto gamificado, mas não infantil, contemplando um dos desejos dos usuários, uma vez que a maioria dos jogos existentes é infantilizada, o que não desperta muito interesse nos adolescentes. A experiência do usuário é projetada para ter um nível de dificuldade moderado, oferecendo um desafio equilibrado para que possamos integrar a tecnologia de eye tracker ao nosso jogo.
 
-## 2.2. Características do Jogo (sprint 2)
+## 2.2. Características do Jogo
 
-### 2.2.1. Gênero do Jogo (sprint 2)
+### 2.2.1. Gênero do Jogo
 
 Astra é um jogo sobre uma aventura espacial educativa que funde simulador de navegação, quizzes científicos e exploração planetária, projetada para converter conceitos abstratos da física em uma experiência tátil e auditiva. Cada manobra entre meteoros é construída para ensinar diferentes matérias abordadas na área da astronomia e astrofísica, desafiando a compreensão teórica dos alunos através de uma mecânica de jogo adaptada inclusiva.
 
@@ -324,27 +324,27 @@ Sua estrutura híbrida entre Arcade e Exploração Educativa põe o estudante em
 
 O design é focado integralmente na acessibilidade universal. Mais do que uma escolha estética, o uso de interfaces de alto contraste, comandos simplificados para mobilidade reduzida e um design sonoro espacializado (áudio 3D) é uma escolha estratégica. Isso garante que a ciência seja democratizada, permitindo que alunos com deficiência motora ou visual naveguem pelo espaço com autonomia, transformando o aprendizado em uma experiência sensorial fluida e, acima de tudo, equitativa.
 
-### 2.2.2. Plataforma do Jogo (sprint 2)
+### 2.2.2. Plataforma do Jogo
 
 Planejado para a máxima inclusão no ambiente escolar, Astra é uma aplicação multiplataforma desenvolvida prioritariamente para notebooks e desktops, mas com total suporte para dispositivos móveis, como tablets e smartphones. Exigindo a necessidade de apenas o sensor ocular *eyetrack*, o jogo roda diretamente no navegador, exigindo apenas conexão à internet.
 
-### 2.2.3. Número de jogadores (sprint 2)
+### 2.2.3. Número de jogadores
 
 Astra é uma experiência estritamente single-player, na qual o estudante assume o comando absoluto da missão científica. Este design centrado no indivíduo é fundamental para garantir que o ritmo de aprendizagem e a navegação adaptada respeitem o tempo e as necessidades motoras ou visuais de cada usuário.
 
-### 2.2.4. Títulos semelhantes e inspirações (sprint 2)
+### 2.2.4. Títulos semelhantes e inspirações
 
 Inspirado pela jogabilidade de clássicos como [Dino Run](https://trex-runner.com/) e [Flappy Bird](https://flappybird.io/), o projeto adota uma mecânica de desvio de obstáculos que prioriza reflexos e precisão. No que tange à ambientação e ao sentimento de descoberta, as principais referências são [No Man's Sky](https://www.nomanssky.com/), [Galaxy Attack](https://abigames.com.vn/project/galaxy-attack-alien-shooter/) e [Starfield](https://bethesda.net/en/game/starfield), títulos que definem a estética da exploração galáctica moderna e serviram de base para a construção do universo narrativo do jogo.
 
-### 2.2.5. Tempo estimado de jogo (sprint 5)
+### 2.2.5. Tempo estimado de jogo
 
 *Ex. O jogo pode ser concluído em 3 horas passando por todas as fases.*
 
 *Ex. cada partida dura até 15 minutos*
 
-# <a name="c3"></a>3. Game Design (sprints 2 e 3)
+# <a name="c3"></a>3. Game Design
 
-## 3.1. Enredo do Jogo (sprints 2 e 3)
+## 3.1. Enredo do Jogo
 
 O jogo começa com a visão do Sistema Solar, especificamente do Sol, Mercúrio, Vênus e da Terra. Nesse momento, o jogador pode olhar para os planetas e, ao focar o olhar em um deles, o planeta se move levemente para frente, destacando-se dos demais. No entanto, há uma orientação na tela explicando que o usuário deve selecionar a Terra para continuar o jogo.
 
@@ -354,7 +354,7 @@ Ao chegar à Terra, inicia-se uma dinâmica dentro do planeta. O jogador passa a
 
 A partir desse desafio, inicia-se um ciclo: após cada exploração, o jogador parte em viagem para o próximo objeto astronômico e, durante o trajeto, enfrenta novas chuvas de meteoros. Nessas situações, ele responde perguntas relacionadas ao planeta visitado anteriormente, consolidando o conhecimento adquirido durante a exploração.
 
-## 3.2. Personagens (sprints 2 e 3)
+## 3.2. Personagens
 
 ### 3.2.1. Controláveis
 
@@ -396,22 +396,22 @@ Após o astronauta aterrissar na Terra, uma astrofísica será a guia do persona
 
 ### 3.2.3. Diversidade e Representatividade dos Personagens
 
-O mundo é marcado pela diversidade e, diariamente, convivemos com indivíduos que apresentam diferentes trajetórias em termos de raça, etnia, gênero e religião. No Brasil, essa pluralidade é um pilar central: estudos indicam que a ancestralidade da população é composta por 60% de origem europeia, 27% africana e 13% indígena[¹](#7-referências-sprint-5). Contudo, apesar de a ancestralidade europeia ser numericamente significativa, a população que se autodeclara negra correspondeu a 56,7% dos brasileiros no segundo trimestre de 2024[²](#7-referências-sprint-5). Mesmo diante dessa realidade, casos de racismo ainda são frequentes no país, evidenciando uma estrutura social que precisa ser transformada.
+O mundo é marcado pela diversidade e, diariamente, convivemos com indivíduos que apresentam diferentes trajetórias em termos de raça, etnia, gênero e religião. No Brasil, essa pluralidade é um pilar central: estudos indicam que a ancestralidade da população é composta por 60% de origem europeia, 27% africana e 13% indígena[¹](#7-referências). Contudo, apesar de a ancestralidade europeia ser numericamente significativa, a população que se autodeclara negra correspondeu a 56,7% dos brasileiros no segundo trimestre de 2024[²](#7-referências). Mesmo diante dessa realidade, casos de racismo ainda são frequentes no país, evidenciando uma estrutura social que precisa ser transformada.
 
-Essa necessidade de representatividade também se estende ao mercado de videogames. Embora existam muitos títulos disponíveis, poucos trazem protagonistas com deficiência física ou propostas pensadas para maior acessibilidade. Um exemplo recente de inclusão é o jogo Drag x Drive[³](#7-referências-sprint-5), que apresenta um personagem com deficiência; no entanto, sua proposta é diferente da do nosso projeto, Astra. Enquanto esse jogo se concentra na prática do basquete, Astra utiliza o ambiente lúdico para promover o ensino de física e astronomia.
+Essa necessidade de representatividade também se estende ao mercado de videogames. Embora existam muitos títulos disponíveis, poucos trazem protagonistas com deficiência física ou propostas pensadas para maior acessibilidade. Um exemplo recente de inclusão é o jogo Drag x Drive[³](#7-referências), que apresenta um personagem com deficiência; no entanto, sua proposta é diferente da do nosso projeto, Astra. Enquanto esse jogo se concentra na prática do basquete, Astra utiliza o ambiente lúdico para promover o ensino de física e astronomia.
 
 Além disso, em diversos videogames a figura feminina ainda é frequentemente retratada de forma estereotipada. Em muitos casos, aparece como frágil ou indefesa, seguindo o arquétipo da “donzela em perigo”, como ocorre em jogos da franquia Super Mario Bros.. Em outras situações, personagens femininas são marcadas por forte sensualização e objetificação. Esse é um cenário que demanda mudanças dentro da indústria de games.
 
 Pensando nisso, buscamos desenvolver personagens que valorizem a representatividade e fujam desses padrões. O elenco jogável contará com um astronauta que representa o usuário durante toda a experiência do jogo. Seu design foi pensado para ser simples e de alto contraste, facilitando a visualização e tornando o personagem mais acessível para jogadores com baixa visão.
 
-Além do protagonista, o jogo inclui um NPC (personagem não jogável), uma astrofísica inspirada em Dorothy Vaughan[⁴](#7-referências-sprint-5), matemática e cientista que teve um papel fundamental na história da NASA. No jogo, essa personagem recepciona o astronauta ao chegar à Terra e atua como guia dentro da base da NASA, orientando o jogador durante as atividades e explicando as dinâmicas propostas.
+Além do protagonista, o jogo inclui um NPC (personagem não jogável), uma astrofísica inspirada em Dorothy Vaughan[⁴](#7-referências), matemática e cientista que teve um papel fundamental na história da NASA. No jogo, essa personagem recepciona o astronauta ao chegar à Terra e atua como guia dentro da base da NASA, orientando o jogador durante as atividades e explicando as dinâmicas propostas.
 
 Com essa abordagem, buscamos garantir que diferentes públicos possam se sentir incluídos e representados na experiência do jogo, fortalecendo a identificação do jogador com a narrativa e com o processo de aprendizado proposto pelo Astra.
 
 
-## 3.3. Mundo do jogo (sprints 2 e 3)
+## 3.3. Mundo do jogo
 
-### 3.3.1. Locações Principais e/ou Mapas (sprints 2 e 3)
+### 3.3.1. Locações Principais e/ou Mapas
 
 ### Tela Sistema Solar:  
 
@@ -449,7 +449,7 @@ Nesse espaço, são apresentadas diversas atividades, como a construção de uma
  <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
 
-### 3.3.2. Navegação pelo mundo (sprints 2 e 3)
+### 3.3.2. Navegação pelo mundo
 
 | Cenário                                   | Descrição                                                                 | Navegação e Acesso                                                   | Interação                                                                 |
 |--------------------------------------------|---------------------------------------------------------------------------|----------------------------------------------------------------------|---------------------------------------------------------------------------|
@@ -462,7 +462,7 @@ Nesse espaço, são apresentadas diversas atividades, como a construção de uma
 
 Nosso jogo é ambientado no espaço sideral, um ambiente que não apresenta condições climáticas ou variações temporais como as observadas na Terra. Dessa forma, fatores como chuva, órbita, temperatura ou ciclos de dia e noite não influenciam a dinâmica do jogo, não sendo elementos relevantes para a construção da gameplay.
 
-### 3.3.4. Concept Art (sprint 2)
+### 3.3.4. Concept Art
 
 ### Personagens do jogo
 
@@ -539,7 +539,7 @@ Esta concepção visual apresenta o tutorial da mecânica de “Chuva de asteró
 Em sua primeira versão, esta concepção visual apresenta as perguntas abordadas na dinâmica “Chuva de asteróides”. O design segue o princípio de baixo ruído visual e alta legibilidade, com pouco texto para que o usuário não se canse, garantindo que a obtenção de conhecimento seja interativa e objetiva.
 
 
-### 3.3.5. Trilha sonora (sprint 4)
+### 3.3.5. Trilha sonora
 
 Nosso jogo não possuirá áudios como trilha sonora, visando em deixar a jogatina mais simples e fluida. Em compensação, adicionamos áudios nas partes de explicação e diálogo, pensando em dar opções ao jogador de como ele gostará de aprender o conteúdo que está sendo ensinado.
 
@@ -559,7 +559,7 @@ Nosso jogo não possuirá áudios como trilha sonora, visando em deixar a jogati
 11 | NBasalto | Estudo da Rocha em Marte (fase dos coletáveis) |Própria com uso da IA ElevenLabs
 
 
-## 3.4. Inventário e Bestiário (sprint 3)
+## 3.4. Inventário e Bestiário
 
 ### 3.4.1. Inventário
 
@@ -572,7 +572,7 @@ No ASTRA não possuímos itens de inventário, nossa gameplay foca em quizes e m
 Diversos meteoros aparecerão durante a gameplay em cenas de chuva de meteoros, como o tutorial, a cena entre a Terra e Marte e a cena final até o buraco negro. Inicialmente, na cena do tutorial, haverá apenas um aviso quando um meteoro colidir com a nave do personagem. Mas, nas próximas cenas, os asteroides carregarão consigo perguntas acerca da matéria, possibilitando uma validação do aprendizado e maior dificuldade, pois a colisão pode significar perder a fase.
 
 
-## 3.5. Gameflow (Diagrama de cenas) (sprint 2)
+## 3.5. Gameflow (Diagrama de cenas)
 
 O diagrama de Gameflow apresenta como o jogo funciona desde o começo até as fases de desafio. Ele mostra a sequência das cenas, as decisões do jogador, as condições de avanço e as situações de erro. Além disso, representa as classes, atributos e métodos utilizados, evidenciando a estrutura técnica do projeto.
 
@@ -615,7 +615,7 @@ Por fim, o último mini game desenvolvido é baseado na mecânica de zoom. Simul
 #### Proibições
 O jogador deverá ser cuidadoso com suas “vidas” e não perdê-las ao colidir com meteoros e responder as perguntas incorretamente. Caso o jogador zere suas “vidas”, ele terá que reiniciar a fase de Chuva de Asteroides.
 
-## 3.7. Mecânicas do jogo (sprint 3)
+## 3.7. Mecânicas do jogo
 
 ## Controles e Ações
 
@@ -762,7 +762,7 @@ HALLIDAY, David; RESNICK, Robert; WALKER, Jearl. **Fundamentos de Física — Me
 
 <a name="c4"></a>4. Desenvolvimento do Jogo
 
-## 4.1. Desenvolvimento preliminar do jogo (sprint 1)
+## 4.1. Desenvolvimento preliminar do jogo
 
 *A primeira Sprint teve como foco principal o desenvolvimento dos elementos essenciais para a estrutura básica do projeto, incluindo a definição do conceito inicial, a criação do primeiro cenário (Sistema Solar), a implementação do modal de boas-vindas e o desenvolvimento da primeira mecânica baseada em Eye Tracker, que atualmente está sendo simulado pelo movimento do mouse. O grupo selecionou os seguintes requisitos para implementarmos durante a Sprint 1.*
 
@@ -921,7 +921,7 @@ A seguir, a Figura 12 ilustra a tela que apresentará a pergunta que deverá ser
 - Desenvolvimento de novos cenários além do Sistema Solar
 - Testes de usabilidade com o público-alvo
 
-## 4.2. Desenvolvimento básico do jogo (sprint 2)
+## 4.2. Desenvolvimento básico do jogo
 
 A segunda sprint teve como foco principal evoluir e aperfeiçoar os elementos desenvolvidos na etapa anterior. Entre as principais melhorias, destacam-se a criação da tela com quizes, o desenvolvimento de um novo cenário e a otimização dos cenários já existentes, além da implementação de uma nova narração e do aprimoramento das mecânicas do jogo. As atualizações realizadas estão descritas a seguir:
 
@@ -1002,7 +1002,7 @@ A proposta inicial previa o uso de narração opcional para explicar conceitos a
 
 Apesar dessas ideias terem sido discutidas no planejamento do projeto, nenhum recurso de áudio — como narração, trilha sonora ou efeitos sonoros — foi implementado até o momento. Esses elementos permanecem como possibilidades para desenvolvimentos futuros do jogo.
 
-## 4.3. Desenvolvimento intermediário do jogo (sprint 3)
+## 4.3. Desenvolvimento intermediário do jogo
 
 #### O que foi desenvolvido (código e jogo):
 
@@ -1020,7 +1020,7 @@ Além disso, novos personagens foram incorporados, assim como suas interações 
 
 Adicionamos um sistema de vidas que servirá para as partes que envolvem o quiz. Nessas fases, será necessário responder uma pergunta, sendo que haverá apenas quatro opções disponíveis para serem escolhidas, com apenas uma correta. Após a escolha ser feita, o jogador receberá um feedback e, caso seja negativo, ele perderá uma de suas três vidas. Após a perda de todas, uma tela de Game Over será mostrada e será necessário o reinício da cena, até que o jogador consiga avançar com no mínimo uma vida.
 
-#### Ilustrações (prints de tela):
+#### Ilustrações (Capturas de tela):
 <div align="center">
 Figura 26: Tela dos Meteoros<br><br>
  <img src="../assets/tela_mini_tutorial.png" width="500" alt="Título"><br>
@@ -1109,17 +1109,17 @@ Implementação das perguntas finais: Desenvolver a etapa final do jogo com perg
 
 Melhorias na experiência do jogo: Adicionar ajustes visuais, animações e melhorias na navegação para tornar o jogo mais claro e imersivo para o jogador.
 
-## 4.4. Desenvolvimento final do MVP (sprint 4)
+## 4.4. Desenvolvimento final do MVP
 
 *Descreva e ilustre aqui o desenvolvimento da versão final do jogo, explicando brevemente o que foi entregue em termos de MVP. Utilize prints de tela para ilustrar. Indique as eventuais dificuldades e planos futuros.*
 
-## 4.5. Revisão do MVP (sprint 5)
+## 4.5. Revisão do MVP
 
 *Descreva e ilustre aqui o desenvolvimento dos refinamentos e revisões da versão final do jogo, explicando brevemente o que foi entregue em termos de MVP. Utilize prints de tela para ilustrar.*
 
 # <a name="c5"></a>5. Testes
 
-## 5.1. Casos de Teste (sprints 2 a 4)
+## 5.1. Casos de Teste
 
 Nesta seção, são apresentados os testes realizados até o presente momento, referentes ao desenvolvimento do jogo Astra. Essas verificações foram fundamentais para validar as funcionalidades implementadas, garantindo a continuidade do projeto e reduzindo a ocorrência de retrabalhos e incertezas futuras.
 <br><br>
@@ -1152,7 +1152,7 @@ A Tabela 1 apresenta a pré-condição, que define o estado inicial ou cenário 
  <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
 
-## 5.2. Testes de jogabilidade (playtests) (sprint 5)
+## 5.2. Testes de jogabilidade (playtests)
 
 ### 5.2.1 Registros de testes
 
@@ -1173,7 +1173,7 @@ O que poderia melhorar no jogo? | A responsividade do personagem aos controles, 
 
 *Descreva nesta seção um plano de melhorias sobre o jogo, com base nos resultados dos testes de jogabilidade*
 
-# <a name="c6"></a>6. Conclusões e trabalhos futuros (sprint 5)
+# <a name="c6"></a>6. Conclusões e trabalhos futuros
 
 *Escreva de que formas a solução do jogo atingiu os objetivos descritos na seção 1 deste documento. Indique pontos fortes e pontos a melhorar de maneira geral.*
 
@@ -1181,39 +1181,38 @@ O que poderia melhorar no jogo? | A responsividade do personagem aos controles, 
 
 *Relacione também quaisquer ideias que o grupo tenha para melhorias futuras*
 
-# <a name="c7"></a>7. Referências (sprint 5)
-
-_Incluir as principais referências de seu projeto, para que seu parceiro possa consultar caso ele se interessar em aprofundar. Um exemplo de referência de livro e de site:_<br>
-
-**1.1.1.1:** 5 Forças de Porter:
- - https://www.santander.pt/salto/5-forcas-de-porter
+# <a name="c7"></a>7. Referências:
+#### 1.1.1.1: 5 Forças de Porter:
+ - **https://www.santander.pt/salto/5-forcas-de-porter**.
 
 
-**1.1.4:** Propostas de Valor:
- - https://www.strategyzer.com/library/the-value-proposition-canvas
+#### 1.1.4: Propostas de Valor:
+ - **https://www.strategyzer.com/library/the-value-proposition-canvas**.
 
 
-**1.1.5:** Descrição da Solução Desenvolvida: 
- - (1): https://reatechbrasil.com.br/16/equipamentos-avancados-oferecem-seguranca-e-conforto-para-pessoas-com-deficiencia/;
- - (2): https://g1.globo.com/educacao/blog/andrea-ramal/post/nao-e-o-aluno-e-sim-escola-que-e-deficiente.html;
- - (3): https://www.oecd.org/en/publications/pisa-2022-results-volume-i-and-ii-country-notes_ed6fbcc5-en/brazil_61690648-en.html;
- - (4): https://www.edgeeye.com.br/.
+#### 1.1.5: Descrição da Solução Desenvolvida: 
+ - **(1): https://reatechbrasil.com.br/16/equipamentos-avancados-oferecem-seguranca-e-conforto-para-pessoas-com-deficiencia/**;
+ - **(2): https://g1.globo.com/educacao/blog/andrea-ramal/post/nao-e-o-aluno-e-sim-escola-que-e-deficiente.html**;
+ - **(3): https://www.oecd.org/en/publications/pisa-2022-results-volume-i-and-ii-country-notes_ed6fbcc5-en/brazil_61690648-en.html**;
+ - **(4): https://www.edgeeye.com.br/**.
 
 
-**1.1.6:** Matriz de Riscos:
- - https://www.pmi.org/learning/library/risk-management-9096
+#### 1.1.6: Matriz de Riscos:
+ - **https://www.pmi.org/learning/library/risk-management-9096**.
 
 
-**1.1.7:** Objetivos, Metas e Indicadores:
- - https://sebrae.com.br/Sebrae/Portal%20Sebrae/UFs/PE/Anexos/Guia%20completo%20para%20definir%20metas%20SMART%20na%20empresa.pdf
+#### 1.1.7: Objetivos, Metas e Indicadores:
+ - **https://sebrae.com.br/Sebrae/Portal%20Sebrae/UFs/PE/Anexos/Guia%20completo%20para%20definir%20metas%20SMART%20na%20empresa.pdf**.
 
 
-3.2.3: (1): https://g1.globo.com/saude/noticia/2025/05/15/pesquisa-analisa-dna-do-brasileiro-e-descobre-que-pais-tem-a-maior-diversidade-genetica-do-mundo-veja-na-sua-regiao.ghtml
-(2):https://sinesp.org.br/images/2024/novembro/Brasil_e_regi%C3%B5es_2024_-_Popula%C3%A7%C3%A3o_negra1.pdf
-(3):https://www.nintendo.com/pt-br/store/products/drag-x-drive-switch-2/?srsltid=AfmBOooL8isAP-PVDFtfKkuz_HFlLPG1T3pGeatmRZTv5f0pUTODgEJ9
-(4):https://www.adorocinema.com/filmes/filme-219070/
+#### 3.2.3: Diversidade e Representatividade dos Personagens:
+ - **(1): https://g1.globo.com/saude/noticia/2025/05/15/pesquisa-analisa-dna-do-brasileiro-e-descobre-que-pais-tem-a-maior-diversidade-genetica-do-mundo-veja-na-sua-regiao.ghtml**;
+ - **(2): https://sinesp.org.br/images/2024/novembro/Brasil_e_regi%C3%B5es_2024_-_Popula%C3%A7%C3%A3o_negra1.pdf**;
+ - **(3): https://www.nintendo.com/pt-br/store/products/drag-x-drive-switch-2/?srsltid=AfmBOooL8isAP-PVDFtfKkuz_HFlLPG1T3pGeatmRZTv5f0pUTODgEJ9**;
+ - **(4):https://www.adorocinema.com/filmes/filme-219070/**.
 
-3.3.5: Áudios : https://elevenlabs.io/pt/conversational-ai?utm_source=google&utm_medium=cpc&utm_campaign=worldwide_nonbrandsearch_conversationalai_portuguese&utm_id=23289887225&utm_term=ia%20que%20fala&utm_content=conversational_ai_-_talking_ai&gad_source=1&gad_campaignid=23289887225&gbraid=0AAAAA_PU6FZDbOOPjKzBB3ii4OqfgNC0H&gclid=Cj0KCQjw9-PNBhDfARIsABHN6-0bJbri2ghB9GIm7LV6pKrCA61f90l7R6gBj8pLl_jLGFmuroKm8bkaAs_MEALw_wcB
+#### 3.3.5: Trilha sonora:
+**https://elevenlabs.io/pt/conversational-ai?utm_source=google&utm_medium=cpc&utm_campaign=worldwide_nonbrandsearch_conversationalai_portuguese&utm_id=23289887225&utm_term=ia%20que%20fala&utm_content=conversational_ai_-_talking_ai&gad_source=1&gad_campaignid=23289887225&gbraid=0AAAAA_PU6FZDbOOPjKzBB3ii4OqfgNC0H&gclid=Cj0KCQjw9-PNBhDfARIsABHN6-0bJbri2ghB9GIm7LV6pKrCA61f90l7R6gBj8pLl_jLGFmuroKm8bkaAs_MEALw_wcB**.
 
 SINESP. Brasil e regiões 2024 – População negra. Brasília: SINESP, 2024.
 Disponível em: https://sinesp.org.br/images/2024/novembro/Brasil_e_regi%C3%B5es_2024_-_Popula%C3%A7%C3%A3o_negra1.pdf.
