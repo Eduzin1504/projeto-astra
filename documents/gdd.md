@@ -81,14 +81,14 @@ A aplicação das 5 Forças de Porter ao nosso projeto revela um cenário estrat
 Embora o poder de negociação dos fornecedores de hardware represente um desafio logístico e financeiro, a escassez de soluções acessíveis e focadas no Ensino Médio coloca o projeto em uma posição de destaque singular. Em última análise, ao contornar as limitações do mercado atual e oferecer uma experiência que une gamificação, acessibilidade e embasamento científico, o projeto não apenas se torna viável, mas projeta-se como uma iniciativa disruptiva com alto potencial de escala e impacto real na educação e na vida de jovens com baixa visão.
 
 
-### 1.1.2. Análise SWOT (sprint 2)
+### 1.1.2. Análise SWOT
 
 
 A análise SWOT foi aplicada ao projeto do jogo em parceria com a UNIFESP, considerando fatores internos e externos que podem impactar seu desenvolvimento. Ela permite avaliar o contexto estratégico em que o jogo está inserido.
 
 
 <div align="center">
- Figura 2: Análise Swot<br><br>
+ Figura 2: Análise SWOT<br><br>
  <img src="../assets/AnaliseSwot.png" width="500" alt="Título"><br>
  <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
@@ -104,17 +104,39 @@ O projeto do jogo possui pontos fortes, como credibilidade institucional e alinh
 
 **Valores:** Atuar com empatia no design, rigor científico na física, inconformismo diante da exclusão educacional e simplicidade na interface, prezando sempre pela ética na inclusão e pela transparência no processo de aprendizagem.
 
-### 1.1.4. Proposta de Valor (sprint 4)
+### 1.1.4. Proposta de Valor
 
-*Posicione aqui o canvas de proposta de valor. Descreva os aspectos essenciais para a criação de valor da ideia do produto com o objetivo de ajudar a entender melhor a realidade do cliente e entregar uma solução que está alinhado com o que ele espera.*
+O **Canvas de Perfil do Cliente** faz parte da etapa de observação do ***Value Proposition Canvas***, ferramenta idealizada por Alexander Osterwalder[¹](#7-referências-sprint-5) para mapear o universo do usuário. Esta "metade direita" do diagrama foca em compreender as tarefas, dores e ganhos reais do público-alvo, antes mesmo de se definir a solução técnica. O objetivo central é garantir o fit estratégico, assegurando que os recursos do jogo educacional respondam precisamente às necessidades e desafios das crianças usuárias de *Eye Tracker*.
+Veja abaixo o **Canvas de Perfil do Cliente** do nosso projeto:
 
-### 1.1.5. Descrição da Solução Desenvolvida (sprint 4)
+<div align="center">
+ Figura 3: Proposta de Valor<br><br>
+ <img src="../assets/1.1.4_1.png" width="85%" alt="Título"><br>
+ <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
+</div>
 
-Observa-se um avanço progressivo no desenvolvimento de tecnologias assistivas voltadas à autonomia em atividades da vida diária, exemplificado pela implementação de [cadeiras de rodas motorizadas](https://reatechbrasil.com.br/16/equipamentos-avancados-oferecem-seguranca-e-conforto-para-pessoas-com-deficiencia/). Contudo, essa evolução tecnológica não se manifesta de forma igual em todos os setores; o campo da educação, por exemplo, [ainda carece de metodologias e recursos pedagógicos com o grau de especialização necessário para assegurar a estudantes com deficiência um processo de aprendizagem equivalente ao oferecido aos demais alunos](https://g1.globo.com/educacao/blog/andrea-ramal/post/nao-e-o-aluno-e-sim-escola-que-e-deficiente.html).
+Além do **Canvas de Perfil do Cliente**, dentro do *framework* de Alexander Osterwalder, também existe o **Mapa de Valor**, a contraparte que descreve como a solução será estruturada. Esta etapa foca em listar os produtos e serviços oferecidos, detalhando como eles atuam especificamente como aliviadores de dores e criadores de ganhos para o usuário. Ao confrontar essas duas metades, o grupo consegue validar o fit entre as funcionalidades do jogo e as reais limitações e desejos das crianças que utilizam o *Eye Tracker*.
+Veja abaixo o **Mapa de Valor** do nosso projeto:
 
-Visando mitigar as lacunas na educação inclusiva, o Astra foi desenvolvido como uma solução tecnológica voltada ao ensino de Astronomia e Astrofísica. A escolha desta área fundamenta-se em evidências de que estudantes enfrentam obstáculos significativos na compreensão de conceitos abstratos, os quais demandam elevado esforço cognitivo.Isso pode ser comprovado por uma pesquisa realizada pela [Organização para a Cooperação e Desenvolvimento Econômico (OCDE)](https://www.oecd.org/en/publications/pisa-2022-results-volume-i-and-ii-country-notes_ed6fbcc5-en/brazil_61690648-en.html)
+<div align="center">
+ Figura 4: Mapa de Valor<br><br>
+ <img src="../assets/1.1.4_2.png" width="85%" alt="Título"><br>
+ <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
+</div>
 
-Nosso projeto é um jogo criado para democratizar o acesso ao conhecimento, permitindo que o usuário controle um avatar em diferentes astros, interagindo com personagens não jogáveis (NPCs) e superando desafios em mini jogos pedagógicos. Sob a ótica da tecnologia assistiva, o software foi projetado para operar exclusivamente via cursor (mouse). Essa arquitetura de controle permite a integração direta com dispositivos de [Eye Tracking](https://www.edgeeye.com.br/) , viabilizando a jogabilidade e o aprendizado autônomo para estudantes com severas limitações motoras.
+Nosso projeto parte da identificação de **dores** centrais do público-alvo, como a falta de autonomia, a dependência excessiva e a escassez de tecnologias educacionais acessíveis. Para responder a esses desafios, propõe-se um jogo educacional operado por *Eye Tracker*, desenvolvido com base no **Design Centrado no Usuário** e nos princípios do **Design Universal**, garantindo uma interação intuitiva, acessível e adaptada às limitações motoras e cognitivas das crianças.
+
+A **solução** atua diretamente como aliviadora dessas dores ao permitir que o usuário interaja com o sistema de forma mais independente, reduzindo a necessidade de mediação constante. Além disso, o uso de gamificação para ensinar conceitos abstratos de Física torna o aprendizado mais envolvente e compreensível, aumentando o engajamento e facilitando a assimilação de conteúdos complexos.
+
+Como resultado, os **ganhos** são claros: maior engajamento e concentração, redução da fadiga visual e da carga cognitiva e promoção da inclusão social no aprendizado. Por fim, nosso projeto demonstra um forte alinhamento entre necessidades do usuário e solução proposta, evidenciando um sólido *fit* de valor dentro do escopo definido pela **Unifesp**.
+
+### 1.1.5. Descrição da Solução Desenvolvida
+
+Observa-se um avanço progressivo no desenvolvimento de tecnologias assistivas voltadas à autonomia em atividades da vida diária, exemplificado pela implementação de cadeiras de rodas motorizadas[¹](#7-referências-sprint-5). Contudo, essa evolução tecnológica não se manifesta de forma igual em todos os setores; o campo da educação, por exemplo,ainda carece de metodologias e recursos pedagógicos com o grau de especialização necessário para assegurar a estudantes com deficiência um processo de aprendizagem equivalente ao oferecido aos demais alunos[²](#7-referências-sprint-5).
+
+Visando mitigar as lacunas na educação inclusiva, o Astra foi desenvolvido como uma solução tecnológica voltada ao ensino de Astronomia e Astrofísica. A escolha desta área fundamenta-se em evidências de que estudantes enfrentam obstáculos significativos na compreensão de conceitos abstratos, os quais demandam elevado esforço cognitivo.Isso pode ser comprovado por uma pesquisa realizada pela Organização para a Cooperação e Desenvolvimento Econômico (OCDE)[³](#7-referências-sprint-5).
+
+Nosso projeto é um jogo criado para democratizar o acesso ao conhecimento, permitindo que o usuário controle um avatar em diferentes astros, interagindo com personagens não jogáveis (NPCs) e superando desafios em mini jogos pedagógicos. Sob a ótica da tecnologia assistiva, o software foi projetado para operar exclusivamente via cursor (mouse). Essa arquitetura de controle permite a integração direta com dispositivos de Eye Tracking[⁴](#7-referências-sprint-5), viabilizando a jogabilidade e o aprendizado autônomo para estudantes com severas limitações motoras.
 
 
 ### 1.1.6. Matriz de Riscos
@@ -127,7 +149,7 @@ Veja abaixo a Matriz de Riscos do nosso projeto:
 
 
 <div align="center">
- Figura 3: Matriz de Riscos<br><br>
+ Figura 5: Matriz de Riscos<br><br>
  <img src="../assets/MatrizDeRiscos.png" width="100%" alt="Título"><br>
  <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
@@ -1163,17 +1185,28 @@ O que poderia melhorar no jogo? | A responsividade do personagem aos controles, 
 
 _Incluir as principais referências de seu projeto, para que seu parceiro possa consultar caso ele se interessar em aprofundar. Um exemplo de referência de livro e de site:_<br>
 
-1.1.1.1: 5 Forças de Porter: https://www.santander.pt/salto/5-forcas-de-porter
+**1.1.1.1:** 5 Forças de Porter:
+ - https://www.santander.pt/salto/5-forcas-de-porter
 
-1.1.5: Descrição da Solução Desenvolvida: 
-(1) https://reatechbrasil.com.br/16/equipamentos-avancados-oferecem-seguranca-e-conforto-para-pessoas-com-deficiencia/ ;
-(2) https://g1.globo.com/educacao/blog/andrea-ramal/post/nao-e-o-aluno-e-sim-escola-que-e-deficiente.html ;
-(3) https://www.oecd.org/en/publications/pisa-2022-results-volume-i-and-ii-country-notes_ed6fbcc5-en/brazil_61690648-en.html ;
-(4) https://www.edgeeye.com.br/.
 
-1.1.6: Matriz de Riscos: https://www.pmi.org/learning/library/risk-management-9096
+**1.1.4:** Propostas de Valor:
+ - https://www.strategyzer.com/library/the-value-proposition-canvas
 
-1.1.7: Objetivos, Metas e Indicadores: https://sebrae.com.br/Sebrae/Portal%20Sebrae/UFs/PE/Anexos/Guia%20completo%20para%20definir%20metas%20SMART%20na%20empresa.pdf
+
+**1.1.5:** Descrição da Solução Desenvolvida: 
+ - (1): https://reatechbrasil.com.br/16/equipamentos-avancados-oferecem-seguranca-e-conforto-para-pessoas-com-deficiencia/;
+ - (2): https://g1.globo.com/educacao/blog/andrea-ramal/post/nao-e-o-aluno-e-sim-escola-que-e-deficiente.html;
+ - (3): https://www.oecd.org/en/publications/pisa-2022-results-volume-i-and-ii-country-notes_ed6fbcc5-en/brazil_61690648-en.html;
+ - (4): https://www.edgeeye.com.br/.
+
+
+**1.1.6:** Matriz de Riscos:
+ - https://www.pmi.org/learning/library/risk-management-9096
+
+
+**1.1.7:** Objetivos, Metas e Indicadores:
+ - https://sebrae.com.br/Sebrae/Portal%20Sebrae/UFs/PE/Anexos/Guia%20completo%20para%20definir%20metas%20SMART%20na%20empresa.pdf
+
 
 3.2.3: (1): https://g1.globo.com/saude/noticia/2025/05/15/pesquisa-analisa-dna-do-brasileiro-e-descobre-que-pais-tem-a-maior-diversidade-genetica-do-mundo-veja-na-sua-regiao.ghtml
 (2):https://sinesp.org.br/images/2024/novembro/Brasil_e_regi%C3%B5es_2024_-_Popula%C3%A7%C3%A3o_negra1.pdf
