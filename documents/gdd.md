@@ -1117,7 +1117,6 @@ Melhorias na experiência do jogo: Adicionar ajustes visuais, animações e melh
 Nesta seção, são apresentados os testes realizados até o presente momento, referentes ao desenvolvimento do jogo Astra. Essas verificações foram fundamentais para validar as funcionalidades implementadas, garantindo a continuidade do projeto e reduzindo a ocorrência de retrabalhos e incertezas futuras.
 <br><br>
 A Tabela 1 apresenta a pré-condição, que define o estado inicial ou cenário necessário para a execução do teste. A descrição detalha as ações ou o passo a passo a ser realizado pelo jogador. Além da pós-condição corresponder ao resultado esperado ou à resposta do sistema após a interação.
-
 <div align="center">
  Tabela 1: Caso de Teste Astra<br><br>
 </div>
@@ -1140,6 +1139,15 @@ A Tabela 1 apresenta a pré-condição, que define o estado inicial ou cenário 
 | 6 | Modal de pergunta aberto. | Feedback da alternativa visível ao jogador. | O botão **"Enviar"** foi desativado/removido da tela. | 26/02 | Julia Khristina |
 | 6 | Modal de pergunta aberto. | Feedback da alternativa visível ao jogador. | Após 2 segundos, o modal será fechado, voltando a chuva de meteoros. | 26/02 | Julia Khristina |
 | 6 | O jogador está na tela **"Terra_Marte"**. | Todas as alternativas já foram respondidas. | O jogo redireciona o jogador para a próxima tela. | 26/02 | Julia Khristina |
+| 7 | O jogador está na tela de leitura, que exibe as primeiras palavras do conteúdo do slide. | Mover o mouse em sentido para baixo. | O texto desce, revelando o conteúdo seguinte do slide. | 27/03 | Eduardo Maciel |
+| 7 | O jogador está na tela de leitura, que exibe as primeiras palavras do conteúdo do slide. | Mover o mouse em sentido para cima. | O texto sobe, retornando ao conteúdo anterior do slide. | 27/03 | Eduardo Maciel |
+| 8 | O jogador está no modal de slides com explicações sobre os terrenos de Marte. | Clicar em uma das setas repetidamente, avançando o conteúdo do modal até o último slide. | O jogador é redirecionado para a tela de confirmação de escolha. | 27/03 | Eduardo Maciel |
+| 9 | O jogador está na tela de confirmação de escolha em relação à região mais propensa à habitação humana. | Clicar em uma das alternativas disponíveis e em seguida no botão **"Enviar"**. | A resposta é registrada e o jogador é redirecionado para a próxima tela. | 27/03 | Eduardo Maciel |
+| 10 | O jogador está no cenário de Marte com a lente visível na tela. | Mover o mouse para os lados do círculo da lente. | A câmera se desloca acompanhando o movimento do mouse e objetos escondidos são revelados no cenário. | 27/03 | Eduardo Maciel |
+| 10 | O jogador está no cenário de Marte com objetos escondidos já revelados pela lente. | Clicar em um dos objetos revelados. | O jogo exibe as informações sobre o objeto e o adiciona ao inventário do jogador. | 27/03 | Eduardo Maciel |
+| 11 | O jogador concluiu todas as interações do cenário de Marte 1. | O sistema carrega automaticamente o cenário de Marte 2. | O cenário de Marte 2 é iniciado e exibido corretamente para o jogador. | 27/03 | Eduardo Maciel |
+| 12 | O jogador está na tela de combinação de elementos, com os itens coletados disponíveis na prateleira. | Arrastar os elementos da prateleira para os círculos disponíveis na tela. | Cada elemento é posicionado corretamente no círculo de destino. | 27/03 | Eduardo Maciel |
+| 12 | Todos os círculos da tela de combinação estão ocupados, cada um com um único elemento. | Clicar no botão **"Enviar"**. | O jogador é redirecionado para a tela de feedback com o resultado da combinação. | 27/03 | Eduardo Maciel |
 
 <div align="center">
  <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
