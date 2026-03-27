@@ -515,68 +515,79 @@ Ou acesse o link: https://www.canva.com/design/DAHDwacQP20/1oafapPskrevAhTyo5Q0k
 ## 3.6. Regras do jogo
 
 #### Objetivo geral do jogo
-O jogador passará por slides e desafios de conhecimentos e de fórmulas básicas de física, com o objetivo de explorar e entender os planetas do nosso sistema solar, tecnologias implementadas pelo homem e conceitos básicos de astronomia. Em determinado momento, ao fim do jogo, o jogador deverá responder a perguntas mais difíceis para alcançar a vitória, realizando o impossível: sair de um buraco negro e retornar para casa.
+O jogador assume o papel de um explorador espacial que deve viajar pelo Sistema Solar aprendendo conceitos de física e astronomia. A vitória ocorre ao completar todas as fases, respondendo corretamente às perguntas ao longo do percurso.
 
-#### Desenvolvimento
-No início do jogo, o jogador será guiado a selecionar o planeta Terra. Após isso, enfrentará uma chuva de meteoros, na qual deverá evitar colisões. Essa cena servirá como suporte para que o jogador conheça a dinâmica que estará presente durante todo o jogo.
+#### Regras de progressão
+1. O jogador deve selecionar o planeta Terra na tela do Sistema Solar para iniciar a jornada.
+2. O jogo avança em ciclos: exploração de planeta → viagem com chuva de meteoros → próximo planeta.
+3. O jogador só avança para a próxima fase ao concluir todos os desafios obrigatórios da fase atual.
+4. Caso o jogador perca todas as vidas em uma fase, a fase atual é reiniciada do início.
 
-Ao chegar ao planeta, o jogador estará imerso na aprendizagem de temas relevantes da Física, como o funcionamento do telescópio Hubble, Unidades Astronômicas e anos-luz, por exemplo.
+### Regras da Chuva de Meteoros
+ 
+5. A nave se move continuamente pela tela, acompanhando a posição do cursor (mouse nos testes / olhar com o Eyetracker).
+6. Meteoros surgem pela borda direita da tela em alturas e velocidades variadas, movendo-se em direção à esquerda.
+7. No Tutorial: a colisão com um meteoro exibe apenas um modal de aviso "Cuidado!" orientando o jogador a desviar. Não há perguntas nem perda de vida nessa fase.
+8. Nas fases seguintes: ao colidir com um meteoro, o jogo pausa e exibe um modal com uma pergunta sobre o conteúdo da fase anterior.
+   - Resposta correta: o jogador não perde vida e o jogo retoma normalmente.
+   - Resposta incorreta: o jogador perde 1 vida. E fecha automaticamente
+9. O jogador começa cada fase com 3 vidas.
+10. Ao perder todas as 3 vidas, uma tela de Game Over é exibida reiniciando a fase.
 
-Essa aprendizagem será de extrema importância para que o jogador possa validar seu aprendizado por meio da resolução de questões.
+### Regras da Linha do Tempo Estelar (Drag and Drop)
+ 
+11. A atividade apresenta um conjunto de cartas com eventos astronômicos (ex: "Big Bang", "Formação do Sistema Solar", "Origem da Vida").
+12. O jogador clica em uma carta para selecioná-la. A carta passa a seguir o movimento do cursor (ou do olhar, com o Eyetracker). O jogador então clica na posição desejada na linha do tempo para soltá-la.
+13. Cartas posicionadas incorretamente são sinalizadas com feedback visual e devem ser reposicionadas.
+14. A atividade é concluída quando todas as cartas estiverem na ordem cronológica correta.
 
-Ao sair da Terra, o jogador terá que enfrentar novamente uma chuva de meteoros. No entanto, nesse momento, quando houver colisões, o aluno deverá responder a questões relacionadas aos conhecimentos que adquiriu no planeta anterior.
+### Regras do Simulador de Telescópio
+ 
+15. O jogador pode focar o cursor (ou o olhar) em elementos celestes exibidos na tela: nebulosa, galáxia e buraco negro.
+16. Ao focar em um elemento, ele é ampliado automaticamente e informações sobre ele são exibidas ao lado.
+17. O jogador deve explorar todos os elementos para liberar o avanço da fase.
 
-Ao final das questões, a nave será enviada para o planeta Marte. Nessa fase, o jogador terá uma experiência imersiva no território marciano, compreendendo como cada elemento poderá auxiliar futuramente a vida humana no planeta.
-
-Após essa experiência, a nave será enviada a um buraco negro, onde, ao responder às perguntas mais difíceis, o jogador conseguirá realizar o impossível: sair de um buraco negro e retornar para casa.
-
-#### Minigames
-Ao longo das fases, o jogador enfrentará três principais mini games. A ideia desses desafios é validar os conteúdos que são mostrados de maneira expositiva.
-
-O primeiro mini game é a chuva de meteoros, na qual o jogador deve controlar a nave pelo olhar e evitar a colisão com os asteroides, que surgem com velocidades e posições variadas.
-
-No primeiro tutorial, com a função de apenas introduzir a mecânica, os meteoros não carregarão perguntas, apenas um aviso de "desvie dos meteoros". Porém, nas próximas fases, buscando se adequar à curva de aprendizagem e dificultar, engajando os alunos, perguntas aparecerão a cada colisão. A cada colisão, ele perderá uma vida. Se o jogador errar as perguntas e acabar com suas vidas, a cena reiniciará.
-
-A próxima mecânica de mini game funciona ordenando cartões de acontecimentos em ordem cronológica desde o Big Bang. Assim, testamos se o conhecimento apresentado nos slides foi fixado pelo aluno de maneira dinâmica e divertida.
-
-Por fim, o último mini game desenvolvido é baseado na mecânica de zoom. Simulando o telescópio, o jogador poderá selecionar, com sua visão, um dos astros, que mostrará informações, e um zoom será aplicado para detalhar melhor. Desse modo, a visualização e o aprendizado serão mais acessíveis, já que a imagem estará maior e com os detalhes mais expandidos e claros.
-
-#### Proibições
-O jogador deverá ser cuidadoso com suas “vidas” e não perdê-las ao colidir com meteoros e responder as perguntas incorretamente. Caso o jogador zere suas “vidas”, ele terá que reiniciar a fase de Chuva de Asteroides.
+### Proibições
+18. O jogador não deve colidir desnecessariamente com meteoros nas fases de quiz, pois cada colisão com resposta incorreta resulta em perda de vida.
+19. O jogador não pode avançar de fase sem concluir todos os desafios obrigatórios da fase atual.
 
 ## 3.7. Mecânicas do jogo (sprint 3)
 
 ## Controles e Ações
 
-| Comando | Ação | Descrição |
-|---|---|---|
-| Olhar para a esquerda da tela | Movimentação | Quando o jogador direciona o olhar para a esquerda, a nave começa a se deslocar para esse lado. |
-| Olhar para a direita da tela | Movimentação | Quando o jogador direciona o olhar para a direita, a nave começa a se deslocar para esse lado. |
-| Olhar para cima da tela | Movimentação | Quando o jogador direciona o olhar para cima, a nave começa a se deslocar para a parte superior da tela. |
-| Olhar para baixo da tela | Movimentação | Quando o jogador direciona o olhar para baixo, a nave começa a se deslocar para a parte inferior da tela. |
-| Olhar fixo no botão da tela | Seleção | Para iniciar, continuar ou reiniciar o jogo, o jogador precisa manter o olhar sobre o botão por alguns segundos. |
-| Olhar fixo em alternativa do quiz | Escolha de resposta | A alternativa é selecionada quando o jogador mantém o olhar sobre ela até a confirmação. |
-| Selecionar a cientista | Movimentação | Quando o jogador direciona o olhar para a cientista e clica na personagem, o astronauta começa a se deslocar em direção a NPC. |
-
+> **Nota sobre os controles:** O jogo foi projetado para ser operado via cursor, de modo que os eventos do mouse são mapeados diretamente para o Eyetracker. Nos testes realizados até o momento, a interação foi simulada com o mouse. As descrições abaixo refletem o comportamento final esperado com o Eyetracker, e o mesmo comportamento é reproduzido pelo mouse durante os testes.
+ 
+| Comando (Eyetracker) | Equivalente nos testes (Mouse) | Ação | Descrição |
+|---|---|---|---|
+| Direcionar o olhar para a esquerda | Mover o cursor para a esquerda | Movimentação | A nave se desloca para a esquerda acompanhando a posição do cursor. |
+| Direcionar o olhar para a direita | Mover o cursor para a direita | Movimentação | A nave se desloca para a direita acompanhando a posição do cursor. |
+| Direcionar o olhar para cima | Mover o cursor para cima | Movimentação | A nave se desloca para a parte superior da tela. |
+| Direcionar o olhar para baixo | Mover o cursor para baixo | Movimentação | A nave se desloca para a parte inferior da tela. |
+| Fixar o olhar no botão | Clicar no botão | Seleção | Inicia, continua ou reinicia o jogo. |
+| Fixar o olhar em uma alternativa do quiz | Clicar na alternativa | Escolha de resposta | Seleciona a alternativa do quiz para envio. |
+| Fixar o olhar na cientista e confirmar | Clicar na personagem | Movimentação | O astronauta se desloca em direção à NPC astrofísica. |
+| Clicar em uma carta e clicar no destino | Clicar em uma carta e clicar no destino | Ordenação de cartas | O jogador clica em uma carta de evento (ex: "Big Bang", "Origem da Vida") para selecioná-la. A carta passa a seguir o movimento do cursor (ou do olhar, com o Eyetracker). Em seguida, o jogador clica na posição desejada na linha do tempo para soltá-la. |
+ 
 ---
-
+ 
 ## Combinações de Comandos
-
-| Combinação | Ação | Descrição |
-|---|---|---|
-| Olhar para a direita ou a esquerda + olhar para cima | Movimentação | O jogador pode navegar em direções diagonais, combinando o olhar para cima e para as direções horizontais. |
-
-
+ 
+| Combinação (Eyetracker) | Equivalente nos testes (Mouse) | Ação | Descrição |
+|---|---|---|---|
+| Direcionar o olhar na diagonal | Mover o cursor na diagonal | Movimentação diagonal | O jogador navega em direções diagonais combinando os eixos horizontal e vertical simultaneamente. |
+ 
+ 
 ---
-
+ 
 ## Ações Consequentes
-
+ 
 | Ação | Resultado | Descrição |
 |---|---|---|
 | Movimentação lateral | Deslocamento pela fase | A nave percorre o cenário e interage com os meteoros. |
 | Escolha correta após a colisão | Continuação do jogo | O jogador avança normalmente na fase. |
 | Escolha incorreta após a colisão | Perda de vida | O jogador precisa continuar com mais atenção. |
-| Perder todas as vidas | Game Over | O jogo exibe a tela final, dando a opção de reiniciar. |
+| Perder todas as vidas | Game Over | O jogo exibe uma tela, dando a opção de reiniciar. |
+| Concluir a leitura das informações de um corpo celeste no telescópio | Recebimento de broche | Ao terminar de ler as informações de um corpo celeste (nebulosa, galáxia ou buraco negro), o jogador recebe um broche referente àquele elemento como recompensa. |
 ## 3.8. Implementação Matemática de Animação/Movimento (sprint 4)
 
 *Descreva aqui a função que implementa a movimentação/animação de personagens ou elementos gráficos no seu jogo. Sua função deve se basear em alguma formulação matemática (e.g. fórmula de aceleração). A explicação do funcionamento desta função deve conter notação matemática formal de fórmulas/equações. Se necessário, crie subseções para sua descrição.*
