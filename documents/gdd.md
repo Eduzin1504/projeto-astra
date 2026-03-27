@@ -1023,16 +1023,17 @@ Adicionamos um sistema de vidas que servirá para as partes que envolvem o quiz.
 #### Ilustrações (Capturas de tela):
 <div align="center">
 Figura 26: Tela dos Meteoros<br><br>
- <img src="../assets/tela_mini_tutorial.png" width="500" alt="Título"><br>
- <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
+ <img src="../assets/tela_mini_tutorial.png" width="500" alt="Título"><br>
+ <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
 
-Fizemos pequenos ajustes na fase dos asteroides (src/cenas/ChuvaMeteoros.js), pois o código apresentou um pequeno conflito que fazia aparecer dois asteroides e duas perguntas ao mesmo tempo, o que acabava gerando certo desconforto para o usuário durante a jogabilidade. Assim, realizamos correções para garantir que os elementos apareçam um por vez, deixando a experiência do jogador melhor e mais organizada.
+Fizemos pequenos ajustes na fase dos asteroides (src/cenas/ChuvaMeteoros.js), pois o código apresentou um pequeno conflito que fazia aparecer dois asteroides e duas perguntas ao mesmo tempo, o que acabava gerando certo desconforto para o usuário durante a jogabilidade. Assim, realizamos correções para garantir que os elementos apareçam de forma organizada, melhorando a experiência do jogador.
 
-<div align="center">
-Figura 27: Personagens do jogo<br><br>
- <img src="../assets/Personagens.png" width="500" alt="Título"><br>
- <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
+<div
+align="center">
+Figura 27: Tela dos Meteoros<br><br>
+ <img src="../assets/Personagens.png" width="500" alt="Título"><br>
+ <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
 
 Pensando na jogabilidade, descartamos a ideia inicial de ter quatro personagens jogáveis e optamos por manter apenas um personagem: o astronauta, que vai representar todos os jogadores durante a experiência.
@@ -1042,8 +1043,8 @@ Já o personagem guia, na esquerda da imagem, foi desenvolvido com inspiração 
 <div
 align="center">
 Figura 28: Chegada a terra<br><br>
- <img src="../assets/Chegada_terra.png" width="380" alt="Título"><br>
- <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
+ <img src="../assets/Chegada_terra.png" width="380" alt="Título"><br>
+ <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
 
 Foi adicionada uma nova cena mostrando a chegada à Terra, na qual o jogador visualiza a nave e a astrofísica que atuará como guia. Essa inclusão enriquece a experiência do jogador e facilita a compreensão da progressão entre as fases.
@@ -1051,17 +1052,17 @@ Foi adicionada uma nova cena mostrando a chegada à Terra, na qual o jogador vis
 <div
 align="center">
 Figura 29: Construção da linha do tempo<br><br>
- <img src="../assets/Construção_da_linha_do_tempo.png" width="500" alt="Título"><br>
- <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
+ <img src="../assets/Construção_da_linha_do_tempo.png" width="500" alt="Título"><br>
+ <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
 
-Uma nova cena foi adicionada, relacionada à dinâmica da linha do tempo estelar. Nessa cena, o jogador organiza cartas com termos como “Big Bang”, “Origem da Vida” e outros eventos, posicionando-as corretamente ao longo da linha do tempo. Essa atividade ajuda a compreender a sequência histórica do universo e reforça o aprendizado de forma interativa.
+Uma nova cena foi adicionada, relacionada à dinâmica da linha do tempo estelar. Nessa cena, o jogador organiza cartas com palavras como “Big Bang”, “Origem da Vida” e outros eventos, posicionando-as corretamente ao longo da linha do tempo. Essa atividade ajuda a compreender a sequência histórica do universo e reforça o aprendizado de forma interativa.
 
 <div
 align="center">
 Figura 30: Simulador do telescópio<br><br>
- <img src="../assets/Simulador_de_telescópio.png" width="500" alt="Título"><br>
- <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
+ <img src="../assets/Simulador_de_telescópio.png" width="500" alt="Título"><br>
+ <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
 
 Foi adicionada uma nova cena com o telescópio, onde o jogador tem a sensação de observar o universo de forma imersiva. Na cena, são apresentados três elementos celestes: uma nebulosa, uma galáxia e um buraco negro.
@@ -1071,12 +1072,11 @@ Quando o jogador foca o olhar em um desses elementos, ele se expande, permitindo
 <div
 align="center">
 Figura 31: Saída da Terra<br><br>
- <img src="../assets/tela_pergunta.png" width="500" alt="Título"><br>
- <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
+ <img src="../assets/Decolagem_Terra.png" width="500" alt="Título"><br>
+ <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
 
 Após a fase do telescópio, o jogador sairá da Terra e irá em direção à Marte. No processo, ele terá que desviar de meteoros, assim como tinha feito mais cedo, e caso acerte, ele terá que responder perguntas como a da imagem acima. Caso erre três vezes, uma tela de Game Over aparecerá, e ele terá que jogar a fase novamente.
-
 
 #### Dificuldades encontradas:
 
@@ -1092,18 +1092,11 @@ Animações: No início do desenvolvimento, a criação e implementação de ani
 
 Implementação da narração em todo o jogo: Inserir a narração ao longo de todas as fases para guiar o jogador e explicar os conceitos apresentados durante a experiência.
 
-
-
 Desenvolvimento das cenas de Marte: Implementar as cenas planejadas, como a análise das regiões do planeta, o giro da nave, a aterrissagem e a exploração do ambiente marciano.
-
-
 
 Sistema de interação com os elementos: Programar a interação com os objetos do cenário, permitindo que o jogador clique nos elementos para abrir modais com informações e coletar itens.
 
-
-
 Ajustes e melhorias no código existente: Revisar e ajustar o código que já foi desenvolvido no jogo para garantir que as novas funcionalidades funcionem corretamente dentro da estrutura atual.
-
 
 Implementação das perguntas finais: Desenvolver a etapa final do jogo com perguntas relacionadas ao conteúdo aprendido, oferecendo feedback para as respostas do jogador.
 
