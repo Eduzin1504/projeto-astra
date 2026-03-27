@@ -38,7 +38,7 @@ const perguntas = [
             "5 ANOS-LUZ",
             "6 ANOS-LUZ"
         ],
-        correta: 1 // indice da opção correta
+        correta: [1] // indice da opção correta
     },
     {
         ...stylePadrao,
@@ -50,7 +50,7 @@ const perguntas = [
             "MONITORAR O CLIMA E AS NUVENS DA ATMOSFERA TERRESTRE.",
             "ENVIAR ASTRONAUTAS PARA EXPLORAR OUTROS PLANETAS."
         ],
-        correta: 1
+        correta: [1]
     },
     {
         ...stylePadrao,
@@ -59,14 +59,14 @@ const perguntas = [
             lineSpacing: 15                
         },
         titulo: "VAMOS PRATICAR!",
-        descricao: "NA CHAMADA “LINHA DO TEMPO CÓSMICA”, OS CIENTISTAS ORGANIZAM OS PRINCIPAIS ACONTECIMENTOS DO UNIVERSO DESDE O SEU INÍCIO. DE ACORDO COM A TEORIA DO BIG BANG, O QUE ACONTECEU PRIMEIRO NA HISTÓRIA DO UNIVERSO?",
+        descricao: "DE ACORDO COM A TEORIA DO BIG BANG, QUAL FOI O PRIMEIRO EVENTO DO UNIVERSO?",
         alternativas: [
             "A FORMAÇÃO DO PLANETA TERRA.",
             "O SURGIMENTO DOS DINOSSAUROS.",
             "A GRANDE EXPANSÃO INICIAL QUE DEU ORIGEM AO UNIVERSO.",
             "A FORMAÇÃO DO SISTEMA SOLAR."
         ],
-        correta: 2
+        correta: [2]
     }
 ];
 
