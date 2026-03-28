@@ -1264,7 +1264,6 @@ A Tabela 1 apresenta a pré-condição, que define o estado inicial ou cenário 
 <div align="center">
  Tabela 1: Caso de Teste Astra<br><br>
 </div>
-
 | Tela | Pré-condição | Descrição do Teste | Pós-condição | Data | Responsável |
 |------|--------------|-------------------|--------------|------|-------------|
 | 1 | Jogador acessou a URL inicial do jogo. | Clicar no botão **"Vamos começar"**. | O jogo redireciona o jogador para a próxima tela **"Sistema Solar"**. | 26/02 | Julia Khristina |
@@ -1283,6 +1282,8 @@ A Tabela 1 apresenta a pré-condição, que define o estado inicial ou cenário 
 | 6 | Modal de pergunta aberto. | Feedback da alternativa visível ao jogador. | O botão **"Enviar"** foi desativado/removido da tela. | 26/02 | Julia Khristina |
 | 6 | Modal de pergunta aberto. | Feedback da alternativa visível ao jogador. | Após 2 segundos, o modal será fechado, voltando a chuva de meteoros. | 26/02 | Julia Khristina |
 | 6 | O jogador está na tela **"Terra_Marte"**. | Todas as alternativas já foram respondidas. | O jogo redireciona o jogador para a próxima tela. | 26/02 | Julia Khristina |
+| 6 | O jogador está na tela **"Terra_Marte"**. | O jogador errou uma questão | O jogador perderá uma vida | 27/03 | Eduardo Maciel |
+| 6 | O jogador está na tela **"Terra_Marte"**. | O jogador ficou sem vidas | A cena reiniciará junto com as vidas do jogador que serão restauradas| 27/03 | Eduardo Maciel |
 | 7 | O jogador está na tela de leitura, que exibe as primeiras palavras do conteúdo do slide. | Mover o mouse em sentido para baixo. | O texto desce, revelando o conteúdo seguinte do slide. | 27/03 | Eduardo Maciel |
 | 7 | O jogador está na tela de leitura, que exibe as primeiras palavras do conteúdo do slide. | Mover o mouse em sentido para cima. | O texto sobe, retornando ao conteúdo anterior do slide. | 27/03 | Eduardo Maciel |
 | 8 | O jogador está no modal de slides com explicações sobre os terrenos de Marte. | Clicar em uma das setas repetidamente, avançando o conteúdo do modal até o último slide. | O jogador é redirecionado para a tela de confirmação de escolha. | 27/03 | Eduardo Maciel |
@@ -1292,6 +1293,7 @@ A Tabela 1 apresenta a pré-condição, que define o estado inicial ou cenário 
 | 11 | O jogador concluiu todas as interações do cenário de Marte 1. | O sistema carrega automaticamente o cenário de Marte 2. | O cenário de Marte 2 é iniciado e exibido corretamente para o jogador. | 27/03 | Eduardo Maciel |
 | 12 | O jogador está na tela de combinação de elementos, com os itens coletados disponíveis na prateleira. | Arrastar os elementos da prateleira para os círculos disponíveis na tela. | Cada elemento é posicionado corretamente no círculo de destino. | 27/03 | Eduardo Maciel |
 | 12 | Todos os círculos da tela de combinação estão ocupados, cada um com um único elemento. | Clicar no botão **"Enviar"**. | O jogador é redirecionado para a tela de feedback com o resultado da combinação. | 27/03 | Eduardo Maciel |
+| 13 | O jogador está na tela de Marte_BuracoNegro | O jogador sobreviveu a última chuva de meteoros  | O jogador é redirecionado para a tela de encerramento em que será parabenizado. | 27/03 | Eduardo Maciel |
 
 <div align="center">
  <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
