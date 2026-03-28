@@ -659,10 +659,10 @@ O jogador assume o papel de um explorador espacial que deve viajar pelo Sistema 
 | Escolha incorreta após a colisão | Perda de vida | O jogador precisa continuar com mais atenção. |
 | Perder todas as vidas | Game Over | O jogo exibe uma tela, dando a opção de reiniciar. |
 | Concluir a leitura das informações de um corpo celeste no telescópio | Recebimento de broche | Ao terminar de ler as informações de um corpo celeste (nebulosa, galáxia ou buraco negro), o jogador recebe um broche referente àquele elemento como recompensa. |
-## 3.8. Implementação Matemática de Animação/Movimento (sprint 4)
-=======
+## 3.8. Implementação Matemática de Animação/Movimento
+
 | Perder todas as vidas | Game Over | O jogo exibe a tela final, dando a opção de reiniciar. |
->>>>>>> b4a13e807f1d1e4a982ea34f191a7295be18e480
+
 
 ## 3.8 Modelagem Matemática — Movimento do Meteoro
 
