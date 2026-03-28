@@ -1264,6 +1264,7 @@ A Tabela 1 apresenta a pré-condição, que define o estado inicial ou cenário 
 <div align="center">
  Tabela 1: Caso de Teste Astra<br><br>
 </div>
+
 | Tela | Pré-condição | Descrição do Teste | Pós-condição | Data | Responsável |
 |------|--------------|-------------------|--------------|------|-------------|
 | 1 | Jogador acessou a URL inicial do jogo. | Clicar no botão **"Vamos começar"**. | O jogo redireciona o jogador para a próxima tela **"Sistema Solar"**. | 26/02 | Julia Khristina |
