@@ -1,4 +1,5 @@
 // criar modal reutilizável
+import config from '../global/config.js';
 export default class Modal {
     // recebe a scene do Phaser, dimensões, cor de fundo e raio dos cantos
     constructor(scene, width, height, posx, posy, color = 0xffffff, radius = 32) {
@@ -22,13 +23,13 @@ export default class Modal {
         var x;
         var y;
         if(posx == 2){
-            x = scene.scale.width / 2;
+            x = scene.scale.width * 0.50;
         }
         else{
             x = posx;
         }
         if(posy == 2){
-            y = scene.scale.height / 2;
+            y = scene.scale.height * 0.50;
         }
         else{
             y = posy;
@@ -53,6 +54,8 @@ export default class Modal {
 
     // monta o conteúdo do modal (pergunta, texto, alternativas e botões)
     setPergunta(dados) {
+        this.perguntaMarte = dados.perguntaMarte === true;
+
         // remove todos os elementos anteriores
         this.container.removeAll(true);
         // redesenha o fundo
@@ -64,12 +67,12 @@ export default class Modal {
 
         // Verifica se existem alternativas
         const possuiAlternativas = !!(dados.alternativas && Array.isArray(dados.alternativas) && dados.alternativas.length > 0);
-        const tamanhoFonte = dados.fontSizeAlternativas || '18px';
+        const tamanhoFonte = dados.fontSizeAlternativas || `${Math.round(18 * config.fonteEscolhida)}px`;
 
         // --- TÍTULO ---
         const estiloPadraoTitulo = {
-            fontSize: '80px',
-            fontFamily: 'Poppins',
+            fontSize: `${Math.round(80 * config.fonteEscolhida)}px`,
+            fontFamily: 'APHONT',
             color: '#000000',
             fontWeight: '700',
             align: 'center',
@@ -86,9 +89,9 @@ export default class Modal {
 
         // --- DESCRIÇÃO ---
         const estiloPadraoDesc = {
-            fontSize: '45px',
-            fontFamily: 'Poppins',
-            fontWeight: '500',
+            fontSize: `${Math.round(45 * config.fonteEscolhida)}px`,
+            fontFamily: 'APHONT',
+            fontWeight: '700',
             lineSpacing: 15,
             color: '#000000',
             align: 'center',
@@ -132,7 +135,7 @@ export default class Modal {
                 // criar o texto 
                 const txtAlt = this.scene.add.text(posX, posY, textoAlt.toUpperCase(), {
                     fontSize: tamanhoFonte,
-                    fontFamily: 'Poppins', 
+                    fontFamily: 'APHONT',
                     fontWeight: '900',         
                     color: '#000000', 
                     align: 'center', 
@@ -170,8 +173,8 @@ export default class Modal {
                     bgEnviar.fillRoundedRect(-larguraBtn / 2, -alturaBtn / 2, larguraBtn, alturaBtn, 12);
 
                     const txtEnviar = this.scene.add.text(0, 0, "ENVIAR", {
-                        fontSize: '22px',
-                        fontFamily: 'Poppins',
+                        fontSize: `${Math.round(22 * config.fonteEscolhida)}px`,
+                        fontFamily: 'APHONT',
                         fontWeight: '900',
                         color: '#ffffff' 
                     }).setOrigin(0.5);
@@ -206,7 +209,7 @@ export default class Modal {
                     // atualiza o visual de todos os cards
                     this.objetosAlternativas.forEach((obj, i) => {
                         obj.graphics.clear();
-                        const tamanhoFonte = dados.fontSizeAlternativas || '18px'; // usa o que vem da lista ou 18px por padrão
+                        const tamanhoFonte = dados.fontSizeAlternativas || `${Math.round(18 * config.fonteEscolhida)}px`; // usa o que vem da lista ou 18px por padrão
                         
                         if (i === index) {
                             // opção selecionada: borda preta e fundo branco
@@ -236,10 +239,20 @@ export default class Modal {
         const btnY = dados.yBotao !== undefined ? dados.yBotao : (this.height / 2 - 70);
         const btnW = dados.larguraBotao !== undefined ? dados.larguraBotao : 240;
         const btnH = dados.alturaBotao !== undefined ? dados.alturaBotao : 60;
-        const btnFont = dados.fontSizeBotao !== undefined ? dados.fontSizeBotao : '40px';
-        const bgBtn = this.scene.add.graphics().fillStyle(0xEBD973, 1).fillRoundedRect(-(btnW / 2), -(btnH / 2), btnW, btnH, 20);
+        const btnFont = dados.fontSizeBotao !== undefined ? dados.fontSizeBotao : `${Math.round(40 * config.fonteEscolhida)}px`;
+        const bgBtn = this.scene.add.graphics();
+
+        bgBtn.lineStyle(4, 0x00000, 1); // espessura 4, cor preta
+        bgBtn.fillStyle(0xEBD973, 1);
+
+        // desenha o fundo
+        bgBtn.fillRoundedRect(-(btnW / 2), -(btnH / 2), btnW, btnH, 20);
+
+        // desenha a borda
+        bgBtn.strokeRoundedRect(-(btnW / 2), -(btnH / 2), btnW, btnH, 20);
+        
         const txtBtn = this.scene.add.text(0, 0, dados.textoBotao || "CONTINUAR", {
-            fontSize: btnFont, fontFamily: 'Poppins', fontWeight: '700', color: '#000000'
+            fontSize: btnFont, fontFamily: 'APHONT',fontWeight: '700', color: '#000000'
         }).setOrigin(0.5).setScale(0.5);
         const zonaAcao = this.scene.add.rectangle(0, 0, btnW, btnH, 0, 0).setInteractive({ useHandCursor: true });        
         this.botaoAcaoGeral = this.scene.add.container(0, btnY, [bgBtn, txtBtn, zonaAcao]);
@@ -253,29 +266,34 @@ export default class Modal {
         });
 
         this.container.add(this.botaoAcaoGeral);
+
+        const escalaDesejada = dados.escalaBotao !== undefined ? dados.escalaBotao : 1;
+        this.botaoAcaoGeral.setScale(escalaDesejada);
     }
 
     // mostra o feedback visual (certo / errado)
     apresentarFeedback(indiceCorreto) {
         this.objetosAlternativas.forEach((obj, i) => {
-            obj.graphics.clear();
+            if (!this.perguntaMarte) {
+                obj.graphics.clear();
 
-            let corFinal;
-            let alpha = 1;
+                let corFinal;
+                let alpha = 1;
 
-            if (i === indiceCorreto) {
-                // Se for a correta, fica verde
-                corFinal = 0x7DA854; 
-            } else if (i === this.alternativaSelecionada) {
-                // Se escolher a errada, fica vermelha
-                corFinal = 0xFF0000; 
-            } else {
-                // Mantém a cor original (0xEF766D), mas com transparência (0.3)
-                corFinal = 0xEF766D; 
-                alpha = 0.3; 
-            }
+                if (indiceCorreto.includes(i)) {
+                    // Se for a correta, fica verde
+                    corFinal = 0x7DA854; 
+                } else if (i === this.alternativaSelecionada) {
+                    // Se escolher a errada, fica vermelha
+                    corFinal = 0xFF0000; 
+                } else {
+                    // Mantém a cor original (0xEF766D), mas com transparência (0.3)
+                    corFinal = 0xEF766D; 
+                    alpha = 0.3; 
+                }
 
-            obj.graphics.fillStyle(corFinal, alpha);
+                obj.graphics.fillStyle(corFinal, alpha);
+            } 
             
             // Redesenha usando as propriedades salvas no objeto
             obj.graphics.fillRoundedRect(
@@ -288,9 +306,19 @@ export default class Modal {
         });
     }
 
+    // ativa o overlay escuro — chamar só nas cenas que precisam
+    enableOverlay() {
+        this.overlay = this.scene.add.rectangle(
+            this.scene.scale.width * 0.50, this.scene.scale.height * 0.50,
+            this.scene.scale.width, this.scene.scale.height,
+            0x0a0d30
+        ).setDepth(this.container.depth - 1).setVisible(false);
+    }
+
     // exibe o modal
-    show() { 
-        this.container.setVisible(true); 
+    show() {
+        if (this.overlay) this.overlay.setVisible(true);
+        this.container.setVisible(true);
     }
     
     // exibe com animação
@@ -307,25 +335,28 @@ export default class Modal {
     }
 
     // esconde o modal
-    hide() { 
-        this.container.setVisible(false); 
+    hide() {
+        if (this.overlay) this.overlay.setVisible(false);
+        this.container.setVisible(false);
     }
 
-    hide_slow() { 
+    hide_slow() {
         this.scene.tweens.add({
             targets: this.container,
             alpha: { from: 1, to: 0 },
             duration: 400,
             ease: 'Sine.easeInOut',
             onComplete: () => {
-                this.container.setVisible(false)
+                if (this.overlay) this.overlay.setVisible(false);
+                this.container.setVisible(false);
                 this.container.setAlpha(1);
             }
         });
     }
 
     // remove o modal da memória
-    destroy() { 
-        this.container.destroy(); 
+    destroy() {
+        if (this.overlay) this.overlay.destroy();
+        this.container.destroy();
     }
 }

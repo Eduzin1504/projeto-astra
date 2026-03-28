@@ -38,7 +38,7 @@ const perguntas2 = [
             "A DISTÂNCIA QUE A LUZ PERCORRE EM UM DIA",
             "A DISTÂNCIA ENTRE MARTE E JÚPITER"
         ],
-        correta: 1 // indice da opção correta
+        correta: [1] // indice da opção correta
     },
     {
         ...stylePadrao,
@@ -50,7 +50,7 @@ const perguntas2 = [
             "299.195.740 KM. ",
             "1.495.978.700 KM."
         ],
-        correta: 2
+        correta: [2]
     },
     {
         ...stylePadrao,
@@ -66,7 +66,7 @@ const perguntas2 = [
             "A DISTÂNCIA QUE A LUZ PERCORRE EM UM ANO.",
             "A DISTÂNCIA DA TERRA AO SOL."
         ],
-        correta: 2
+        correta: [2]
     },
     {
         ...stylePadrao,
@@ -82,7 +82,7 @@ const perguntas2 = [
             "A LUZ LEVA 4,24 ANOS PARA CHEGAR ATÉ NÓS.",
             "A LUZ LEVA 4,24 HORAS PARA CHEGAR ATÉ NÓS."
         ],
-        correta: 2
+        correta: [2]
     },
     {
         ...stylePadrao,
@@ -98,7 +98,7 @@ const perguntas2 = [
             "3 × 10¹⁰ M",
             "3 × 10¹¹ M"
         ],
-        correta: 3
+        correta: [3]
     }
 ];
 
