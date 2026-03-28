@@ -657,7 +657,6 @@ O jogador assume o papel de um explorador espacial que deve viajar pelo Sistema 
 | Movimentação lateral | Deslocamento pela fase | A nave percorre o cenário e interage com os meteoros. |
 | Escolha correta após a colisão | Continuação do jogo | O jogador avança normalmente na fase. |
 | Escolha incorreta após a colisão | Perda de vida | O jogador precisa continuar com mais atenção. |
-<<<<<<< HEAD
 | Perder todas as vidas | Game Over | O jogo exibe uma tela, dando a opção de reiniciar. |
 | Concluir a leitura das informações de um corpo celeste no telescópio | Recebimento de broche | Ao terminar de ler as informações de um corpo celeste (nebulosa, galáxia ou buraco negro), o jogador recebe um broche referente àquele elemento como recompensa. |
 ## 3.8. Implementação Matemática de Animação/Movimento (sprint 4)
