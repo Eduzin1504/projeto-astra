@@ -661,7 +661,6 @@ O jogador assume o papel de um explorador espacial que deve viajar pelo Sistema 
 | Concluir a leitura das informações de um corpo celeste no telescópio | Recebimento de broche | Ao terminar de ler as informações de um corpo celeste (nebulosa, galáxia ou buraco negro), o jogador recebe um broche referente àquele elemento como recompensa. |
 ## 3.8. Implementação Matemática de Animação/Movimento
 
-| Perder todas as vidas | Game Over | O jogo exibe a tela final, dando a opção de reiniciar. |
 
 
 ## 3.8 Modelagem Matemática — Movimento do Meteoro
