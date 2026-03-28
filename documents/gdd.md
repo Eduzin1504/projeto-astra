@@ -1233,7 +1233,7 @@ Na fase de criação da base espacial, os itens coletados são utilizados na for
 
 <div align="center"> Figura 41: Criação da base espacial<br><br> <img src="../assets/criar.png" width="500" alt="Título"><br> <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br> </div>
 
-m seguida, é apresentada a última cena da fase de Marte, com um modal que parabeniza o jogador pela conclusão, ao mesmo tempo em que o prepara para o desafio final. Ao clicar no botão “Estou pronto”, o jogador é direcionado para a fase final do jogo Astra.
+Em seguida, é apresentada a última cena da fase de Marte, com um modal que parabeniza o jogador pela conclusão, ao mesmo tempo em que o prepara para o desafio final. Ao clicar no botão “Estou pronto”, o jogador é direcionado para a fase final do jogo Astra.
 
 <div align="center"> Figura 42: Finalização da Fase Marte<br><br> <img src="../assets/fim_marte.png" width="500" alt="Título"><br> <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br> </div>
 
@@ -1247,7 +1247,11 @@ O desenvolvimento das fases da Terra e de Marte evidencia a evolução do jogo A
 
 Durante a implementação, surgiram desafios importantes, como a criação de uma estrutura responsiva consistente para diferentes tamanhos de tela e dispositivos. Também exigiu atenção a alteração da estrutura inicial do modal adaptado, com objetivo de incluir um overlay sem alterar o código já existente.
 
-Como próximos passos, estão previstos o acréscimo de áudios explicativos na fase de Marte e melhorias na dinâmica da linha do tempo, com a implementação de seleção automática de campos, deixando ao jogador apenas a ação de escolher a carta correspondente. Além disso, será removido o sistema de exibição contínua de texto na apresentação das regiões de Marte, devido à identificação de poluição visual e alta carga cognitiva.
+Como próximos passos, estão previstos a adição de áudios explicativos na fase de Marte e o aprimoramento da dinâmica da linha do tempo, com a implementação de seleção automática de campos, deixando ao jogador apenas a escolha da carta correspondente. Também será removido o sistema de exibição contínua de texto na apresentação das regiões de Marte, devido à identificação de poluição visual e alta carga cognitiva.
+
+Além disso, será implementado um sistema de salvaguarda, com o objetivo de minimizar perdas de progresso, permitindo a atualização da tela sem comprometer a continuidade do jogo e garantindo a retomada do ponto já alcançado pelo jogador ao longo do Astra. 
+
+Adicionalmente, a equipe, em conjunto com os professores, irá definir critérios para avaliação e classificação dos elementos do jogo, visando aprimorar a organização e a clareza dessas informações na documentação do projeto.
 
 
 ## 4.5. Revisão do MVP
