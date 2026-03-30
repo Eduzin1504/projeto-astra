@@ -460,7 +460,7 @@ Nesse espaço, são apresentadas diversas atividades, como a construção de uma
 
 ### 3.3.3. Condições climáticas e temporais
 
-Nosso jogo é ambientado no espaço sideral, um ambiente que não apresenta condições climáticas ou variações temporais como as observadas na Terra. Dessa forma, fatores como chuva, órbita, temperatura ou ciclos de dia e noite não influenciam a dinâmica do jogo, não sendo elementos relevantes para a construção da gameplay.
+Nosso jogo é ambientado no espaço sideral, um ambiente que não apresenta condições climáticas ou variações temporais como as observadas na Terra. Por isso, fatores como chuva, variações de temperatura e ciclos de dia e noite não influenciam a dinâmica do jogo, não sendo considerados elementos relevantes para a construção da gameplay.
 
 ### 3.3.4. Concept Art
 
