@@ -4,14 +4,14 @@ export default class Aterrissagem_terra extends Phaser.Scene {
     }
  
     preload() {
-        //carregamento dos personagens, elementos e cenário.
-        this.load.image('nave', 'style/assets/nave.png');
-        this.load.image('base', 'style/assets/base.png');
-        this.load.image('nasa', 'style/assets/Nasa.svg');
-        this.load.image('fundo', 'style/assets/fundo_terra.svg');
-        this.load.image('caminho', 'style/assets/caminho.png');
-        this.load.image('guia', 'style/assets/cientista-frente.svg');
-        this.load.image('pause', 'style/assets/botao_pause.svg');
+       //carregamento dos personagens, elementos e cenário.
+        this.load.image('nave',    'assets/images/nave.png');
+        this.load.image('base',    'assets/images/base.png');
+        this.load.image('nasa',    'assets/images/Nasa.svg');
+        this.load.image('fundo',   'assets/images/fundo_terra.svg');
+        this.load.image('caminho', 'assets/images/caminho.png');
+        this.load.image('guia',    'assets/images/cientista-frente.svg');
+        this.load.image('pause',   'assets/images/botao_pause.svg');
     }
  
     create() {

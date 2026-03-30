@@ -16,11 +16,11 @@ export default class Sistema_Solar extends Phaser.Scene {
 
     // carrega os assets da cena
     preload() {
-        this.load.image('terra', 'style/assets/terra.png');
-        this.load.image('venus', 'style/assets/venus.png');
-        this.load.image('mercurio', 'style/assets/mercurio.png');
-        this.load.image('sol', 'style/assets/sol.png');
-        this.load.image('pause', 'style/assets/botao_pause.svg');
+        this.load.image('terra',    'assets/images/terra.png');
+        this.load.image('venus',    'assets/images/venus.png');
+        this.load.image('mercurio', 'assets/images/mercurio.png');
+        this.load.image('sol',      'assets/images/sol.png');
+        this.load.image('pause',    'assets/images/botao_pause.svg');
     }
 
     // Método onde os objetos são criados

@@ -10,16 +10,15 @@ export default class Telescopio extends Phaser.Scene {
     }
  
     preload() {
-        //carregamento dos personagens, elementos e cenário.
-        this.load.image('pause', 'style/assets/botao_pause.svg');
-        this.load.image('observatorio',          'style/assets/observatorio.png');
-        this.load.image('telescopio',            'style/assets/telescopio.svg');
-        this.load.image('astronauta-telescopio', 'style/assets/Astronauta_de_Costas.svg');
-        this.load.image('cientista-telescopio',  'style/assets/cientista-costas.svg');
-        this.load.image('direita',               'style/assets/seta_direita.png');
-        this.load.image('esquerda',              'style/assets/seta_esquerda.png');
-        this.load.image('cientista',             'style/assets/cientista-frente.svg');
-        this.load.audio('audioTelescopio', '../assets/audios/Audio_Telescopio.mp3');
+        this.load.image('pause',                'assets/images/botao_pause.svg');
+        this.load.image('observatorio',         'assets/images/observatorio.png');
+        this.load.image('telescopio',           'assets/images/telescopio.svg');
+        this.load.image('astronauta-telescopio','assets/images/Astronauta_de_Costas.svg');
+        this.load.image('cientista-telescopio', 'assets/images/cientista-costas.svg');
+        this.load.image('direita',              'assets/images/seta_direita.png');
+        this.load.image('esquerda',             'assets/images/seta_esquerda.png');
+        this.load.image('cientista',            'assets/images/cientista-frente.svg');
+        this.load.audio('audioTelescopio',      'assets/sounds/Audio_Telescopio.mp3');
     }
  
     create() {

@@ -13,12 +13,12 @@ export default class Cena_linha_tempo extends Phaser.Scene {
 
     preload() {
         // assets visuais das cartas e do fundo dos modais
-        this.load.image('Via_lactea_Galaxias',          './style/assets/Via_lactea_Galaxias.svg');
-        this.load.image('Surgimento_do_sistema_solar',  './style/assets/Surgimento_do_sistema_solar.svg');
-        this.load.image('Origem_da_vida',               './style/assets/Origem_da_vida.svg');
-        this.load.image('Primeiras_estrelas',           './style/assets/Primeiras_estrelas.svg');
-        this.load.image('Cartao',                       './style/assets/Modal_respostas.svg');
-        this.load.image('pause', 'style/assets/botao_pause.svg');
+        this.load.image('Via_lactea_Galaxias',         'assets/images/Via_lactea_Galaxias.svg');
+        this.load.image('Surgimento_do_sistema_solar', 'assets/images/Surgimento_do_sistema_solar.svg');
+        this.load.image('Origem_da_vida',              'assets/images/Origem_da_vida.svg');
+        this.load.image('Primeiras_estrelas',          'assets/images/Primeiras_estrelas.svg');
+        this.load.image('Cartao',                      'assets/images/Modal_respostas.svg');
+        this.load.image('pause',                       'assets/images/botao_pause.svg');
     }
 
     create() {

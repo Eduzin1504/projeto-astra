@@ -9,8 +9,8 @@ export default class SistemaSolarModal extends Phaser.Scene {
     }
 
     preload() {
-        this.load.image('sistema_solar', './style/assets/Sistema_Solar.svg');
-        this.load.image('pause', 'style/assets/botao_pause.svg');
+       this.load.image('sistema_solar', 'assets/images/Sistema_Solar.svg');
+       this.load.image('pause',         'assets/images/botao_pause.svg');
     }
 
     create() {

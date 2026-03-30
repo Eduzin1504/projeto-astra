@@ -8,7 +8,7 @@ export default class PrimeiroTutorial extends Phaser.Scene {
         super("PrimeiroTutorial");
     }
     preload() {
-        this.load.image('pause', 'style/assets/botao_pause.svg');
+        this.load.image('pause', 'assets/images/botao_pause.svg');
     }
     create() {
         const { width, height } = this.scale;

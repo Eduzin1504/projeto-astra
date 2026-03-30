@@ -7,16 +7,16 @@ export default class RegioesMarte extends Phaser.Scene {
     }
 
     preload() {
-        this.load.image('mapa', 'style/assets/Mapa_Marte.svg');
-        this.load.image('direita',   'style/assets/seta_direita.png');
-        this.load.image('esquerda',  'style/assets/seta_esquerda.png');
-        this.load.image('branco', 'style/assets/Bola_Branca.svg');
-        this.load.image('laranja', 'style/assets/Bola_Laranja.svg');
-        this.load.image('ciano', 'style/assets/Bola_Ciano.svg');
-        this.load.image('azul', 'style/assets/Bola_Azul.svg');
-        this.load.image('roxo', 'style/assets/Bola_Roxa.svg');
-        this.load.image('vazio', 'style/assets/Bola_Branca.svg');
-        this.load.image('pause', 'style/assets/botao_pause.svg');
+        this.load.image('mapa',     'assets/images/Mapa_Marte.svg');
+        this.load.image('direita',  'assets/images/seta_direita.png');
+        this.load.image('esquerda', 'assets/images/seta_esquerda.png');
+        this.load.image('branco',   'assets/images/Bola_Branca.svg');
+        this.load.image('laranja',  'assets/images/Bola_Laranja.svg');
+        this.load.image('ciano',    'assets/images/Bola_Ciano.svg');
+        this.load.image('azul',     'assets/images/Bola_Azul.svg');
+        this.load.image('roxo',     'assets/images/Bola_Roxa.svg');
+        this.load.image('vazio',    'assets/images/Bola_Branca.svg');
+        this.load.image('pause',    'assets/images/botao_pause.svg');
     }
 
     create () {

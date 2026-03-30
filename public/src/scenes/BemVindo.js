@@ -13,7 +13,7 @@ export default class BemVindo extends Phaser.Scene {
     }
  
     preload() {
-        this.load.image('pause', 'style/assets/botao_pause.svg');
+        this.load.image('pause', 'assets/images/botao_pause.svg');
     }
  
     // método executado quando a cena é criada

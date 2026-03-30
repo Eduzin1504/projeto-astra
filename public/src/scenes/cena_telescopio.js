@@ -12,15 +12,15 @@ export default class Cena_zoom extends Phaser.Scene {
 
     preload() {
         // assets dos astros observáveis e elementos visuais da cena
-        this.load.image('astro1',     './style/assets/Buraco_Negro.svg');
-        this.load.image('astro2',     './style/assets/Galaxia_Andromeda.svg');
-        this.load.image('astro3',     './style/assets/Nebulosa.svg');
-        this.load.svg('Lente',      './style/assets/Telescopio_terra.svg', { width: 10000 });
-        this.load.image('Container',  './style/assets/Coletor_Objetos_Coletaveis.svg');
-        this.load.image('Badge1',     './style/assets/Medalha_Buraco_Negro.svg');
-        this.load.image('Badge2',     './style/assets/Medalha_Galaxia_Andromeda.svg');
-        this.load.image('Badge3',     './style/assets/Medalha_Nubulosa.svg');
-        this.load.image('pause', 'style/assets/botao_pause.svg');
+        this.load.image('astro1',    'assets/images/Buraco_Negro.svg');
+        this.load.image('astro2',    'assets/images/Galaxia_Andromeda.svg');
+        this.load.image('astro3',    'assets/images/Nebulosa.svg');
+        this.load.svg('Lente',       'assets/images/Telescopio_terra.svg', { width: 10000 });
+        this.load.image('Container', 'assets/images/Coletor_Objetos_Coletaveis.svg');
+        this.load.image('Badge1',    'assets/images/Medalha_Buraco_Negro.svg');
+        this.load.image('Badge2',    'assets/images/Medalha_Galaxia_Andromeda.svg');
+        this.load.image('Badge3',    'assets/images/Medalha_Nubulosa.svg');
+        this.load.image('pause',     'assets/images/botao_pause.svg');
     }
 
     create() {

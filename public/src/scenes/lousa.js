@@ -10,11 +10,11 @@ export default class Lousa extends Phaser.Scene {
     }
 
     preload() {
-        this.load.image('direita',   'style/assets/seta_direita.png');
-        this.load.image('esquerda',  'style/assets/seta_esquerda.png');
-        this.load.image('cientista', 'style/assets/cientista-frente.svg');
-        this.load.image('pause', 'style/assets/botao_pause.svg');
-        this.load.audio('instrucao', '../assets/audios/Primeira_instrucao.mp3');
+        this.load.image('direita',   'assets/images/seta_direita.png');
+        this.load.image('esquerda',  'assets/images/seta_esquerda.png');
+        this.load.image('cientista', 'assets/images/cientista-frente.svg');
+        this.load.image('pause',     'assets/images/botao_pause.svg');
+        this.load.audio('instrucao', 'assets/sounds/Primeira_instrucao.mp3');
     }
 
     create() {
