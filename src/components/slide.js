@@ -1,3 +1,4 @@
+// Painel de slide com fundo arredondado, título, texto com scroll e botão de navegação.
 import TextScroll from "./textScroll.js";
 import config from "../global/config.js";
 
@@ -9,17 +10,16 @@ export default class Slide {
         this.larguraTexto = yLimite;
         this.altura = altura;
 
+        // Fundo branco com bordas arredondadas.
         this.graphics = cena.add.graphics();
         this.graphics.fillStyle(0xffffff, 1);
         this.graphics.fillRoundedRect(x, y, largura, altura, curva);
 
-        const textoCompleto = texto;
-
+        // Área de texto rolável ocupa o espaço abaixo do título.
         const alturaTexto = (y + altura) - yTexto - 50;
-        this.textoScroll = new TextScroll(this.cena, this.xTexto, this.yTexto, textoCompleto, this.larguraTexto, alturaTexto);
+        this.textoScroll = new TextScroll(this.cena, this.xTexto, this.yTexto, texto, this.larguraTexto, alturaTexto);
 
-        const tituloTexto = titulo;
-        this.tituloObj = cena.add.text(xTitulo, yTitulo, tituloTexto, {
+        this.tituloObj = cena.add.text(xTitulo, yTitulo, titulo, {
             fontSize: '60px',
             fill: '#000000',
             fontFamily: 'APHONT',
@@ -27,18 +27,17 @@ export default class Slide {
             wordWrap: { width: yLimite },
         }).setOrigin(0.5);
 
+        // Botão de avanço: aceita nome de cena ou função personalizada.
         this.play = cena.add.image(xPlay, yPlay, 'direita').setScale(0.12).setInteractive().setOrigin(0.5);
-
         this.play.on('pointerdown', () => {
-            if (typeof novaCena === 'function') {
-                novaCena();
-            } else {
-                cena.scene.start(novaCena);
-            }
+            if (typeof novaCena === 'function') novaCena();
+            else cena.scene.start(novaCena);
         });
+
         this.visivel(false);
     }
 
+    // Mostra ou oculta todos os elementos do slide.
     visivel(mostrar) {
         this.graphics.setVisible(mostrar);
         this.tituloObj.setVisible(mostrar);
@@ -46,7 +45,8 @@ export default class Slide {
         this.textoScroll.setVisivel(mostrar);
     }
 
-    atualizarTamanho () {
+    // Reescala título e texto conforme a preferência de fonte do usuário.
+    atualizarTamanho() {
         const escala = config.fonteEscolhida || 1;
         if (this.tituloObj) {
             this.tituloObj.setFontSize(`${Math.round(60 * escala)}px`);
