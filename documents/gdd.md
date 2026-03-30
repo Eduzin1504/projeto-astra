@@ -367,7 +367,7 @@ A partir desse desafio, inicia-se um ciclo: após cada exploração, o jogador p
 </div>
 
 
-É uma espaçonave que navegará entre planetas, estrelas, nebulosas e outros corpos celestes. A sua exploração envolve uma pausa na Terra e em Marte, na qual a nave recebe algumas melhorias e reparos para continuar as descobertas.
+É uma espaçonave que navegará entre planetas, estrelas, nebulosas e outros corpos celestes. Sua exploração envolve uma pausa na Terra e em Marte, onde a nave receberá algumas melhorias e reparos para continuar as descobertas.
 
 ### ASTRONAUTA
 
