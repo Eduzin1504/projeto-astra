@@ -1,0 +1,12 @@
+pages:
+    stage: deploy
+    script:
+        - echo "Preparando GitLab Pages..."
+        - mkdir -p public
+        - find public -mindepth 1 -maxdepth 1 -exec rm -rf {} +
+        - cp -r src/. public/
+    artifacts:
+        paths:
+            - public
+    only:
+        - develop
