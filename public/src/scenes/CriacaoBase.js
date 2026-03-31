@@ -12,15 +12,15 @@ export default class CriacaoBase extends Phaser.Scene {
 
     // carrega todas as imagens da cena
     preload() {
-        this.load.image('pause', 'style/assets/botao_pause.svg');
-        this.load.image('cenario', './style/assets/fundo_marte.svg');
-        this.load.image('container', './style/assets/container.svg');
-        this.load.image('carbono', './style/assets/Carbono.svg');
-        this.load.image('poeira', './style/assets/Poeira.svg');
-        this.load.image('painel', './style/assets/painel_solar.svg');
-        this.load.image('gelo', './style/assets/Gelo.svg');
-        this.load.image('energia', './style/assets/Energia.svg');
-        this.load.image('impressora', './style/assets/impressora_3d.svg');
+        this.load.image('pause',      'assets/images/botao_pause.svg');
+        this.load.image('cenario',    'assets/images/fundo_marte.svg');
+        this.load.image('container',  'assets/images/container.svg');
+        this.load.image('carbono',    'assets/images/Carbono.svg');
+        this.load.image('poeira',     'assets/images/Poeira.svg');
+        this.load.image('painel',     'assets/images/painel_solar.svg');
+        this.load.image('gelo',       'assets/images/Gelo.svg');
+        this.load.image('energia',    'assets/images/Energia.svg');
+        this.load.image('impressora', 'assets/images/impressora_3d.svg');
     }
 
     create() {

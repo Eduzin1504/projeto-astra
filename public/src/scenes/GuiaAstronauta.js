@@ -10,20 +10,20 @@ export default class GuiaAstronauta extends Phaser.Scene{
     }
     //carrega as imagens estáticas e o sprisheet do astronauta
     preload() {
-    this.load.image('nves', 'style/assets/nves.png');
-    this.load.image('pause', 'style/assets/botao_pause.svg');
-    this.load.image('direita', 'style/assets/seta_direita.png');
-    this.load.image('esquerda', 'style/assets/seta_esquerda.png');
-    this.load.image('base', 'style/assets/base.png');
-    this.load.image('nasa', 'style/assets/nasa.svg');
-    this.load.image('fundo', 'style/assets/fundo_terra.svg');
-    this.load.image('caminho', 'style/assets/caminho.png');
-    this.load.image('cientista', 'style/assets/cientista-frente.svg');
-    this.load.audio('comeco', '../assets/audios/Comecar_instrucao.mp3');
-    this.load.audio('astrofisica', '../assets/audios/Introducao_astrofisica.mp3');
-    this.load.spritesheet('astronauta', 'style/assets/spritesheet_astronauta.png', {
-        frameWidth: 200,
-        frameHeight: 390,
+        this.load.image('nves',      'assets/images/nves.png');
+        this.load.image('pause',     'assets/images/botao_pause.svg');
+        this.load.image('direita',   'assets/images/seta_direita.png');
+        this.load.image('esquerda',  'assets/images/seta_esquerda.png');
+        this.load.image('base',      'assets/images/base.png');
+        this.load.image('nasa',      'assets/images/nasa.svg');
+        this.load.image('fundo',     'assets/images/fundo_terra.svg');
+        this.load.image('caminho',   'assets/images/caminho.png');
+        this.load.image('cientista', 'assets/images/cientista-frente.svg');
+        this.load.audio('comeco',     'assets/sounds/Comecar_instrucao.mp3');
+        this.load.audio('astrofisica', 'assets/sounds/Introducao_astrofisica.mp3');
+        this.load.spritesheet('astronauta', 'assets/images/spritesheet_astronauta.png', {
+            frameWidth: 200,
+            frameHeight: 390,
         });
     }
 

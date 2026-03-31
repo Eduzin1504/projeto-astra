@@ -8,8 +8,8 @@ export default class ChuvaMeteoros extends Phaser.Scene {
     }
 
     preload() {
-        this.load.image('nave', 'style/assets/nave.png');
-        this.load.image('meteoro', 'style/assets/meteoro.png');
+        this.load.image('nave',    'assets/images/nave.png');
+        this.load.image('meteoro', 'assets/images/meteoro.png');
     }
 
     create() {

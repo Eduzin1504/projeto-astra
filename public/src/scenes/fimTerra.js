@@ -11,13 +11,13 @@ export default class fimTerra extends Phaser.Scene {
 
     // Carrega os assets visuais: fundo, nave (parada e com fogo), base marciana e base humana
     preload() {
-        this.load.image('nves', 'style/assets/nves.png');
-        this.load.image('naveFogo', 'style/assets/nave.png');
-        this.load.image('fundo', 'style/assets/fundo_terra.svg');
-        this.load.image('caminho', 'style/assets/caminho.png');
-        this.load.image('nasa', 'style/assets/nasa.svg');
-        this.load.image('base', 'style/assets/base.png');
-        this.load.image('pause', 'style/assets/botao_pause.svg');
+        this.load.image('nves',     'assets/images/nves.png');
+        this.load.image('naveFogo', 'assets/images/nave.png');
+        this.load.image('fundo',    'assets/images/fundo_terra.svg');
+        this.load.image('caminho',  'assets/images/caminho.png');
+        this.load.image('nasa',     'assets/images/nasa.svg');
+        this.load.image('base',     'assets/images/base.png');
+        this.load.image('pause',    'assets/images/botao_pause.svg');
     }
 
     create() {
