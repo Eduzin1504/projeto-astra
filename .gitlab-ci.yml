@@ -7,7 +7,7 @@ pages:
     - echo "Preparando GitLab Pages..."
     - mkdir -p public
     - find public -mindepth 1 -maxdepth 1 -exec rm -rf {} +
-    - cp -r src/. public/
+    - cp -r public/src/. public/
   artifacts:
     paths:
       - public
