@@ -1,5 +1,5 @@
 import config from '../global/config.js';
-import Modal from '../components/modal.js';
+import Modal from './modal.js';
 import instrucaoTelescopio from '../mensagens/instrucao_telescopio.js';
 
 export default class Astro {

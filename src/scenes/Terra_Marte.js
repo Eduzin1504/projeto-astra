@@ -1,19 +1,19 @@
 import config from '../global/config.js';
-import ChuvaMeteoros from '../scenes/ChuvaMeteoros.js';
-import perguntaspt3 from '../mensagens/perguntaspt3.js';
+import ChuvaMeteoros from './ChuvaMeteoros.js';
+import perguntas from '../mensagens/perguntas.js';
 import { iniciarCicloPerguntas } from '../mensagens/ciclo_de_perguntas.js';
 import Modal from '../components/modal.js';
 import sistemaVidas from '../components/SistemaVidas.js';
 
-export default class Marte_BuracoNegro extends ChuvaMeteoros {
+export default class Terra_Marte extends ChuvaMeteoros {
     constructor() {
-        super("Marte_BuracoNegro");
+        super("Terra_Marte");
     }
 
     create() {
         const { width, height } = this.scale;
 
-        this.perguntaspt3 = perguntaspt3;
+        this.perguntas = perguntas;
         this.indicePergunta = 0;
 
         // instancia o modal
@@ -46,18 +46,18 @@ export default class Marte_BuracoNegro extends ChuvaMeteoros {
         meteoro.destroy(); 
 
         // jogo ativo e ainda existe perguntas na lista
-        if (this.jogoAtivo && this.indicePergunta < this.perguntaspt3.length) {
+        if (this.jogoAtivo && this.indicePergunta < this.perguntas.length) {
             this.mostrarPergunta();
         } 
         // se não tiver mais perguntas, o jogador muda para a próxima cena
-        else if (this.indicePergunta >= this.perguntaspt3.length) {
+        else if (this.indicePergunta >= this.perguntas.length) {
             this.irParaFinal();
         }
     }
 
     mostrarPergunta() {
         const { width } = this.scale;
-        const atual = this.perguntaspt3[this.indicePergunta];
+        const atual = this.perguntas[this.indicePergunta];
         this.pararChuva();
 
         const escala = config.fonteEscolhida || 1;
@@ -98,6 +98,6 @@ export default class Marte_BuracoNegro extends ChuvaMeteoros {
 
     irParaFinal() {
         console.log("Todas as perguntas respondidas! Missão cumprida.");
-        this.scene.start("cenaParabenizacao"); 
+        this.scene.start("loop_marte"); 
     }
 }
