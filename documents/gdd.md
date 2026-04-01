@@ -338,9 +338,9 @@ Inspirado pela jogabilidade de clássicos como [Dino Run](https://trex-runner.co
 
 ### 2.2.5. Tempo estimado de jogo
 
-*Ex. O jogo pode ser concluído em 3 horas passando por todas as fases.*
+Em média, o jogo dura entre 12 e 15 minutos, podendo variar mais que isso caso o jogador tenha dificuldade de passar pelas fases.
 
-*Ex. cada partida dura até 15 minutos*
+Dentre esses 12 minutos considerados como tempo mínimo para finalizar, cerca de 7 minutos serão de gameplay composta de minigames e perguntas testando a aprendizagem do aluno, e 5 minutos serão de ensino expositivo atráves de textos.
 
 # <a name="c3"></a>3. Game Design
 
