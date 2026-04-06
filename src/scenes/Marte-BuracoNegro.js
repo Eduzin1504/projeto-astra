@@ -32,6 +32,10 @@ export default class Marte_BuracoNegro extends ChuvaMeteoros {
         this.events.once('vidasPronto', () => {
             this.indicePergunta = 0;
             super.create();
+            // timer de 30 segundos para mudar de tela
+            this.time.delayedCall(30000, () => {
+                this.irParaFinal();
+            });
         });
 
         this.events.on('atualizarFonte', () => {
@@ -48,10 +52,10 @@ export default class Marte_BuracoNegro extends ChuvaMeteoros {
         // jogo ativo e ainda existe perguntas na lista
         if (this.jogoAtivo && this.indicePergunta < this.perguntaspt3.length) {
             this.mostrarPergunta();
-        } 
-        // se não tiver mais perguntas, o jogador muda para a próxima cena
+        }
+        // sem perguntas restantes: perde vida direto
         else if (this.indicePergunta >= this.perguntaspt3.length) {
-            this.irParaFinal();
+            this.vidas.perderVida();
         }
     }
 
