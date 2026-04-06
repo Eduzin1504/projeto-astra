@@ -30,7 +30,7 @@ const perguntas = [
         // aplica o style padrão
         ...stylePadrao,
         titulo: "VAMOS PRATICAR!",
-        descricao: "VOCÊ PERCORREU UMA DISTÂNCIA TOTAL DE 19 TRILHÕES DE QUILÔMETROS DESDE A TERRA, ESSA DISTÂNCIA A QUANTAS ANOS-LUZ?",
+        descricao: "VOCÊ PERCORREU UMA DISTÂNCIA TOTAL DE 19 TRILHÕES DE QUILÔMETROS DESDE A TERRA. ESSA DISTÂNCIA EQUIVALE A QUANTOS ANOS-LUZ?",
         // lista com as alternativas exibidas nas cards
         alternativas: [
             "1 ANO-LUZ",
@@ -43,7 +43,7 @@ const perguntas = [
     {
         ...stylePadrao,
         titulo: "VAMOS PRATICAR!",
-        descricao: "O JAMES WEBB SPACE TELESCOPE É UM TELESCÓPIO ESPACIAL LANÇADO EM 2021 COM O OBJETIVO DE ESTUDAR O UNIVERSO COM MAIS DETALHES.",
+        descricao: "PARA QUE FOI LANÇADO O JAMES WEBB SPACE TELESCOPE EM 2021?",
         alternativas: [
             "OBSERVAR O INTERIOR DA TERRA PARA ESTUDAR TERREMOTOS.",
             "ESTUDAR PLANETAS, ESTRELAS E GALÁXIAS, INCLUSIVE OS MAIS ANTIGOS DO UNIVERSO.",

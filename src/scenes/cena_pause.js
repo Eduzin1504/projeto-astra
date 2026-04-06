@@ -109,17 +109,23 @@ export default class Pause extends Phaser.Scene {
 
         this.pequeno.caixa.on('pointerdown', () =>{
             config.fonteEscolhida = 0.75;
-            this.scene.restart();
+            this.scene.stop('Pause');
+            this.scene.wake(this.cenaAnterior);
+            this.scene.get(this.cenaAnterior).events.emit('atualizarFonte');
         })
 
         this.medio.caixa.on('pointerdown', () =>{
             config.fonteEscolhida = 1;
-            this.scene.restart();
+            this.scene.stop('Pause');
+            this.scene.wake(this.cenaAnterior);
+            this.scene.get(this.cenaAnterior).events.emit('atualizarFonte');
         })
 
         this.grande.caixa.on('pointerdown', () =>{
             config.fonteEscolhida = 1.25;
-            this.scene.restart();
+            this.scene.stop('Pause');
+            this.scene.wake(this.cenaAnterior);
+            this.scene.get(this.cenaAnterior).events.emit('atualizarFonte');
         })
         
         this.voltar.caixa.on('pointerdown', () => {
@@ -130,12 +136,11 @@ export default class Pause extends Phaser.Scene {
 
         this.ligado.caixa.on('pointerdown', () =>{
             config.somAtivo = true;
-            this.scene.restart();
         })
 
         this.desligado.caixa.on('pointerdown', () =>{
             config.somAtivo = false;
-            this.scene.restart();
+            this.sys.game.sound.pauseAll();
         })
 
         this.tela1 = this.add.container(0, 0, [this.som.caixa, this.som.botao, this.telaCheia.caixa, this.telaCheia.botao, this.fonte.caixa, this.fonte.botao, this.voltar.caixa, this.voltar.botao, this.texto1]);

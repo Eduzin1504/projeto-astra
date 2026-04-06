@@ -29,16 +29,19 @@ export default class GuiaAstronauta extends Phaser.Scene{
 
 // Monta o cenário: fundo, caminho, base, NASA, nave, cientista e astronauta.
     create() {
-        this.sound.play('comeco', {volume: 0.5});
+        this.audioAtual = 'comeco';
+        if (config.somAtivo) {
+                this.sound.play('comeco', {volume: 0.5});
+        }
 
         const { width, height } = this.scale;
 
         this.pause = this.add.image(width * 0.90, height * 0.17, 'pause').setScale(0.1).setInteractive().setDepth(100);
 
         this.slide = new Slide(this, width * 0.03, height * 0.08, width * 0.92, height * 0.83, 32, 
-            ['SOU A ASTROFISICA DOROTHY, E IREI GUIÁ-LÓ EM SUA PROXIMA MISSÃO.\n\n\nPARA SEGUIR ADIANTE CLIQUE NA BASE DA NASA!\n\nESTOU LOGO ATRAS DE VOCÊ.'],
+            ['SOU A ASTROFISICA DOROTHY, E IREI GUIÁ-LÓ EM SUA PROXIMA MISSÃO.\n\nPARA SEGUIR ADIANTE CLIQUE NA BASE DA NASA!\n\nESTOU LOGO ATRAS DE VOCÊ.'],
             ['SEJA BEM VINDO À TERRA!'],
-            width * 0.11, height * 0.4, width * 0.63, height * 0.88, width * 0.14, width * 0.75, height * 0.86, 90, 90, () => {this.slide.visivel(false); this.mostrarCenario(true); this.cientista2.setVisible(false); this.sound.stopByKey('astrofisica');});
+            width * 0.11, height * 0.4, width * 0.65, height * 0.88, width * 0.14, width * 0.75, height * 0.86, 90, 90, () => {this.slide.visivel(false); this.mostrarCenario(true); this.cientista2.setVisible(false); this.audioAtual = null; if (config.somAtivo) this.sound.stopByKey('astrofisica');}, width * 0.8);
             
         // Fundo do cenário: imagem da Terra cobrindo toda a tela
         this.fundo = this.add.image(width * 0.50, height * 0.50, 'fundo').setDisplaySize(width, height).setDepth(-1);
@@ -105,7 +108,10 @@ export default class GuiaAstronauta extends Phaser.Scene{
                 duration: 2000,
         // Executado ao término do movimento: para a animação e exibe o diálogo com a cientista
                 onComplete: () => {
-                    this.sound.play('astrofisica', {volume: 0.5});
+                    this.audioAtual = 'astrofisica';
+                    if (config.somAtivo) {
+                this.sound.play('astrofisica', {volume: 0.5});
+                }
                     this.astronauta.setFlipX(true);
                     this.astronauta.anims.stop();
                     this.astronauta.setFrame(2);
@@ -153,10 +159,14 @@ export default class GuiaAstronauta extends Phaser.Scene{
         });
 
         this.events.on('wake', () => {
-            // Retoma todos os áudios que estavam pausados
-            if (config.somAtivo) this.sound.resumeAll();
-            
-        });
+        if (config.somAtivo) {
+            this.sound.resumeAll();
+            const som = this.sound.get(this.audioAtual);
+            if (this.audioAtual && (!som || !som.isPlaying)) {
+                this.sound.play(this.audioAtual, { volume: 0.5 });
+            }
+        }
+    });
 
     }
 
@@ -170,7 +180,7 @@ export default class GuiaAstronauta extends Phaser.Scene{
     this.modal.setPergunta({
         ...instrucaoAtual,
         acao: () => {
-            this.sound.stopByKey('comeco');
+            if (config.somAtivo) this.sound.stopByKey('comeco');
             this.modal.hide(); // hide() no lugar de destroy() evita erros futuros
             this.cientista.setInteractive();
         }

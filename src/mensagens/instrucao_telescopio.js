@@ -6,7 +6,7 @@ const instrucaoTelescopio = [
         yTitulo: -60,
         yBotao: 58,
         escalaBotao: 0.5,
-        textoBotao: 'EXPLORAR',
+        textoBotao: 'VOLTAR!',
         estiloTitulo:    { fontSize: '30px', wordWrap: { width: 2000 } },
         estiloDescricao: { fontSize: '18px', wordWrap: { width: 430  } }
     },
@@ -17,7 +17,7 @@ const instrucaoTelescopio = [
         yTitulo: -60,
         yBotao: 52,
         escalaBotao: 0.5,
-        textoBotao: 'EXPLORAR',
+        textoBotao: 'VOLTAR!',
         estiloTitulo:    { fontSize: '34px', wordWrap: { width: 2000 } },
         estiloDescricao: { fontSize: '21px', wordWrap: { width: 430  } }
     },
@@ -28,7 +28,7 @@ const instrucaoTelescopio = [
         yTitulo: -60,
         yBotao: 58,
         escalaBotao: 0.5,
-        textoBotao: 'EXPLORAR',
+        textoBotao: 'VOLTAR!',
         estiloTitulo:    { fontSize: '34px', wordWrap: { width: 2000 } },
         estiloDescricao: { fontSize: '21px', wordWrap: { width: 430  } }
     },

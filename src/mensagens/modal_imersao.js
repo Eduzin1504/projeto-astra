@@ -31,37 +31,37 @@ const explicacao = [
         ...stylePadrao,
         titulo: "MOLÉCULA DE CO2",
         descricao: "MUITO PRESENTE EM SOLO MARCIANO, PODENDO SER TRANSFORMADO EM OXIGÊNIO",
-        textoBotao: 'EXPLORAR',
+        textoBotao: 'VOLTAR!',
     },
     {
         ...stylePadrao,
         titulo: "POEIRA",
         descricao: "POEIRA FINA QUE COBRE MARTE, TAMBÉM CHAMADA DE REGOLITO. RICA EM ÓXIDOS DE FERRO E ÚTIL NA CONSTRUÇÃO DA BASE HUMANA APÓS SEU PROCESSAMENTO.",
-        textoBotao: 'EXPLORAR',
+        textoBotao: 'VOLTAR!',
     },
     {
         ...stylePadrao,
         titulo: "ROCHA",
         descricao: "CONTÊM SILÍCIO, FERRO E MAGNÉSIO. PODEM SER PROCESSADAS PARA EXTRAIR METAIS ÚTEIS NA CONSTRUÇÃO DE FERRAMENTAS E BASES HUMANAS.",
-        textoBotao: 'EXPLORAR',
+        textoBotao: 'VOLTAR!',
     },
     {
         ...stylePadrao,
         titulo: "GELO",
         descricao: "PODE SER DERRETIDO PARA PRODUZIR ÁGUA PARA ASTRONAUTAS.",
-        textoBotao: 'EXPLORAR',
+        textoBotao: 'VOLTAR!',
     },
     {
         ...stylePadrao,
         titulo: "ENERGIA IN SITU",
         descricao: "MARTE TEM SOL, VENTO E VARIAÇÃO DE TEMPERATURA. PAINÉIS SOLARES E GERADORES TERMOELÉTRICOS CONVERTEM ESSAS FONTES EM ELETRICIDADE.",
-        textoBotao: 'EXPLORAR',
+        textoBotao: 'VOLTAR!',
     },
     {
         ...stylePadrao,
         titulo: "CINZA VULCÂNICA",
         descricao: "RESTO DE VULCÕES ANTIGOS! MISTURADA COM ÁGUA, VIRA UM CIMENTO NATURAL PERFEITO PARA CONSTRUIR AS PAREDES DA BASE.",
-        textoBotao: 'EXPLORAR',
+        textoBotao: 'VOLTAR!',
     },
 ];
 

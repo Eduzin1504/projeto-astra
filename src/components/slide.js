@@ -3,12 +3,13 @@ import TextScroll from "./textScroll.js";
 import config from "../global/config.js";
 
 export default class Slide {
-    constructor(cena, x, y, largura, altura, curva, texto, titulo, xTexto, yTexto, yLimite, xTitulo, yTitulo, xPlay, yPlay, xBotao, yBotao, novaCena) {
+    constructor(cena, x, y, largura, altura, curva, texto, titulo, xTexto, yTexto, yLimite, xTitulo, yTitulo, xPlay, yPlay, xBotao, yBotao, novaCena, wrapTitulo ) {
         this.cena = cena;
         this.xTexto = xTexto;
         this.yTexto = yTexto;
         this.larguraTexto = yLimite;
         this.altura = altura;
+        this.larguraTitulo = wrapTitulo;
 
         // Fundo branco com bordas arredondadas.
         this.graphics = cena.add.graphics();
@@ -19,12 +20,13 @@ export default class Slide {
         const alturaTexto = (y + altura) - yTexto - 50;
         this.textoScroll = new TextScroll(this.cena, this.xTexto, this.yTexto, texto, this.larguraTexto, alturaTexto);
 
-        this.tituloObj = cena.add.text(xTitulo, yTitulo, titulo, {
-            fontSize: '60px',
+        const tituloTexto = titulo;
+        this.tituloObj = cena.add.text(xTitulo, yTitulo, tituloTexto, {
+            fontSize: `${Math.round(60 * config.fonteEscolhida)}px`,
             fill: '#000000',
             fontFamily: 'APHONT',
             fontStyle: 'bold',
-            wordWrap: { width: yLimite },
+            wordWrap: { width: this.larguraTitulo },
         }).setOrigin(0.5);
 
         // Botão de avanço: aceita nome de cena ou função personalizada.
@@ -50,7 +52,7 @@ export default class Slide {
         const escala = config.fonteEscolhida || 1;
         if (this.tituloObj) {
             this.tituloObj.setFontSize(`${Math.round(60 * escala)}px`);
-            this.tituloObj.setWordWrapWidth(this.larguraTexto);
+            this.tituloObj.setWordWrapWidth(this.larguraTitulo);
         }
         if (this.textoScroll) {
             this.textoScroll.atualizarTamanhoFonte();

@@ -49,14 +49,15 @@ export default class AnosLuz extends Phaser.Scene {
             'ANOS-LUZ',
             width * 0.10,       
             height * 0.25,      
-            width * 0.75,       
+            width * 0.65,       
             width * 0.5,        
             height * 0.18,      
             width * 0.75,
             height * 0.81,
             width * 0.18,
             height * 0.795,
-            () => {this.sound.stopByKey('audioUa'); this.scene.start("SistemaSolarModal");} 
+            () => {this.audioAtual = null; if (config.somAtivo) this.sound.stopByKey('audioUa');this.scene.start("SistemaSolarModal");}, 
+            width * 0.8  
         );
 
         this.modal = new Modal(this, width * 0.5, height * 0.5, width / 2, height / 2);
@@ -74,9 +75,12 @@ export default class AnosLuz extends Phaser.Scene {
         });
 
         this.events.on('wake', () => {
-            // Retoma todos os áudios que estavam pausados
             if (config.somAtivo) {
                 this.sound.resumeAll();
+                const som = this.sound.get(this.audioAtual);
+                if (this.audioAtual && (!som || !som.isPlaying)) {
+                    this.sound.play(this.audioAtual, { volume: 0.5 });
+                }
             }
         });
     }
@@ -95,7 +99,8 @@ export default class AnosLuz extends Phaser.Scene {
         atual.acao = () => {
             this.modal.hide();
             this.slide.visivel(true);
-            this.sound.play('audioUa', {volume: 0.5});
+            this.audioAtual = 'audioUa';
+            if (config.somAtivo) this.sound.play('audioUa', {volume: 0.5});
         };
 
         this.modal.setPergunta(atual);

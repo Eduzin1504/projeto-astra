@@ -1,7 +1,7 @@
 import config from '../global/config.js';
 import Badge from "../components/Badge.js";
 import Modal from "../components/modal.js";
-import explicacao from "../mensagens/modal_imersao.js"
+import explicacao from "../mensagens/modal_imersao.js";
 
 export default class ImersaoMarte extends Phaser.Scene
 {
@@ -22,6 +22,7 @@ export default class ImersaoMarte extends Phaser.Scene
         this.load.image('gelo',      'assets/images/Gelo.svg');
         this.load.image('energia',   'assets/images/Energia.svg');
         this.load.image('cinza',     'assets/images/Cinza_Vulcânica.svg');
+        this.load.image('pause',      'assets/images/botao_pause.svg');
 
         // Áudios
         this.load.audio('ACinza',   'assets/sounds/Audio_Cinza.mp3');
@@ -38,6 +39,15 @@ export default class ImersaoMarte extends Phaser.Scene
 
         const centerX = width / 2;
         const centerY = height / 2;
+
+        // sistema de pause
+        this.pause = this.add.image(width * 0.953, height * 0.902, 'pause').setScale(0.1).setInteractive().setDepth(21);
+
+        this.pause.on('pointerdown', () => {
+            this.sound.pauseAll();
+            this.scene.launch('Pause', { cenaAnterior: 'ImersaoMarte' });
+            this.scene.sleep();
+        });
 
         this.container = this.add.image(100, 380, 'container');
         this.container.setScale(0.8);
@@ -152,13 +162,16 @@ export default class ImersaoMarte extends Phaser.Scene
             explicacao[index].estiloDescricao.fontSize = `${Math.round(40 * config.fonteEscolhida)}px`;
             explicacao[index].estiloTitulo.wordWrap = { width: Math.round(1100 * config.fonteEscolhida) };
 
-            this.sound.play('ACO2', {volume: 0.5});
+            if (config.somAtivo) {
+                    this.sound.stopAll();
+                    this.sound.play('ACO2', {volume: 0.5});
+                }
 
             explicacao[index].acao = () => {
                 if (!this.listaAcertos[index]) {
                     this.listaBadges[index].ativar();
                     this.listaAcertos[index] = true;
-                    this.sound.stopByKey('ACO2');
+                    if (config.somAtivo) this.sound.stopByKey('ACO2');
                 }
                 this.verificarConclusao();
             };
@@ -175,13 +188,16 @@ export default class ImersaoMarte extends Phaser.Scene
                 explicacao[index].estiloDescricao.fontSize = `${Math.round(40 * config.fonteEscolhida)}px`;
                 explicacao[index].estiloTitulo.wordWrap = { width: Math.round(1100 * config.fonteEscolhida) };
 
-                this.sound.play('APoeira', {volume: 0.5});
+                if (config.somAtivo) {
+                    this.sound.stopAll();
+                    this.sound.play('APoeira', {volume: 0.5});
+                }
 
             explicacao[index].acao = () => {
                 if (!this.listaAcertos[index]) {
                     this.listaBadges[index].ativar();
                     this.listaAcertos[index] = true;
-                    this.sound.stopByKey('APoeira');
+                    if (config.somAtivo) this.sound.stopByKey('APoeira');
                 }
                 this.verificarConclusao();
             };
@@ -198,13 +214,16 @@ export default class ImersaoMarte extends Phaser.Scene
                 explicacao[index].estiloDescricao.fontSize = `${Math.round(40 * config.fonteEscolhida)}px`;
                 explicacao[index].estiloTitulo.wordWrap = { width: Math.round(1100 * config.fonteEscolhida) };
 
-                this.sound.play('ARocha', {volume: 0.5});
+                if (config.somAtivo) {
+                    this.sound.stopAll();
+                    this.sound.play('ARocha', {volume: 0.5});
+                }
 
             explicacao[index].acao = () => {
                 if (!this.listaAcertos[index]) {
                     this.listaBadges[index].ativar();
                     this.listaAcertos[index] = true;
-                    this.sound.stopByKey('ARocha');
+                    if (config.somAtivo) this.sound.stopByKey('ARocha');
                 }
                 this.verificarConclusao();
             };
@@ -221,13 +240,16 @@ export default class ImersaoMarte extends Phaser.Scene
                 explicacao[index].estiloDescricao.fontSize = `${Math.round(40 * config.fonteEscolhida)}px`;
                 explicacao[index].estiloTitulo.wordWrap = { width: Math.round(1100 * config.fonteEscolhida) };
 
-                this.sound.play('AGelo', {volume: 0.5});
+                if (config.somAtivo) {
+                    this.sound.stopAll();
+                    this.sound.play('AGelo', {volume: 0.5});
+                }
 
             explicacao[index].acao = () => {
                 if (!this.listaAcertos[index]) {
                     this.listaBadges[index].ativar();
                     this.listaAcertos[index] = true;
-                    this.sound.stopByKey('AGelo');
+                    if (config.somAtivo) this.sound.stopByKey('AGelo');
                 }
                 this.verificarConclusao();
             };
@@ -244,13 +266,16 @@ export default class ImersaoMarte extends Phaser.Scene
                 explicacao[index].estiloDescricao.fontSize = `${Math.round(40 * config.fonteEscolhida)}px`;
                 explicacao[index].estiloTitulo.wordWrap = { width: Math.round(1100 * config.fonteEscolhida) };
 
-                this.sound.play('AEnergia', {volume: 0.5});
+                if (config.somAtivo) {
+                    this.sound.stopAll();
+                    this.sound.play('AEnergia', {volume: 0.5});
+                }
 
             explicacao[index].acao = () => {
                 if (!this.listaAcertos[index]) {
                     this.listaBadges[index].ativar();
                     this.listaAcertos[index] = true;
-                    this.sound.stopByKey('AEnergia');
+                    if (config.somAtivo) this.sound.stopByKey('AEnergia');
                 }
                 this.verificarConclusao();
             };
@@ -267,13 +292,16 @@ export default class ImersaoMarte extends Phaser.Scene
                 explicacao[index].estiloDescricao.fontSize = `${Math.round(40 * config.fonteEscolhida)}px`;
                 explicacao[index].estiloTitulo.wordWrap = { width: Math.round(1100 * config.fonteEscolhida) };
 
-                this.sound.play('ACinza', {volume: 0.5});
+                if (config.somAtivo) {
+                    this.sound.stopAll();
+                    this.sound.play('ACinza', {volume: 0.5});
+                }
 
             explicacao[index].acao = () => {
                 if (!this.listaAcertos[index]) {
                     this.listaBadges[index].ativar();
                     this.listaAcertos[index] = true;
-                    this.sound.stopByKey('ACinza');
+                    if (config.somAtivo) this.sound.stopByKey('ACinza');
                 }
                 this.verificarConclusao();
             };
@@ -292,6 +320,10 @@ export default class ImersaoMarte extends Phaser.Scene
                 });
             }
         };
+
+        this.events.on('wake', () => {
+            if (config.somAtivo) this.sound.resumeAll();
+        });
 
     }
 }

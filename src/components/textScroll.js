@@ -4,10 +4,11 @@ export default class TextScroll {
     constructor(scene, x, y, texto, largura, altura) {
         this.scrollY    = 0;
         this.velocidade = 2.0;
-        this.direcao    = 0; // -1 sobe, 0 parado, 1 desce
+        this.direcao    = 0;
+        this.largura    = largura;
 
         const style = { 
-            fontSize: '42px', 
+            fontSize: `${Math.round(42 * config.fonteEscolhida)}px`, 
             fontFamily: 'APHONT',
             fontStyle: 'bold',
             color: '#0A0A0A',
@@ -65,5 +66,6 @@ export default class TextScroll {
         const escala = config.fonteEscolhida || 1;
         this.textoObjeto.setFontSize(`${Math.round(42 * escala)}px`);
         this.alturaTotal = this.textoObjeto.height;
+        this.textoObjeto.setWordWrapWidth(this.largura);
     } 
 }
