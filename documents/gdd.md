@@ -654,7 +654,8 @@ O jogador assume o papel de um explorador espacial que deve viajar pelo Sistema 
  
 | Ação | Resultado | Descrição |
 |---|---|---|
-| Movimentação lateral | Deslocamento pela fase | A nave percorre o cenário e interage com os meteoros. |
+| Movimentação vertical | Deslocamento pela fase | A nave percorre o cenário e interage com os meteoros verticalmente. |
+| Movimentação horizontal | Deslocamento pela fase | A nave percorre o cenário e interage com os meteoros horizontalmente. |
 | Escolha correta após a colisão | Continuação do jogo | O jogador avança normalmente na fase. |
 | Escolha incorreta após a colisão | Perda de vida | O jogador precisa continuar com mais atenção. |
 | Perder todas as vidas | Game Over | O jogo exibe uma tela, dando a opção de reiniciar. |
