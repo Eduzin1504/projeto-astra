@@ -7,7 +7,7 @@ export default class InicioExploracaoRecursos extends Phaser.Scene {
     }
 
     preload() {
-        this.load.spritesheet('astronauta', '../assets/images/spritesheet_astronauta.png', {
+        this.load.spritesheet('astronauta', 'assets/images/spritesheet_astronauta.png', {
             frameWidth: 200,
             frameHeight: 390,
         });

@@ -121,12 +121,12 @@ export default class CriacaoBase extends Phaser.Scene {
 
         // lista com os badges (elementos coletáveis) já organizados no container
         this.listaBadges = [
-            new Badge(this, width * 0.039, slotHeight * 0 + slotHeight * 0.5, 'carbono'),
-            new Badge(this, width * 0.039, slotHeight * 1 + slotHeight * 0.5, 'poeira'),
-            new Badge(this, width * 0.039, slotHeight * 2 + slotHeight * 0.5, 'painel'),
-            new Badge(this, width * 0.039, slotHeight * 3 + slotHeight * 0.5, 'gelo'),
-            new Badge(this, width * 0.039, slotHeight * 4 + slotHeight * 0.5, 'impressora'),
-            new Badge(this, width * 0.039, slotHeight * 5 + slotHeight * 0.5, 'energia'),
+            this.carbono = new Badge(this, width * 0.039, slotHeight * 0 + slotHeight * 0.5, 'carbono'),
+            this.poeira = new Badge(this, width * 0.039, slotHeight * 1 + slotHeight * 0.5, 'poeira'),
+            this.painel = new Badge(this, width * 0.039, slotHeight * 2 + slotHeight * 0.5, 'painel'),
+            this.gelo = new Badge(this, width * 0.039, slotHeight * 3 + slotHeight * 0.5, 'gelo'),
+            this.impressora = new Badge(this, width * 0.039, slotHeight * 4 + slotHeight * 0.5, 'impressora'),
+            this.energia = new Badge(this, width * 0.039, slotHeight * 5 + slotHeight * 0.5, 'energia'),
         ];
 
         // configuração dos badges
@@ -152,6 +152,120 @@ export default class CriacaoBase extends Phaser.Scene {
         this.modalCirculo = new modal_circulo(this, '');
         this.modalCirculo.create();
         this.carregarDesafio(this.indiceDesafio);
+
+        const mensagemCarbono = this.add.text(0, 0, 'Carbono', {
+            fontFamily: 'APHONT',
+            fontSize: '32px',
+            color: '#ffffff',
+            backgroundColor: '#333333', // Fundo escuro para destacar
+        });
+
+        mensagemCarbono.setVisible(false);
+        mensagemCarbono.setDepth(100);
+
+        this.carbono.imagemBadge.on('pointerover', (pointer) => {
+            mensagemCarbono.setVisible(true);
+            mensagemCarbono.setPosition(width * 0.09, slotHeight * 0 + slotHeight * 0.48);
+        });
+
+        this.carbono.imagemBadge.on('pointerout', () => {
+        mensagemCarbono.setVisible(false);
+        });
+
+        const mensagemPoeira = this.add.text(0, 0, 'Poeira', {
+            fontFamily: 'APHONT',
+            fontSize: '32px',
+            color: '#ffffff',
+            backgroundColor: '#333333', // Fundo escuro para destacar
+        });
+
+        mensagemPoeira.setVisible(false);
+        mensagemPoeira.setDepth(100);
+
+        this.poeira.imagemBadge.on('pointerover', (pointer) => {
+            mensagemPoeira.setVisible(true);
+            mensagemPoeira.setPosition(width * 0.09, slotHeight * 1 + slotHeight * 0.48);
+        });
+
+        this.poeira.imagemBadge.on('pointerout', () => {
+        mensagemPoeira.setVisible(false);
+        });
+
+        const mensagemPainel = this.add.text(0, 0, 'Painel Solar', {
+            fontFamily: 'APHONT',
+            fontSize: '32px',
+            color: '#ffffff',
+            backgroundColor: '#333333', // Fundo escuro para destacar
+        });
+
+        mensagemPainel.setVisible(false);
+        mensagemPainel.setDepth(100);
+
+        this.painel.imagemBadge.on('pointerover', (pointer) => {
+            mensagemPainel.setVisible(true);
+            mensagemPainel.setPosition(width * 0.09, slotHeight * 2 + slotHeight * 0.48);
+        });
+
+        this.painel.imagemBadge.on('pointerout', () => {
+        mensagemPainel.setVisible(false);
+        });
+
+        const mensagemGelo = this.add.text(0, 0, 'Gelo', {
+            fontFamily: 'APHONT',
+            fontSize: '32px',
+            color: '#ffffff',
+            backgroundColor: '#333333', // Fundo escuro para destacar
+        });
+
+        mensagemGelo.setVisible(false);
+        mensagemGelo.setDepth(100);
+
+        this.gelo.imagemBadge.on('pointerover', (pointer) => {
+            mensagemGelo.setVisible(true);
+            mensagemGelo.setPosition(width * 0.09, slotHeight * 3 + slotHeight * 0.48);
+        });
+
+        this.gelo.imagemBadge.on('pointerout', () => {
+        mensagemGelo.setVisible(false);
+        });
+
+        const mensagemImpressora = this.add.text(0, 0, 'Impressora 3D', {
+            fontFamily: 'APHONT',
+            fontSize: '32px',
+            color: '#ffffff',
+            backgroundColor: '#333333', // Fundo escuro para destacar
+        });
+
+        mensagemImpressora.setVisible(false);
+        mensagemImpressora.setDepth(100);
+
+        this.impressora.imagemBadge.on('pointerover', (pointer) => {
+            mensagemImpressora.setVisible(true);
+            mensagemImpressora.setPosition(width * 0.09, slotHeight * 4 + slotHeight * 0.48);
+        });
+
+        this.impressora.imagemBadge.on('pointerout', () => {
+        mensagemImpressora.setVisible(false);
+        });
+
+        const mensagemEnergia = this.add.text(0, 0, 'Energia', {
+            fontFamily: 'APHONT',
+            fontSize: '32px',
+            color: '#ffffff',
+            backgroundColor: '#333333', // Fundo escuro para destacar
+        });
+
+        mensagemEnergia.setVisible(false);
+        mensagemEnergia.setDepth(100);
+
+        this.energia.imagemBadge.on('pointerover', (pointer) => {
+            mensagemEnergia.setVisible(true);
+            mensagemEnergia.setPosition(width * 0.09, slotHeight * 5 + slotHeight * 0.48);
+        });
+
+        this.energia.imagemBadge.on('pointerout', () => {
+        mensagemEnergia.setVisible(false);
+        });
     }
 
     // Carrega o desafio pelo índice 

@@ -71,7 +71,7 @@ export default class Telescopio extends Phaser.Scene {
             'TELESCÓPIOS',
             width * 0.10,       // xTexto
             height * 0.25,      // yTexto
-            width * 0.75,       // yLimite (Wrap do texto)
+            width * 0.65,       // yLimite (Wrap do texto)
             width * 0.5,        // xTitulo
             height * 0.18,      // yTitulo
             width * 0.75,       // xPlay (Direita)
@@ -79,18 +79,21 @@ export default class Telescopio extends Phaser.Scene {
             width * 0.18,       // xBotao (Esquerda)
             height * 0.795,      // yBotao (Y Esquerda - Alinhado)
             () => { 
-                this.sound.stopByKey('audioTelescopio');
+                this.audioAtual = null;
+                if (config.somAtivo) this.sound.stopByKey('audioTelescopio');
                 this.slide.visivel(false); 
                 this.mostrarTelescopio(true); 
                 if(this.cientista2) this.cientista2.setVisible(false); 
-            } // Callback de encerramento
+            }, // Callback de encerramento
+            width * 0.8
         );
 
         //configuração da personagem ser clicada.
         this.cientista.on('pointerdown', () => {
             //se ela for clicada vai deixar invisivel a cena antiga e começa uma cena de explicação.
             this.slide.visivel(true);
-            this.sound.play('audioTelescopio', {volume: 0.5});
+            this.audioAtual = 'audioTelescopio';
+            if (config.somAtivo) this.sound.play('audioTelescopio', {volume: 0.5});
             this.mostrarTelescopio(false);
             this.telescopio.setInteractive();
             this.cientista2 = this.add.image(width * 0.91, height * 0.97, 'cientista').setScale(0.8).setDepth(11);
@@ -112,9 +115,12 @@ export default class Telescopio extends Phaser.Scene {
         });
 
         this.events.on('wake', () => {
-            // Retoma todos os áudios que estavam pausados
             if (config.somAtivo) {
                 this.sound.resumeAll();
+                const som = this.sound.get(this.audioAtual);
+                if (this.audioAtual && (!som || !som.isPlaying)) {
+                    this.sound.play(this.audioAtual, { volume: 0.5 });
+                }
             }
         });
     }

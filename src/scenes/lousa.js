@@ -52,12 +52,13 @@ export default class Lousa extends Phaser.Scene {
             height * 0.32,      // yTexto
             width * 0.65,       // yLimite (Wrap do texto)
             width * 0.5,        // xTitulo
-            height * 0.18,      // yTitulo
+            height * 0.22 - (config.fonteEscolhida - 1) * 60,     // yTitulo
             width * 0.75,       // xPlay (Direita)
             height * 0.81,      // yPlay
             width * 0.18,       // xBotao (Esquerda)
             height * 0.795,     // yBotao
-            () => {this.sound.stopByKey('instrucao'); this.scene.start("Cena_linha_tempo");}  // para o audio e vai para a novaCena
+            () => {this.audioAtual = null; if (config.somAtivo) this.sound.stopByKey('instrucao'); this.scene.start("Cena_linha_tempo");},  // para o audio e vai para a novaCena
+            width * 0.8  
         );
 
         this.modal = new Modal(this, width / 2, height / 2, 2, 2);
@@ -66,20 +67,26 @@ export default class Lousa extends Phaser.Scene {
         this.mostrarInstrucao();
 
         this.events.on('atualizarFonte', () => {
+            const escala = config.fonteEscolhida || 1;
+            
             if (this.modal && this.modal.container && this.modal.container.scene && this.modal.container.visible){
             this.mostrarInstrucao();
             }
             if (this.slide) {
-            this.slide.atualizarTamanho(); 
+            this.slide.tituloObj.setPosition(width * 0.5, height * 0.22 - (escala - 1) * 60);
+            this.slide.atualizarTamanho();
             }
         });
 
         this.events.on('wake', () => {
-            // Retoma todos os áudios que estavam pausados
-            if (config.somAtivo) {
-                this.sound.resumeAll();
+        if (config.somAtivo) {
+            this.sound.resumeAll();
+            const som = this.sound.get(this.audioAtual);
+            if (this.audioAtual && (!som || !som.isPlaying)) {
+                this.sound.play(this.audioAtual, { volume: 0.5 });
             }
-        });
+        }
+    });
     }
 
     mostrarInstrucao() {
@@ -92,7 +99,10 @@ export default class Lousa extends Phaser.Scene {
         atual.acao = () => {
             this.modal.hide();
             this.slide.visivel(true);
-            this.sound.play('instrucao', {volume: 0.5});
+            this.audioAtual = 'instrucao';
+            if (config.somAtivo) {
+                this.sound.play('instrucao', {volume: 0.5});
+        }
         };
 
         this.modal.setPergunta(atual);
