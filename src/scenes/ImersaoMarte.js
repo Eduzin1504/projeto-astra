@@ -40,11 +40,17 @@ export default class ImersaoMarte extends Phaser.Scene
         const centerX = width / 2;
         const centerY = height / 2;
 
+        // nenhum áudio está ativo ao iniciar a cena
+        this.audioAtual = null;
+        
         // sistema de pause
-        this.pause = this.add.image(width * 0.953, height * 0.902, 'pause').setScale(0.1).setInteractive().setDepth(21);
+        this.pause = this.add.image(width * 0.953, height * 0.902, 'pause').setScale(0.13).setInteractive().setDepth(21);
 
+        //se o botão de pause for clicado
         this.pause.on('pointerdown', () => {
+            //para todas os audios
             this.sound.pauseAll();
+            //"Dorme" a cena e guarda o valor cenaAnterior com o nome da cena atual
             this.scene.launch('Pause', { cenaAnterior: 'ImersaoMarte' });
             this.scene.sleep();
         });
@@ -162,6 +168,9 @@ export default class ImersaoMarte extends Phaser.Scene
             explicacao[index].estiloDescricao.fontSize = `${Math.round(40 * config.fonteEscolhida)}px`;
             explicacao[index].estiloTitulo.wordWrap = { width: Math.round(1100 * config.fonteEscolhida) };
 
+            // registra o áudio atual para ser retomado ao ligar o som
+            this.audioAtual = 'ACO2';
+            // Termina qualquer áudio anterior e começa a tocar o áudio deste elemento
             if (config.somAtivo) {
                     this.sound.stopAll();
                     this.sound.play('ACO2', {volume: 0.5});
@@ -171,6 +180,7 @@ export default class ImersaoMarte extends Phaser.Scene
                 if (!this.listaAcertos[index]) {
                     this.listaBadges[index].ativar();
                     this.listaAcertos[index] = true;
+                    // Termina o áudio ao fechar o modal
                     if (config.somAtivo) this.sound.stopByKey('ACO2');
                 }
                 this.verificarConclusao();
@@ -188,6 +198,9 @@ export default class ImersaoMarte extends Phaser.Scene
                 explicacao[index].estiloDescricao.fontSize = `${Math.round(40 * config.fonteEscolhida)}px`;
                 explicacao[index].estiloTitulo.wordWrap = { width: Math.round(1100 * config.fonteEscolhida) };
 
+                // registra o áudio atual para ser retomado ao ligar o som
+                this.audioAtual = 'APoeira';
+                // Termina qualquer áudio anterior e começa a tocar o áudio deste elemento
                 if (config.somAtivo) {
                     this.sound.stopAll();
                     this.sound.play('APoeira', {volume: 0.5});
@@ -197,6 +210,7 @@ export default class ImersaoMarte extends Phaser.Scene
                 if (!this.listaAcertos[index]) {
                     this.listaBadges[index].ativar();
                     this.listaAcertos[index] = true;
+                    // Termina o áudio ao fechar o modal
                     if (config.somAtivo) this.sound.stopByKey('APoeira');
                 }
                 this.verificarConclusao();
@@ -214,6 +228,9 @@ export default class ImersaoMarte extends Phaser.Scene
                 explicacao[index].estiloDescricao.fontSize = `${Math.round(40 * config.fonteEscolhida)}px`;
                 explicacao[index].estiloTitulo.wordWrap = { width: Math.round(1100 * config.fonteEscolhida) };
 
+                // registra o áudio atual para ser retomado ao ligar o som
+                this.audioAtual = 'ARocha';
+                // Termina qualquer áudio anterior e começa a tocar o áudio deste elemento
                 if (config.somAtivo) {
                     this.sound.stopAll();
                     this.sound.play('ARocha', {volume: 0.5});
@@ -223,6 +240,7 @@ export default class ImersaoMarte extends Phaser.Scene
                 if (!this.listaAcertos[index]) {
                     this.listaBadges[index].ativar();
                     this.listaAcertos[index] = true;
+                    // Termina o áudio ao fechar o modal
                     if (config.somAtivo) this.sound.stopByKey('ARocha');
                 }
                 this.verificarConclusao();
@@ -240,6 +258,9 @@ export default class ImersaoMarte extends Phaser.Scene
                 explicacao[index].estiloDescricao.fontSize = `${Math.round(40 * config.fonteEscolhida)}px`;
                 explicacao[index].estiloTitulo.wordWrap = { width: Math.round(1100 * config.fonteEscolhida) };
 
+                // registra o áudio atual para ser retomado ao ligar o som
+                this.audioAtual = 'AGelo';
+                // Termina qualquer áudio anterior e começa a tocar o áudio deste elemento
                 if (config.somAtivo) {
                     this.sound.stopAll();
                     this.sound.play('AGelo', {volume: 0.5});
@@ -249,6 +270,7 @@ export default class ImersaoMarte extends Phaser.Scene
                 if (!this.listaAcertos[index]) {
                     this.listaBadges[index].ativar();
                     this.listaAcertos[index] = true;
+                    // Termina o áudio ao fechar o modal
                     if (config.somAtivo) this.sound.stopByKey('AGelo');
                 }
                 this.verificarConclusao();
@@ -266,6 +288,9 @@ export default class ImersaoMarte extends Phaser.Scene
                 explicacao[index].estiloDescricao.fontSize = `${Math.round(40 * config.fonteEscolhida)}px`;
                 explicacao[index].estiloTitulo.wordWrap = { width: Math.round(1100 * config.fonteEscolhida) };
 
+                // registra o áudio atual para ser retomado ao ligar o som
+                this.audioAtual = 'AEnergia';
+                // Termina qualquer áudio anterior e começa a tocar o áudio deste elemento
                 if (config.somAtivo) {
                     this.sound.stopAll();
                     this.sound.play('AEnergia', {volume: 0.5});
@@ -275,6 +300,7 @@ export default class ImersaoMarte extends Phaser.Scene
                 if (!this.listaAcertos[index]) {
                     this.listaBadges[index].ativar();
                     this.listaAcertos[index] = true;
+                    // Termina o áudio ao fechar o modal
                     if (config.somAtivo) this.sound.stopByKey('AEnergia');
                 }
                 this.verificarConclusao();
@@ -292,6 +318,9 @@ export default class ImersaoMarte extends Phaser.Scene
                 explicacao[index].estiloDescricao.fontSize = `${Math.round(40 * config.fonteEscolhida)}px`;
                 explicacao[index].estiloTitulo.wordWrap = { width: Math.round(1100 * config.fonteEscolhida) };
 
+                // registra o áudio atual para ser retomado ao ligar o som
+                this.audioAtual = 'ACinza';
+                // Termina qualquer áudio anterior e começa a tocar o áudio deste elemento
                 if (config.somAtivo) {
                     this.sound.stopAll();
                     this.sound.play('ACinza', {volume: 0.5});
@@ -301,6 +330,7 @@ export default class ImersaoMarte extends Phaser.Scene
                 if (!this.listaAcertos[index]) {
                     this.listaBadges[index].ativar();
                     this.listaAcertos[index] = true;
+                    // Termina o áudio ao fechar o modal
                     if (config.somAtivo) this.sound.stopByKey('ACinza');
                 }
                 this.verificarConclusao();
@@ -316,13 +346,25 @@ export default class ImersaoMarte extends Phaser.Scene
             const todosColetados = this.listaAcertos.slice(0, 6).every(v => v === true);
             if (todosColetados) {
                 this.time.delayedCall(800, () => {
+                    this.sound.stopAll()
                     this.scene.start('CriacaoBase');
                 });
             }
         };
 
+        //evento de após o pause, a cena "acorda"
         this.events.on('wake', () => {
-            if (config.somAtivo) this.sound.resumeAll();
+            // se o som ativo estiver ativo
+            if (config.somAtivo) {
+                //ele retoma todos os sons que estavam pausados
+                this.sound.resumeAll();
+                //verifica se o áudio está tocando
+                const som = this.sound.get(this.audioAtual);
+                 // se houver um áudio registrado e ele não estiver tocando, inicia novamente
+                if (this.audioAtual && (!som || !som.isPlaying)) {
+                    this.sound.play(this.audioAtual, { volume: 0.5 });
+                }
+            }
         });
 
     }

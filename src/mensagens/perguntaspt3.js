@@ -68,7 +68,76 @@ const perguntaspt3 = [
             "FUNCIONA SÓ COM LUZ INFRAVERMELHA."
         ],
         correta: [1] // índice da opção correta (letra B)
+    },
+    {
+        ...stylePadrao,
+        // Mantive a fonte um pouco menor aqui para garantir que a pergunta mais longa caiba na tela
+        estiloDescricao: { 
+            fontSize: '32px',              
+            lineSpacing: 15                
+        },
+        titulo: "VAMOS PRATICAR!",
+        descricao: "SOLO AVERMELHADO RICO EM ÓXIDO DE FERRO: QUAL O PRINCIPAL DESAFIO PARA A BASE?",
+        alternativas: [
+            "FACILITA A PRODUÇÃO DE ENERGIA SOLAR SEM QUALQUER INTERFERÊNCIA.",
+            "AUMENTA A DISPONIBILIDADE DE OXIGÊNIO NA ATMOSFERA.",
+            "PODE PREJUDICAR EQUIPAMENTOS E REDUZIR A EFICIÊNCIA DE PAINÉIS SOLARES.",
+            "IMPOSSIBILITA COMPLETAMENTE A CONSTRUÇÃO DE ESTRUTURAS."
+            ],
+    correta: [2] // índice da opção correta (letra C)
+    },
+    {
+        ...stylePadrao,
+        // Mantive a fonte um pouco menor aqui para garantir que a pergunta mais longa caiba na tela
+        estiloDescricao: { 
+            fontSize: '32px',              
+            lineSpacing: 15                
+        },
+        titulo: "VAMOS PRATICAR!",
+        descricao: "AO UTILIZAR RECURSOS LOCAIS EM MARTE, QUAL ESTRATÉGIA TORNA A MISSÃO MAIS VIÁVEL A LONGO PRAZO?",
+        alternativas: [
+            "TRANSPORTAR TODOS OS RECURSOS NECESSÁRIOS DA TERRA.",
+            "UTILIZAR APENAS ENERGIA GERADA NA TERRA.",
+            "APROVEITAR MATERIAIS DISPONÍVEIS NO PLANETA PARA PRODUZIR O NECESSÁRIO.",
+            "EVITAR O USO DE QUALQUER RECURSO MARCIANO."
+        ],
+        correta: [2] // índice da opção correta (letra C)
+    },
+    {
+        ...stylePadrao,
+        // Mantive a fonte um pouco menor aqui para garantir que a pergunta mais longa caiba na tela
+        estiloDescricao: { 
+            fontSize: '32px',              
+            lineSpacing: 15                
+        },
+        titulo: "VAMOS PRATICAR!",
+        descricao: "NA DINÂMICA DE COMBINAÇÃO DE RECURSOS, POR QUE O USO DE PAINÉIS SOLARES É ESSENCIAL PARA A SOBREVIVÊNCIA DA BASE?",
+        alternativas: [
+            "PORQUE FORNECE ENERGIA PARA PRODUZIR OXIGÊNIO E OPERAR EQUIPAMENTOS.",
+            "PORQUE A ENERGIA SOLAR AUMENTA A GRAVIDADE DE MARTE.",
+            "PORQUE OS PAINÉIS SOLARES PRODUZEM ÁGUA DIRETAMENTE.",
+            "PORQUE SUBSTITUEM COMPLETAMENTE TODOS OS OUTROS RECURSOS."
+        ],
+        correta: [0]  // índice da opção correta (letra A)
+    },
+    {
+        ...stylePadrao,
+        // Mantive a fonte um pouco menor aqui para garantir que a pergunta mais longa caiba na tela
+        estiloDescricao: { 
+            fontSize: '32px',              
+            lineSpacing: 15                
+        },
+        titulo: "VAMOS PRATICAR!",
+        descricao: "UM GRUPO DECIDE INSTALAR UMA BASE EM UMA REGIÃO COM MUITAS CRATERAS E TERRENO IRREGULAR. QUAL É O PRINCIPAL RISCO DESSA ESCOLHA PARA A CONSTRUÇÃO?",
+        alternativas: [
+            "MAIOR DIFICULDADE DE POUSO E INSTALAÇÃO DE ESTRUTURAS DEVIDO AO TERRENO ACIDENTADO.",
+            "AUSÊNCIA TOTAL DE RECURSOS NATURAIS NA REGIÃO.",
+            "EXCESSO DE OXIGÊNIO NA ATMOSFERA LOCAL.",
+            "TEMPERATURAS MAIS ALTAS DO QUE NO RESTANTE DO PLANETA."
+        ],
+        correta: [0] // índice da opção correta (letra A)
     }
+
 ];
 
 export default perguntaspt3;

@@ -17,7 +17,7 @@ export default class Aterrissagem_terra extends Phaser.Scene {
     create() {
         const { width, height } = this.scale;
  
-        this.pause = this.add.image(width * 0.90, height * 0.17, 'pause').setScale(0.1).setInteractive().setDepth(100);
+        this.pause = this.add.image(width * 0.90, height * 0.17, 'pause').setScale(0.13).setInteractive().setDepth(100);
  
         //se o botão de pause for clicado
         this.pause.on('pointerdown', () => {
