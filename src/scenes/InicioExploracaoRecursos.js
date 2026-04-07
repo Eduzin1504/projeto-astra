@@ -21,7 +21,7 @@ export default class InicioExploracaoRecursos extends Phaser.Scene {
     create() {
         const { width, height } = this.scale;
 
-        this.pause = this.add.image(width * 0.95, height * 0.10, 'pause').setScale(0.1).setInteractive().setDepth(21);
+        this.pause = this.add.image(width * 0.95, height * 0.10, 'pause').setScale(0.13).setInteractive().setDepth(21);
 
         this.pause.on('pointerdown', () => {
             this.scene.launch('Pause', { cenaAnterior: 'InicioExploracaoRecursos' });

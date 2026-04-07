@@ -1,10 +1,10 @@
 import config from '../global/config.js'
 export default class Botao {
-    constructor(cena, x, y, texto) {
+    constructor(cena,larguraCaixa, x, y, texto) {
 
         this.cena = cena;
 
-        const largura = 260;
+        const largura = larguraCaixa;
         const altura = 70
         const caixaX = x - largura/2;
         const caixaY = y - altura/2;

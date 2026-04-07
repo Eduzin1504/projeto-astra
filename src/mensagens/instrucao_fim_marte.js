@@ -4,7 +4,7 @@ const instrucaoFimMarte = [
         descricao: 'A EXPLORAÇÃO DE MARTE ACABA AQUI. AGORA TEMOS UM DESAFIO FINAL PARA VOCÊ!',
         yDescricao: -30,
         yBotao: 62,
-        textoBotao: 'ESTOU PRONTO (A)!',
+        textoBotao: 'ESTOU PRONTO(A)!',
         larguraBotao: 340,
         alturaBotao: 55
     }

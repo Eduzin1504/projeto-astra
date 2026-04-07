@@ -20,7 +20,7 @@ export default class Lousa extends Phaser.Scene {
     create() {
         const { width, height } = this.scale;
 
-        this.pause = this.add.image(width * 0.95, height * 0.10, 'pause').setScale(0.1).setInteractive().setDepth(21);
+        this.pause = this.add.image(width * 0.95, height * 0.10, 'pause').setScale(0.13).setInteractive().setDepth(21);
 
         //se o botão de pause for clicado
         this.pause.on('pointerdown', () => {
@@ -57,7 +57,7 @@ export default class Lousa extends Phaser.Scene {
             height * 0.81,      // yPlay
             width * 0.18,       // xBotao (Esquerda)
             height * 0.795,     // yBotao
-            () => {this.audioAtual = null; if (config.somAtivo) this.sound.stopByKey('instrucao'); this.scene.start("Cena_linha_tempo");},  // para o audio e vai para a novaCena
+            () => {this.audioAtual = null; this.sound.stopAll(); this.scene.start("Cena_linha_tempo");},  // para o audio e vai para a novaCena
             width * 0.8  
         );
 
@@ -78,15 +78,20 @@ export default class Lousa extends Phaser.Scene {
             }
         });
 
+        //evento de após o pause, a cena "acorda"
         this.events.on('wake', () => {
-        if (config.somAtivo) {
-            this.sound.resumeAll();
-            const som = this.sound.get(this.audioAtual);
-            if (this.audioAtual && (!som || !som.isPlaying)) {
-                this.sound.play(this.audioAtual, { volume: 0.5 });
+            // se o som ativo estiver ativo
+            if (config.somAtivo) {
+                //ele retoma todos os sons que estavam pausados
+                this.sound.resumeAll();
+                //verifica se o áudio está tocando
+                const som = this.sound.get(this.audioAtual);
+                 // se houver um áudio registrado e ele não estiver tocando, inicia novamente
+                if (this.audioAtual && (!som || !som.isPlaying)) {
+                    this.sound.play(this.audioAtual, { volume: 0.5 });
+                }
             }
-        }
-    });
+        });
     }
 
     mostrarInstrucao() {

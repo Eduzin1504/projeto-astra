@@ -24,7 +24,7 @@ export default class Telescopio extends Phaser.Scene {
     create() {
         const { width, height } = this.scale;
  
-        this.pause = this.add.image(width * 0.95, height * 0.10, 'pause').setScale(0.1).setInteractive().setDepth(21);
+        this.pause = this.add.image(width * 0.95, height * 0.10, 'pause').setScale(0.13).setInteractive().setDepth(21);
  
         //se o botão de pause for clicado
         this.pause.on('pointerdown', () => {
@@ -102,6 +102,7 @@ export default class Telescopio extends Phaser.Scene {
         //configuração do telescopio ser clicado.
         this.telescopio.on('pointerdown', () => {
             //se clicar no telescopio muda a cena
+            this.sound.stopAll();
             this.scene.start('Cena_zoom');
         });
 
@@ -114,15 +115,20 @@ export default class Telescopio extends Phaser.Scene {
             }
         });
 
+        //evento de após o pause, a cena "acorda"
         this.events.on('wake', () => {
+            // se o som ativo estiver ativo
             if (config.somAtivo) {
+                //ele retoma todos os sons que estavam pausados
                 this.sound.resumeAll();
+                //verifica se o áudio está tocando
                 const som = this.sound.get(this.audioAtual);
+                 // se houver um áudio registrado e ele não estiver tocando, inicia novamente
                 if (this.audioAtual && (!som || !som.isPlaying)) {
                     this.sound.play(this.audioAtual, { volume: 0.5 });
                 }
             }
-        });
+        }); 
     }
 
         mostrarInstrucao() {

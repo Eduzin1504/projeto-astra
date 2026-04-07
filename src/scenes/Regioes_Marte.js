@@ -22,7 +22,7 @@ export default class RegioesMarte extends Phaser.Scene {
     create () {
         const { width, height } = this.scale;
 
-        this.pause = this.add.image(width * 0.95, height * 0.9, 'pause').setScale(0.1).setInteractive().setDepth(108);
+        this.pause = this.add.image(width * 0.95, height * 0.9, 'pause').setScale(0.13).setInteractive().setDepth(108);
 
         //se o botão de pause for clicado
         this.pause.on('pointerdown', () => {
