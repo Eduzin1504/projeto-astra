@@ -7,6 +7,7 @@ export default class RegioesMarte extends Phaser.Scene {
     }
 
     preload() {
+        //carregamento das imagens da cena
         this.load.image('mapa',     'assets/images/Mapa_Marte.svg');
         this.load.image('direita',  'assets/images/seta_direita.png');
         this.load.image('esquerda', 'assets/images/seta_esquerda.png');
@@ -20,8 +21,10 @@ export default class RegioesMarte extends Phaser.Scene {
     }
 
     create () {
+        //constante para a responsividade
         const { width, height } = this.scale;
 
+        //adição da imagem de pause
         this.pause = this.add.image(width * 0.95, height * 0.9, 'pause').setScale(0.13).setInteractive().setDepth(108);
 
         //se o botão de pause for clicado
@@ -32,36 +35,37 @@ export default class RegioesMarte extends Phaser.Scene {
             this.scene.sleep();
         });
 
+        //adição do mapa
         this.add.image(width * 0.5, height * 0.68, 'mapa').setScale(0.73);
 
        //classe slide_marte aplicada
         this.slide = new Slide_Marte(
-    this,
-    width * 0.03,
-    height * 0.05,
-    width * 0.94,
-    height * 0.36,
-    32,
-    ['CONHEÇA AS REGIÕES DE MARTE E APRENDA SOBRE AS CARACTERÍSTICAS DE CADA LUGAR!',
-    'REGIÕES MAIS ANTIGAS DE MARTE! O SOLO É MUITO IRREGULAR, CHEIO DE CRATERAS DEIXADAS POR METEORITOS.',
-    'SÃO REGIÕES PLANAS E JOVENS, FORMADAS POR LAVA QUE ESFRIOU HÁ MUITO TEMPO.', 'GRANDES CRATERAS FORMADAS POR IMPACTOS DE ASTEROIDES, ONDE A PRESSÃO É UM POUCO MAIOR E PODE TER EXISTIDO ÁGUA LÍQUIDA.',
-    'SÃO ÁREAS COBERTAS POR UM PÓ FINO E AVERMELHADO, RICO EM ÓXIDO DE FERRO - É ELE QUE DÁ A COR VERMELHA DE MARTE!',
-    'AS REGIÕES MAIS FRIAS DE MARTE, PERTO DOS POLOS. TÊM GRANDES QUANTIDADES DE GELO - TANTO DE ÁGUA QUANTO DE CO₂ CONGELADO.'], 
-    ['SEJA BEM VINDO(A) À MARTE!', 'TERRAS ALTAS DO SUL', 'PLANÍCIES DO NORTE', 'BACIAS DE IMPACTO', 'REGIÕES EMPOEIRADAS', 'ZONAS POLARES'], 
-    width * 0.2, 
-    height * 0.1,
-    width * 0.8, 
-    height * 0.1,
-    width * 0.5,
-    height * 0.27,
-    width * 0.8,
-    width * 0.52,
-    height * 0.1,
-    width * 0.92,
-    height * 0.17,
-    width * 0.072,
-    () => { this.scene.start('pergunta_Marte'); }
-    ); 
+            this,
+            width * 0.03,      // x
+            height * 0.05,     // y
+            width * 0.94,      // largura
+            height * 0.36,     // altura
+            32,                // curva
+            ['CONHEÇA AS REGIÕES DE MARTE E APRENDA SOBRE AS CARACTERÍSTICAS DE CADA LUGAR!',
+            'REGIÕES MAIS ANTIGAS DE MARTE! O SOLO É MUITO IRREGULAR, CHEIO DE CRATERAS DEIXADAS POR METEORITOS.',
+            'SÃO REGIÕES PLANAS E JOVENS, FORMADAS POR LAVA QUE ESFRIOU HÁ MUITO TEMPO.', 'GRANDES CRATERAS FORMADAS POR IMPACTOS DE ASTEROIDES, ONDE A PRESSÃO É UM POUCO MAIOR E PODE TER EXISTIDO ÁGUA LÍQUIDA.',
+            'SÃO ÁREAS COBERTAS POR UM PÓ FINO E AVERMELHADO, RICO EM ÓXIDO DE FERRO - É ELE QUE DÁ A COR VERMELHA DE MARTE!',
+            'AS REGIÕES MAIS FRIAS DE MARTE, PERTO DOS POLOS. TÊM GRANDES QUANTIDADES DE GELO - TANTO DE ÁGUA QUANTO DE CO₂ CONGELADO.'],  // textos
+            ['SEJA BEM VINDO(A) À MARTE!', 'TERRAS ALTAS DO SUL', 'PLANÍCIES DO NORTE', 'BACIAS DE IMPACTO', 'REGIÕES EMPOEIRADAS', 'ZONAS POLARES'],  // titulos
+            width * 0.2,       // xcor
+            height * 0.1,      // ycor
+            width * 0.8,       // xcor2
+            height * 0.1,      // ycor2
+            width * 0.5,       // xTexto
+            height * 0.27,     // yTexto
+            width * 0.8,       // yLimite (Wrap do texto)
+            width * 0.52,      // xTitulo
+            height * 0.1,      // yTitulo
+            width * 0.92,      // xPlay
+            height * 0.17,     // yPlay
+            width * 0.072,     // xBotao
+            () => { this.scene.start('pergunta_Marte'); }  // novaCena
+        );
 
     // Só depois você chama a função
     this.slide.visivel(true);

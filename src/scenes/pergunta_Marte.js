@@ -15,8 +15,10 @@ export default class pergunta_Marte extends Phaser.Scene {
     }
 
     create() {
+        //contante para responsividade
         const { width, height } = this.scale;
 
+        //adição do botão de pause
         this.pause = this.add.image(width * 0.95, height * 0.10, 'pause').setScale(0.13).setInteractive().setDepth(21);
 
         //se o botão de pause for clicado
@@ -73,6 +75,7 @@ export default class pergunta_Marte extends Phaser.Scene {
         // recalcula o fontSize com o valor atual do config
         const escala = config.fonteEscolhida || 1;
 
+        //Após o fonteEscolhida ser mudado na tela de configuração a fontSize será mudada e a escala vai multiplicar o tamanho base do texto 
         perguntaAtual.estiloTitulo.fontSize = `${Math.round(80 * escala)}px`;
         perguntaAtual.estiloDescricao.fontSize = `${Math.round(45 * escala)}px`;
         perguntaAtual.estiloTitulo.wordWrap = { width: Math.round(1300 * escala) };
@@ -132,17 +135,21 @@ export default class pergunta_Marte extends Phaser.Scene {
         this.modalPergunta.show();
     }
 
+    // Navega para a cena final do jogo
     irParaFinal() {
         this.scene.start("");
     }
 
+    // Exibe a instrução correta no modal, ajustando fonte conforme escala e define ação de continuação
     mostrarInstrucao() {
         const atual = this.instrucaoCorretaMarte[this.indiceCorreto];
 
+        // Ajusta o tamanho da fonte e o limite de quebra de linha com base na escala escolhida
         const escala = config.fonteEscolhida || 1;
         atual.estiloTitulo.fontSize = `${Math.round(90 * escala)}px`;
         atual.estiloTitulo.wordWrap = { width: Math.round(1100 * escala) };
 
+        // Ao fechar o modal correto, inicia a cena de exploração de recursos
         atual.acao = () => {
             this.modalCorreto.hide();
             this.scene.start("InicioExploracaoRecursos");
@@ -152,17 +159,19 @@ export default class pergunta_Marte extends Phaser.Scene {
         this.modalCorreto.hide();
     }
 
+    // Exibe a instrução de erro no modal, ajustando fonte conforme escala e define ação de retorno
     mostrarInstrucaoErrada() {
         const atual = this.instrucaoErradaMarte[this.indiceErrado];
 
+        // Ajusta o tamanho da fonte e o limite de quebra de linha com base na escala escolhida
         const escala = config.fonteEscolhida || 1;
         atual.estiloTitulo.fontSize = `${Math.round(90 * escala)}px`;
         atual.estiloTitulo.wordWrap = { width: Math.round(1100 * escala) };
-        
 
+        // Ao fechar o modal de erro, reexibe o modal de pergunta para nova tentativa
         atual.acao = () => {
             this.modalErrado.hide();
-            this.modalPergunta.show()
+            this.modalPergunta.show();
         };
 
         this.modalErrado.setPergunta(atual);
