@@ -5,15 +5,15 @@ export default class Descida_Terra extends Phaser.Scene {
     }
 
     preload() {
-        this.load.image('terra', 'style/assets/terra.png');
-        this.load.image('nave',  'style/assets/nave.png');
-        this.load.image('pause', 'style/assets/botao_pause.svg');
+        this.load.image('terra', 'assets/images/terra.png');
+        this.load.image('nave',  'assets/images/nave.png');
+        this.load.image('pause', 'assets/images/botao_pause.svg');
     }
 
     create() {
         const { width, height } = this.scale;
 
-        this.pause = this.add.image(width * 0.95, height * 0.10, 'pause').setScale(0.1).setInteractive();
+        this.pause = this.add.image(width * 0.95, height * 0.10, 'pause').setScale(0.13).setInteractive();
 
         //se o botão de pause for clicado
         this.pause.on('pointerdown', () => {

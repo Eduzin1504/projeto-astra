@@ -21,7 +21,7 @@ const stylePadrao = {
         color: '#151515',
         fontWeight: '700',
         lineSpacing: 15 // espaçamento entre as linhas do parágrafo
-    }
+    },
 };
 
 // array que contém todas as perguntas
@@ -43,7 +43,7 @@ const perguntas2 = [
     {
         ...stylePadrao,
         titulo: "VAMOS PRATICAR!",
-        descricao: "OSABENDO QUE 1 UA ≈ 149.597.870 KM, A DISTÂNCIA DE 2 UA CORRESPONDE A:",
+        descricao: "SABENDO QUE 1 UA ≈ 149.597.870 KM, A DISTÂNCIA DE 2 UA CORRESPONDE A:",
         alternativas: [
             "74.798.935 KM .",
             "149.597.870 KM. ",
@@ -77,7 +77,7 @@ const perguntas2 = [
         titulo: "VAMOS PRATICAR!",
         descricao: "SABENDO QUE 1 ANO-LUZ ≈ 9,46 × 10¹² KM, A ESTRELA PROXIMA CENTAURI ESTÁ A 4,24 ANOS-LUZ DA TERRA. ISSO SIGNIFICA QUE",
         alternativas: [
-            "A LUZ LEVA 4,24 DIAS PARA CHEGAR ATÉ NÓ.",
+            "A LUZ LEVA 4,24 DIAS PARA CHEGAR ATÉ NÓS.",
             "A LUZ LEVA 4,24 MESES PARA CHEGAR ATÉ NÓS. ",
             "A LUZ LEVA 4,24 ANOS PARA CHEGAR ATÉ NÓS.",
             "A LUZ LEVA 4,24 HORAS PARA CHEGAR ATÉ NÓS."
@@ -90,6 +90,7 @@ const perguntas2 = [
             fontSize: '32px',              
             lineSpacing: 15                
         },
+        fontSizeAlternativas: '32px',
         titulo: "VAMOS PRATICAR!",
         descricao: "CONVERTA 300.000.000 KM PARA METROS",
         alternativas: [

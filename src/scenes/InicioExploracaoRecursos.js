@@ -7,21 +7,21 @@ export default class InicioExploracaoRecursos extends Phaser.Scene {
     }
 
     preload() {
-        this.load.spritesheet('astronauta', 'style/assets/spritesheet_astronauta.png', {
+        this.load.spritesheet('astronauta', 'assets/images/spritesheet_astronauta.png', {
             frameWidth: 200,
             frameHeight: 390,
         });
-        this.load.image('nves', 'style/assets/nves.png');
-        this.load.image('naveFogo', 'style/assets/nave.png');
-        this.load.image('base', 'style/assets/base.png');
-        this.load.image('fundoMarte', 'style/assets/fundo marte.png');
-        this.load.image('pause', 'style/assets/botao_pause.svg');
+        this.load.image('nves',       'assets/images/nves.png');
+        this.load.image('naveFogo',   'assets/images/nave.png');
+        this.load.image('base',       'assets/images/base.png');
+        this.load.image('fundoMarte', 'assets/images/fundo marte.png');
+        this.load.image('pause',      'assets/images/botao_pause.svg');
     }
 
     create() {
         const { width, height } = this.scale;
 
-        this.pause = this.add.image(width * 0.95, height * 0.10, 'pause').setScale(0.1).setInteractive().setDepth(21);
+        this.pause = this.add.image(width * 0.95, height * 0.10, 'pause').setScale(0.13).setInteractive().setDepth(21);
 
         this.pause.on('pointerdown', () => {
             this.scene.launch('Pause', { cenaAnterior: 'InicioExploracaoRecursos' });

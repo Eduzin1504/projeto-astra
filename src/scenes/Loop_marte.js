@@ -4,8 +4,8 @@ export default class loop_marte extends Phaser.Scene {
     }
 
     preload() {
-        this.load.image('venus', 'style/assets/venus.png');
-        this.load.image('nave', 'style/assets/nave.png');
+       this.load.image('venus', 'assets/images/venus.png');
+        this.load.image('nave',  'assets/images/nave.png');
     }
 
     create() {

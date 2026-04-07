@@ -1,7 +1,7 @@
 import config from '../global/config.js';
 import Badge from "../components/Badge.js";
 import Modal from "../components/modal.js";
-import explicacao from "../mensagens/modal_imersao.js"
+import explicacao from "../mensagens/modal_imersao.js";
 
 export default class ImersaoMarte extends Phaser.Scene
 {
@@ -11,17 +11,26 @@ export default class ImersaoMarte extends Phaser.Scene
         super("ImersaoMarte"); 
     }
 
-    preload ()
-    {
-        this.load.image('lente', './style/assets/Telescópio_de_Marte.svg')
-        this.load.image('cenario', './style/assets/Fundo_Marte_Gelo.svg');
-        this.load.image('container',  './style/assets/container.svg');
-        this.load.image('carbono', './style/assets/Carbono.svg');
-        this.load.image('poeira', './style/assets/Poeira.svg');
-        this.load.image('rocha', './style/assets/Rocha.svg');
-        this.load.image('gelo', './style/assets/Gelo.svg');
-        this.load.image('energia', './style/assets/Energia.svg');
-        this.load.image('cinza', './style/assets/Cinza_Vulcânica.svg');
+    preload() {
+        // SVGs
+        this.load.image('lente',     'assets/images/Telescópio_de_Marte.svg');
+        this.load.image('cenario',   'assets/images/Fundo_Marte_Gelo.svg');
+        this.load.image('container', 'assets/images/container.svg');
+        this.load.image('carbono',   'assets/images/Carbono.svg');
+        this.load.image('poeira',    'assets/images/Poeira.svg');
+        this.load.image('rocha',     'assets/images/Rocha.svg');
+        this.load.image('gelo',      'assets/images/Gelo.svg');
+        this.load.image('energia',   'assets/images/Energia.svg');
+        this.load.image('cinza',     'assets/images/Cinza_Vulcânica.svg');
+        this.load.image('pause',      'assets/images/botao_pause.svg');
+
+        // Áudios
+        this.load.audio('ACinza',   'assets/sounds/Audio_Cinza.mp3');
+        this.load.audio('ACO2',     'assets/sounds/Audio_CO2.mp3');
+        this.load.audio('AEnergia', 'assets/sounds/Audio_Energia.mp3');
+        this.load.audio('AGelo',    'assets/sounds/Audio_Gelo.mp3');
+        this.load.audio('APoeira',  'assets/sounds/Audio_Poeira.mp3');
+        this.load.audio('ARocha',   'assets/sounds/Audio_Rocha.mp3');
     }
 
     create ()
@@ -30,6 +39,21 @@ export default class ImersaoMarte extends Phaser.Scene
 
         const centerX = width / 2;
         const centerY = height / 2;
+
+        // nenhum áudio está ativo ao iniciar a cena
+        this.audioAtual = null;
+        
+        // sistema de pause
+        this.pause = this.add.image(width * 0.953, height * 0.902, 'pause').setScale(0.13).setInteractive().setDepth(21);
+
+        //se o botão de pause for clicado
+        this.pause.on('pointerdown', () => {
+            //para todas os audios
+            this.sound.pauseAll();
+            //"Dorme" a cena e guarda o valor cenaAnterior com o nome da cena atual
+            this.scene.launch('Pause', { cenaAnterior: 'ImersaoMarte' });
+            this.scene.sleep();
+        });
 
         this.container = this.add.image(100, 380, 'container');
         this.container.setScale(0.8);
@@ -139,15 +163,25 @@ export default class ImersaoMarte extends Phaser.Scene
         // eventos separados para cada objeto
         carbono.on('pointerdown', () => {
             const index = 0;
-        
+            
             explicacao[index].estiloTitulo.fontSize = `${Math.round(80 * config.fonteEscolhida)}px`;
             explicacao[index].estiloDescricao.fontSize = `${Math.round(40 * config.fonteEscolhida)}px`;
             explicacao[index].estiloTitulo.wordWrap = { width: Math.round(1100 * config.fonteEscolhida) };
+
+            // registra o áudio atual para ser retomado ao ligar o som
+            this.audioAtual = 'ACO2';
+            // Termina qualquer áudio anterior e começa a tocar o áudio deste elemento
+            if (config.somAtivo) {
+                    this.sound.stopAll();
+                    this.sound.play('ACO2', {volume: 0.5});
+                }
 
             explicacao[index].acao = () => {
                 if (!this.listaAcertos[index]) {
                     this.listaBadges[index].ativar();
                     this.listaAcertos[index] = true;
+                    // Termina o áudio ao fechar o modal
+                    if (config.somAtivo) this.sound.stopByKey('ACO2');
                 }
                 this.verificarConclusao();
             };
@@ -164,10 +198,20 @@ export default class ImersaoMarte extends Phaser.Scene
                 explicacao[index].estiloDescricao.fontSize = `${Math.round(40 * config.fonteEscolhida)}px`;
                 explicacao[index].estiloTitulo.wordWrap = { width: Math.round(1100 * config.fonteEscolhida) };
 
+                // registra o áudio atual para ser retomado ao ligar o som
+                this.audioAtual = 'APoeira';
+                // Termina qualquer áudio anterior e começa a tocar o áudio deste elemento
+                if (config.somAtivo) {
+                    this.sound.stopAll();
+                    this.sound.play('APoeira', {volume: 0.5});
+                }
+
             explicacao[index].acao = () => {
                 if (!this.listaAcertos[index]) {
                     this.listaBadges[index].ativar();
                     this.listaAcertos[index] = true;
+                    // Termina o áudio ao fechar o modal
+                    if (config.somAtivo) this.sound.stopByKey('APoeira');
                 }
                 this.verificarConclusao();
             };
@@ -184,10 +228,20 @@ export default class ImersaoMarte extends Phaser.Scene
                 explicacao[index].estiloDescricao.fontSize = `${Math.round(40 * config.fonteEscolhida)}px`;
                 explicacao[index].estiloTitulo.wordWrap = { width: Math.round(1100 * config.fonteEscolhida) };
 
+                // registra o áudio atual para ser retomado ao ligar o som
+                this.audioAtual = 'ARocha';
+                // Termina qualquer áudio anterior e começa a tocar o áudio deste elemento
+                if (config.somAtivo) {
+                    this.sound.stopAll();
+                    this.sound.play('ARocha', {volume: 0.5});
+                }
+
             explicacao[index].acao = () => {
                 if (!this.listaAcertos[index]) {
                     this.listaBadges[index].ativar();
                     this.listaAcertos[index] = true;
+                    // Termina o áudio ao fechar o modal
+                    if (config.somAtivo) this.sound.stopByKey('ARocha');
                 }
                 this.verificarConclusao();
             };
@@ -204,10 +258,20 @@ export default class ImersaoMarte extends Phaser.Scene
                 explicacao[index].estiloDescricao.fontSize = `${Math.round(40 * config.fonteEscolhida)}px`;
                 explicacao[index].estiloTitulo.wordWrap = { width: Math.round(1100 * config.fonteEscolhida) };
 
+                // registra o áudio atual para ser retomado ao ligar o som
+                this.audioAtual = 'AGelo';
+                // Termina qualquer áudio anterior e começa a tocar o áudio deste elemento
+                if (config.somAtivo) {
+                    this.sound.stopAll();
+                    this.sound.play('AGelo', {volume: 0.5});
+                }
+
             explicacao[index].acao = () => {
                 if (!this.listaAcertos[index]) {
                     this.listaBadges[index].ativar();
                     this.listaAcertos[index] = true;
+                    // Termina o áudio ao fechar o modal
+                    if (config.somAtivo) this.sound.stopByKey('AGelo');
                 }
                 this.verificarConclusao();
             };
@@ -224,10 +288,20 @@ export default class ImersaoMarte extends Phaser.Scene
                 explicacao[index].estiloDescricao.fontSize = `${Math.round(40 * config.fonteEscolhida)}px`;
                 explicacao[index].estiloTitulo.wordWrap = { width: Math.round(1100 * config.fonteEscolhida) };
 
+                // registra o áudio atual para ser retomado ao ligar o som
+                this.audioAtual = 'AEnergia';
+                // Termina qualquer áudio anterior e começa a tocar o áudio deste elemento
+                if (config.somAtivo) {
+                    this.sound.stopAll();
+                    this.sound.play('AEnergia', {volume: 0.5});
+                }
+
             explicacao[index].acao = () => {
                 if (!this.listaAcertos[index]) {
                     this.listaBadges[index].ativar();
                     this.listaAcertos[index] = true;
+                    // Termina o áudio ao fechar o modal
+                    if (config.somAtivo) this.sound.stopByKey('AEnergia');
                 }
                 this.verificarConclusao();
             };
@@ -244,10 +318,20 @@ export default class ImersaoMarte extends Phaser.Scene
                 explicacao[index].estiloDescricao.fontSize = `${Math.round(40 * config.fonteEscolhida)}px`;
                 explicacao[index].estiloTitulo.wordWrap = { width: Math.round(1100 * config.fonteEscolhida) };
 
+                // registra o áudio atual para ser retomado ao ligar o som
+                this.audioAtual = 'ACinza';
+                // Termina qualquer áudio anterior e começa a tocar o áudio deste elemento
+                if (config.somAtivo) {
+                    this.sound.stopAll();
+                    this.sound.play('ACinza', {volume: 0.5});
+                }
+
             explicacao[index].acao = () => {
                 if (!this.listaAcertos[index]) {
                     this.listaBadges[index].ativar();
                     this.listaAcertos[index] = true;
+                    // Termina o áudio ao fechar o modal
+                    if (config.somAtivo) this.sound.stopByKey('ACinza');
                 }
                 this.verificarConclusao();
             };
@@ -262,10 +346,26 @@ export default class ImersaoMarte extends Phaser.Scene
             const todosColetados = this.listaAcertos.slice(0, 6).every(v => v === true);
             if (todosColetados) {
                 this.time.delayedCall(800, () => {
+                    this.sound.stopAll()
                     this.scene.start('CriacaoBase');
                 });
             }
         };
+
+        //evento de após o pause, a cena "acorda"
+        this.events.on('wake', () => {
+            // se o som ativo estiver ativo
+            if (config.somAtivo) {
+                //ele retoma todos os sons que estavam pausados
+                this.sound.resumeAll();
+                //verifica se o áudio está tocando
+                const som = this.sound.get(this.audioAtual);
+                 // se houver um áudio registrado e ele não estiver tocando, inicia novamente
+                if (this.audioAtual && (!som || !som.isPlaying)) {
+                    this.sound.play(this.audioAtual, { volume: 0.5 });
+                }
+            }
+        });
 
     }
 }

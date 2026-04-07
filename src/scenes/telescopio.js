@@ -10,22 +10,21 @@ export default class Telescopio extends Phaser.Scene {
     }
  
     preload() {
-        //carregamento dos personagens, elementos e cenário.
-        this.load.image('pause', 'style/assets/botao_pause.svg');
-        this.load.image('observatorio',          'style/assets/observatorio.png');
-        this.load.image('telescopio',            'style/assets/telescopio.svg');
-        this.load.image('astronauta-telescopio', 'style/assets/Astronauta_de_Costas.svg');
-        this.load.image('cientista-telescopio',  'style/assets/cientista-costas.svg');
-        this.load.image('direita',               'style/assets/seta_direita.png');
-        this.load.image('esquerda',              'style/assets/seta_esquerda.png');
-        this.load.image('cientista',             'style/assets/cientista-frente.svg');
-        this.load.audio('audioTelescopio', '../assets/audios/Audio_Telescopio.mp3');
+        this.load.image('pause',                'assets/images/botao_pause.svg');
+        this.load.image('observatorio',         'assets/images/observatorio.png');
+        this.load.image('telescopio',           'assets/images/telescopio.svg');
+        this.load.image('astronauta-telescopio','assets/images/Astronauta_de_Costas.svg');
+        this.load.image('cientista-telescopio', 'assets/images/cientista-costas.svg');
+        this.load.image('direita',              'assets/images/seta_direita.png');
+        this.load.image('esquerda',             'assets/images/seta_esquerda.png');
+        this.load.image('cientista',            'assets/images/cientista-frente.svg');
+        this.load.audio('audioTelescopio',      'assets/sounds/Audio_Telescopio.mp3');
     }
  
     create() {
         const { width, height } = this.scale;
  
-        this.pause = this.add.image(width * 0.95, height * 0.10, 'pause').setScale(0.1).setInteractive().setDepth(21);
+        this.pause = this.add.image(width * 0.95, height * 0.10, 'pause').setScale(0.13).setInteractive().setDepth(21);
  
         //se o botão de pause for clicado
         this.pause.on('pointerdown', () => {
@@ -72,7 +71,7 @@ export default class Telescopio extends Phaser.Scene {
             'TELESCÓPIOS',
             width * 0.10,       // xTexto
             height * 0.25,      // yTexto
-            width * 0.75,       // yLimite (Wrap do texto)
+            width * 0.65,       // yLimite (Wrap do texto)
             width * 0.5,        // xTitulo
             height * 0.18,      // yTitulo
             width * 0.75,       // xPlay (Direita)
@@ -80,18 +79,21 @@ export default class Telescopio extends Phaser.Scene {
             width * 0.18,       // xBotao (Esquerda)
             height * 0.795,      // yBotao (Y Esquerda - Alinhado)
             () => { 
-                this.sound.stopByKey('audioTelescopio');
+                this.audioAtual = null;
+                if (config.somAtivo) this.sound.stopByKey('audioTelescopio');
                 this.slide.visivel(false); 
                 this.mostrarTelescopio(true); 
                 if(this.cientista2) this.cientista2.setVisible(false); 
-            } // Callback de encerramento
+            }, // Callback de encerramento
+            width * 0.8
         );
 
         //configuração da personagem ser clicada.
         this.cientista.on('pointerdown', () => {
             //se ela for clicada vai deixar invisivel a cena antiga e começa uma cena de explicação.
             this.slide.visivel(true);
-            this.sound.play('audioTelescopio', {volume: 0.5});
+            this.audioAtual = 'audioTelescopio';
+            if (config.somAtivo) this.sound.play('audioTelescopio', {volume: 0.5});
             this.mostrarTelescopio(false);
             this.telescopio.setInteractive();
             this.cientista2 = this.add.image(width * 0.91, height * 0.97, 'cientista').setScale(0.8).setDepth(11);
@@ -100,6 +102,7 @@ export default class Telescopio extends Phaser.Scene {
         //configuração do telescopio ser clicado.
         this.telescopio.on('pointerdown', () => {
             //se clicar no telescopio muda a cena
+            this.sound.stopAll();
             this.scene.start('Cena_zoom');
         });
 
@@ -112,12 +115,20 @@ export default class Telescopio extends Phaser.Scene {
             }
         });
 
+        //evento de após o pause, a cena "acorda"
         this.events.on('wake', () => {
-            // Retoma todos os áudios que estavam pausados
+            // se o som ativo estiver ativo
             if (config.somAtivo) {
+                //ele retoma todos os sons que estavam pausados
                 this.sound.resumeAll();
+                //verifica se o áudio está tocando
+                const som = this.sound.get(this.audioAtual);
+                 // se houver um áudio registrado e ele não estiver tocando, inicia novamente
+                if (this.audioAtual && (!som || !som.isPlaying)) {
+                    this.sound.play(this.audioAtual, { volume: 0.5 });
+                }
             }
-        });
+        }); 
     }
 
         mostrarInstrucao() {

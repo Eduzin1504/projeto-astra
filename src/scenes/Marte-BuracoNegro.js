@@ -1,5 +1,5 @@
 import config from '../global/config.js';
-import ChuvaMeteoros from '../scenes/ChuvaMeteoros.js';
+import ChuvaMeteoros from './ChuvaMeteoros.js';
 import perguntaspt3 from '../mensagens/perguntaspt3.js';
 import { iniciarCicloPerguntas } from '../mensagens/ciclo_de_perguntas.js';
 import Modal from '../components/modal.js';
@@ -32,6 +32,10 @@ export default class Marte_BuracoNegro extends ChuvaMeteoros {
         this.events.once('vidasPronto', () => {
             this.indicePergunta = 0;
             super.create();
+            // timer de 30 segundos para mudar de tela
+            this.time.delayedCall(30000, () => {
+                this.irParaFinal();
+            });
         });
 
         this.events.on('atualizarFonte', () => {
@@ -48,10 +52,10 @@ export default class Marte_BuracoNegro extends ChuvaMeteoros {
         // jogo ativo e ainda existe perguntas na lista
         if (this.jogoAtivo && this.indicePergunta < this.perguntaspt3.length) {
             this.mostrarPergunta();
-        } 
-        // se não tiver mais perguntas, o jogador muda para a próxima cena
+        }
+        // sem perguntas restantes: perde vida direto
         else if (this.indicePergunta >= this.perguntaspt3.length) {
-            this.irParaFinal();
+            this.vidas.perderVida();
         }
     }
 

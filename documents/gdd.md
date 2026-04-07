@@ -338,9 +338,9 @@ Inspirado pela jogabilidade de clássicos como [Dino Run](https://trex-runner.co
 
 ### 2.2.5. Tempo estimado de jogo
 
-*Ex. O jogo pode ser concluído em 3 horas passando por todas as fases.*
+Em média, o jogo dura entre 12 e 15 minutos, podendo variar mais que isso caso o jogador tenha dificuldade de passar pelas fases.
 
-*Ex. cada partida dura até 15 minutos*
+Dentre esses 12 minutos considerados como tempo mínimo para finalizar, cerca de 7 minutos serão de gameplay composta de minigames e perguntas testando a aprendizagem do aluno, e 5 minutos serão de ensino expositivo atráves de textos. Caso o usuário fique mais tempo nas mecânicas com dificuldade, esse tempo poderá ser alongado até 20 minutos de
 
 # <a name="c3"></a>3. Game Design
 
@@ -777,12 +777,11 @@ HALLIDAY, David; RESNICK, Robert; WALKER, Jearl. **Fundamentos de Física — Me
 <a name="c4"></a>4. Desenvolvimento do Jogo
 
 ## 4.1. Desenvolvimento preliminar do jogo
-
 *A primeira Sprint teve como foco principal o desenvolvimento dos elementos essenciais para a estrutura básica do projeto, incluindo a definição do conceito inicial, a criação do primeiro cenário (Sistema Solar), a implementação do modal de boas-vindas e o desenvolvimento da primeira mecânica baseada em Eye Tracker, que atualmente está sendo simulado pelo movimento do mouse. O grupo selecionou os seguintes requisitos para implementarmos durante a Sprint 1.*
 
 ### Esboço da Narrativa
 
-A equipe utilizou o brainstorming para definir a abordagem do tema “Origem do Universo”, avaliando iniciar pelo Big Bang, pela formação das galáxias ou pelo Sistema Solar. Sendo assim, foi optado pelo Sistema Solar por ser mais didático e visualmente acessível. O jogo começa com um modal de boas-vindas, que apresenta a proposta e explica a interação por meio do olhar. Em seguida, o jogador observa a Terra para avançar, e uma nova tela é exibida, introduzindo a mecânica de desviar de meteoros. Essa sequência estabelece a base para as primeiras semanas de desenvolvimento do projeto.
+A equipe utilizou o brainstorming para definir a abordagem do tema "Origem do Universo", avaliando iniciar pelo Big Bang, pela formação das galáxias ou pelo Sistema Solar. Sendo assim, foi optado pelo Sistema Solar por ser mais didático e visualmente acessível. O jogo começa com um modal de boas-vindas, que apresenta a proposta e explica a interação por meio do olhar. Em seguida, o jogador observa a Terra para avançar, e uma nova tela é exibida, introduzindo a mecânica de desviar de meteoros. Essa sequência estabelece a base para as primeiras semanas de desenvolvimento do projeto.
 
 ### Personagem
 
@@ -790,16 +789,15 @@ O jogo foi desenvolvido com foco em acessibilidade, utilizando um foguete como p
 
 ### Cenário
 
-O cenário inicia-se ao redor dos planetas, em razão da escolha do tema do jogo, “Origem do Universo”, o qual está diretamente relacionado ao espaço. Nesse ambiente, cada planeta apresenta cores distintas, evidenciando suas características específicas.
+O cenário inicia-se ao redor dos planetas, em razão da escolha do tema do jogo, "Origem do Universo", o qual está diretamente relacionado ao espaço. Nesse ambiente, cada planeta apresenta cores distintas, evidenciando suas características específicas.
 
 Com base nas aulas ministradas e nas discussões realizadas com os professores, o jogo foi desenvolvido por meio de desenhos feitos à mão. A etapa mais desafiadora do processo consistiu na definição e aplicação das cores e dos contrastes.
 
 <div align="center">
  Figura 16: Tela inicial do jogo apresentando o Sistema Solar com modal de boas-vindas<br><br>
- <img src="../assets/tela_sistema_solar.png" width="500" alt="Título"><br>
+ <img src="../assets/tela_sistema_solar.png" width="500" alt="Título"><br>
  <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
-
 
 ### Movimentação
 
@@ -807,91 +805,88 @@ O jogo inicia-se com a seleção da Terra pelo jogador. Após essa etapa, uma no
 
 <div align="center">
  Figura 17: Mecânica de navegação com o foguete desviando de asteroides controlado por Eye Tracker.<br><br>
- <img src="../assets/tela_mini_tutorial.png" width="500" alt="Título"><br>
+ <img src="../assets/tela_mini_tutorial.png" width="500" alt="Título"><br>
  <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
-
 
 **Exemplo de código da implementação:**
 
 A aplicação foi desenvolvida com a biblioteca Phaser, utilizando as funções preload, create e update. Preload carrega os recursos gráficos, create inicializa a nave, o grupo de meteoros e os temporizadores de geração de meteoros e término da fase, e update atualiza continuamente a posição da nave conforme o cursor, removendo meteoros fora da tela. A função lancarMeteoro cria meteoros em posições aleatórias, com movimento e rotação simulando o dinamismo no espaço.
 
 A seguir, é apresentado o código principal: 
-
 ```javascript
-    var game = new Phaser.Game(config);
+var game = new Phaser.Game(config);
 
-    function preload() {
-        this.load.image('nave', 'style/assets/nave.png');
-        this.load.image('meteoro', 'style/assets/meteoro.png');
-    }
+function preload() {
+    this.load.image('nave', 'style/assets/nave.png');
+    this.load.image('meteoro', 'style/assets/meteoro.png');
+}
 
-    function create() {
-        // posiciona a nave na esquerda, centralizada na vertical 
-        nave = this.physics.add.image(150, 300, 'nave');
-        nave.setScale(0.18); 
-        nave.setCollideWorldBounds(true);
-        nave.setVisible(false); // Fica invisível até o modal fechar
+function create() {
+    // posiciona a nave à esquerda, centralizada na vertical 
+    nave = this.physics.add.image(150, 300, 'nave');
+    nave.setScale(0.18); 
+    nave.setCollideWorldBounds(true);
+    nave.setVisible(false); // Fica invisível até o modal fechar
 
-        // grupo para os meteoros
-        meteoros = this.physics.add.group();
+    // grupo para os meteoros
+    meteoros = this.physics.add.group();
 
-        // função chamada pelo botão do modal no html
-        this.comecarJogo = function() {
-            if (!jogoAtivo) {
-                jogoAtivo = true;
-                
-                // define a posição inicial da nave
-                nave.setPosition(150, 300);
-                nave.setVisible(true);
+    // função chamada pelo botão do modal no html
+    this.comecarJogo = function() {
+        if (!jogoAtivo) {
+            jogoAtivo = true;
+            
+            // define a posição inicial da nave
+            nave.setPosition(150, 300);
+            nave.setVisible(true);
 
-                // Cria meteoros a cada 1 segundo e meio
-                cronometroMeteoros = this.time.addEvent({
-                    delay: 1500,
-                    callback: lancarMeteoro,
-                    callbackScope: this,
-                    loop: true
-                });
-
-                cronometroFinal = this.time.delayedCall(20000, function() {
-                    window.location.href = "chegada_terra.html"; 
-                }, [], this);
-            }
-        };
-
-    }
-
-    function update() {
-        if (jogoAtivo) {
-            // a nave segue o mouse 
-            // 0.1 define a velocidade de acompanhamento 
-            nave.x = Phaser.Math.Linear(nave.x, this.input.x, 0.1);
-            nave.y = Phaser.Math.Linear(nave.y, this.input.y, 0.1);
-
-            // Destrói meteoros que saem da tela à esquerda
-            meteoros.getChildren().forEach(meteoro => {
-                if (meteoro.x < -100) {
-                    meteoro.destroy();
-                }
+            // Cria meteoros a cada 1 segundo e meio
+            cronometroMeteoros = this.time.addEvent({
+                delay: 1500,
+                callback: lancarMeteoro,
+                callbackScope: this,
+                loop: true
             });
+
+            cronometroFinal = this.time.delayedCall(20000, function() {
+                window.location.href = "chegada_terra.html"; 
+            }, [], this);
         }
+    };
+
+}
+
+function update() {
+    if (jogoAtivo) {
+        // a nave segue o mouse 
+        // 0.1 define a velocidade de acompanhamento 
+        nave.x = Phaser.Math.Linear(nave.x, this.input.x, 0.1);
+        nave.y = Phaser.Math.Linear(nave.y, this.input.y, 0.1);
+
+        // Destrói meteoros que saem da tela à esquerda
+        meteoros.getChildren().forEach(meteoro => {
+            if (meteoro.x < -100) {
+                meteoro.destroy();
+            }
+        });
     }
+}
 
-    function lancarMeteoro() {
-        // nascem fora da tela à direita, em uma altura Y aleatória
-        var yAleatorio = Phaser.Math.Between(50, 550);
-        var meteoro = meteoros.create(1100, yAleatorio, 'meteoro');
-        meteoro.setScale(0.2); 
+function lancarMeteoro() {
+    // nascem fora da tela à direita, em uma altura Y aleatória
+    var yAleatorio = Phaser.Math.Between(50, 550);
+    var meteoro = meteoros.create(1100, yAleatorio, 'meteoro');
+    meteoro.setScale(0.2); 
 
-        // Movimento constante da direita para a esquerda
-        // Velocidade negativa no eixo X faz ele ir para a esquerda
-        var velocidadeX = Phaser.Math.Between(-200, -400);
-        meteoro.setVelocityX(velocidadeX);
+    // Movimento constante da direita para a esquerda
+    // Velocidade negativa no eixo X faz com que ele vá para a esquerda
+    var velocidadeX = Phaser.Math.Between(-200, -400);
+    meteoro.setVelocityX(velocidadeX);
 
-        // Adiciona uma rotação aleatória para parecer uma pedra no espaço
-        meteoro.setAngularVelocity(Phaser.Math.Between(-150, 150));
-    }
-
+    // Adiciona uma rotação aleatória para parecer uma pedra no espaço
+    meteoro.setAngularVelocity(Phaser.Math.Between(-150, 150));
+}
 ```
 
 ### Interação com o Cenário
@@ -900,25 +895,25 @@ O jogo também contará com interação dinâmica com o cenário, reforçando a 
 
 <div align="center">
  Figura 18: Modal de boas-vindas com instrução: "Olhe para nosso planeta Terra e aprenda todas as maravilhas do Universo.<br><br>
- <img src="../assets/tela_mercurio_destacado.png" width="500" alt="Título"><br>
+ <img src="../assets/tela_mercurio_destacado.png" width="500" alt="Título"><br>
  <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
 
 ### Design dos Minigames
 
-Dentre os minigames implementados utilizamos a mecânica da navegação, com o foguete sendo guiado pela movimentação do olho com o Eye Tracker entre os asteroides, e caso ocorra uma colisão, aparecerá um pop-up com um quiz baseado na experiência do jogador até agora.
+Dentre os minigames implementados, utilizamos a mecânica da navegação, com o foguete sendo guiado pela movimentação do olho com o Eye Tracker entre os asteroides, e, caso ocorra uma colisão, aparecerá um pop-up com um quiz baseado na experiência do jogador até agora.
 
 <div align="center">
  Figura 19: Minigame de navegação entre asteroides.<br><br>
- <img src="../assets/tela_mini_tutorial.png" width="500" alt="Título"><br>
+ <img src="../assets/tela_mini_tutorial.png" width="500" alt="Título"><br>
  <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
 
-A seguir, a Figura 12 ilustra a tela que apresentará a pergunta que deverá ser respondida com a seleção de uma das alternativas.
+A seguir, a Figura 20 ilustra a tela que apresentará a pergunta a ser respondida com a seleção de uma das alternativas.
 
 <div align="center">
  Figura 20: Exemplo de quiz que aparecerá após colisão.<br><br>
- <img src="../assets/tela_pergunta.png" width="500" alt="Título"><br>
+ <img src="../assets/tela_pergunta.png" width="500" alt="Título"><br>
  <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
 
@@ -936,16 +931,15 @@ A seguir, a Figura 12 ilustra a tela que apresentará a pergunta que deverá ser
 - Testes de usabilidade com o público-alvo
 
 ## 4.2. Desenvolvimento básico do jogo
-
 A segunda sprint teve como foco principal evoluir e aperfeiçoar os elementos desenvolvidos na etapa anterior. Entre as principais melhorias, destacam-se a criação da tela com quizes, o desenvolvimento de um novo cenário e a otimização dos cenários já existentes, além da implementação de uma nova narração e do aprimoramento das mecânicas do jogo. As atualizações realizadas estão descritas a seguir:
 
 #### Narrativa  
 
-Na primeira sprint, a narrativa principal foi definida: “O jogo se inicia com a visualização do Sistema Solar, destacando o Sol e os planetas mais próximos. O jogador assume o papel de um explorador espacial que deve viajar entre diferentes corpos celestes para expandir seus conhecimentos em astronomia. Durante as viagens, ele enfrenta desafios no espaço, como chuvas de meteoros, que testam seus conhecimentos por meio de perguntas acadêmicas. Ao chegar aos planetas, novas atividades educativas são desbloqueadas, permitindo aprofundar o aprendizado sobre cada objeto astronômico.” Com essa premissa, a mecânica do jogo foi estruturada em ciclos de exploração e desafio, nos quais cada interação contribui para a consolidação dos conteúdos estudados em sala de aula.
+Na primeira sprint, a narrativa principal foi definida: "O jogo se inicia com a visualização do Sistema Solar, destacando o Sol e os planetas mais próximos. O jogador assume o papel de um explorador espacial que deve viajar entre diferentes corpos celestes para expandir seus conhecimentos em astronomia. Durante as viagens, ele enfrenta desafios no espaço, como chuvas de meteoros, que testam seus conhecimentos por meio de perguntas acadêmicas. Ao chegar aos planetas, novas atividades educativas são desbloqueadas, permitindo aprofundar o aprendizado sobre cada objeto astronômico." Com essa premissa, a mecânica do jogo foi estruturada em ciclos de exploração e desafio, nos quais cada interação contribui para a consolidação dos conteúdos estudados em sala de aula.
 
 Com a narrativa estabelecida, a equipe voltou seu foco, na segunda sprint, para a experiência inicial do jogador, desenvolvendo uma introdução interativa ao Sistema Solar. O objetivo era criar uma transição mais fluida entre a apresentação dos conteúdos e a jogabilidade, tornando a progressão mais natural e intuitiva.
 
-A cena inicial apresenta a visão do Sistema Solar, permitindo que o jogador foque em planetas como Mercúrio, Vênus e Terra para visualizar informações como distância em unidades astronômicas (UA), composição atmosférica e características principais. Ao selecionar a Terra, inicia-se um tutorial em formato de viagem espacial. Nesse momento, o jogador aprende a controlar a nave por meio do movimento dos olhos, com auxílio do eyetracker, enquanto enfrenta uma chuva de asteroides. Ao colidir com um meteoro, aparece um aviso de “cuidado”, incentivando o jogador a desviar dos obstáculos e reforçando a atenção durante a navegação pelo espaço.
+A cena inicial apresenta a visão do Sistema Solar, permitindo que o jogador foque em planetas como Mercúrio, Vênus e Terra para visualizar informações como distância em unidades astronômicas (UA), composição atmosférica e características principais. Ao selecionar a Terra, inicia-se um tutorial em formato de viagem espacial. Nesse momento, o jogador aprende a controlar a nave por meio do movimento dos olhos, com auxílio do eye tracker, enquanto enfrenta uma chuva de asteroides. Ao colidir com um meteoro, aparece um aviso de "cuidado", incentivando o jogador a desviar dos obstáculos e reforçando a atenção durante a navegação pelo espaço.
 
 Ao chegar à Terra, a transição visual se torna um elemento importante da experiência. O pouso do foguete é apresentado em terceira pessoa, permitindo que o jogador visualize o personagem saindo da nave e caminhando em direção ao astronauta, ampliando a percepção do ambiente e reforçando a sensação de conquista após a viagem espacial. No momento da interação com o astronauta, a câmera muda para a primeira pessoa, aumentando a imersão e colocando o jogador como protagonista direto do diálogo e das atividades propostas.
 
@@ -953,10 +947,9 @@ Dentro desse ambiente inspirado em instalações espaciais, são introduzidas at
 
 Esse refinamento no início do jogo tornou a experiência mais envolvente e organizada, garantindo que o jogador compreenda tanto a proposta educativa quanto a mecânica antes de avançar para desafios mais complexos.
 
-
 #### Tela Inicial
 
-Considerando que o jogo é destinado a alunos do primeiro ano do ensino médio, a interface da tela inicial foi pensada com foco em minimalismo e acessibilidade. Essa escolha não se deu apenas por questões estéticas, mas principalmente para atender pessoas com baixa visão e adolescentes com deficiências motoras, que utilizarão o eyetracker como principal forma de interação.
+Considerando que o jogo é destinado a alunos do primeiro ano do ensino médio, a interface da tela inicial foi pensada com foco em minimalismo e acessibilidade. Essa escolha não se deu apenas por questões estéticas, mas principalmente para atender pessoas com baixa visão e adolescentes com deficiências motoras, que utilizarão o eye tracker como principal forma de interação.
 
 O uso de poucos elementos na tela reduz a poluição visual e facilita a identificação das informações principais. O fundo em tom escuro cria um ambiente visualmente confortável, enquanto o alto contraste com elementos claros — como o card central e o botão em amarelo — garante melhor legibilidade. As fontes são grandes, objetivas e centralizadas, favorecendo a leitura rápida e precisa.
 
@@ -964,13 +957,13 @@ O botão foi mantido em destaque no centro da tela, com tamanho ampliado e borda
 
 <div align="center">
  Figura 21: Tela inicial<br><br>
- <img src="../assets/tela_inicial.png" width="500" alt="Título"><br>
+ <img src="../assets/tela_inicial.png" width="500" alt="Título"><br>
  <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
 
 #### Funcionamento dos botões da tela inicial 
 
-O botão foi centralizado na tela, acompanhando o layout minimalista da interface. Para reforçar sua interatividade, foi aplicado um leve efeito de aumento ao passar o cursor sobre ele, criando um pequeno “zoom” que destaca o elemento de forma sutil e intuitiva.
+O botão foi centralizado na tela, acompanhando o layout minimalista da interface. Para reforçar sua interatividade, foi aplicado um leve efeito de aumento ao passar o cursor sobre ele, criando um pequeno "zoom" que destaca o elemento de forma sutil e intuitiva.
 
 Ao ser acionado, o botão direciona o jogador para a fase de mini tutorial do jogo, onde se inicia a primeira etapa da experiência e a ambientação inicial.
 
@@ -982,29 +975,23 @@ Os planetas foram ilustrados com cores bem definidas e traços marcantes: o Sol,
 
 No canto superior, foi inserido um balão de orientação com instruções iniciais, guiando o estudante na interação com o conteúdo. Já no canto inferior esquerdo, foram adicionados ícones de controle de som, mantendo a organização e a clareza visual.
 
-A escolha pelo design minimalista garante melhor legibilidade, alto contraste e menor poluição visual, tornando o cenário mais acessível para pessoas com baixa visão e adequado para interação por eyetracker. O resultado é um ambiente educativo, organizado e visualmente equilibrado, alinhado à proposta pedagógica.
+A escolha pelo design minimalista garante melhor legibilidade, alto contraste e menor poluição visual, tornando o cenário mais acessível para pessoas com baixa visão e adequado para interação por eye tracker. O resultado é um ambiente educativo, organizado e visualmente equilibrado, alinhado à proposta pedagógica.
 
 <div align="center">
- Figura 22: Tela inicial<br><br>
- <img src="../assets/tela_inicial.png" width="500" alt="Título"><br>
+Figura 22: Tela do sistema solar<br><br>
+ <img src="../assets/tela_mercurio_destacado.png" width="500" alt="Título"><br>
  <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
 
 <div align="center">
-Figura 23: Tela do sistema solar<br><br>
- <img src="../assets/tela_mercurio_destacado.png" width="500" alt="Título"><br>
+Figura 23: Tela dos Asteroides<br><br>
+ <img src="../assets/tela_mini_tutorial.png" width="500" alt="Título"><br>
  <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
 
 <div align="center">
-Figura 24: Tela dos Asteroides<br><br>
- <img src="../assets/tela_mini_tutorial.png" width="500" alt="Título"><br>
- <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
-</div>
-
-<div align="center">
-Figura 25: Tela de perguntas<br><br>
- <img src="../assets/tela_pergunta.png" width="500" alt="Título"><br>
+Figura 24: Tela de perguntas<br><br>
+ <img src="../assets/tela_pergunta.png" width="500" alt="Título"><br>
  <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
 
@@ -1016,8 +1003,8 @@ A proposta inicial previa o uso de narração opcional para explicar conceitos a
 
 Apesar dessas ideias terem sido discutidas no planejamento do projeto, nenhum recurso de áudio — como narração, trilha sonora ou efeitos sonoros — foi implementado até o momento. Esses elementos permanecem como possibilidades para desenvolvimentos futuros do jogo.
 
-## 4.3. Desenvolvimento intermediário do jogo
 
+## 4.3. Desenvolvimento intermediário do jogo
 #### O que foi desenvolvido (código e jogo):
 
 A terceira sprint teve como objetivo implementar algumas melhorias no jogo para deixar a experiência do jogador melhor e organizar o funcionamento das fases. Nessa etapa, o foco principal foi melhorar algumas telas do jogo, ajustar as transições entre cenas e criar novos jogadores com elementos do cenário. Também foram feitos alguns ajustes no código para melhorar o funcionamento do jogo e facilitar a criação das próximas fases.
@@ -1032,71 +1019,67 @@ Além disso, novos personagens foram incorporados, assim como suas interações 
 
 #### Sistema de vidas
 
-Adicionamos um sistema de vidas que servirá para as partes que envolvem o quiz. Nessas fases, será necessário responder uma pergunta, sendo que haverá apenas quatro opções disponíveis para serem escolhidas, com apenas uma correta. Após a escolha ser feita, o jogador receberá um feedback e, caso seja negativo, ele perderá uma de suas três vidas. Após a perda de todas, uma tela de Game Over será mostrada e será necessário o reinício da cena, até que o jogador consiga avançar com no mínimo uma vida.
+Adicionamos um sistema de vidas que servirá para as partes que envolvem o quiz. Nessas fases, será necessário responder uma pergunta, sendo que haverá apenas quatro opções disponíveis, com apenas uma correta. Após a escolha ser feita, o jogador receberá um feedback e, caso seja negativo, ele perderá uma de suas três vidas. Após a perda de todas, uma tela de Game Over será mostrada e será necessário o reinício da cena, até que o jogador consiga avançar com no mínimo uma vida.
 
 #### Ilustrações (Capturas de tela):
+
 <div align="center">
 Figura 26: Tela dos Meteoros<br><br>
- <img src="../assets/tela_mini_tutorial.png" width="500" alt="Título"><br>
- <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
+ <img src="../assets/tela_mini_tutorial.png" width="500" alt="Título"><br>
+ <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
 
 Fizemos pequenos ajustes na fase dos asteroides (src/cenas/ChuvaMeteoros.js), pois o código apresentou um pequeno conflito que fazia aparecer dois asteroides e duas perguntas ao mesmo tempo, o que acabava gerando certo desconforto para o usuário durante a jogabilidade. Assim, realizamos correções para garantir que os elementos apareçam de forma organizada, melhorando a experiência do jogador.
 
-<div
-align="center">
-Figura 27: Tela dos Meteoros<br><br>
- <img src="../assets/Personagens.png" width="500" alt="Título"><br>
- <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
+<div align="center">
+Figura 27: Personagens<br><br>
+ <img src="../assets/Personagens.png" width="500" alt="Título"><br>
+ <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
 
 Pensando na jogabilidade, descartamos a ideia inicial de ter quatro personagens jogáveis e optamos por manter apenas um personagem: o astronauta, que vai representar todos os jogadores durante a experiência.
 
-Já o personagem guia, na esquerda da imagem, foi desenvolvido com inspiração na representatividade. A referência veio da história retratada no filme Estrelas Além do Tempo, que mostra a trajetória de superação de cientistas negras na NASA. Em especial, nos inspiramos em Dorothy Vaughan (1910–2008), matemática e “computador humano” essencial para a NASA, cuja história de inteligência, persistência e contribuição científica motivou a criação desse personagem orientador no jogo.
+Já o personagem guia, à esquerda da imagem, foi desenvolvido com inspiração na representatividade. A referência veio da história retratada no filme Estrelas Além do Tempo, que mostra a trajetória de superação de cientistas negras na NASA. Em especial, nos inspiramos em Dorothy Vaughan (1910–2008), matemática e "computador humano" essencial para a NASA, cuja história de inteligência, persistência e contribuição científica motivou a criação desse personagem orientador no jogo.
 
-<div
-align="center">
+<div align="center">
 Figura 28: Chegada a terra<br><br>
- <img src="../assets/Chegada_terra.png" width="380" alt="Título"><br>
- <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
+ <img src="../assets/Chegada_terra.png" width="380" alt="Título"><br>
+ <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
 
 Foi adicionada uma nova cena mostrando a chegada à Terra, na qual o jogador visualiza a nave e a astrofísica que atuará como guia. Essa inclusão enriquece a experiência do jogador e facilita a compreensão da progressão entre as fases.
 
-<div
-align="center">
+<div align="center">
 Figura 29: Construção da linha do tempo<br><br>
- <img src="../assets/Construção_da_linha_do_tempo.png" width="500" alt="Título"><br>
- <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
+ <img src="../assets/Construção_da_linha_do_tempo.png" width="500" alt="Título"><br>
+ <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
 
-Uma nova cena foi adicionada, relacionada à dinâmica da linha do tempo estelar. Nessa cena, o jogador organiza cartas com palavras como “Big Bang”, “Origem da Vida” e outros eventos, posicionando-as corretamente ao longo da linha do tempo. Essa atividade ajuda a compreender a sequência histórica do universo e reforça o aprendizado de forma interativa.
+Uma nova cena foi adicionada, relacionada à dinâmica da linha do tempo estelar. Nessa cena, o jogador organiza cartas com palavras como "Big Bang", "Origem da Vida" e outros eventos, posicionando-as corretamente ao longo da linha do tempo. Essa atividade ajuda a compreender a sequência histórica do universo e reforça o aprendizado de forma interativa.
 
-<div
-align="center">
+<div align="center">
 Figura 30: Simulador do telescópio<br><br>
- <img src="../assets/Simulador_de_telescópio.png" width="500" alt="Título"><br>
- <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
+ <img src="../assets/Simulador_de_telescópio.png" width="500" alt="Título"><br>
+ <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
 
 Foi adicionada uma nova cena com o telescópio, onde o jogador tem a sensação de observar o universo de forma imersiva. Na cena, são apresentados três elementos celestes: uma nebulosa, uma galáxia e um buraco negro.
 
 Quando o jogador foca o olhar em um desses elementos, ele se expande, permitindo que seja visualizado com mais detalhes. Ao mesmo tempo, ao lado do elemento, aparecem informações relacionadas, como características da nebulosa, da galáxia ou do buraco negro. Dessa forma, o jogador consegue explorar e aprender sobre cada corpo celeste de maneira interativa e intuitiva, reforçando o conteúdo educativo do jogo.
 
-<div
-align="center">
+<div align="center">
 Figura 31: Saída da Terra<br><br>
- <img src="../assets/Decolagem_Terra.png" width="500" alt="Título"><br>
- <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
+ <img src="../assets/Decolagem_Terra.png" width="500" alt="Título"><br>
+ <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
 
-Após a fase do telescópio, o jogador sairá da Terra e irá em direção à Marte. No processo, ele terá que desviar de meteoros, assim como tinha feito mais cedo, e caso acerte, ele terá que responder perguntas como a da imagem acima. Caso erre três vezes, uma tela de Game Over aparecerá, e ele terá que jogar a fase novamente.
+Após a fase do telescópio, o jogador sairá da Terra e irá em direção a Marte. No processo, ele terá que desviar de meteoros, assim como tinha feito mais cedo, e caso acerte, ele terá que responder perguntas como a da imagem acima. Caso erre três vezes, uma tela de Game Over aparecerá, e ele terá que jogar a fase novamente.
 
 #### Dificuldades encontradas:
 
 Phaser: Uma das principais dificuldades foi estudar o framework Phaser e compreender suas mecânicas para conseguir implementar corretamente o código no jogo. Como a equipe ainda estava se familiarizando com a ferramenta, foi necessário dedicar tempo para entender sua estrutura, funcionamento das cenas, organização dos elementos e formas de interação dentro do jogo.
 
-Mecânica de click and drag: Também tivemos dificuldades ao implementar a mecânica de click and drag. Precisamos modificar códigos já existentes do Phaser e adaptá-los pensando em acessibilidade, já que o jogo é voltado para pessoas com baixa visão. Por isso, foi necessário desenvolver uma mecânica própria que funcionasse de forma mais clara e intuitiva para o jogador.
+*Mecânica de click and drag*: Também tivemos dificuldades ao implementar a mecânica de *click and drag*. Precisamos modificar códigos já existentes do Phaser e adaptá-los pensando em acessibilidade, já que o jogo é voltado para pessoas com baixa visão. Por isso, foi necessário desenvolver uma mecânica própria que funcionasse de forma mais clara e intuitiva para o jogador.
 
 Modal: A implementação do modal também apresentou desafios, principalmente para inserir elementos que fossem totalmente adaptáveis. Foi necessário estruturar corretamente títulos, descrições, alternativas e outros conteúdos dentro do modal, garantindo organização visual e boa legibilidade.
 
@@ -1129,7 +1112,6 @@ Durante a Sprint 4, a equipe concentrou seus esforços na finalização do MVP. 
 Como configurações gerais do jogo, foi implementado o recurso de responsividade em todas as cenas, garantindo que não haja diferenças visuais entre diferentes tamanhos de tela ou monitor. Isso permitiu padronizar a experiência dos jogadores, independentemente do dispositivo utilizado.
 
 Além disso, foi incorporada a fonte tipográfica Aphont, desenvolvida pela American Printing House for the Blind, com foco em legibilidade e acessibilidade para pessoas com baixa visão. A adoção dessa fonte, sugerida pelas parceiras do projeto, contribui para maior clareza e distinção entre os caracteres. A seguir, apresenta-se o código de aplicação:
-
 ```javascript
 @font-face {
     font-family: 'APHONT';
@@ -1137,75 +1119,69 @@ Além disso, foi incorporada a fonte tipográfica Aphont, desenvolvida pela Amer
 }
 ```
 
-Para reforçar a acessibilidade adaptativa, também foram implementadas configurações de tamanho de fonte, permitindo ao usuário escolher entre pequena, média e grande, sendo a opção média definida como padrão. A seguir, a Figura 31 apresenta o design do recurso de alteração.
+Para reforçar a acessibilidade adaptativa, também foram implementadas configurações de tamanho de fonte, permitindo ao usuário escolher entre pequena, média e grande, sendo a opção média definida como padrão. A seguir, a Figura 32 apresenta o design do recurso de alteração.
 
-<div
-align="center">
-Figura 31: Configuração do tamanho da fonte<br><br>
- <img src="../assets/Tamanho_Fonte.png" width="500" alt="Título"><br>
- <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
+<div align="center">
+Figura 32: Configuração do tamanho da fonte<br><br>
+ <img src="../assets/Tamanho_Fonte.png" width="500" alt="Título"><br>
+ <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
 
-Adicionalmente, foram inseridos áudios explicativos como suporte à aprendizagem, oferecendo ao jogador a possibilidade de complementar a leitura com conteúdo sonoro. Esse recurso pode ser ativado ou desativado a qualquer momento no menu de configurações, como mostrado na Figura 32, conforme a necessidade do usuário.
+Adicionalmente, foram inseridos áudios explicativos como suporte à aprendizagem, oferecendo ao jogador a possibilidade de complementar a leitura com conteúdo sonoro. Esse recurso pode ser ativado ou desativado a qualquer momento no menu de configurações, como mostrado na Figura 33, conforme a necessidade do usuário.
 
-<div
-align="center">
-Figura 32: Configuração do som<br><br>
- <img src="../assets/Config_Som.png" width="500" alt="Título"><br>
- <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
+<div align="center">
+Figura 33: Configuração do som<br><br>
+ <img src="../assets/Config_Som.png" width="500" alt="Título"><br>
+ <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
 
-Outro recurso implementado foi o modo de tela cheia, que proporciona maior imersão ao eliminar distrações externas, como notificações ou outras abas do navegador, permitindo que o estudante foque exclusivamente no jogo. Este diferencial pode ser encontrado no menu de configurações, como mostrado na Figura 33 a seguir.
+Outro recurso implementado foi o modo de tela cheia, que proporciona maior imersão ao eliminar distrações externas, como notificações ou outras abas do navegador, permitindo que o estudante foque exclusivamente no jogo. Este diferencial pode ser encontrado no menu de configurações, como mostrado na Figura 34 a seguir.
 
-<div
-align="center">
-Figura 33: Ativação do recurso de tela cheia<br><br>
- <img src="../assets/Config_TelaCheia.png" width="500" alt="Título"><br>
- <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
+<div align="center">
+Figura 34: Ativação do recurso de tela cheia<br><br>
+ <img src="../assets/Config_TelaCheia.png" width="500" alt="Título"><br>
+ <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
 
-Por fim, como representado na Figura 34, foi adicionado um sistema de vidas às cenas de chuva de meteoros, integrado a perguntas sobre o conteúdo aprendido. Nessas situações, o jogador deve responder a uma questão com quatro alternativas, sendo apenas uma correta. Após a resposta, é fornecido um feedback imediato, em caso de erro, o jogador perde uma vida - representada pelo coração. Ao esgotar todas as vidas, é exibida uma mensagem de “Tente novamente”, redirecionando o jogador para reiniciar o desafio até conseguir avançar com pelo menos uma vida restante.
+Por fim, como representado na Figura 35, foi adicionado um sistema de vidas às cenas de chuva de meteoros, integrado a perguntas sobre o conteúdo aprendido. Nessas situações, o jogador deve responder a uma questão com quatro alternativas, sendo apenas uma correta. Após a resposta, é fornecido um feedback imediato. Em caso de erro, o jogador perde uma vida, representada pelo coração. Ao esgotar todas as vidas, é exibida uma mensagem de "Tente novamente", redirecionando o jogador para reiniciar o desafio até conseguir avançar com pelo menos uma vida restante.
 
-<div
-align="center">
-Figura 34: Sistema de Vidas<br><br>
- <img src="../assets/Sistema_Vida.png" width="500" alt="Título"><br>
- <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
+<div align="center">
+Figura 35: Sistema de Vidas<br><br>
+ <img src="../assets/Sistema_Vida.png" width="500" alt="Título"><br>
+ <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
 
 ### Modelagem do Movimento dos Meteoros
 
 Para tornar o jogo mais dinâmico e proporcionar uma experiência mais desafiadora ao jogador, foi implementado um modelo cinemático para a movimentação dos meteoros. Esse modelo conta com a implementação de um deslocamento que ocorre em dois eixos independentes: no eixo X, com velocidade constante (Movimento Uniforme), e no eixo Y, com aceleração progressiva (Movimento Uniformemente Variado). Sendo assim, essa combinação gera uma trajetória curva, tornando a movimentação mais natural e imprevisível durante o jogo. 
 
-Para uma descrição mais detalhada do modelo e de sua implementação, consulte a Seção 3.8 desse documento.
+Para uma descrição mais detalhada do modelo e de sua implementação, consulte a Seção 3.8 deste documento.
 
 ### Fase Terra
 
 No decorrer da Sprint 3, foram desenvolvidos os elementos visuais e a estrutura lógica de programação da fase na Terra. A partir dos feedbacks dos parceiros de projeto, foram identificados pontos de melhoria, como a necessidade de aumentar o contraste de cores e incorporar novas funcionalidades sugeridas pelos professores, que foram adicionados durante a Sprint 4.
 
-Na Figura 35, observa-se o contraste inicial da interface, no qual o botão amarelo sobre o fundo branco apresentava baixa distinção visual, comprometendo a identificação e a compreensão do elemento.
+Na Figura 36, observa-se o contraste inicial da interface, no qual o botão amarelo sobre o fundo branco apresentava baixa distinção visual, comprometendo a identificação e a compreensão do elemento.
 
-<div
-align="center">
-Figura 35: Botão com baixo contraste<br><br>
- <img src="../assets/botao_baixo_contraste.png" width="500" alt="Título"><br>
- <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
+<div align="center">
+Figura 36: Botão com baixo contraste<br><br>
+ <img src="../assets/botao_baixo_contraste.png" width="500" alt="Título"><br>
+ <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
 
-Diante disso, foi adicionada uma borda preta ao visual, aumentando significativamente o contraste e tornando-o mais perceptível. Essa adaptação contribui para a acessibilidade visual, atendendo melhor aos diferentes níveis de percepção do público-alvo. A melhoria pode ser visualizada na Figura 36 a seguir.
+Diante disso, foi adicionada uma borda preta ao visual, aumentando significativamente o contraste e tornando-o mais perceptível. Essa adaptação contribui para a acessibilidade visual, atendendo melhor aos diferentes níveis de percepção do público-alvo. A melhoria pode ser visualizada na Figura 37 a seguir.
 
-<div
-align="center">
-Figura 36: Botão com alto contraste<br><br>
- <img src="../assets/botao_alto_contraste.png" width="500" alt="Título"><br>
- <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
+<div align="center">
+Figura 37: Botão com alto contraste<br><br>
+ <img src="../assets/botao_alto_contraste.png" width="500" alt="Título"><br>
+ <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
 
 Esse ajuste exemplifica a aplicação do uso estratégico de contraste para destacar elementos interativos. Além dos botões, outros componentes também foram aprimorados com esse mesmo objetivo, como cenários e objetos coletáveis, reforçando a clareza visual em toda a experiência.
 
 Além das melhorias visuais, a equipe buscou evoluir a experiência do usuário com a implementação de novas funcionalidades. Entre elas, destaca-se o sistema de leitura baseado no movimento dos olhos, que realiza a rolagem automática do texto conforme o jogador avança na leitura dentro do modal.
 
-Diferentemente de um sistema tradicional de “slides”, que exige cliques constantes para avançar ou retroceder, essa abordagem mantém o conteúdo em um único espaço contínuo. Isso permite que o jogador navegue pelo texto de forma mais fluida, podendo retomar informações com facilidade e sem interrupções, favorecendo uma compreensão mais eficiente do conteúdo apresentado.
+Diferentemente de um sistema tradicional de "slides", que exige cliques constantes para avançar ou retroceder, essa abordagem mantém o conteúdo em um único espaço contínuo. Isso permite que o jogador navegue pelo texto de forma mais fluida, podendo retomar informações com facilidade e sem interrupções, favorecendo uma compreensão mais eficiente do conteúdo apresentado.
 
 ### Fase Marte
 
@@ -1213,31 +1189,31 @@ Para ampliar a imersão do jogo Astra no contexto espacial, foi incorporada uma 
 
 A fase se inicia com uma breve animação: a nave percorre o espaço e pousa em Marte. Esse momento estabelece o contexto e prepara o jogador para a introdução de novos conteúdos.
 
-<div align="center"> Figura 37: Chegada em Marte<br><br> <img src="../assets/chegadamarte.png" width="500" alt="Título"><br> <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br> </div>
+<div align="center"> Figura 38: Chegada em Marte<br><br> <img src="../assets/chegadamarte.png" width="500" alt="Título"><br> <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br> </div>
 
 Em seguida, o jogador deve escolher uma região adequada para a construção de uma base espacial. Para tomar essa decisão, é necessário compreender as características de cada área. São apresentadas cinco opções, sendo duas corretas (Planícies do Norte e Bacias de Impacto) e três inadequadas (Terras Altas do Sul, Regiões Cobertas por Poeira e Zonas Polares).
 
-<div align="center"> Figura 38: Escolha do lugar<br><br> <img src="../assets/escolherlugar.png" width="500" alt="Título"><br> <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br> </div>
+<div align="center"> Figura 39: Escolha do lugar<br><br> <img src="../assets/escolherlugar.png" width="500" alt="Título"><br> <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br> </div>
 
 Após a escolha, o sistema apresenta um retorno imediato, indicando acerto ou erro, acompanhado de uma justificativa. Assim, o jogador compreende se a região selecionada é apropriada para habitação humana. Em seguida, ocorre uma nova animação mostrando o pouso da nave, que leva até um modal introdutório com a opção de iniciar a exploração.
 
-<div align="center"> Figura 39: Pouso em Marte<br><br> <img src="../assets/pousoemmarte.png" width="500" alt="Título"><br> <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br> </div>
+<div align="center"> Figura 40: Pouso em Marte<br><br> <img src="../assets/pousoemmarte.png" width="500" alt="Título"><br> <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br> </div>
 
-Na etapa seguinte, o jogador explora o ambiente marciano em um cenário dinâmico, com itens distribuídos pelo espaço. Ao interagir com cada elemento, são exibidas descrições breves que explicam suas características. Esses itens são armazenados automaticamente em uma “prateleira” de coletáveis. Após reunir todos os recursos, a etapa de construção da base é liberada.
+Na etapa seguinte, o jogador explora o ambiente marciano em um cenário dinâmico, com itens distribuídos pelo espaço. Ao interagir com cada elemento, são exibidas descrições breves que explicam suas características. Esses itens são armazenados automaticamente em uma "prateleira" de coletáveis. Após reunir todos os recursos, a etapa de construção da base é liberada.
 
-<div align="center"> Figura 40: Coleta de recursos<br><br> <img src="../assets/coletáveisMarte.png" width="500" alt="Título"><br> <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br> </div>
+<div align="center"> Figura 41: Coleta de recursos<br><br> <img src="../assets/coletáveisMarte.png" width="500" alt="Título"><br> <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br> </div>
 
 Na fase de criação da base espacial, os itens coletados são utilizados na formação de estruturas e funcionalidades essenciais para a sobrevivência humana. Com base nos enunciados, o jogador deve combinar corretamente dois elementos para atender ao objetivo proposto. Em caso de erro, o sistema apresenta um direcionamento que auxilia no raciocínio, permitindo novas tentativas. Ao concluir todas as combinações, o jogador é encaminhado para a próxima etapa.
 
-<div align="center"> Figura 41: Criação da base espacial<br><br> <img src="../assets/criar.png" width="500" alt="Título"><br> <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br> </div>
+<div align="center"> Figura 42: Criação da base espacial<br><br> <img src="../assets/criar.png" width="500" alt="Título"><br> <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br> </div>
 
-Em seguida, é apresentada a última cena da fase de Marte, com um modal que parabeniza o jogador pela conclusão, ao mesmo tempo em que o prepara para o desafio final. Ao clicar no botão “Estou pronto”, o jogador é direcionado para a fase final do jogo Astra.
+Em seguida, é apresentada a última cena da fase de Marte, com um modal que parabeniza o jogador pela conclusão, ao mesmo tempo em que o prepara para o desafio final. Ao clicar no botão "Estou pronto", o jogador é direcionado para a fase final do jogo Astra.
 
-<div align="center"> Figura 42: Finalização da Fase Marte<br><br> <img src="../assets/fim_marte.png" width="500" alt="Título"><br> <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br> </div>
+<div align="center"> Figura 43: Finalização da Fase Marte<br><br> <img src="../assets/fim_marte.png" width="500" alt="Título"><br> <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br> </div>
 
 O desafio final consiste em responder perguntas relacionadas a todo o conteúdo aprendido ao longo do jogo. Com apenas duas vidas disponíveis, o jogador pode cometer apenas um erro antes de encerrar essa fase. Ao concluir essa etapa com sucesso, é exibido um modal parabenizando pela vitória.
 
-<div align="center"> Figura 43: Finalização do jogo Astra <br><br> <img src="../assets/missao_cumprida.png" width="500" alt="Título"><br> <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br> </div>
+<div align="center"> Figura 44: Finalização do jogo Astra <br><br> <img src="../assets/missao_cumprida.png" width="500" alt="Título"><br> <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br> </div>
 
 ### Finalização do jogo ASTRA
 
@@ -1250,7 +1226,6 @@ Como próximos passos, estão previstos a adição de áudios explicativos na fa
 Além disso, será implementado um sistema de salvaguarda, com o objetivo de minimizar perdas de progresso, permitindo a atualização da tela sem comprometer a continuidade do jogo e garantindo a retomada do ponto já alcançado pelo jogador ao longo do Astra. 
 
 Adicionalmente, a equipe, em conjunto com os professores, irá definir critérios para avaliação e classificação dos elementos do jogo, visando aprimorar a organização e a clareza dessas informações na documentação do projeto.
-
 
 ## 4.5. Revisão do MVP
 

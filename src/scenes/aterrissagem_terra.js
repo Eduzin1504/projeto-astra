@@ -4,20 +4,20 @@ export default class Aterrissagem_terra extends Phaser.Scene {
     }
  
     preload() {
-        //carregamento dos personagens, elementos e cenário.
-        this.load.image('nave', 'style/assets/nave.png');
-        this.load.image('base', 'style/assets/base.png');
-        this.load.image('nasa', 'style/assets/Nasa.svg');
-        this.load.image('fundo', 'style/assets/fundo_terra.svg');
-        this.load.image('caminho', 'style/assets/caminho.png');
-        this.load.image('guia', 'style/assets/cientista-frente.svg');
-        this.load.image('pause', 'style/assets/botao_pause.svg');
+       //carregamento dos personagens, elementos e cenário.
+        this.load.image('nave',    'assets/images/nave.png');
+        this.load.image('base',    'assets/images/base.png');
+        this.load.image('nasa',    'assets/images/Nasa.svg');
+        this.load.image('fundo',   'assets/images/fundo_terra.svg');
+        this.load.image('caminho', 'assets/images/caminho.png');
+        this.load.image('guia',    'assets/images/cientista-frente.svg');
+        this.load.image('pause',   'assets/images/botao_pause.svg');
     }
  
     create() {
         const { width, height } = this.scale;
  
-        this.pause = this.add.image(width * 0.90, height * 0.17, 'pause').setScale(0.1).setInteractive().setDepth(100);
+        this.pause = this.add.image(width * 0.90, height * 0.17, 'pause').setScale(0.13).setInteractive().setDepth(100);
  
         //se o botão de pause for clicado
         this.pause.on('pointerdown', () => {

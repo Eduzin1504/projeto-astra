@@ -10,17 +10,17 @@ export default class Lousa extends Phaser.Scene {
     }
 
     preload() {
-        this.load.image('direita',   'style/assets/seta_direita.png');
-        this.load.image('esquerda',  'style/assets/seta_esquerda.png');
-        this.load.image('cientista', 'style/assets/cientista-frente.svg');
-        this.load.image('pause', 'style/assets/botao_pause.svg');
-        this.load.audio('instrucao', '../assets/audios/Primeira_instrucao.mp3');
+        this.load.image('direita',   'assets/images/seta_direita.png');
+        this.load.image('esquerda',  'assets/images/seta_esquerda.png');
+        this.load.image('cientista', 'assets/images/cientista-frente.svg');
+        this.load.image('pause',     'assets/images/botao_pause.svg');
+        this.load.audio('instrucao', 'assets/sounds/Primeira_instrucao.mp3');
     }
 
     create() {
         const { width, height } = this.scale;
 
-        this.pause = this.add.image(width * 0.95, height * 0.10, 'pause').setScale(0.1).setInteractive().setDepth(21);
+        this.pause = this.add.image(width * 0.95, height * 0.10, 'pause').setScale(0.13).setInteractive().setDepth(21);
 
         //se o botão de pause for clicado
         this.pause.on('pointerdown', () => {
@@ -52,12 +52,13 @@ export default class Lousa extends Phaser.Scene {
             height * 0.32,      // yTexto
             width * 0.65,       // yLimite (Wrap do texto)
             width * 0.5,        // xTitulo
-            height * 0.18,      // yTitulo
+            height * 0.22 - (config.fonteEscolhida - 1) * 60,     // yTitulo
             width * 0.75,       // xPlay (Direita)
             height * 0.81,      // yPlay
             width * 0.18,       // xBotao (Esquerda)
             height * 0.795,     // yBotao
-            () => {this.sound.stopByKey('instrucao'); this.scene.start("Cena_linha_tempo");}  // para o audio e vai para a novaCena
+            () => {this.audioAtual = null; this.sound.stopAll(); this.scene.start("Cena_linha_tempo");},  // para o audio e vai para a novaCena
+            width * 0.8  
         );
 
         this.modal = new Modal(this, width / 2, height / 2, 2, 2);
@@ -66,18 +67,29 @@ export default class Lousa extends Phaser.Scene {
         this.mostrarInstrucao();
 
         this.events.on('atualizarFonte', () => {
+            const escala = config.fonteEscolhida || 1;
+            
             if (this.modal && this.modal.container && this.modal.container.scene && this.modal.container.visible){
             this.mostrarInstrucao();
             }
             if (this.slide) {
-            this.slide.atualizarTamanho(); 
+            this.slide.tituloObj.setPosition(width * 0.5, height * 0.22 - (escala - 1) * 60);
+            this.slide.atualizarTamanho();
             }
         });
 
+        //evento de após o pause, a cena "acorda"
         this.events.on('wake', () => {
-            // Retoma todos os áudios que estavam pausados
+            // se o som ativo estiver ativo
             if (config.somAtivo) {
+                //ele retoma todos os sons que estavam pausados
                 this.sound.resumeAll();
+                //verifica se o áudio está tocando
+                const som = this.sound.get(this.audioAtual);
+                 // se houver um áudio registrado e ele não estiver tocando, inicia novamente
+                if (this.audioAtual && (!som || !som.isPlaying)) {
+                    this.sound.play(this.audioAtual, { volume: 0.5 });
+                }
             }
         });
     }
@@ -92,7 +104,10 @@ export default class Lousa extends Phaser.Scene {
         atual.acao = () => {
             this.modal.hide();
             this.slide.visivel(true);
-            this.sound.play('instrucao', {volume: 0.5});
+            this.audioAtual = 'instrucao';
+            if (config.somAtivo) {
+                this.sound.play('instrucao', {volume: 0.5});
+        }
         };
 
         this.modal.setPergunta(atual);

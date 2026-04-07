@@ -11,10 +11,10 @@ export default class fimMarte extends Phaser.Scene {
 
     // Carrega os assets visuais: fundo, nave (parada e com fogo), base marciana e base humana
     preload() {
-        this.load.image('nves', 'style/assets/nves.png');
-        this.load.image('naveFogo', 'style/assets/nave.png');
-        this.load.image('fundoMarte', 'style/assets/fundo marte.png');
-        this.load.image('baseHumana', 'style/assets/base humana.png');
+        this.load.image('nves',       'assets/images/nves.png');
+        this.load.image('naveFogo',   'assets/images/nave.png');
+        this.load.image('fundoMarte', 'assets/images/fundo marte.png');
+        this.load.image('baseHumana', 'assets/images/base humana.png');
     }
 
     create() {

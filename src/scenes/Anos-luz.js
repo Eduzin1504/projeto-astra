@@ -17,18 +17,18 @@ export default class AnosLuz extends Phaser.Scene {
     }
  
     preload() {
-        this.load.image('direita',   'style/assets/seta_direita.png');
-        this.load.image('esquerda',  'style/assets/seta_esquerda.png');
-        this.load.image('cientista', 'style/assets/cientista-frente.svg');
-        this.load.image('pause', 'style/assets/botao_pause.svg');
-        this.load.audio('audioUa', '../assets/audios/Audio_Ua.mp3')
+        this.load.image('direita',   'assets/images/seta_direita.png');
+        this.load.image('esquerda',  'assets/images/seta_esquerda.png');
+        this.load.image('cientista', 'assets/images/cientista-frente.svg');
+        this.load.image('pause',     'assets/images/botao_pause.svg');
+        this.load.audio('audioUa',   'assets/sounds/Audio_Ua.mp3');
     }
  
     create() {
         const { width, height } = this.scale;
 
         this.add.image(width * 0.918, height * 0.972, 'cientista').setScale(0.8).setDepth(11);
-        this.pause = this.add.image(width * 0.90, height * 0.166, 'pause').setScale(0.1).setInteractive().setDepth(20);
+        this.pause = this.add.image(width * 0.90, height * 0.166, 'pause').setScale(0.13).setInteractive().setDepth(20);
 
         this.pause.on('pointerdown', () => {
             this.sound.pauseAll()
@@ -49,14 +49,15 @@ export default class AnosLuz extends Phaser.Scene {
             'ANOS-LUZ',
             width * 0.10,       
             height * 0.25,      
-            width * 0.75,       
+            width * 0.65,       
             width * 0.5,        
             height * 0.18,      
             width * 0.75,
             height * 0.81,
             width * 0.18,
             height * 0.795,
-            () => {this.sound.stopByKey('audioUa'); this.scene.start("SistemaSolarModal");} 
+            () => {this.audioAtual = null; this.sound.stopAll(); this.scene.start("SistemaSolarModal");}, 
+            width * 0.8  
         );
 
         this.modal = new Modal(this, width * 0.5, height * 0.5, width / 2, height / 2);
@@ -73,10 +74,18 @@ export default class AnosLuz extends Phaser.Scene {
             }
         });
 
+        //evento de após o pause, a cena "acorda"
         this.events.on('wake', () => {
-            // Retoma todos os áudios que estavam pausados
+            // se o som ativo estiver ativo
             if (config.somAtivo) {
+                //ele retoma todos os sons que estavam pausados
                 this.sound.resumeAll();
+                //verifica se o áudio está tocando
+                const som = this.sound.get(this.audioAtual);
+                 // se houver um áudio registrado e ele não estiver tocando, inicia novamente
+                if (this.audioAtual && (!som || !som.isPlaying)) {
+                    this.sound.play(this.audioAtual, { volume: 0.5 });
+                }
             }
         });
     }
@@ -95,7 +104,8 @@ export default class AnosLuz extends Phaser.Scene {
         atual.acao = () => {
             this.modal.hide();
             this.slide.visivel(true);
-            this.sound.play('audioUa', {volume: 0.5});
+            this.audioAtual = 'audioUa';
+            if (config.somAtivo) this.sound.play('audioUa', {volume: 0.5});
         };
 
         this.modal.setPergunta(atual);

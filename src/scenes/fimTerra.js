@@ -11,13 +11,13 @@ export default class fimTerra extends Phaser.Scene {
 
     // Carrega os assets visuais: fundo, nave (parada e com fogo), base marciana e base humana
     preload() {
-        this.load.image('nves', 'style/assets/nves.png');
-        this.load.image('naveFogo', 'style/assets/nave.png');
-        this.load.image('fundo', 'style/assets/fundo_terra.svg');
-        this.load.image('caminho', 'style/assets/caminho.png');
-        this.load.image('nasa', 'style/assets/nasa.svg');
-        this.load.image('base', 'style/assets/base.png');
-        this.load.image('pause', 'style/assets/botao_pause.svg');
+        this.load.image('nves',     'assets/images/nves.png');
+        this.load.image('naveFogo', 'assets/images/nave.png');
+        this.load.image('fundo',    'assets/images/fundo_terra.svg');
+        this.load.image('caminho',  'assets/images/caminho.png');
+        this.load.image('nasa',     'assets/images/nasa.svg');
+        this.load.image('base',     'assets/images/base.png');
+        this.load.image('pause',    'assets/images/botao_pause.svg');
     }
 
     create() {
@@ -28,7 +28,7 @@ export default class fimTerra extends Phaser.Scene {
         this.add.image(width * 0.44, height * 0.69, 'caminho');
         this.add.image(width * 0.80, height * 0.35, 'nasa').setScale(0.5);
         this.add.image(width * 0.13, height * 0.81, 'base').setScale(0.5);
-        this.pause = this.add.image(width * 0.95, height * 0.10, 'pause').setScale(0.1).setInteractive();
+        this.pause = this.add.image(width * 0.95, height * 0.10, 'pause').setScale(0.13).setInteractive();
         this.nave = this.add.image(width * 0.13, height * 0.51, 'nves').setScale(0.34).setAngle(-1);
         this.naveFogo = this.add.image(width * 0.13, height * 0.54, 'naveFogo').setScale(0.34).setAngle(-38).setVisible(false);
 

@@ -1,4 +1,4 @@
-import Modal from '../components/modal.js';
+import Modal from './modal.js';
 
 export class Planeta {
     constructor(cena, x, y, chave, escalaBase = 0.2) {
