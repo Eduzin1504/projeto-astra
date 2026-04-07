@@ -37,7 +37,7 @@ export default class ChuvaMeteoros extends Phaser.Scene {
         this.nave.sprite.setDepth(10);
 
         this.timerMeteoros = this.time.addEvent({
-            delay: 3500,
+            delay: 1650,
             callback: () => {
                 if (this.jogoAtivo) {
                     this.gerenciadorMeteoro.lancar();
