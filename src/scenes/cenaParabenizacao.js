@@ -7,7 +7,7 @@ export default class cenaParabenizacao extends Phaser.Scene {
     }
 
     preload() {
-        this.load.image('logo', 'style/assets/logo.png');
+        this.load.image('logo', 'assets/images/logo.png');
         this.load.image('pause',     'assets/images/botao_pause.svg');
     }
 

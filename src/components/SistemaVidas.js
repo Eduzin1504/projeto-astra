@@ -16,7 +16,7 @@ export default class SistemaVidas {
         if (cena.textures.exists('coracao')) {
             this.criarCoracoes(); // textura já em cache (ex: após scene.restart)
         } else {
-            cena.load.image('coracao', 'style/assets/coracao.svg');
+            cena.load.image('coracao', 'assets/images/coracao.svg');
             cena.load.once('complete', () => this.criarCoracoes());
             cena.load.start();
         }
