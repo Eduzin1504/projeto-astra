@@ -28,7 +28,7 @@ export default class CriacaoBase extends Phaser.Scene {
         const { width, height } = this.scale;
 
         // sistema de pause
-        this.pause = this.add.image(width * 0.953, height * 0.902, 'pause').setScale(0.1).setInteractive().setDepth(21);
+        this.pause = this.add.image(width * 0.953, height * 0.902, 'pause').setScale(0.13).setInteractive().setDepth(21);
 
         this.pause.on('pointerdown', () => {
             this.scene.launch('Pause', { cenaAnterior: 'CriacaoBase' });

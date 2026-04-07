@@ -28,7 +28,7 @@ export default class fimTerra extends Phaser.Scene {
         this.add.image(width * 0.44, height * 0.69, 'caminho');
         this.add.image(width * 0.80, height * 0.35, 'nasa').setScale(0.5);
         this.add.image(width * 0.13, height * 0.81, 'base').setScale(0.5);
-        this.pause = this.add.image(width * 0.95, height * 0.10, 'pause').setScale(0.1).setInteractive();
+        this.pause = this.add.image(width * 0.95, height * 0.10, 'pause').setScale(0.13).setInteractive();
         this.nave = this.add.image(width * 0.13, height * 0.51, 'nves').setScale(0.34).setAngle(-1);
         this.naveFogo = this.add.image(width * 0.13, height * 0.54, 'naveFogo').setScale(0.34).setAngle(-38).setVisible(false);
 

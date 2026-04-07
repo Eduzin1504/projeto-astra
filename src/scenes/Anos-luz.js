@@ -28,7 +28,7 @@ export default class AnosLuz extends Phaser.Scene {
         const { width, height } = this.scale;
 
         this.add.image(width * 0.918, height * 0.972, 'cientista').setScale(0.8).setDepth(11);
-        this.pause = this.add.image(width * 0.90, height * 0.166, 'pause').setScale(0.1).setInteractive().setDepth(20);
+        this.pause = this.add.image(width * 0.90, height * 0.166, 'pause').setScale(0.13).setInteractive().setDepth(20);
 
         this.pause.on('pointerdown', () => {
             this.sound.pauseAll()

@@ -13,7 +13,7 @@ export default class PrimeiroTutorial extends Phaser.Scene {
     create() {
         const { width, height } = this.scale;
 
-        this.pause = this.add.image(width * 0.95, height * 0.90, 'pause').setScale(0.1).setInteractive();
+        this.pause = this.add.image(width * 0.95, height * 0.90, 'pause').setScale(0.13).setInteractive();
         this.instrucaoTutorial  = instrucaoTutorial;
         this.indicePergunta     = 0;
 

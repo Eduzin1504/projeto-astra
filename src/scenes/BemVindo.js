@@ -20,7 +20,7 @@ export default class BemVindo extends Phaser.Scene {
     create() {
         const { width, height } = this.scale;
  
-        this.pause = this.add.image(width * 0.95, height * 0.10, 'pause').setScale(0.1).setInteractive();
+        this.pause = this.add.image(width * 0.95, height * 0.10, 'pause').setScale(0.13).setInteractive();
  
         // armazena o array da mensagem de boas-vindas
         this.instrucaoBemVindo  = instrucaoBemVindo;

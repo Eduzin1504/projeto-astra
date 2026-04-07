@@ -36,7 +36,7 @@ export default class GuiaAstronauta extends Phaser.Scene{
 
         const { width, height } = this.scale;
 
-        this.pause = this.add.image(width * 0.90, height * 0.17, 'pause').setScale(0.1).setInteractive().setDepth(100);
+        this.pause = this.add.image(width * 0.90, height * 0.17, 'pause').setScale(0.13).setInteractive().setDepth(100);
 
         this.slide = new Slide(this, width * 0.03, height * 0.08, width * 0.92, height * 0.83, 32, 
             ['SOU A ASTROFISICA DOROTHY, E IREI GUIÁ-LÓ EM SUA PROXIMA MISSÃO.\n\nPARA SEGUIR ADIANTE CLIQUE NA BASE DA NASA!\n\nESTOU LOGO ATRAS DE VOCÊ.'],
