@@ -157,13 +157,17 @@ export default class modal_circulo {
             // cria a img do badge dentro do círculo 1
             this.chave1  = chave;
             this.imagem1 = this.scene.add.image(this.c1x, this.c1y, chave)
-                .setScale(0.08);
+                .setScale(0.08)
+                .setInteractive();
             this.container.add(this.imagem1);
             this.container.bringToTop(this.imagem1); // garante que fica acima dos círculos
+
+            this.imagem1.once('pointerdown', () => this._retirarDoCirculo(1));
 
             // foco para o círculo 2
             this.circuloAtivo = 2;
             this.destacarCirculo(2);
+            this.retirarBadge();
 
         } else if (this.circuloAtivo === 2) {
             this.imagem2?.destroy();
@@ -171,14 +175,34 @@ export default class modal_circulo {
             // cria a img do badge dentro do círculo 2
             this.chave2  = chave;
             this.imagem2 = this.scene.add.image(this.c2x, this.c2y, chave)
-                .setScale(0.08);
+                .setScale(0.08)
+                .setInteractive();
             this.container.add(this.imagem2);
             this.container.bringToTop(this.imagem2);
+
+            this.imagem2.once('pointerdown', () => this._retirarDoCirculo(2));
 
             // ambos os círculos preenchidos = nenhum destacado
             this.circuloAtivo = null;
             this.destacarCirculo(null);
+            
+            this.retirarBadge();
         }
+    }
+
+    _retirarDoCirculo(numero) {
+        if (numero === 1) {
+            this.imagem1?.destroy();
+            this.imagem1 = null;
+            this.chave1  = null;
+            this.circuloAtivo = 1; // foco = círculo 1
+        } else {
+            this.imagem2?.destroy();
+            this.imagem2 = null;
+            this.chave2  = null;
+            this.circuloAtivo = 2; // foco = círculo 2
+        }
+        this.destacarCirculo(this.circuloAtivo);
     }
 
     // reseta os círculos para nova tentativa 
