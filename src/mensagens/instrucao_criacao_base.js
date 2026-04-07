@@ -2,7 +2,7 @@
 const instrucaoCriacaoBase  = [
     {
         titulo: "PRECISAMOS ATIVAR UMA BASE ESPACIAL QUE ESTÁ AQUI NESSA REGIÃO!",
-        descricao: "PARA ISSO, VAMOS COMBINAR OS ELEMENTOS A SEGUIR! LEMBRANDO... AS FIGURAS SÃO MERAMENTE ILUSTRATIVAS.",
+        descricao: "PARA ISSO, VAMOS COMBINAR OS ELEMENTOS COLETADOS EM MARTE E OS ELEMENTOS VINDOS DA TERRA!",
         yTitulo: -120, 
         yBotao: 160,
         yDescricao: 50, 

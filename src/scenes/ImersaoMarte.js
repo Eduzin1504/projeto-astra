@@ -42,11 +42,11 @@ export default class ImersaoMarte extends Phaser.Scene
         // sistema de pause
         this.pause = this.add.image(width * 0.953, height * 0.902, 'pause').setScale(0.13).setInteractive().setDepth(21);
 
-        //se o botão de pause for clicado
+        // se o botão de pause for clicado
         this.pause.on('pointerdown', () => {
-            //para todas os audios
+            // para todos os áudios
             this.sound.pauseAll();
-            //"Dorme" a cena e guarda o valor cenaAnterior com o nome da cena atual
+            // "Dorme" a cena e guarda o valor cenaAnterior com o nome da cena atual
             this.scene.launch('Pause', { cenaAnterior: 'ImersaoMarte' });
             this.scene.sleep();
         });
@@ -64,16 +64,16 @@ export default class ImersaoMarte extends Phaser.Scene
         this.mundo.add(image);
 
         // coletáveis posicionados na cena
-        const carbono = this.add.image( width *  0.25, -height * 0.8, 'carbono');
+        const carbono = this.add.image( width *  0.25, -height * 0.8,  'carbono');
         carbono.setScale(0.3);
 
-        const poeira  = this.add.image(-width *  0.3, -height * 0.6, 'poeira');
+        const poeira  = this.add.image(-width *  0.3,  -height * 0.6,  'poeira');
         poeira.setScale(0.3);
 
         const rocha   = this.add.image( width *  0.11, -height * 0.08, 'rocha');
         rocha.setScale(0.3);
 
-        const gelo    = this.add.image( width *  0.06,  height * 0.8, 'gelo');
+        const gelo    = this.add.image( width *  0.06,  height * 0.8,  'gelo');
         gelo.setScale(0.15);
 
         const energia = this.add.image(-width *  0.30,  height * 0.22, 'energia');
@@ -166,54 +166,28 @@ export default class ImersaoMarte extends Phaser.Scene
 
             objeto.on('pointerdown', () => {
                 const escala = config.fonteEscolhida || 1;
-                const larguraModal = 1200 * escala;
 
                 explicacao[index].estiloTitulo.fontSize    = `${Math.round(80 * escala)}px`;
                 explicacao[index].estiloDescricao.fontSize = `${Math.round(40 * escala)}px`;
+                explicacao[index].estiloTitulo.wordWrap    = { width: Math.round(1100 * escala) };
 
                 // registra o áudio atual para ser retomado ao ligar o som
-                this.audioAtual = 'APoeira';
-                // Termina qualquer áudio anterior e começa a tocar o áudio deste elemento
+                this.audioAtual = audio;
+                // termina qualquer áudio anterior e começa a tocar o áudio deste elemento
                 if (config.somAtivo) {
                     this.sound.stopAll();
                     this.sound.play(audio, { volume: 0.5 });
                 }
 
-            // registra o áudio atual para ser retomado ao ligar o som
-            this.audioAtual = 'ACO2';
-            // Termina qualquer áudio anterior e começa a tocar o áudio deste elemento
-            if (config.somAtivo) {
-                    this.sound.stopAll();
-                    this.sound.play('ACO2', {volume: 0.5});
-                }
-
-            explicacao[index].acao = () => {
-                if (!this.listaAcertos[index]) {
-                    this.listaBadges[index].ativar();
-                    this.listaAcertos[index] = true;
-                    // Termina o áudio ao fechar o modal
-                    if (config.somAtivo) this.sound.stopByKey('ACO2');
-                }
-                this.verificarConclusao();
-            };
                 explicacao[index].acao = () => {
                     if (!this.listaAcertos[index]) {
                         this.listaBadges[index].ativar();
                         this.listaAcertos[index] = true;
-                        if (config.somAtivo) this.sound.stopByKey(audio);
                     }
+                    // termina o áudio ao fechar o modal, sempre
+                    if (config.somAtivo) this.sound.stopByKey(audio);
                     this.verificarConclusao();
                 };
-
-            explicacao[index].acao = () => {
-                if (!this.listaAcertos[index]) {
-                    this.listaBadges[index].ativar();
-                    this.listaAcertos[index] = true;
-                    // Termina o áudio ao fechar o modal
-                    if (config.somAtivo) this.sound.stopByKey('APoeira');
-                }
-                this.verificarConclusao();
-            };
 
                 this.modalAberto = true;
                 this.modal.setPergunta(explicacao[index]);
@@ -221,147 +195,26 @@ export default class ImersaoMarte extends Phaser.Scene
             });
         });
 
-        // verificação de conclusão
-        rocha.on('pointerdown', () => {
-            const index = 2;
-
-                explicacao[index].estiloTitulo.fontSize = `${Math.round(80 * config.fonteEscolhida)}px`;
-                explicacao[index].estiloDescricao.fontSize = `${Math.round(40 * config.fonteEscolhida)}px`;
-                explicacao[index].estiloTitulo.wordWrap = { width: Math.round(1100 * config.fonteEscolhida) };
-
-                // registra o áudio atual para ser retomado ao ligar o som
-                this.audioAtual = 'ARocha';
-                // Termina qualquer áudio anterior e começa a tocar o áudio deste elemento
-                if (config.somAtivo) {
-                    this.sound.stopAll();
-                    this.sound.play('ARocha', {volume: 0.5});
-                }
-
-            explicacao[index].acao = () => {
-                if (!this.listaAcertos[index]) {
-                    this.listaBadges[index].ativar();
-                    this.listaAcertos[index] = true;
-                    // Termina o áudio ao fechar o modal
-                    if (config.somAtivo) this.sound.stopByKey('ARocha');
-                }
-                this.verificarConclusao();
-            };
-            this.modalAberto = true;
-
-            this.modal.setPergunta(explicacao[index]);
-            this.modal.show();
-        });
-
-        gelo.on('pointerdown', () => {
-            const index = 3;
-
-                explicacao[index].estiloTitulo.fontSize = `${Math.round(80 * config.fonteEscolhida)}px`;
-                explicacao[index].estiloDescricao.fontSize = `${Math.round(40 * config.fonteEscolhida)}px`;
-                explicacao[index].estiloTitulo.wordWrap = { width: Math.round(1100 * config.fonteEscolhida) };
-
-                // registra o áudio atual para ser retomado ao ligar o som
-                this.audioAtual = 'AGelo';
-                // Termina qualquer áudio anterior e começa a tocar o áudio deste elemento
-                if (config.somAtivo) {
-                    this.sound.stopAll();
-                    this.sound.play('AGelo', {volume: 0.5});
-                }
-
-            explicacao[index].acao = () => {
-                if (!this.listaAcertos[index]) {
-                    this.listaBadges[index].ativar();
-                    this.listaAcertos[index] = true;
-                    // Termina o áudio ao fechar o modal
-                    if (config.somAtivo) this.sound.stopByKey('AGelo');
-                }
-                this.verificarConclusao();
-            };
-
-            this.modalAberto = true;
-            this.modal.setPergunta(explicacao[index]);
-            this.modal.show();
-        });
-
-        energia.on('pointerdown', () => {
-            const index = 4;
-
-                explicacao[index].estiloTitulo.fontSize = `${Math.round(80 * config.fonteEscolhida)}px`;
-                explicacao[index].estiloDescricao.fontSize = `${Math.round(40 * config.fonteEscolhida)}px`;
-                explicacao[index].estiloTitulo.wordWrap = { width: Math.round(1100 * config.fonteEscolhida) };
-
-                // registra o áudio atual para ser retomado ao ligar o som
-                this.audioAtual = 'AEnergia';
-                // Termina qualquer áudio anterior e começa a tocar o áudio deste elemento
-                if (config.somAtivo) {
-                    this.sound.stopAll();
-                    this.sound.play('AEnergia', {volume: 0.5});
-                }
-
-            explicacao[index].acao = () => {
-                if (!this.listaAcertos[index]) {
-                    this.listaBadges[index].ativar();
-                    this.listaAcertos[index] = true;
-                    // Termina o áudio ao fechar o modal
-                    if (config.somAtivo) this.sound.stopByKey('AEnergia');
-                }
-                this.verificarConclusao();
-            };
-
-            this.modalAberto = true;
-            this.modal.setPergunta(explicacao[index]);
-            this.modal.show();
-        });
-
-        cinza.on('pointerdown', () => {
-            const index = 5;
-
-                explicacao[index].estiloTitulo.fontSize = `${Math.round(80 * config.fonteEscolhida)}px`;
-                explicacao[index].estiloDescricao.fontSize = `${Math.round(40 * config.fonteEscolhida)}px`;
-                explicacao[index].estiloTitulo.wordWrap = { width: Math.round(1100 * config.fonteEscolhida) };
-
-                // registra o áudio atual para ser retomado ao ligar o som
-                this.audioAtual = 'ACinza';
-                // Termina qualquer áudio anterior e começa a tocar o áudio deste elemento
-                if (config.somAtivo) {
-                    this.sound.stopAll();
-                    this.sound.play('ACinza', {volume: 0.5});
-                }
-
-            explicacao[index].acao = () => {
-                if (!this.listaAcertos[index]) {
-                    this.listaBadges[index].ativar();
-                    this.listaAcertos[index] = true;
-                    // Termina o áudio ao fechar o modal
-                    if (config.somAtivo) this.sound.stopByKey('ACinza');
-                }
-                this.verificarConclusao();
-            };
-
-            this.modalAberto = true;
-            this.modal.setPergunta(explicacao[index]);
-            this.modal.show();
-        });
-
         // verifica se todos os badges foram coletados
         this.verificarConclusao = () => {
             const todosColetados = this.listaAcertos.slice(0, 6).every(v => v === true);
             if (todosColetados) {
                 this.time.delayedCall(800, () => {
-                    this.sound.stopAll()
+                    this.sound.stopAll();
                     this.scene.start('CriacaoBase');
                 });
             }
         };
 
-        //evento de após o pause, a cena "acorda"
+        // evento de após o pause, a cena "acorda"
         this.events.on('wake', () => {
-            // se o som ativo estiver ativo
+            // se o som estiver ativo
             if (config.somAtivo) {
-                //ele retoma todos os sons que estavam pausados
+                // retoma todos os sons que estavam pausados
                 this.sound.resumeAll();
-                //verifica se o áudio está tocando
+                // verifica se o áudio está tocando
                 const som = this.sound.get(this.audioAtual);
-                 // se houver um áudio registrado e ele não estiver tocando, inicia novamente
+                // se houver um áudio registrado e ele não estiver tocando, inicia novamente
                 if (this.audioAtual && (!som || !som.isPlaying)) {
                     this.sound.play(this.audioAtual, { volume: 0.5 });
                 }
