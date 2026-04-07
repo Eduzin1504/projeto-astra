@@ -56,7 +56,7 @@ export default class AnosLuz extends Phaser.Scene {
             height * 0.81,
             width * 0.18,
             height * 0.795,
-            () => {this.audioAtual = null; if (config.somAtivo) this.sound.stopByKey('audioUa');this.scene.start("SistemaSolarModal");}, 
+            () => {this.audioAtual = null; this.sound.stopAll(); this.scene.start("SistemaSolarModal");}, 
             width * 0.8  
         );
 
@@ -74,10 +74,15 @@ export default class AnosLuz extends Phaser.Scene {
             }
         });
 
+        //evento de após o pause, a cena "acorda"
         this.events.on('wake', () => {
+            // se o som ativo estiver ativo
             if (config.somAtivo) {
+                //ele retoma todos os sons que estavam pausados
                 this.sound.resumeAll();
+                //verifica se o áudio está tocando
                 const som = this.sound.get(this.audioAtual);
+                 // se houver um áudio registrado e ele não estiver tocando, inicia novamente
                 if (this.audioAtual && (!som || !som.isPlaying)) {
                     this.sound.play(this.audioAtual, { volume: 0.5 });
                 }

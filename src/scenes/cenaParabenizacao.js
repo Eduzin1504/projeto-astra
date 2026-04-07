@@ -8,10 +8,20 @@ export default class cenaParabenizacao extends Phaser.Scene {
 
     preload() {
         this.load.image('logo', 'style/assets/logo.png');
+        this.load.image('pause',     'assets/images/botao_pause.svg');
     }
 
     create() {
         const { width, height } = this.scale;
+        this.pause = this.add.image(width * 0.95, height * 0.10, 'pause').setScale(0.1).setInteractive();
+
+        //se o botão de pause for clicado
+        this.pause.on('pointerdown', () => {
+            //ele começa a tela de configuração e guarda o valor da cena anterior
+            this.scene.launch('Pause', { cenaAnterior: 'cenaParabenizacao' });
+            //a tela anterior é "guardada"
+            this.scene.sleep();
+        });
 
         // 1. Coloca a logo na tela
         this.add.image(width * 0.50, height * 0.24, 'logo');
