@@ -8,7 +8,7 @@ export default class Cena_linha_tempo extends Phaser.Scene {
 
     constructor() {
         super({ key: 'Cena_linha_tempo' });
-        this.cartaSeguindo = null; // carta atualmente arrastada pelo mouse
+        this.cartaoAtivo = 0; // índice do cartão que está aguardando uma carta
     }
 
     preload() {
@@ -41,48 +41,49 @@ export default class Cena_linha_tempo extends Phaser.Scene {
             'Origem_da_vida'
         ];
 
-        this.listaAcertos   = [false, false, false, false]; // resultado de cada carta
-        this.todasCorretas  = 1; // 1 = acertou tudo; vira 0 ao encontrar qualquer erro
+        this.listaAcertos = [false, false, false, false]; // resultado de cada carta
+        this.todasCorretas = 1; // 1 = acertou tudo; vira 0 ao encontrar qualquer erro
+        this.cartaoAtivo = 0; // começa pelo primeiro cartão
 
-        // cria os slots de destino onde as cartas devem ser encaixadas
-        this.grupoTargets       = this.physics.add.group();
-        this.listaCartasTarget  = [];
+        // cria os cartões de destino onde as cartas devem ser encaixadas
+        this.grupoTargets = this.physics.add.group();
+        this.listaCartasTarget = [];
 
         for (let i = 0; i < 4; i++) {
-            let cartaTargetAtual = new Carta_Target(this, this.grupoTargets, 'Cartao', width * 0.16 + i * (width * 0.23), height * 0.74, i);
-            cartaTargetAtual.criar();
-            this.listaCartasTarget.push(cartaTargetAtual);
+            let target = new Carta_Target(
+                this, this.grupoTargets, 'Cartao',
+                width * 0.16 + i * (width * 0.23),
+                height * 0.75, i
+            ); 
+            target.criar();
+            this.listaCartasTarget.push(target);
         }
 
-        // cria as cartas arrastáveis distribuídas em ordem embaralhada
-        this.grupoCartas    = this.physics.add.group();
-        this.listaCartas    = [];
+        // cartas embaralhadas 
+        this.grupoCartas = this.physics.add.group();
+        this.listaCartas = [];
 
         const posicaoEmbaralhada = [3, 2, 0, 1]; // posição visual inicial de cada carta
 
         for (let i = 0; i < 4; i++) {
-            let posAtual    = posicaoEmbaralhada[i];
-            let cartaAtual = new Carta(this, this.grupoCartas, listaImagens[i], width * 0.16 + posAtual * (width * 0.23), height * 0.40, i);
-            cartaAtual.criar();
-            this.listaCartas.push(cartaAtual);
+            let posAtual  = posicaoEmbaralhada[i];
+            let carta = new Carta(
+                this, this.grupoCartas, listaImagens[i],
+                width * 0.16 + posAtual * (width * 0.23),
+                height * 0.40, i
+                // i = índice da carta na ordem cronológica
+            );
+            carta.criar();
+
+            // cada carta responde ao clique individualmente
+            carta.sprite.setInteractive();
+            carta.sprite.on('pointerdown', () => this.selecionarCarta(carta));
+
+            this.listaCartas.push(carta);
         }
 
-        // ao clicar: inicia o arraste se nenhuma carta estiver selecionada, ou solta a carta atual
-        this.input.on('pointerdown', (pointer) => {
-            if (this.cartaSeguindo) {
-                this.soltarCarta(pointer);
-                return;
-            }
-
-            const listaSprites    = this.listaCartas.map(c => c.sprite);
-            const spriteClicado   = listaSprites.find(sprite =>
-                sprite.getBounds().contains(pointer.x, pointer.y)
-            );
-
-            if (spriteClicado) {
-                this.cartaSeguindo = this.listaCartas.find(c => c.sprite === spriteClicado);
-            }
-        });
+        // destaca o primeiro cartão ativo
+        this.ativarCartao(this.cartaoAtivo);
 
         this.instrucaoLinha = instrucaoLinha;
 
@@ -90,8 +91,8 @@ export default class Cena_linha_tempo extends Phaser.Scene {
         this.modalInstrucao = new Modal(this, width * 0.78, height * 0.19, 2, 100);
         this.mostrarModalInstrucao();
 
-        // modal de feedback exibido após a tentativa (depth 0 = sem overlay)
-        this.modalFeedback = new Modal(this, width * 0.625, height * 0.56, 2, 275, 0xffffff, 32, 0);
+        // modal de feedback 
+        this.modalFeedback = new Modal(this, width * 0.6, height * 0.45, 2, 200, 0xffffff, 32, 0);
 
         this.events.on('atualizarFonte', () => {
             if (this.modalInstrucao && this.modalInstrucao.container && this.modalInstrucao.container.scene && this.modalInstrucao.container.visible) {
@@ -101,98 +102,172 @@ export default class Cena_linha_tempo extends Phaser.Scene {
                 this.mostrarModalFeedback();
             }
         });
+
     }
 
-    update() {
-        // mantém a carta arrastada colada ao cursor enquanto estiver sendo movida
-        if (this.cartaSeguindo) {
-            this.cartaSeguindo.sprite.x = this.input.activePointer.x;
-            this.cartaSeguindo.sprite.y = this.input.activePointer.y;
+    ativarCartao(indice) { 
+        for (let i = 0; i < this.listaCartasTarget.length; i++) {
+            const target = this.listaCartasTarget[i];
+            if (i === indice) {
+                target.sprite.setScale(0.8); // maior = destaque
+            } else {
+                target.sprite.setScale(0.7);
+                target.sprite.clearTint();
+            }
         }
-    }
+    } 
 
-    soltarCarta(pointer) {
-        const cartaArrastada    = this.cartaSeguindo;
-        this.cartaSeguindo      = null;
+    // chamado ao clicar em uma carta 
+    // move ela para o cartao ativo
+    selecionarCarta(carta) {
+        if (this.cartaoAtivo >= 4) return; // todos os cartões já preenchidos
 
-        // verifica se a carta foi solta próxima o suficiente de algum target
-        this.listaCartasTarget.forEach(targetAtual => {
-            let distancia = Phaser.Math.Distance.Between(
-                cartaArrastada.sprite.x, cartaArrastada.sprite.y,
-                targetAtual.sprite.x,    targetAtual.sprite.y
-            );
+        const targetAtivo = this.listaCartasTarget[this.cartaoAtivo];
+        if (targetAtivo.cartaOcupando) return; // cartao já ocupado, ignora
 
-            if (distancia < 50) {
-                if (cartaArrastada.index === targetAtual.index) {
-                    this.acertou(cartaArrastada, targetAtual);
+        // guarda posição original para poder devolver a carta se necessário
+        carta.xOriginal = carta.xOriginal ?? carta.sprite.x;
+        carta.yOriginal = carta.yOriginal ?? carta.sprite.y;
+
+        targetAtivo.cartaOcupando = carta;  // marca o cartao como ocupado pela carta
+        carta.indiceCartao = this.cartaoAtivo; // guarda em qual cartao a carta foi colocada
+
+        // salva o índice do cartao antes do tween 
+        const indiceDestino = this.cartaoAtivo;
+
+        // anima a carta se movendo até o cartao de destino
+        this.tweens.add({
+            targets: carta.sprite,
+            x: targetAtivo.sprite.x,
+            y: targetAtivo.sprite.y,
+            duration: 300,
+            ease: 'Power2',
+            onComplete: () => {
+                carta.sprite.disableInteractive(); // carta não pode ser clicada enquanto está no cartao
+
+                // compara o índice correto da carta com o cartao onde foi colocada
+                const acertou = carta.index === indiceDestino;
+                this.listaAcertos[indiceDestino] = acertou;
+
+                // clicar no cartao para retirar a carta
+                targetAtivo.sprite.setInteractive();
+                targetAtivo.sprite.off('pointerdown');
+                targetAtivo.sprite.on('pointerdown', () => this.retirarCarta(targetAtivo));
+
+                // avança para o próximo cartao vazio
+                this.cartaoAtivo++;
+                while (
+                    this.cartaoAtivo < 4 &&
+                    this.listaCartasTarget[this.cartaoAtivo].cartaOcupando
+                ) {
+                    this.cartaoAtivo++;
+                }
+
+                if (this.cartaoAtivo < 4) {
+                    this.ativarCartao(this.cartaoAtivo); // destaca o próximo cartao
                 } else {
-                    this.errou(cartaArrastada, targetAtual);
+                    // todos os cartões preenchidos 
+                    this.time.delayedCall(400, () => this.encerrarDesafio());
                 }
             }
         });
     }
 
-    acertou(cartaArrastada, targetAtual) {
-        this.listaAcertos[cartaArrastada.index] = true;
-        console.log('Acertou! Carta:', cartaArrastada.index, '| Posição:', targetAtual.index);
+    // remove a carta do cartao e devolve a posição original
+    retirarCarta(target) {
+        if (this.cartaoAtivo >= 4) return;
+
+        const carta = target.cartaOcupando;
+        if (!carta) return;
+
+        const indiceRetirado = carta.indiceCartao; // cartao de onde a carta está saindo
+
+        // anima a carta voltando à posição original
+        this.tweens.add({
+            targets: carta.sprite,
+            x: carta.xOriginal,
+            y: carta.yOriginal,
+            duration: 300,
+            ease: 'Power2',
+            onComplete: () => {
+                // reativa o clique da carta para poder selecioná-la novamente
+                carta.sprite.setInteractive();
+                carta.sprite.off('pointerdown');
+                carta.sprite.on('pointerdown', () => this.selecionarCarta(carta));
+
+                target.cartaOcupando = null;      // libera o cartao
+                target.sprite.off('pointerdown'); // remove o listener de retirada
+                this.listaAcertos[indiceRetirado] = false; // desfaz o acerto registrado
+
+                //cartao liberado volta a ser o ativo
+                this.cartaoAtivo = indiceRetirado;
+                this.ativarCartao(this.cartaoAtivo);
+            }
+        });
+    }
+    
+    // resultado final e feedback 
+    encerrarDesafio() {
+        // verifica se todas as cartas foram colocadas na posição correta
+        this.todasCorretas = this.listaAcertos.every(a => a === true) ? 1 : 0;
+
+        // verde = correto, vermelho = errado
+        for (let i = 0; i < 4; i++) {
+            if (this.listaAcertos[i]) {
+                this.listaCartasTarget[i].sprite.setTint(0x00ff00);
+            } else {
+                this.listaCartasTarget[i].sprite.setTint(0xff0000);
+            }
+        }
+        this.listaCartasTarget.forEach(t => t.sprite.setScale(0.7));
+        this.mostrarModalFeedback();
     }
 
-    errou(cartaArrastada, targetAtual) {
-        this.listaAcertos[cartaArrastada.index] = false;
-        console.log('Errou! Carta:', cartaArrastada.index, '| Posição:', targetAtual.index);
-    }
-
+    // modal de instrução inicial + escala de fonte 
     mostrarModalInstrucao() {
         const instrucaoAtual = this.instrucaoLinha[0];
-
         const escala = config.fonteEscolhida || 1;
 
-        // recalcula o fontSize com o valor atual do config
         instrucaoAtual.estiloTitulo.fontSize = `${Math.round(55 * escala)}px`;
         instrucaoAtual.estiloTitulo.wordWrap = { width: Math.round(2000 * escala) };
 
-        // ao confirmar: avalia todas as cartas e colore os targets com verde/vermelho
+        // ao fechar o modal de instrução
         instrucaoAtual.acao = () => {
             this.modalInstrucao.hide();
-
-            for (let i = 0; i < 4; i++) {
-                if (this.listaAcertos[i]) {
-                    this.listaCartasTarget[i].sprite.setTint(0x00ff00); // verde = posição correta
-                } else {
-                    this.listaCartasTarget[i].sprite.setTint(0xff0000); // vermelho = posição errada
-                    this.todasCorretas = 0;
-                }
-            }
-
-            this.mostrarModalFeedback();
         };
 
         this.modalInstrucao.setPergunta(instrucaoAtual);
+        this.modalInstrucao.botaoAcaoGeral.setVisible(false); // botão oculto
         this.modalInstrucao.show();
     }
 
+    // modal de feedback 
     mostrarModalFeedback() {
-        // índice 2 = mensagem de acerto total; índice 1 = mensagem de erro
-        const feedbackAtual = this.instrucaoLinha[this.todasCorretas + 1];
+        this.modalInstrucao.hide();
 
+        // índice 1 = feedback de erro, índice 2 = feedback de acerto
+        const feedbackAtual = this.instrucaoLinha[this.todasCorretas + 1];
         const escala = config.fonteEscolhida || 1;
 
-        feedbackAtual.estiloTitulo.fontSize = `${Math.round(60 * escala)}px`;
-        feedbackAtual.estiloTitulo.wordWrap = { width: Math.round(1200 * escala) };
+        // ajusta textos e botão a escala de fonte escolhida
+        feedbackAtual.estiloTitulo.fontSize  = `${Math.round(60 * escala)}px`;
+        feedbackAtual.estiloTitulo.wordWrap  = { width: Math.round(1200 * escala) };
+        feedbackAtual.larguraBotao           = Math.round(240 * escala);
+        feedbackAtual.alturaBotao            = Math.round(50 * escala);
+        feedbackAtual.fontSizeBotao          = `${Math.round(40 * escala)}px`;
 
         feedbackAtual.acao = () => {
             this.modalFeedback.hide();
-
             this.time.delayedCall(300, () => {
                 if (this.todasCorretas) {
                     this.scene.start("Telescopio"); // avança para a próxima cena
                 } else {
-                    this.scene.restart(); // reinicia para nova tentativa
+                    this.scene.restart(); // reinicia a cena para nova tentativa
                 }
             });
         };
 
         this.modalFeedback.setPergunta(feedbackAtual);
-        this.modalFeedback.show_slow(); // animação suave para o feedback
+        this.modalFeedback.show_slow();
     }
 }
