@@ -362,25 +362,25 @@ A partir desse desafio, inicia-se um ciclo: após cada exploração, o jogador p
 
 <div align="center">
  Figura 3: Nave<br><br>
- <img src="../assets/Nave.png" width="200" alt="Título"><br>
+ <img src="../assets/Nave.png" width="200" alt="Título"><br>
  <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
 
 
-É uma espaçonave que navegará entre planetas, estrelas, nebulosas e outros corpos celestes. A sua exploração envolve uma pausa na Terra e em Marte, na qual a nave recebe algumas melhorias e reparos para continuar as descobertas.
+É uma espaçonave que navegará entre planetas, estrelas, nebulosas e outros corpos celestes. Sua exploração envolve uma pausa na Terra e em Marte, onde o jogador poderá interagir com novos desafios e conteúdos educacionais.
 
 ### ASTRONAUTA
 
 <div align="center">
  Figura 4: Astronauta<br><br>
- <img src="../assets/Astronauta.png" width="500" alt="Título"><br>
+ <img src="../assets/Astronauta.png" width="500" alt="Título"><br>
  <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
 
 
-O astronauta é o personagem principal do jogo e representa o avatar controlado pelo usuário durante toda a experiência. Não há opção de escolha de personagem, sendo esse o único astronauta utilizado pelo jogador.
+O astronauta é o personagem principal do jogo e representa o avatar controlado pelo usuário durante toda a experiência. Não há opção de escolha de personagem, sendo esse o único disponível para o jogador.
 
-Seu design foi desenvolvido com foco em acessibilidade para pessoas com baixa visão, utilizando uma paleta de cores simples, principalmente preto e branco, para garantir alto contraste. Além disso, o personagem possui contornos bem definidos, facilitando sua visualização durante a jogabilidade.
+Seu design foi desenvolvido com foco em acessibilidade para pessoas com baixa visão, utilizando uma paleta de cores simples, composta por preto e branco, para garantir alto contraste. Além disso, o personagem possui contornos bem definidos, facilitando sua visualização durante a jogabilidade.
 
 ### 3.2.2. Non-Playable Characters (NPC)
 
