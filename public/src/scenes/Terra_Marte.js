@@ -33,9 +33,13 @@ export default class Terra_Marte extends ChuvaMeteoros {
             this.indicePergunta = 0;
             super.create();
             // timer de 30 segundos para mudar de tela
-            this.time.delayedCall(30000, () => {
+            this.timerFinal = this.time.delayedCall(30000, () => {
+            if (this.modal.container.visible) {
+                this.tempoEsgotado = true;
+            } else {
                 this.irParaFinal();
-            });
+            }
+        });
         });
 
         this.events.on('atualizarFonte', () => {
@@ -86,17 +90,28 @@ export default class Terra_Marte extends ChuvaMeteoros {
 
                 // espera o feedback ser lido e avança
                 this.time.delayedCall(2000, () => {
-                    this.modal.hide();
-                    this.indicePergunta++;
-                    this.comecarChuva();
-                });
+                this.modal.hide();
+                if (this.timerFinal) this.timerFinal.paused = false;
+                if (this.tempoEsgotado) {
+                    this.irParaFinal();
+                    return;
+                }
+                this.indicePergunta++;
+                this.comecarChuva();
+            });
             },
             acao: () => {
                 this.modal.hide();
+                if (this.timerFinal) this.timerFinal.paused = false;
+                if (this.tempoEsgotado) {
+                    this.irParaFinal();
+                    return;
+                }
                 this.comecarChuva();
             }
         });
 
+        if (this.timerFinal) this.timerFinal.paused = true;
         this.modal.show();
     }
 

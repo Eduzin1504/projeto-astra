@@ -37,8 +37,12 @@ export default class Marte_BuracoNegro extends ChuvaMeteoros {
             this.indicePergunta = 0;
             super.create();
             // timer de 30 segundos para mudar de tela
-            this.time.delayedCall(30000, () => {
-                this.irParaFinal();
+            this.timerFinal = this.time.delayedCall(30000, () => {
+                if (this.modal.container.visible) {
+                    this.tempoEsgotado = true;
+                } else {
+                    this.irParaFinal();
+                }
             });
         });
 
@@ -98,6 +102,11 @@ export default class Marte_BuracoNegro extends ChuvaMeteoros {
                 // Espera o feedback ser lido, fecha o modal e avança para a próxima pergunta
                 this.time.delayedCall(2000, () => {
                     this.modal.hide();
+                    if (this.timerFinal) this.timerFinal.paused = false;
+                    if (this.tempoEsgotado) {
+                        this.irParaFinal();
+                        return;
+                    }
                     this.indicePergunta++;
                     this.comecarChuva();
                 });
@@ -105,11 +114,17 @@ export default class Marte_BuracoNegro extends ChuvaMeteoros {
             // Fecha o modal e reinicia a chuva sem verificar resposta
             acao: () => {
                 this.modal.hide();
+                if (this.timerFinal) this.timerFinal.paused = false;
+                if (this.tempoEsgotado) {
+                    this.irParaFinal();
+                    return;
+                }
                 this.comecarChuva();
             }
         });
 
         // Exibe o modal de pergunta na tela
+        if (this.timerFinal) this.timerFinal.paused = true;
         this.modal.show();
     }
 
