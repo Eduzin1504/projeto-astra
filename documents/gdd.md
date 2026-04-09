@@ -1239,6 +1239,7 @@ Adicionalmente, a equipe, em conjunto com os professores, irá definir critério
 Nesta seção, são apresentados os testes realizados até o presente momento, referentes ao desenvolvimento do jogo Astra. Essas verificações foram fundamentais para validar as funcionalidades implementadas, garantindo a continuidade do projeto e reduzindo a ocorrência de retrabalhos e incertezas futuras.
 <br><br>
 A Tabela 1 apresenta a pré-condição, que define o estado inicial ou cenário necessário para a execução do teste. A descrição detalha as ações ou o passo a passo a ser realizado pelo jogador. Além da pós-condição corresponder ao resultado esperado ou à resposta do sistema após a interação.
+
 <div align="center">
  Tabela 1: Caso de Teste Astra<br><br>
 </div>
@@ -1280,20 +1281,76 @@ A Tabela 1 apresenta a pré-condição, que define o estado inicial ou cenário 
 
 ## 5.2. Testes de jogabilidade (playtests)
 
-### 5.2.1 Registros de testes
+Os testes no desenvolvimento de jogos são conduzidos por meio da experiência direta de jogadores, pois através dessa abordagem é possível validar mecânicas, interpretar dinâmicas através das interações entre jogador e o jogo, além de identificar as emoções despertadas ao longo das fases, verificando, por exemplo, se o jogo está alinhado ao escopo definido. Paralelamente, os testes também viabilizam a detecção de bugs, como falhas de colisão e travamentos, bem como de elementos visuais e mecânicas pouco intuitivas.
 
-*Descreva nesta seção as sessões de teste/entrevista com diferentes jogadores. Registre cada teste conforme o template a seguir.*
+Ao término dos testes, os feedbacks qualitativos coletados apoiam uma estratégia de tomada de decisões, na qual a equipe avalia a aplicabilidade de cada comentário ao contexto do jogo e determina os próximos passos do desenvolvimento, priorizando correções e novas implementações. Com esse processo, o jogo alcança melhor balanceamento, jogabilidade mais refinada e funcionalidades mais coerentes com o escopo do projeto. Para contemplar diferentes perfis de jogadores, foram adotados dois modelos de avaliação: o Teste de Guerrilha e o Teste de Público-Alvo.
 
-Nome | João Jonas (use nomes fictícios)
---- | ---
-Já possuía experiência prévia com games? | sim, é um jogador casual
-Conseguiu iniciar o jogo? | sim
-Entendeu as regras e mecânicas do jogo? | entendeu as regras, mas sobre as mecânicas, apenas as essenciais, não explorou os comandos complexos
-Conseguiu progredir no jogo? | sim, sem dificuldades  
-Apresentou dificuldades? | Não, conseguiu jogar com facilidade e afirmou ser fácil
-Que nota deu ao jogo? | 9.0
-O que gostou no jogo? | Gostou  de como o jogo vai ficando mais difícil ao longo do tempo sem deixar de ser divertido
-O que poderia melhorar no jogo? | A responsividade do personagem aos controles, disse que havia um pouco de atraso desde o momento do comando até a resposta do personagem
+O Teste de Guerrilha é realizado de forma informal, visto que participantes são abordados em locais públicos e convidados a participar voluntariamente. Por meio da confirmação, são conduzidos a um espaço mais reservado para testar o jogo e fornecer feedbacks. Esse modelo é especialmente eficaz para validar interfaces, elementos visuais, fluxo de aprendizagem, textos e recursos sonoros, entre outros aspectos.
+
+Para sua preparação, é necessário seguir algumas etapas. Primeiramente, realiza-se o planejamento, definindo o objetivo do teste, levantando hipóteses e elaborando um roteiro básico para guiar a sessão. Em seguida, desenvolve-se o roteiro propriamente dito, estruturando perguntas principais e observações relevantes para orientar o entrevistador. Com o roteiro em mãos, conduz-se um teste piloto para validar sua aplicação e garantir que a duração não ultrapasse 15 minutos. Na sequência, define-se o perfil dos participantes e o ambiente mais adequado para a abordagem. Por fim, realiza-se a execução da guerrilha.
+
+Já o Teste de Público-Alvo tem como objetivo validar o jogo a partir da experiência de jogadores cujo perfil corresponde diretamente ao público-alvo do projeto, fornecendo dados mais direcionados sobre a adequação do produto ao seu contexto de uso. Ao contrário do Teste de Guerrilha, que prioriza uma amostragem ampla e informal, este modelo busca coletar feedbacks mais aprofundados e contextualizados, uma vez que os participantes já possuem familiaridade e interesse pelo gênero e estrutura do jogo.
+
+### 5.2.1.1: Registro dos Testes de Guerrilha 
+
+Para a aplicação dos Testes de Guerrilha, foi realizado um planejamento prévio com a definição dos objetivos da sessão, bem como a elaboração de perguntas estruturadas para orientar os participantes e facilitar a coleta de feedbacks diretos e alinhados ao escopo do projeto.
+
+Os testes contaram com a participação de alunos do primeiro ano do Instituto de Tecnologia e Liderança de São Paulo (Inteli), perfil que, por possuir familiaridade com tecnologia e design, contribuiu com feedbacks ricos em sugestões de melhoria e na identificação de pontos fortes do jogo. Os dados coletados durante as sessões foram organizados na Tabela 2 a seguir, contemplando critérios como experiência prévia com jogos, capacidade de progressão, dificuldades encontradas, percepção de intuitividade das mecânicas e nota atribuída ao jogo.
+
+<div align="center">
+ Tabela 2: Registro dos testes de guerrilha utilizando mouse<br><br>
+</div>
+
+| Critério | Lara Vitória | Téo | Isabela | Sara | Eduardo | Felipe Rabinovitch | Lígia |
+|---|---|---|---|---|---|---|---|
+| Experiência prévia com games? | Sim, em jogos narrativos. | Sim. | Sim, em jogos de ação. | Média. | Sim. | Sim. | Joga de vez em quando. |
+| Conseguiu iniciar o jogo? | Sim | Sim | Sim, mas apresentou dúvida se apenas a Terra estava ativa para clique | Sim | Sim | Sim, testou o sistema de configurações antes. | Sim |
+| Entendeu as regras e mecânicas? | Parcialmente, não entendeu o sistema de desvio de meteoros | Sim | Sim, mas não clicou na astrofísica na cena do telescópio | Sim, sem muitas dificuldades | Médio, não entendeu a mêcanica presente no desvio de meteoro, achou confuso. | Sim, mas apresentou dificuldades no sistema de leitura | Sim, sugere instrução antes de Marte |
+| Conseguiu progredir no jogo? | Sim | Sim | Sim | Sim, mas com dificuldade na cena de chuva de meteoros | Sim | Sim, até o final da Terra | Sim |
+| Apresentou dificuldades? | Sim, montagem da criação da base em Marte e no desvio de meteoros | Não | Sim, apenas no sistema de leitura | Sim, apresentou dificuldades no sistema de rolagem de leitura, entendimento visual do expoente na pergunta sobre Unidade Astronômica, incoerência texto/áudio | Não | Sim, entendimento do sistema de leitura. | Sim, na dinâmica de meteoros, combinação de elementos e o expoente UA |
+| Nota atribuída ao jogo | 8,5 | 10 | 9 | 10 | 9 | 8–9 | 9 |
+| O que mais gostou? | Design | Cena do Telescópio em Marte | Design | Perguntas adequadas e design muito bonito | Tema e simplicidade | Narrativa e quiz | Design e tipografia do jogo |
+| O que poderia melhorar? | Adicionar mais instruções ao jogador e scroll do sistema de leitura muito rápido | Sem problemas | Erro ortográfico na cena de Unidade Astronômica, intuitividade na dinâmica dos meteoros, alterar o ícone de configurações, adicionar a remoção de seleção de elementos na cena de linha do tempo e na combinação de Marte | Adicionaria mais instruções, aumentar o expoente UA, adicionar a remoção de seleção de elementos na cena de linha do tempo e na combinação de Marte, além de adicionar um hover para diminuir elementos para demonstrar que são dinâmicos e que apresentam movimentação | Deixar mais intuitivo da dinâmica de meteoros | Textos atrás da cientista, scroll mais lento, não deixar todos os planetas no modal | Expoente UA maior, meteoros, instruções nas dinâmicas, elemento clicável |
+| As dinâmicas são intuitivas? | Sim | Sim | Sim | Está intuitivo | Sim (exceto meteoro) | Scroll não intuitivo | Sim, mas poderiam ter mais instruções |
+| Rolagem do sistema de leitura | Um pouco rápida (melhorou com mouse) | Um pouco rápida | Muito rápida com mouse | Muito rápida com mouse | Não muito rápida | Alta – diminuir; adicionar instruções | Rolagem adequada |
+| Sistema de configuração intuitivo? | — | Sim | Mudar para ícone de configuração | — | Sim | Botão de configuração (não de pause) | Não – ícone não remete à configuração |
+
+<div align="center">
+ <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
+</div>
+
+Além dos testes realizados com o mouse, a equipe conduziu sessões utilizando o Eye Tracker como único meio de interação com o jogo, substituindo completamente o mouse. Nessa modalidade, o rastreamento ocular assumiu o controle de todas as ações do jogador, incluindo a navegação geral pelas telas, a seleção e o clique em elementos interativos, o desvio de meteoros e a leitura de textos. O objetivo dessas sessões foi validar a acessibilidade do jogo para usuários que dependem exclusivamente do olhar como forma de interação, verificando se as mecânicas e interfaces desenvolvidas eram funcionais e intuitivas nesse contexto de uso.
+
+As perguntas aplicadas durante as sessões com eye tracker foram mantidas idênticas às utilizadas no Teste de Guerrilha com mouse, garantindo a padronização dos critérios de avaliação e permitindo uma comparação mais direta entre as duas modalidades de interação. Os participantes, assim como nos testes anteriores, eram alunos do Instituto de Tecnologia e Liderança de São Paulo (Inteli).
+
+<div align="center">
+ Tabela 3: Registro dos testes de guerrilha utilizando Eye Tracker<br><br>
+</div>
+
+| Critério | Sarah | Arthur | Vinicius | Erika | Júlia Sales |
+|---|---|---|---|---|---|
+| Experiência prévia com games | Sim | Muita experiência | Sim | Média | Sim |
+| Conseguiu iniciar o jogo? | Sim, sem problemas | Sim, sem problemas | Com certa dificuldade | Sim, sem problemas | Sim |
+| Entendeu as regras e mecânicas? | No início dificuldades com clique e leitura; sistema de zoom não compreendido | Entendeu leitura e clique sem problemas | Entendeu | Entendeu leitura e clique sem problemas | Sim |
+| Conseguiu progredir no jogo? | Sim, com dificuldades em situações específicas como o zoom | Sim, sem problemas | Sim, com dificuldade em relação a botões | Sim, sem problemas | Sim |
+| Apresentou dificuldades? | Desvio de meteoros; funcionamento com eye tracker | Desvio de meteoros contraintuitivo; imersão Marte | Botões difíceis de selecionar | Desvio de meteoros; cena de zoom; muito texto | Não |
+| Nota atribuída ao jogo | 10 | 8,5/10 | 9,5 | 9,5/10 | 9 |
+| O que mais gostou? | Controle pelo olhar; parte explicativa | Uso do eye tracker; acessibilidade | Variedade de mini games | Dinâmicas com eye tracker; design | Formato de perguntas e respostas |
+| O que poderia melhorar? | Usabilidade com eye tracker; cansativo por não estar acostumada | Tornar desvio de meteoros mais intuitivo; adicionar sons; trocar "carbono" por "dióxido de carbono" | Aumentar ícone de configuração; letra grande saiu do modal | Preferiu slides a texto corrido; melhorar retirada de elementos | Sim |
+| As dinâmicas são intuitivas? | Sim | Sistema de desvio de meteoros não está | Sim | Sim | Não está na medida certa |
+| Rolagem do sistema de leitura | Boa | Agradável | Um pouco rápida; colocar limite de rolagem no modal todo | Ótima | Na medida certa |
+| Sistema de configuração intuitivo? | Sim | Sim | Sim | Sim | Sim |
+
+<div align="center">
+ <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
+</div>
+
+### 5.2.1.2: Registro dos testes com público-alvo 
+
+O recrutamento dos participantes é realizado por meio de indicações e da rede de contatos dos parceiros de projeto, selecionando perfis compatíveis com as personas definidas no projeto. As sessões são conduzidas de forma remota, com o jogador testando o jogo em seu próprio ambiente escolar, o que também permite observar o comportamento em condições mais naturais de uso. Ao longo dos testes, são priorizados aspectos como a dificuldade e o balanceamento das fases, a coerência da narrativa e o nível de imersão proporcionado, além da usabilidade das interfaces. Ao final, os feedbacks coletados são confrontados com os dados obtidos no Teste de Guerrilha, permitindo uma análise comparativa que orienta as decisões de refinamento do jogo de forma mais embasada.
+
+### 5.2.1.3: Análise das respostas e principais conclusões
+
 
 ### 5.2.2 Melhorias
 
