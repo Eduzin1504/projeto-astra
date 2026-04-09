@@ -419,7 +419,7 @@ O jogo inicia com uma visão em 2D do sistema solar, especificamente o Sol, Merc
 
 <div align="center">
  Figura 9: Sistema solar<br><br>
- <img src="../documents/documents/assets/tela_sistema_solar.png" width="500" alt="Sistema Solar"><br>
+ <img src="../documents/assets/tela_sistema_solar.png" width="500" alt="Sistema Solar"><br>
  <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
 
