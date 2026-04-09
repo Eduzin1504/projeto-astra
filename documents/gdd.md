@@ -312,25 +312,25 @@ Motivação: Integração não infantilizada de adolescentes com deficiência vi
 
 ## 2.1. Objetivos do Jogo
 
-O objetivo principal do jogo é ensinar conteúdos da base curricular do Ensino Médio a adolescentes com deficiência visual. Em nosso jogo, o jogador estudará temas como a origem do universo, a cinemática e os planetas do sistema solar, inserindo-se totalmente em uma das áreas mais fascinantes do conhecimento: a física. Nesse contexto, pretendemos criar um projeto gamificado, mas não infantil, contemplando um dos desejos dos usuários, uma vez que a maioria dos jogos existentes é infantilizada, o que não desperta muito interesse nos adolescentes. A experiência do usuário é projetada para ter um nível de dificuldade moderado, oferecendo um desafio equilibrado para que possamos integrar a tecnologia de eye tracker ao nosso jogo.
+O objetivo principal do jogo é ensinar conteúdos da base curricular do Ensino Médio a adolescentes com deficiência visual. Em nosso jogo, o jogador estudará temas como a origem do universo, a cinemática e os planetas do Sistema Solar, inserindo-se totalmente em uma das áreas mais fascinantes do conhecimento: a Física. Nesse contexto, pretendemos criar um projeto gamificado, mas não infantil, contemplando um dos desejos dos usuários, uma vez que a maioria dos jogos existentes é infantilizada, o que não desperta muito interesse nos adolescentes. A experiência do usuário é projetada para ter um nível de dificuldade moderado, oferecendo um desafio equilibrado, de modo que possamos integrar a tecnologia de eye tracker ao nosso jogo.
 
 ## 2.2. Características do Jogo
 
 ### 2.2.1. Gênero do Jogo
 
-Astra é um jogo sobre uma aventura espacial educativa que funde simulador de navegação, quizzes científicos e exploração planetária, projetada para converter conceitos abstratos da física em uma experiência tátil e auditiva. Cada manobra entre meteoros é construída para ensinar diferentes matérias abordadas na área da astronomia e astrofísica, desafiando a compreensão teórica dos alunos através de uma mecânica de jogo adaptada inclusiva.
+Astra é um jogo de aventura espacial educativa que funde simulador de navegação, quizzes científicos e exploração planetária, projetado para converter conceitos abstratos da Física em uma experiência tátil e auditiva. Cada manobra entre meteoros é construída para ensinar diferentes conteúdos abordados na área da Astronomia e Astrofísica, desafiando a compreensão teórica dos alunos por meio de uma mecânica de jogo adaptada e inclusiva.
 
-Sua estrutura híbrida entre Arcade e Exploração Educativa põe o estudante em uma jornada pelo Sistema Solar, onde o conhecimento é o combustível principal. Aqui, o progresso é medido pela superação de barreiras: o jogador não apenas domina fórmulas, mas desenvolve a percepção espacial e o pensamento científico, aprendendo a matéria de forma muito mais lúdica.
+Sua estrutura híbrida entre arcade e exploração educativa coloca o estudante em uma jornada pelo Sistema Solar, na qual o conhecimento é o combustível principal. Aqui, o progresso é medido pela superação de barreiras: o jogador não apenas domina fórmulas, mas desenvolve a percepção espacial e o pensamento científico, aprendendo a matéria de forma muito mais lúdica.
 
-O design é focado integralmente na acessibilidade universal. Mais do que uma escolha estética, o uso de interfaces de alto contraste, comandos simplificados para mobilidade reduzida e um design sonoro espacializado (áudio 3D) é uma escolha estratégica. Isso garante que a ciência seja democratizada, permitindo que alunos com deficiência motora ou visual naveguem pelo espaço com autonomia, transformando o aprendizado em uma experiência sensorial fluida e, acima de tudo, equitativa.
+O design é focado integralmente na acessibilidade universal. Mais do que uma escolha estética, o uso de interfaces de alto contraste, comandos simplificados para mobilidade 'reduzida e um design sonoro espacializado (áudio 3D) constitui uma escolha estratégica. Isso garante que a ciência seja democratizada, permitindo que alunos com deficiência motora ou visual naveguem pelo espaço com autonomia, transformando o aprendizado em uma experiência sensorial fluida e, acima de tudo, equitativa.
 
 ### 2.2.2. Plataforma do Jogo
 
-Planejado para a máxima inclusão no ambiente escolar, Astra é uma aplicação multiplataforma desenvolvida prioritariamente para notebooks e desktops, mas com total suporte para dispositivos móveis, como tablets e smartphones. Exigindo a necessidade de apenas o sensor ocular *eyetrack*, o jogo roda diretamente no navegador, exigindo apenas conexão à internet.
+Planejado para a máxima inclusão no ambiente escolar, Astra é uma aplicação multiplataforma desenvolvida prioritariamente para notebooks e desktops, mas com total suporte para dispositivos móveis, como tablets e smartphones. Exigindo apenas um sensor ocular (*eye tracker*), o jogo roda diretamente no navegador, necessitando somente de conexão à internet.
 
 ### 2.2.3. Número de jogadores
 
-Astra é uma experiência estritamente single-player, na qual o estudante assume o comando absoluto da missão científica. Este design centrado no indivíduo é fundamental para garantir que o ritmo de aprendizagem e a navegação adaptada respeitem o tempo e as necessidades motoras ou visuais de cada usuário.
+Astra é uma experiência estritamente single-player, na qual o estudante assume o comando absoluto da missão científica. Esse design centrado no indivíduo é fundamental para garantir que o ritmo de aprendizagem e a navegação adaptada respeitem o tempo e as necessidades motoras ou visuais de cada usuário.
 
 ### 2.2.4. Títulos semelhantes e inspirações
 
@@ -340,7 +340,7 @@ Inspirado pela jogabilidade de clássicos como [Dino Run](https://trex-runner.co
 
 Em média, o jogo dura entre 12 e 15 minutos, podendo variar mais que isso caso o jogador tenha dificuldade de passar pelas fases.
 
-Dentre esses 12 minutos considerados como tempo mínimo para finalizar, cerca de 7 minutos serão de gameplay composta de minigames e perguntas testando a aprendizagem do aluno, e 5 minutos serão de ensino expositivo atráves de textos. Caso o usuário fique mais tempo nas mecânicas com dificuldade, esse tempo poderá ser alongado até 20 minutos de
+Dentre esses 12 minutos considerados como tempo mínimo para finalizar, cerca de 7 minutos serão de gameplay composta de minigames e perguntas testando a aprendizagem do aluno, e 5 minutos serão de ensino expositivo atráves de textos. Caso o usuário fique mais tempo nas mecânicas com dificuldade, esse tempo poderá ser alongado até 20 minutos de jogo.
 
 # <a name="c3"></a>3. Game Design
 
