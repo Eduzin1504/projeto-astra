@@ -80,8 +80,8 @@ export default class CriacaoBase extends Phaser.Scene {
             atual.estiloTitulo.wordWrap = { width: Math.round(1100 * escala) };
         }
         if (atual.estiloDescricao) {
-            atual.estiloDescricao.fontSize = `${Math.round(50 * escala)}px`;
-            atual.estiloDescricao.wordWrap = { width: Math.round(1500 * escala) }
+            atual.estiloDescricao.fontSize = `${Math.round(45 * escala)}px`;
+            atual.estiloDescricao.wordWrap = { width: Math.round(1200 * escala) }
         }
 
         // quando clicar no botão, o modal ficará invisível
