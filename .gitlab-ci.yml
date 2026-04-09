@@ -5,6 +5,7 @@ pages:
   stage: deploy
   script:
     - echo "Preparando GitLab Pages..."
+    - mkdir -p public
     - cp -r src/. public/
   artifacts:
     paths:
