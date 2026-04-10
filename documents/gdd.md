@@ -1483,7 +1483,7 @@ Ao término dos testes, os feedbacks qualitativos coletados apoiam uma estratég
 
 O Teste de Guerrilha é realizado de forma informal, visto que participantes são abordados em locais públicos e convidados a participar voluntariamente. Por meio da confirmação, são conduzidos a um espaço mais reservado para testar o jogo e fornecer feedbacks. Esse modelo é especialmente eficaz para validar interfaces, elementos visuais, fluxo de aprendizagem, textos e recursos sonoros, entre outros aspectos.
 
-Para sua preparação, é necessário seguir algumas etapas. Primeiramente, realiza-se o planejamento, definindo o objetivo do teste, levantando hipóteses e elaborando um roteiro básico para guiar a sessão. Em seguida, desenvolve-se o roteiro propriamente dito, estruturando perguntas principais e observações relevantes para orientar o entrevistador. Com o roteiro em mãos, conduz-se um teste piloto para validar sua aplicação e garantir que a duração não ultrapasse 15 minutos. Na sequência, define-se o perfil dos participantes e o ambiente mais adequado para a abordagem. Por fim, realiza-se a execução da guerrilha.
+Para sua preparação, é necessário seguir algumas etapas. Primeiramente, realiza-se o planejamento, definindo o objetivo do teste, levantando hipóteses e elaborando um roteiro básico para guiar a sessão. Em seguida, desenvolve-se o roteiro propriamente dito, estruturando perguntas principais e observações relevantes para orientar o entrevistador. Com o roteiro em mãos, é desenvolvido um teste piloto para validar sua aplicação e garantir que a duração não ultrapasse 15 minutos. Na sequência, define-se o perfil dos participantes e o ambiente mais adequado para a abordagem. Por fim, realiza-se a execução da guerrilha.
 
 Já o Teste de Público-Alvo tem como objetivo validar o jogo a partir da experiência de jogadores cujo perfil corresponde diretamente ao público-alvo do projeto, fornecendo dados mais direcionados sobre a adequação do produto ao seu contexto de uso. Ao contrário do Teste de Guerrilha, que prioriza uma amostragem ampla e informal, este modelo busca coletar feedbacks mais aprofundados e contextualizados, uma vez que os participantes já possuem familiaridade e interesse pelo gênero e estrutura do jogo.
 
@@ -1515,9 +1515,9 @@ Os testes contaram com a participação de alunos do primeiro ano do Instituto d
  <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
 
-Além dos testes realizados com o mouse, a equipe conduziu sessões utilizando o Eye Tracker como único meio de interação com o jogo, substituindo completamente o mouse. Nessa modalidade, o rastreamento ocular assumiu o controle de todas as ações do jogador, incluindo a navegação geral pelas telas, a seleção e o clique em elementos interativos, o desvio de meteoros e a leitura de textos. O objetivo dessas sessões foi validar a acessibilidade do jogo para usuários que dependem exclusivamente do olhar como forma de interação, verificando se as mecânicas e interfaces desenvolvidas eram funcionais e intuitivas nesse contexto de uso.
+Além dos testes realizados com o mouse, a equipe conduziu sessões utilizando o Eye Tracker como único meio de interação com o jogo. Nessa modalidade, o rastreamento ocular assumiu o controle de todas as ações do jogador, incluindo a navegação geral pelas telas, a seleção e o clique em elementos interativos, o desvio de meteoros e a leitura de textos. O objetivo dessas sessões foi validar a acessibilidade do jogo, verificando se as mecânicas e interfaces desenvolvidas eram funcionais e intuitivas nesse contexto de uso.
 
-As perguntas aplicadas durante as sessões com eye tracker foram mantidas idênticas às utilizadas no Teste de Guerrilha com mouse, garantindo a padronização dos critérios de avaliação e permitindo uma comparação mais direta entre as duas modalidades de interação. Os participantes, assim como nos testes anteriores, eram alunos do Instituto de Tecnologia e Liderança de São Paulo (Inteli).
+As perguntas aplicadas durante as sessões com Eye Tracker foram mantidas idênticas às utilizadas no Teste de Guerrilha com mouse, garantindo a padronização dos critérios de avaliação e permitindo uma comparação mais direta entre as duas modalidades de interação. Os participantes, assim como nos testes anteriores, eram alunos do Instituto de Tecnologia e Liderança de São Paulo (Inteli).
 
 <div align="center">
  Tabela 3: Registro dos testes de guerrilha utilizando Eye Tracker<br><br>
@@ -1543,14 +1543,65 @@ As perguntas aplicadas durante as sessões com eye tracker foram mantidas idênt
 
 ### 5.2.1.2: Registro dos testes com público-alvo 
 
-O recrutamento dos participantes é realizado por meio de indicações e da rede de contatos dos parceiros de projeto, selecionando perfis compatíveis com as personas definidas no projeto. As sessões são conduzidas de forma remota, com o jogador testando o jogo em seu próprio ambiente escolar, o que também permite observar o comportamento em condições mais naturais de uso. Ao longo dos testes, são priorizados aspectos como a dificuldade e o balanceamento das fases, a coerência da narrativa e o nível de imersão proporcionado, além da usabilidade das interfaces. Ao final, os feedbacks coletados são confrontados com os dados obtidos no Teste de Guerrilha, permitindo uma análise comparativa que orienta as decisões de refinamento do jogo de forma mais embasada.
+Para a condução dos testes de público-alvo, foi elaborado um formulário estruturado com o objetivo de coletar dados qualitativos e quantitativos sobre a experiência dos jogadores com o ASTRA. O questionário foi planejado através da separação de perguntas por blocos, cada um voltado a um aspecto específico da experiência de jogo, garantindo uma avaliação abrangente.
+
+O formulário se inicia com a coleta do perfil do participante, reunindo informações como faixa etária, gênero com o qual o jovem se identifica e etapa educacional em que se encontra. Esses dados permitem segmentar as respostas e identificar possíveis variações de experiência conforme o perfil do jogador. Em seguida, é solicitado o aceite do termo de concordância, assegurando o consentimento do participante antes do início da avaliação.
+
+O segundo bloco é dedicado à experiência emocional durante o jogo, com base em afirmações sobre o comportamento do participante ao jogar e sobre as sensações provocadas especificamente pelo ASTRA. Os participantes avaliam se o jogo foi frustrante, irritante, entediante, divertido ou confuso, fornecendo uma leitura direta do impacto emocional da experiência.
+
+Na sequência, o formulário aborda a clareza das regras e dos controles do jogo. Os participantes indicam se as regras foram confusas, com destaque para mecânicas específicas como a colisão dos meteoros, a combinação de elementos e o zoom nos astros, e se o objetivo geral do jogo estava claro, considerando a resolução das questões e a mensagem de conclusão apresentada ao final. Quanto aos controles, são avaliados aspectos como facilidade de aprendizado, conforto, intuitividade e o quanto atrapalham ou não a jogabilidade.
+
+Um bloco específico é dedicado à experiência com o Eye Tracker, destinado aos participantes que possuem acesso ao dispositivo e aceitam seguir o passo a passo de configuração. Nessa seção, avalia-se a clareza do tutorial de configuração, possíveis dúvidas durante o processo, e a comparação entre jogar com e sem o modo de rastreamento ocular ativado. São investigados os pontos fortes e fracos da jogabilidade nessa modalidade, bem como eventuais dificuldades encontradas. Uma parte dessas perguntas é direcionada ao professor ou responsável presente, que relata sua percepção sobre a interação do aluno com o jogo utilizando o Eye Tracker, incluindo o modo ativo utilizado e as dificuldades observadas.
+
+O formulário contempla ainda a avaliação dos recursos de acessibilidade e dos elementos de conteúdo do jogo. São abordadas questões sobre a agradabilidade da voz nos áudios explicativos e sugestões de melhoria para a transmissão do conteúdo, a influência das configurações de fonte e áudio na aprendizagem, e a contribuição do sistema de leitura para a compreensão do conteúdo. Também são avaliadas a clareza das dinâmicas do jogo, tanto nos momentos de validação do aprendizado quanto na exploração do cenário.
+
+Por fim, o formulário reserva espaço para avaliações abertas e reflexivas. Os participantes indicam o melhor e o pior momento do jogo, e os professores relatam se foi necessário intervir ou orientar o aluno durante a sessão. A última pergunta, direcionada ao estudante, convida à reflexão sobre o impacto da experiência com o ASTRA no próprio aprendizado, as novas possibilidades enxergadas a partir do jogo e eventuais comentários finais.
+
+Por limitações de tempo hábil durante o período de desenvolvimento, não foi possível realizar o registro dos testes de público-alvo. A aplicação do formulário estruturado dependia da condução de sessões que não puderam ser concluídas dentro do prazo estabelecido. Dessa forma, os dados qualitativos e quantitativos previstos para essa etapa não foram coletados a tempo de compor esta documentação.
 
 ### 5.2.1.3: Análise das respostas e principais conclusões
 
+A análise a seguir consolida os dados coletados nas duas modalidades de teste de guerrilha realizadas: com mouse e com Eye Tracker. Para fins de clareza, os resultados são discutidos por eixo, permitindo identificar padrões entre os dois grupos e orientar as decisões de desenvolvimento de forma mais embasada.
+
+#### Iniciação e progressão no jogo
+
+Em ambas as modalidades, a grande maioria dos participantes conseguiu iniciar e progredir no jogo sem impedimentos críticos, o que indica que o fluxo de entrada e a estrutura geral de navegação estão funcionais. No grupo com mouse, todos os sete participantes iniciaram o jogo com sucesso, ainda que alguns tenham demonstrado dúvidas pontuais, como a incerteza sobre quais planetas estavam disponíveis para interação. No grupo com Eye Tracker, o resultado foi igualmente positivo, com exceção de Vinicius, que relatou certa dificuldade no início, atribuída à precisão dos botões ao utilizar o rastreamento ocular. Esse dado sugere que, embora o jogo seja acessível na modalidade convencional, ajustes na área clicável dos elementos interativos são necessários para garantir a mesma fluidez com o Eye Tracker.
+
+#### Compreensão das regras e mecânicas
+
+A compreensão geral das mecânicas foi satisfatória nos dois grupos. No entanto, alguns elementos se mostraram consistentemente problemáticos. A dinâmica de desvio de meteoros foi o ponto de maior dificuldade em ambas as modalidades, citada por participantes dos dois grupos como confusa ou contraintuitiva. O sistema de zoom também gerou dúvidas, especialmente no grupo com Eye Tracker, onde Sarah e Erika relataram não compreender como progredir nessa cena. Já o sistema de leitura com rolagem apresentou dificuldades distintas conforme o dispositivo: com mouse, a velocidade de rolagem foi apontada como excessiva, já com Eye Tracker, o desafio estava na precisão da interação. Esses dados indicam que tanto a mecânica de meteoros quanto o sistema de leitura requerem revisão, com soluções possivelmente distintas para cada modalidade de controle.
+
+#### Intuitividade das dinâmicas e usabilidade das interfaces
+
+De forma geral, as dinâmicas foram consideradas intuitivas pela maioria dos participantes. As exceções mais recorrentes foram o sistema de scroll, citado por Felipe Rabinovitch e Vinicius como pouco claro, e o ícone de configuração, que gerou interpretações divergentes em ambos os grupos, pois parte dos participantes o associou a uma função de pausa, e não de configurações. Isabela e Lígia, no grupo com mouse, sugeriram explicitamente a substituição do ícone por um símbolo mais reconhecível. Esse padrão de resposta indica a necessidade de revisão do elemento visual, alinhando-o a convenções amplamente estabelecidas em jogos digitais.
+
+#### Experiência com o Eye Tracker
+
+A introdução do Eye Tracker como único dispositivo de interação foi, em geral, bem recebida. Arthur destacou a acessibilidade como um dos pontos mais positivos do jogo, e Sarah elogiou a experiência de controlar o jogo com o olhar. Além disso, a precisão na seleção de elementos menores foi identificada como um obstáculo recorrente, sugerindo que o dimensionamento dos alvos clicáveis deve ser revisto para melhor compatibilidade com o Eye Tracker.
+
+#### Avaliações e pontos positivos
+
+As notas atribuídas ao jogo foram consistentemente altas em ambos os grupos. No grupo com mouse, a média ficou em aproximadamente 9,2, com notas variando entre 8,5 e 10. No grupo com Eye Tracker, a média foi igualmente elevada, aproximando-se de 9,3. O design visual foi o elemento mais elogiado, mencionado por participantes de ambos os grupos. A narrativa, o quiz, a imersão de Marte e a variedade de mini games também se destacaram como pontos fortes, reforçando que a identidade visual e a proposta temática do jogo estão bem consolidadas.
 
 ### 5.2.2 Melhorias
 
-*Descreva nesta seção um plano de melhorias sobre o jogo, com base nos resultados dos testes de jogabilidade*
+A partir dos feedbacks coletados nas sessões de teste de guerrilha, com mouse e com Eye Tracker, a equipe de desenvolvimento elaborou um plano de melhorias organizado por eixo, contemplando tanto as correções já implementadas quanto os pontos ainda pendentes de revisão.
+
+#### Mecânicas de jogabilidade
+
+A dinâmica de desvio de meteoros foi identificada como o principal gargalo de jogabilidade em ambas as modalidades de controle, sendo citada de forma recorrente como confusa e contraintuitiva. Em resposta a esse feedback, a mecânica foi revisada e tornou-se mais clara para ambos os dispositivos, com a adição de mais meteoros em cena. Da mesma forma, o sistema de clique na dinâmica de cartas foi corrigido, eliminando falhas de resposta que comprometiam a progressão. Como melhoria ainda pendente, o sistema de zoom nos astros permanece como um ponto a ser trabalhado, visto que participantes de ambos os grupos relataram dificuldade em compreender como progredir nessa cena, sendo necessária a inserção de orientações mais claras sobre a interação esperada.
+
+#### Usabilidade e interfaces
+
+No âmbito da usabilidade, foram realizadas correções relevantes: o ícone de configuração foi substituído por um símbolo mais convencional, eliminando a confusão recorrente com a função de pausa. Além disso, o limite de rolagem do sistema de leitura foi ajustado para conter o scroll dentro do modal. Em seguida,o sistema de retirada de seleção de objetos coletáveis nas cenas de linha do tempo e criação da base foi implementado, resolvendo a impossibilidade de desfazer escolhas relatada por múltiplos participantes. Como ponto ainda pendente, o dimensionamento dos elementos interativos menores merece atenção, especialmente para garantir maior precisão de clique na modalidade com Eye Tracker, onde alvos pequenos geraram dificuldades recorrentes.
+
+#### Conteúdo e narrativa
+
+No que diz respeito ao conteúdo textual, a correção do erro ortográfico na sigla UA foi realizada. 
+
+#### Recursos sonoros e visuais
+
+O design visual do jogo foi amplamente elogiado nos testes, consolidando-se como um dos maiores pontos fortes do projeto. No entanto, a adição de sons contextuais para reforçar a imersão, sugerida por Arthur, ainda não foi implementada e representa uma oportunidade de enriquecimento da experiência, caso seja adicionada de forma a não ser um fator de impacto para a carga cognitiva.
 
 # <a name="c6"></a>6. Conclusões e trabalhos futuros
 
