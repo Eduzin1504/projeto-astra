@@ -3,7 +3,7 @@
   <p align="center">
   <a href= "https://www.inteli.edu.br/"><img src="documents/assets/inteli.png" alt="Inteli - Instituto de Tecnologia e Liderança" border="0" width=40% height=40%></a>
   </p>
-
+  <p align="center">
   <br>
 
   ---
@@ -18,52 +18,52 @@
       <tr>
         <td align="center">
           <a href="https://www.linkedin.com/in/daniel-hamoui-9a4814398/">
-            <img src="documents/assets/fotos/Daniel.png" width="200px;" alt="Daniel Hamoui" /><br>
-            <sub><b>Daniel Hamoui</b></sub>
+            <img src="documents/assets/fotos/Daniel.png" width="270px;" alt="Daniel Hamoui" /><br>
+            <b>Daniel Hamoui</b>
           </a>
         </td>
         <td align="center">
           <a href="https://www.linkedin.com/in/eduardo-izawa-maciel-64b2a0383/">
-            <img src="documents/assets/fotos/Eduardo.jpg" width="200px;" alt="Eduardo" /><br>
-            <sub><b>Eduardo Hirohito Izawa Maciel</b></sub>
+            <img src="documents/assets/fotos/Eduardo.jpg" width="270px;" alt="Eduardo" /><br>
+            <b>Eduardo Hirohito Izawa Maciel</b>
           </a>
         </td>
         <td align="center">
           <a href="https://www.linkedin.com/in/joão-luvisotto-alckmin-2785a83a9/">
-            <img src="documents/assets/fotos/João.jpg" width="200px;" alt="João" /><br>
-            <sub><b>João Luvisotto Alckmin</b></sub>
+            <img src="documents/assets/fotos/João.jpg" width="270px;" alt="João" /><br>
+            <b>João Luvisotto Alckmin</b>
           </a>
         </td>
         <td align="center">
           <a href="https://www.linkedin.com/in/julia-khristina-13bb602a3/">
-            <img src="documents/assets/fotos/Julia.jpg" width="200px;" alt="Júlia" /><br>
-            <sub><b>Júlia Khristina de Oliveira Silva Souza</b></sub>
+            <img src="documents/assets/fotos/Julia.jpg" width="270px;" alt="Júlia" /><br>
+            <b>Júlia Khristina de Oliveira Silva Souza</b>
           </a>
         </td>
       </tr>
       <tr>
         <td align="center">
           <a href="https://www.linkedin.com/in/lucas-crespo-margoni-72358a3a9">
-            <img src="documents/assets/fotos/Lucas.jpg" width="200px;" alt="Lucas"/><br>
-            <sub><b>Lucas Crespo Margoni</b></sub>
+            <img src="documents/assets/fotos/Lucas.jpg" width="270px;" alt="Lucas"/><br>
+            <b>Lucas Crespo Margoni</b>
           </a>
         </td>
         <td align="center">
           <a href="https://www.linkedin.com/in/miguelvvinicius/">
-            <img src="documents/assets/fotos/Miguel.jpg" width="200px;" alt="Miguel" /><br>
-            <sub><b>Miguel Vinícius da Silva</b></sub>
+            <img src="documents/assets/fotos/Miguel.jpg" width="270px;" alt="Miguel" /><br>
+            <b>Miguel Vinícius da Silva</b>
           </a>
         </td>
         <td align="center">
           <a href="https://www.linkedin.com/in/nicoly-mendes-adesanmi-b260052b2/">
-            <img src="documents/assets/fotos/Nicoly.jpg" width="200px;" alt="Nicoly" /><br>
-            <sub><b>Nicoly Mendes Adesanmi</b></sub>
+            <img src="documents/assets/fotos/Nicoly.jpg" width="270px;" alt="Nicoly" /><br>
+            <b>Nicoly Mendes Adesanmi</b>
           </a>
         </td>
         <td align="center">
           <a href="https://www.linkedin.com/in/vitor-tadashi-m-332a373ab/">
-            <img src="documents/assets/fotos/Vitor.jpg" width="200px;" alt="Vitor" /><br>
-            <sub><b>Vitor Tadashi Martins Goia</b></sub>
+            <img src="documents/assets/fotos/Vitor.jpg" width="270px;" alt="Vitor" /><br>
+            <b>Vitor Tadashi Martins Goia</b>
           </a>
         </td>
       </tr>
