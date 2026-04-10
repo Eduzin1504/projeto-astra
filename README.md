@@ -3,7 +3,7 @@
   <p align="center">
   <a href= "https://www.inteli.edu.br/"><img src="documents/assets/inteli.png" alt="Inteli - Instituto de Tecnologia e Liderança" border="0" width=40% height=40%></a>
   </p>
-
+  <p align="center">
   <br>
 
   ---
