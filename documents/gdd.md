@@ -1475,6 +1475,7 @@ A Tabela 1 apresenta a pré-condição, que define o estado inicial ou cenário 
  <sub>Fonte: Material produzido pelos autores (2026)</sub><br><br>
 </div>
 
+
 ## 5.2. Testes de jogabilidade (playtests)
 
 Os testes no desenvolvimento de jogos são conduzidos por meio da experiência direta de jogadores, pois através dessa abordagem é possível validar mecânicas, interpretar dinâmicas através das interações entre jogador e o jogo, além de identificar as emoções despertadas ao longo das fases, verificando, por exemplo, se o jogo está alinhado ao escopo definido. Paralelamente, os testes também viabilizam a detecção de bugs, como falhas de colisão e travamentos, bem como de elementos visuais e mecânicas pouco intuitivas.
@@ -1593,15 +1594,20 @@ A dinâmica de desvio de meteoros foi identificada como o principal gargalo de j
 
 #### Usabilidade e interfaces
 
-No âmbito da usabilidade, foram realizadas correções relevantes: o ícone de configuração foi substituído por um símbolo mais convencional, eliminando a confusão recorrente com a função de pausa. Além disso, o limite de rolagem do sistema de leitura foi ajustado para conter o scroll dentro do modal. Em seguida,o sistema de retirada de seleção de objetos coletáveis nas cenas de linha do tempo e criação da base foi implementado, resolvendo a impossibilidade de desfazer escolhas relatada por múltiplos participantes. Como ponto ainda pendente, o dimensionamento dos elementos interativos menores merece atenção, especialmente para garantir maior precisão de clique na modalidade com Eye Tracker, onde alvos pequenos geraram dificuldades recorrentes.
+No âmbito da usabilidade, foram realizadas correções relevantes: o ícone de configuração foi substituído por um símbolo mais convencional, eliminando a confusão recorrente com a função de pausa. Além disso, o limite de rolagem do sistema de leitura foi ajustado para conter o scroll dentro do modal. Em seguida,o sistema de retirada de seleção de objetos coletáveis nas cenas de linha do tempo e criação da base foi implementado, resolvendo a impossibilidade de desfazer escolhas relatada por múltiplos participantes. Também foi realizado um ajuste de layout nas cenas de apresentação teórica, visto que os blocos de texto foram realocados para áreas livres, eliminando a sobreposição sobre a personagem da astrofísica e garantindo que tanto a personagem quanto as explicações fiquem plenamente visíveis. Como ponto ainda pendente, o dimensionamento dos elementos interativos menores merece atenção, especialmente para garantir maior precisão de clique na modalidade com Eye Tracker, onde alvos pequenos geraram dificuldades recorrentes.
 
 #### Conteúdo e narrativa
 
-No que diz respeito ao conteúdo textual, a correção do erro ortográfico na sigla UA foi realizada. 
+No que diz respeito ao conteúdo textual, a correção do erro ortográfico na sigla UA foi realizada. Além disso, a equipe realizou múltiplas sessões de revisão minuciosa em todos os diálogos e interfaces, corrigindo erros de digitação e gramática identificados tanto em blocos de texto extensos quanto em mensagens curtas de interface, assegurando uma experiência de leitura fluida e profissional.
 
 #### Recursos sonoros e visuais
 
-O design visual do jogo foi amplamente elogiado nos testes, consolidando-se como um dos maiores pontos fortes do projeto. No entanto, a adição de sons contextuais para reforçar a imersão, sugerida por Arthur, ainda não foi implementada e representa uma oportunidade de enriquecimento da experiência, caso seja adicionada de forma a não ser um fator de impacto para a carga cognitiva.
+O design visual do jogo foi amplamente elogiado nos testes, consolidando-se como um dos maiores pontos fortes do projeto. No campo do áudio, dois avanços relevantes foram implementados: primeiramente, foi corrigido um bug de persistência das configurações, no qual o sistema reativava o som automaticamente ao trocar de cena, agora a preferência do usuário é salva corretamente durante toda a progressão. Em segundo lugar, as narrações foram implementadas para todas as descrições de objetos no cenário de Marte, que anteriormente contava apenas com texto, garantindo ao usuário autonomia para escolher entre leitura e narração. No entanto, a adição de sons contextuais para reforçar a imersão, sugerida por Arthur, ainda não foi implementada e representa uma oportunidade de enriquecimento da experiência, caso seja adicionada de forma a não ser um fator de impacto para a carga cognitiva.
+
+#### Velocidade e legibilidade do texto 
+
+Foi identificado que o texto na cena de explicação sobre as regiões de Marte surgia de forma muito acelerada, dificultando a leitura. Em resposta, a exibição das frases foi ajustada para garantir que o jogo seja mais acessível e que a leitura ocorra de maneira natural para todos os perfis de usuários.
+
 
 # <a name="c6"></a>6. Conclusões e trabalhos futuros
 
