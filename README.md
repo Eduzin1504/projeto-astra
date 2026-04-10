@@ -86,7 +86,7 @@
   Na jornada pelo sistema solar, o jogador pilota uma nave, pousa em planetas, interage com puzzles, quizzes e aulas. O aprendizado acontece naturalmente dentro do jogo: nas viagens entre planetas, chuvas de meteoros testam o conhecimento acumulado. Nas explorações, o jogador toma decisões que exigem compreensão real dos conteúdos. Nada é decorativo, cada mecânica existe para reforçar um conceito. Interface de alto contraste, áudio descritivo e design minimalista garantem que a acessibilidade não seja um recurso adicional, mas a base de toda a experiência. Uma sessão completa dura entre 12 a 15 minutos, tornando o jogo viável dentro do contexto escolar. Você será capaz de concluir a missão?
 
   <p align="center">
-    Jogue aqui:<br><br>
+    Para jogar o jogo localmente, sem precisar de nenhum download, clique na logo:<br><br>
     <a href="https://julia-khristina.github.io/Projeto_Astra/">
       <img src="documents/assets/logo.png" alt="ASTRA">
     </a>
