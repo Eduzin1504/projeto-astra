@@ -9,7 +9,7 @@
   ---
 
   <p align="center">
-    <img src="assets/headerAstra.png" alt="undefined-top"><br>
+    <img src="documents/assets/headerAstra.png" alt="undefined-top"><br>
   </p>
   <p align="center">
 
